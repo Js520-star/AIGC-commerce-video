@@ -1,0 +1,9 @@
+{
+  "method": "Local GrowASR v2 ONNX + approximate Kaldi log-Mel",
+  "rawText": "好",
+  "tokens": [
+    "好"
+  ],
+  "manualListening": false,
+  "limits": "Short clips with empty or noisy non-speech recognition cannot establish absence of speech."
+}

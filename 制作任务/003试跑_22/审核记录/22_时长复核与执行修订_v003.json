@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-18",
+  "userSteering": [
+    "等一会 为什么还15秒",
+    "你自己审核一下 你自己记得改多少秒 也可以参考参考视频的"
+  ],
+  "sourceSeconds": 10.033333,
+  "sourceSpokenHanEstimate": 57,
+  "finalHan": 76,
+  "extraHan": 19,
+  "densityEstimateCharsPerSecond": 5.681063311663233,
+  "scaledDialogueSecondsEstimate": 13.377777333333334,
+  "tailReserveSeconds": 0.6,
+  "chosenDurationSeconds": 14,
+  "estimationLimit": "文稿密度与画面节拍推算；原文件全零静音，非实测原声语速或真人试读",
+  "timeline": [
+    [
+      0,
+      3.2
+    ],
+    [
+      3.2,
+      4.5
+    ],
+    [
+      4.5,
+      6.5
+    ],
+    [
+      6.5,
+      7.3
+    ],
+    [
+      7.3,
+      11.1
+    ],
+    [
+      11.1,
+      14
+    ]
+  ],
+  "dialogueCompleteBy": 13.4,
+  "dialogueSource": "口播改写/22_蕾丝款口播_v002.md",
+  "dialogueExactMatch": true,
+  "approvedKeyframeUnchanged": true,
+  "promptSource": "视频提示词/22_蕾丝款_Wan3_单图参考_v003.txt",
+  "promptSha256": "5a867f1c8e0b3a9c683bd491d14e34930148ddfceebd11a01c37341f92ff5bd8",
+  "projectId": "6788b83a7c1a4da89ec8a8442e92103c",
+  "spaceId": 16333122,
+  "projectReadbackAtInterruption": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "priorUpload": "PUT调用被用户中断，传输完成状态未知，尚无upload_complete或审核/入画布回执；恢复须沿用会话原票据，不虚构上传完成",
+  "generation": "not_submitted",
+  "supersedesGenerationKey": "commerce-003-22-wan3-v002-34ad7c0f322232f5",
+  "oldKeyDispatched": false,
+  "holdReason": "用户要求先停一下审核时长；本轮只修订未续发生成"
+}

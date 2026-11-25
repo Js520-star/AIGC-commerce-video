@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-18",
+  "projectId": "9f54c53501d34439804a7a45bff1fcb4",
+  "spaceId": 16298139,
+  "name": "1111_v002｜2662燕麦肤｜Wan 3.0 全能参考｜480P 有声",
+  "status": "completed_downloaded_qc_issues",
+  "model": "wanx3.0",
+  "effectiveMode": "mixed2video",
+  "effectiveParameters": {
+    "count": 1,
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 15,
+    "enableSound": "on"
+  },
+  "requestIdempotencyKey": "commerce-002-1111-wan3-v002-694d3a6c9970e7bd",
+  "taskId": "20261118114903695247450",
+  "nodeId": "v-9rPZ1QM12N",
+  "resourceId": "res_c590fe90b29c44fa81a24c44ee1138f6",
+  "referenceBindings": [
+    {
+      "role": "开场人物场景",
+      "type": "image",
+      "file": "制作任务/002试跑_11/关键帧/开场关键帧_2662燕麦肤_v001.png",
+      "bytes": 2177044,
+      "sha256": "a8ad779e027816aa1d795f8bf509ef5338c9ff99a9f4a8377bfaa1eaff801174",
+      "nodeId": "i-npp0trQ5K3",
+      "resourceId": "res_1c22431d63474bbf94c8474b5e079516"
+    },
+    {
+      "role": "结束展示状态",
+      "type": "image",
+      "file": "制作任务/002试跑_11/关键帧/片尾关键帧_2662燕麦肤_v001.png",
+      "bytes": 2085990,
+      "sha256": "172df680f8333ab6d8cf756edf54b563584cfde0b347c6de8b435ab0ba1c7ebd",
+      "nodeId": "i-tzE5rBnuCl",
+      "resourceId": "res_71d31cf14ab743d89d9cfbe47f6aa4ab"
+    },
+    {
+      "role": "商品图",
+      "type": "image",
+      "file": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (9).png",
+      "bytes": 519440,
+      "sha256": "6e827301b40cd8d3d699e6627a0733549a7969d2da36336e5e7aca1f5ada36c4",
+      "nodeId": "i-XZF91WYBNS",
+      "resourceId": "res_f21eacc8ac6b41b680881966b93c9587"
+    },
+    {
+      "role": "包装图",
+      "type": "image",
+      "file": "公共规则/公共参考/包装图/三个产品产品白底图.png",
+      "bytes": 114542,
+      "sha256": "126903bcb13a3f8d7500d27c417f707c63908d86ba09e9ce44529b6fc55c7817",
+      "nodeId": "i-TJyNWmIytD",
+      "resourceId": "res_724024116cf14494922a6a1855159b34"
+    },
+    {
+      "role": "动作原片",
+      "type": "video",
+      "file": "制作任务/002试跑_11/原始素材/1111_v002.mp4",
+      "bytes": 14989445,
+      "sha256": "617a9245e770fb04e8631805ce96f34023dd9cc609a35c4da516e7de039e7978",
+      "nodeId": "v-GUvRK0fG02",
+      "resourceId": "res_434824e3273440d19552df54b3c8c91e"
+    }
+  ],
+  "delivery": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\002试跑_11\\生成视频\\1111_2662燕麦肤_Wan3_480P_v002.mp4",
+    "bytes": 9276028,
+    "sha256": "6820321a2e6dbf17713e6cbc4a33ac90eea5471437cac9039f221be0efb95f8a",
+    "derivation": {
+      "kind": "original",
+      "watermark": false,
+      "communityWatermark": false
+    },
+    "source": "resource-permanent-original"
+  },
+  "localqa": {
+    "containerSeconds": 15.022993,
+    "videoSeconds": 15,
+    "videoFrames": 450,
+    "width": 480,
+    "height": 854,
+    "frameRate": 30,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "channels": 2,
+    "audioSampleRate": 44100,
+    "extractedAndViewedFrames": 41,
+    "burnedInCaptions": true,
+    "lowerLeftVisualMark": true
+  },
+  "asr": {
+    "engine": "本机剪映 GrowASR v2 ONNX，NumPy log-Mel、CPU、CTC greedy",
+    "file": "1111_成片_v002_16k.f32",
+    "modelScore": 0.9033130407333374,
+    "text": "啊怎么了怎么了这条蕾丝真好看哪买的草本出色直播间你看蕾丝边波点网纱链接发我以前三位数现在两位数拍一发五",
+    "words": [
+      {
+        "word": "啊",
+        "time": 0.2
+      },
+      {
+        "word": "怎",
+        "time": 0.84
+      },
+      {
+        "word": "么",
+        "time": 0.96
+      },
+      {
+        "word": "了",
+        "time": 1.04
+      },
+      {
+        "word": "怎",
+        "time": 1.2
+      },
+      {
+        "word": "么",
+        "time": 1.28
+      },
+      {
+        "word": "了",
+        "time": 1.4
+      },
+      {
+        "word": "这",
+        "time": 1.96
+      },
+      {
+        "word": "条",
+        "time": 2.12
+      },
+      {
+        "word": "蕾",
+        "time": 2.32
+      },
+      {
+        "word": "丝",
+        "time": 2.48
+      },
+      {
+        "word": "真",
+        "time": 2.64
+      },
+      {
+        "word": "好",
+        "time": 2.84
+      },
+      {
+        "word": "看",
+        "time": 3.04
+      },
+      {
+        "word": "哪",
+        "time": 3.44
+      },
+      {
+        "word": "买",
+        "time": 3.68
+      },
+      {
+        "word": "的",
+        "time": 3.84
+      },
+      {
+        "word": "草",
+        "time": 5.16
+      },
+      {
+        "word": "本",
+        "time": 5.36
+      },
+      {
+        "word": "出",
+        "time": 5.56
+      },
+      {
+        "word": "色",
+        "time": 5.72
+      },
+      {
+        "word": "直",
+        "time": 5.92
+      },
+      {
+        "word": "播",
+        "time": 6.04
+      },
+      {
+        "word": "间",
+        "time": 6.24
+      },
+      {
+        "word": "你",
+        "time": 6.8
+      },
+      {
+        "word": "看",
+        "time": 6.96
+      },
+      {
+        "word": "蕾",
+        "time": 7.52
+      },
+      {
+        "word": "丝",
+        "time": 7.72
+      },
+      {
+        "word": "边",
+        "time": 7.96
+      },
+      {
+        "word": "波",
+        "time": 8.4
+      },
+      {
+        "word": "点",
+        "time": 8.6
+      },
+      {
+        "word": "网",
+        "time": 8.8
+      },
+      {
+        "word": "纱",
+        "time": 9.04
+      },
+      {
+        "word": "链",
+        "time": 9.88
+      },
+      {
+        "word": "接",
+        "time": 10.04
+      },
+      {
+        "word": "发",
+        "time": 10.28
+      },
+      {
+        "word": "我",
+        "time": 10.48
+      },
+      {
+        "word": "以",
+        "time": 11.2
+      },
+      {
+        "word": "前",
+        "time": 11.32
+      },
+      {
+        "word": "三",
+        "time": 11.56
+      },
+      {
+        "word": "位",
+        "time": 11.72
+      },
+      {
+        "word": "数",
+        "time": 11.92
+      },
+      {
+        "word": "现",
+        "time": 12.28
+      },
+      {
+        "word": "在",
+        "time": 12.44
+      },
+      {
+        "word": "两",
+        "time": 12.6
+      },
+      {
+        "word": "位",
+        "time": 12.76
+      },
+      {
+        "word": "数",
+        "time": 12.96
+      },
+      {
+        "word": "拍",
+        "time": 13.36
+      },
+      {
+        "word": "一",
+        "time": 13.56
+      },
+      {
+        "word": "发",
+        "time": 13.8
+      },
+      {
+        "word": "五",
+        "time": 13.96
+      }
+    ],
+    "qualification": "原始机器结果，词元时间为约值，评分为模型自评，人工独立听辨未执行。"
+  },
+  "furtherGenerationAuthorized": false
+}

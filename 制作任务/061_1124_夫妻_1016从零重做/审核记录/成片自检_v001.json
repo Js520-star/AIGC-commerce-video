@@ -1,0 +1,43 @@
+{
+  "index": 3,
+  "nodeId": "v-idVparpq1E",
+  "filename": "1016_奶绿_夫妻重制_v001.mp4",
+  "path": "制作任务/061_1124_夫妻_1016从零重做/生成视频/1016_奶绿_夫妻重制_v001.mp4",
+  "folder": "制作任务/061_1124_夫妻_1016从零重做",
+  "taskId": "20261124172803379247450",
+  "resourceId": "res_8d60866bac3d42819c95261c5b94246d",
+  "sizeBytes": 3415040,
+  "sourceIdentity": "sha256-67a848e6fa868144e8ec38a50c20a59f0360111bbbf557e9ab3f6cd62afbed88",
+  "request": "aigc-1124-redo-061-wan3-v1",
+  "refs": [
+    "i-Lxe7y6YohG",
+    "i-in4pGTzb0C",
+    "i-nrrND6ft40"
+  ],
+  "visual": "约1.37秒切手机，奶绿正面可辨。6.47秒妻子持机、丈夫退手。",
+  "audio": "全段和慢速局部机器转写均未识别到「秒提」，原样保留供用户试听。",
+  "source": {
+    "path": "制作任务/061_1124_夫妻_1016从零重做/生成视频/1016_奶绿_夫妻重制_v001.mp4",
+    "bytes": 3415040,
+    "sha256": "666ef45094581071039d5247c772deae67c3472f7887c99a367787c4a61cbf77",
+    "duration_seconds": 7.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "decode": {
+    "status": "passed",
+    "video_frames": 210,
+    "audio_streams": 1
+  },
+  "visualSamples": 34,
+  "subtitleReview": "抽帧未见外挂对白字幕",
+  "brandPronunciation": "待用户听辨",
+  "humanListening": false,
+  "deliveryStatus": "用户要求先交付原生成版自行查看"
+}

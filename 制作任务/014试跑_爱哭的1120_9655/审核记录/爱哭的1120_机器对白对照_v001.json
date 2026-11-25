@@ -1,0 +1,34 @@
+{
+  "targetHan": 90,
+  "rawHan": 90,
+  "targetText": "这才是懂品质的女士该穿的草本初色暖暖裤。水溶磨毛面料，亲肤柔软，舒服又保暖。暖绒细腻，独立包装，日常替换更方便。柔和包裹腰腹，微收腹，穿着舒服。日常做家务，出门遛弯都轻松自在。以前三位数，现在两位数，拍一发五。",
+  "rawText": "这才是懂品质的女士该穿的草本出色暖暖裤水溶磨毛面料亲肤柔软舒服又保暖暖绒细腻独立包装日常替换更方便柔和包裹腰腹微收腹穿着舒服日常做家务出门遛弯都轻松自在以前三位数现在两位数拍一发五",
+  "exactMatch": false,
+  "comparisonOnlyNormalization": "草本出色->草本初色",
+  "normalizedExactMatch": true,
+  "differences": [],
+  "lastTokens": [
+    {
+      "token": "数",
+      "time": 20.32
+    },
+    {
+      "token": "拍",
+      "time": 20.76
+    },
+    {
+      "token": "一",
+      "time": 20.96
+    },
+    {
+      "token": "发",
+      "time": 21.16
+    },
+    {
+      "token": "五",
+      "time": 21.36
+    }
+  ],
+  "manualListeningCompleted": false,
+  "rawASRNotFilledFromTarget": true
+}

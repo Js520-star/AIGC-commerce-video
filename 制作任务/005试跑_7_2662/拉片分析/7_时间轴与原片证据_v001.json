@@ -1,0 +1,124 @@
+{
+  "source": {
+    "path": "制作任务/005试跑_7_2662/原始素材/7.mp4",
+    "bytes": 22197530,
+    "sha256": "f922450bac554cb2e346527598230406a52be46d468f0e994bf6484c2c08cb30",
+    "duration_seconds": 18.033333,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "full_decode": {
+    "status": "passed",
+    "video_frames": 541,
+    "audio_streams": 1
+  },
+  "actual_viewed_frames": {
+    "v001": 25,
+    "v002": 73
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 3.3,
+      "action": "抱多袋看镜头",
+      "observation": "女主画面左，后备箱画面右，双手支撑多袋蓝包装；视线主要在镜头，表情活跃。"
+    },
+    {
+      "start": 3.3,
+      "end": 4.3,
+      "action": "整叠放入后备箱",
+      "observation": "转身向画面右，双手将整叠放到行李厢，袋子先接触底面再松手。"
+    },
+    {
+      "start": 4.3,
+      "end": 5.5,
+      "action": "取一袋转回",
+      "observation": "从车内拿一袋，转回镜头并竖起包装。"
+    },
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "action": "打开袋口",
+      "observation": "双手在上口动作，右手外移，具体封条分离细节局部遮挡；不推断封口类型。"
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "action": "抽商品并放空袋",
+      "observation": "右手取出黑色折叠背心，左手持袋后向车内放回，空袋放下后左手再回到衣物。"
+    },
+    {
+      "start": 8.5,
+      "end": 10.2,
+      "action": "抓第二端展开",
+      "observation": "左手接住衣物另一端，双手顺序展开出背心完整正面。"
+    },
+    {
+      "start": 10.2,
+      "end": 13.8,
+      "action": "持续展示、画面收紧",
+      "observation": "女主举背心看镜头，背景与人物一起放大，无法由现片可靠区分实拍推近与数字裁切。"
+    },
+    {
+      "start": 13.8,
+      "end": 18.033333,
+      "action": "近景福利与落尾",
+      "observation": "脸和商品进一步占据画面，保持持物，末尾闭口微笑。"
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\原片证据帧_v002\\frames\\frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "多袋开场",
+      "caption_en": "Opening stack"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 5.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\原片证据帧_v002\\frames\\frame_000165_005.500000s.jpg",
+      "role": "state_change",
+      "caption_zh": "双手处理袋口",
+      "caption_en": "Opening the pouch"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S01",
+      "timestamp": 7.7,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\原片证据帧_v002\\frames\\frame_000231_007.700000s.jpg",
+      "role": "action",
+      "caption_zh": "抽出折叠商品",
+      "caption_en": "Extracting the folded item"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S01",
+      "timestamp": 9.9,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\原片证据帧_v002\\frames\\frame_000297_009.900000s.jpg",
+      "role": "action",
+      "caption_zh": "展开正面展示",
+      "caption_en": "Unfolded front display"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S01",
+      "timestamp": 18.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\原片证据帧_v002\\frames\\frame_000540_018.000000s.jpg",
+      "role": "ending",
+      "caption_zh": "近景结束",
+      "caption_en": "Ending close framing"
+    }
+  ],
+  "continuous_shot": true,
+  "audio": "digital_silence"
+}

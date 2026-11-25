@@ -1,0 +1,27 @@
+English Positive Prompt
+Create one approximately 16-second, 9:16, 480P sound-enabled photorealistic commerce video with Wan 3.0. Preserve the source's main action order and pacing in three camera sections. Times are approximate beats that may adjust naturally; speak all nine Mandarin lines and leave a brief ending pause.
+The opening reference locks the adult woman's face, long straight hair, dusty pink cold-shoulder long-sleeve top, blue jeans, existing waist exposure, dark-grey SUV with open trunk, grey-white apartment courtyard, plants and yellow curb. Soft daylight, subtle makeup and natural skin texture. The real oat-beige 2662 product photograph defines the held garment's color, fine scalloped lace waistband, polka-dot mesh, floral panels and leg edges. The real white 草本初色 packaging photograph defines its green mark and existing print. Keep each pouch near-square/slightly portrait, flat and flexible with thin sealed edges and light wrinkles. Only the top packet presents a full front; lower packets mostly show thin edges and seams, not repeated complete front labels on narrow sides or inflated long pillow shapes. Four pouches are opening scene props matching the source's visible count; their count does not add shipping conditions to the offer. Reference images provide identity, scene and product appearance, not forced first/last frames. No source video input.
+
+Opening, approximately 0–4.5s: medium to wider shot. She already supports four white individual packets in both hands, speaking to camera. Walk one or two steps toward the already-open trunk at image left while the camera follows slightly left and backs up to allow her turn. Say, in order:
+“哪个女人要说她”
+“冬天不爱穿内裤啊”
+“那指定是她老公不会买”
+Turn and place the whole stack on the cargo mat; release it, then pick the top pouch from that same stack. Leave three unopened packets there. Turn back toward camera to open the selected pouch.
+
+Middle, approximately 4.5–9.6s: cut to hands and torso with recognizable scene anchors. Left hand steadies the pouch while the right helps open the top. Right hand enters the opened pouch, grips one waistband corner and continuously draws out the same folded oat-beige lace panties, allowing natural drape. Left hand places the empty pouch beside the three remaining packets while the right keeps its original grip; the freed left hand returns to grip the opposite waistband corner. Spread both hands moderately to reveal the front of the same real-size garment without stretching or changing it.
+While opening, name the brand; after unfolding, describe the style:
+“哎，你看我买的这个草本初色”
+“棉感蕾丝的波点网纱内裤”
+As it unfolds, move framing closer to show the actual lace, dotted mesh and front construction, following the source's product presentation cadence. Preserve only original physical package print.
+
+Ending, approximately 9.6–16s: cut back to a fuller product presentation, then smoothly pull back and raise the camera enough to include her face with the entire garment. She keeps both waistband corners and makes small natural display adjustments. Say, in order:
+“这个穿着真的老舒服了”
+“以前三位数”
+“现在两位数，拍一发五”
+“你去看看五条才多少钱”
+Use a friendly familiar shopping recommendation tone, with slightly stronger offer emphasis, clear brisk delivery and natural pauses. Finish the last line fully and retain roughly the final 0.4 seconds for the held display and smile. Three unopened pouches and one empty opened pouch stay in the trunk; she holds one unfolded garment.
+
+Only the woman speaks. Distinct natural Mandarin, lip sync to all nine complete lines, clear voice over subtle outdoor ambience, bag and fabric sounds. Preserve the sequence: hold four bags, place four, take the top one, open it, draw out one garment, put down the empty bag, regrip and unfold, then display. Every action inherits the preceding prop and hand state; keep sources and destinations physically readable.
+
+English Negative Prompt
+No subtitles, speech cards, price text, promotional overlays, stickers or watermarks; only the original physical packaging print. Do not copy the source garment's brown color, wide lettered waistband or unrelated patterns onto the oat-beige product. No identity, hair, wardrobe or location changes, oversized eyes, waxy skin, noise, extra people or fingers, penetration, grip jumps, magically appearing pouches or garments. Do not add plot, unfold prematurely, accelerate speech beyond intelligibility or omit dialogue.

@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-19",
+  "authorization": "沿用用户关键帧自检可用直接继续及原片截图编辑要求",
+  "frames": [
+    {
+      "status": "助手自检通过",
+      "sourceFrame": {
+        "index": 18,
+        "timestamp": 0.6,
+        "elapsed_seconds": 0.6,
+        "path": "制作任务/008试跑_9_9655/拉片分析/原片证据帧_v002/frames/frame_000018_000.600000s.jpg",
+        "sha256": "7fee68ebd84dca0c6d830041e1994277f09c79d0bf0275c1e946bf40c59358ca"
+      },
+      "output": {
+        "file": "制作任务/008试跑_9_9655/关键帧/9_原片0.6秒_阳台替换_v001.png",
+        "sha256": "39b629288c8c9a3a67eadd143207ae3bdb7f90d3aba0353d1fb02e546d84edc3",
+        "bytes": 5295956,
+        "dimensions": [
+          1584,
+          2816
+        ],
+        "nodeId": "i-OavYV16Owb",
+        "taskId": "20261119153103184717450",
+        "resourceId": "res_f016d979704b4c22b09b88e3223c8da4",
+        "actualInputNodes": [
+          "i-2Ba68GeMwv",
+          "i-qXAY5dyD0R"
+        ]
+      },
+      "actuallyViewed": "逐张查看完整源帧和完整生成图，另检查男女连续性裁片；按原机位构图、动作状态、身份衣服和道具核对",
+      "checks": {
+        "composition": "阳台右女左车和栏杆、车窗左男右前女、车内女左男右均与各自原底图基本一致",
+        "identityAndClothing": "女主长发珍珠发夹米白长袖交叠上衣和长纱裙；男主短黑碎发海军蓝外套黑内搭，车内外一致",
+        "actions": "阳台仍坐椅拿手机，不提前站起；车窗仍探身指向；车内坐姿及中控手部位置自然",
+        "props": "手机仅开场保留；车内无新增手机，无包装商品或赠品",
+        "textAndQuality": "源字幕、衣服原标识去除，未见额外画面文字/明显水印/多指穿模"
+      },
+      "limits": [
+        "允许细节变化，不宣称逐像素一致",
+        "生成细纹不充作实物材质或功效证据"
+      ]
+    },
+    {
+      "status": "助手自检通过",
+      "sourceFrame": {
+        "index": 113,
+        "timestamp": 3.766667,
+        "elapsed_seconds": 3.766667,
+        "path": "制作任务/008试跑_9_9655/拉片分析/原片证据帧_v002/frames/frame_000113_003.766667s.jpg",
+        "sha256": "3340558b32a8dbf51d5aefcb20f3e895968c90c469a727b242eea96c1cf11bca"
+      },
+      "output": {
+        "file": "制作任务/008试跑_9_9655/关键帧/9_原片3.766秒_车窗替换_v001.png",
+        "sha256": "080cf2395b7952eb7d46b580797b19ee0d1e7811381b79655d46fafb4e195fe1",
+        "bytes": 4941532,
+        "dimensions": [
+          1584,
+          2816
+        ],
+        "nodeId": "i-ZNWVGhgdKS",
+        "taskId": "20261119153103358307450",
+        "resourceId": "res_add0ae0f54784da6aa11cf9201e3d3dd",
+        "actualInputNodes": [
+          "i-lc2m0nWtPP",
+          "i-qXAY5dyD0R"
+        ]
+      },
+      "actuallyViewed": "逐张查看完整源帧和完整生成图，另检查男女连续性裁片；按原机位构图、动作状态、身份衣服和道具核对",
+      "checks": {
+        "composition": "阳台右女左车和栏杆、车窗左男右前女、车内女左男右均与各自原底图基本一致",
+        "identityAndClothing": "女主长发珍珠发夹米白长袖交叠上衣和长纱裙；男主短黑碎发海军蓝外套黑内搭，车内外一致",
+        "actions": "阳台仍坐椅拿手机，不提前站起；车窗仍探身指向；车内坐姿及中控手部位置自然",
+        "props": "手机仅开场保留；车内无新增手机，无包装商品或赠品",
+        "textAndQuality": "源字幕、衣服原标识去除，未见额外画面文字/明显水印/多指穿模"
+      },
+      "limits": [
+        "允许细节变化，不宣称逐像素一致",
+        "生成细纹不充作实物材质或功效证据"
+      ]
+    },
+    {
+      "status": "助手自检通过",
+      "sourceFrame": {
+        "index": 315,
+        "timestamp": 10.5,
+        "elapsed_seconds": 10.5,
+        "path": "制作任务/008试跑_9_9655/拉片分析/原片证据帧_v002/frames/frame_000315_010.500000s.jpg",
+        "sha256": "eb4a3cc52d9fb245cb5476afcf24bbee155bf0e50192df76cb62134d4cb67d10"
+      },
+      "output": {
+        "file": "制作任务/008试跑_9_9655/关键帧/9_原片10.5秒_车内替换_v001.png",
+        "sha256": "5b2cfe44bfc446293626ae2fece6992fbd1c8aaf1c2259a5dccf4acacfd4b4eb",
+        "bytes": 5014974,
+        "dimensions": [
+          1584,
+          2816
+        ],
+        "nodeId": "i-I0doIQRb8o",
+        "taskId": "20261119154203544077450",
+        "resourceId": "res_9e809ad451a64dc291a6c7f5b2603f5f",
+        "actualInputNodes": [
+          "i-WAGDn5IRpK",
+          "i-Vauz2gsM8b",
+          "i-2AG9MtOQLq"
+        ]
+      },
+      "actuallyViewed": "逐张查看完整源帧和完整生成图，另检查男女连续性裁片；按原机位构图、动作状态、身份衣服和道具核对",
+      "checks": {
+        "composition": "阳台右女左车和栏杆、车窗左男右前女、车内女左男右均与各自原底图基本一致",
+        "identityAndClothing": "女主长发珍珠发夹米白长袖交叠上衣和长纱裙；男主短黑碎发海军蓝外套黑内搭，车内外一致",
+        "actions": "阳台仍坐椅拿手机，不提前站起；车窗仍探身指向；车内坐姿及中控手部位置自然",
+        "props": "手机仅开场保留；车内无新增手机，无包装商品或赠品",
+        "textAndQuality": "源字幕、衣服原标识去除，未见额外画面文字/明显水印/多指穿模"
+      },
+      "limits": [
+        "允许细节变化，不宣称逐像素一致",
+        "生成细纹不充作实物材质或功效证据"
+      ]
+    }
+  ],
+  "decision": "三张必要状态图自检通过，进入已授权9655单条视频；不等同于用户逐张批准",
+  "sourceVideoUploaded": false,
+  "productPackagingUploaded": false,
+  "preview": "关键帧/9_关键帧预览_v001.jpg"
+}

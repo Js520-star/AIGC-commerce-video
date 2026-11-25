@@ -1,0 +1,123 @@
+{
+  "projectId": "a4030bee1cd24a318622577bc9ef3f74",
+  "uploads": [
+    {
+      "role": "opening",
+      "status": "completed",
+      "nodeId": "i-vrU3AF95Fl",
+      "resourceId": "res_f15701730de94020a61d780973e5f0a4"
+    },
+    {
+      "role": "front",
+      "status": "completed",
+      "nodeId": "i-f73nhni81C",
+      "resourceId": "res_5f09c45c969e43eba96085d2f9bd878f"
+    },
+    {
+      "role": "gossip",
+      "status": "completed",
+      "nodeId": "i-3tLS8WMSyg",
+      "resourceId": "res_c0c0a3c74b484063b2751a3aadbbf3f6"
+    },
+    {
+      "role": "woman9655",
+      "status": "completed",
+      "nodeId": "i-RG0B6vMIAf",
+      "resourceId": "res_6d435378447d471c8638d01135993772"
+    },
+    {
+      "role": "product9655",
+      "status": "completed",
+      "nodeId": "i-QrKuVoVvTK",
+      "resourceId": "res_28c9529781764458a8f03b6d75cadf03"
+    }
+  ],
+  "images": [
+    {
+      "args": {
+        "projectId": "a4030bee1cd24a318622577bc9ef3f74",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "1120_9655_opening_v001",
+        "prompt": "写实照片编辑，以实际原片截图为底图，保持源机位、取景、透视、三人的位置比例、景深、眼神及当前动作状态。删除源字幕、水印、所有CAMEL品牌和原外套，不改成拼版。中央女主只用{{Node i-RG0B6vMIAf}}的成年脸、深棕长微卷发和珍珠发夹、奶油白交叠长袖短上衣与内搭、奶油白及小腿长纱裙、米色黑交叉带平底鞋。女主参考只锁身份服装，不取白底或站姿。两位议论者都换成不同于源片的成年女人：米白短款羽绒外套者为黑发低发髻、轻薄刘海、杏眼、细金耳环；淡紫外套者为深栗色齐肩直发偏分、细长眼、银色小耳钉。维持三位不同人物，均自然淡妆、轻度美颜、清晰皮肤发丝，无塑料感。电梯与大堂保留原门、通道、灯及操作面板位置尺度，墙面换浅暖灰石材，金属门换浅香槟银，不能换场景。单张9:16，不出任何额外文字。\n底图={{Node i-vrU3AF95Fl}}。这是原片0秒开场，中央女主背对镜头站在电梯门前，前景左为米白外套女侧脸，前景右为淡紫外套女侧脸，都在议论并看中央女。严格保留背面开场与两侧虚焦前景比例。用户授权新增手持商品：女主从此刻就把同一条{{Node i-QrKuVoVvTK}}红色暖暖内裤拿在身前腰部低处，两手各抓一端腰头，商品被身体遮挡，背面不能凭空把内裤贴在背上、手上或电梯门上。此时没有展示动作、没有包装或手机。",
+        "left": [
+          "i-vrU3AF95Fl",
+          "i-RG0B6vMIAf",
+          "i-QrKuVoVvTK"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-010-1120-9655-keyframe-opening-v001",
+        "x": 0,
+        "y": 700
+      },
+      "taskId": "20261120095603929987450",
+      "artifact": {
+        "artifact_id": "libtv-task-artifact:273389442",
+        "kind": "image",
+        "node_key": "i-2Gyj8fzcGd",
+        "resource_id": "res_e83d92d579884a129b5a3203885f7f47"
+      }
+    },
+    {
+      "args": {
+        "projectId": "a4030bee1cd24a318622577bc9ef3f74",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "1120_9655_front_v001",
+        "prompt": "写实照片编辑，以实际原片截图为底图，保持源机位、取景、透视、三人的位置比例、景深、眼神及当前动作状态。删除源字幕、水印、所有CAMEL品牌和原外套，不改成拼版。中央女主只用{{Node i-RG0B6vMIAf}}的成年脸、深棕长微卷发和珍珠发夹、奶油白交叠长袖短上衣与内搭、奶油白及小腿长纱裙、米色黑交叉带平底鞋。女主参考只锁身份服装，不取白底或站姿。两位议论者都换成不同于源片的成年女人：米白短款羽绒外套者为黑发低发髻、轻薄刘海、杏眼、细金耳环；淡紫外套者为深栗色齐肩直发偏分、细长眼、银色小耳钉。维持三位不同人物，均自然淡妆、轻度美颜、清晰皮肤发丝，无塑料感。电梯与大堂保留原门、通道、灯及操作面板位置尺度，墙面换浅暖灰石材，金属门换浅香槟银，不能换场景。单张9:16，不出任何额外文字。\n底图={{Node i-f73nhni81C}}。保持6秒女主已转身正对镜头的机位、脸部大小、站位和电梯背景；其他两人不新增到此镜头。经用户授权把女主双手改成在胸下、上腹前展示同一条{{Node i-QrKuVoVvTK}}红色暖暖内裤，两手仅分别捏住左右腰头上角，正面朝镜头，自然展开到真实成人内裤尺寸，衣服完整。商品细节以商品图为准：暗红色、宽平连续暗花腰头，前幅两条斜弧线形成交叠几何，主体柔软哑光，腿口暗纹包边，两个正常腿孔。不能加蕾丝锯齿花边，不变成短裤或文胸，不无限拉宽。来源是开场身前已经拿着的一条，不拆袋，不拿包装。手指数量和布料接触自然。人物正面略带自信接话表情，不提前伸手指天。",
+        "left": [
+          "i-f73nhni81C",
+          "i-RG0B6vMIAf",
+          "i-QrKuVoVvTK"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-010-1120-9655-keyframe-front-v001",
+        "x": 500,
+        "y": 700
+      },
+      "taskId": "20261120095603027947450",
+      "artifact": {
+        "artifact_id": "libtv-task-artifact:273389444",
+        "kind": "image",
+        "node_key": "i-NgPeiZfpah",
+        "resource_id": "res_bd7887aaf3654298b2ca3147324e0380"
+      }
+    },
+    {
+      "args": {
+        "projectId": "a4030bee1cd24a318622577bc9ef3f74",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "1120_9655_gossip_v001",
+        "prompt": "写实照片编辑，以实际原片截图为底图，保持源机位、取景、透视、三人的位置比例、景深、眼神及当前动作状态。删除源字幕、水印、所有CAMEL品牌和原外套，不改成拼版。中央女主只用{{Node i-RG0B6vMIAf}}的成年脸、深棕长微卷发和珍珠发夹、奶油白交叠长袖短上衣与内搭、奶油白及小腿长纱裙、米色黑交叉带平底鞋。女主参考只锁身份服装，不取白底或站姿。两位议论者都换成不同于源片的成年女人：米白短款羽绒外套者为黑发低发髻、轻薄刘海、杏眼、细金耳环；淡紫外套者为深栗色齐肩直发偏分、细长眼、银色小耳钉。维持三位不同人物，均自然淡妆、轻度美颜、清晰皮肤发丝，无塑料感。电梯与大堂保留原门、通道、灯及操作面板位置尺度，墙面换浅暖灰石材，金属门换浅香槟银，不能换场景。单张9:16，不出任何额外文字。\n底图={{Node i-3tLS8WMSyg}}。保持10秒反打机位：米白外套女在画面右，低发髻刘海，皱眉张嘴反问；淡紫外套女在中左后侧，齐肩偏分直发，惊讶看女主；左前景仅中央女主的虚焦背肩局部，替换为奶油白上衣和深棕长发，不能仍是蓝色毛领。保留原图的手势、身位与遮挡，女主手持产品在画外不加新商品到两位议论者手中。",
+        "left": [
+          "i-3tLS8WMSyg",
+          "i-RG0B6vMIAf"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-010-1120-9655-keyframe-gossip-v001",
+        "x": 1000,
+        "y": 700
+      },
+      "taskId": "20261120095703274207450",
+      "artifact": {
+        "artifact_id": "libtv-task-artifact:273389446",
+        "kind": "image",
+        "node_key": "i-tHvPD3p9Oe",
+        "resource_id": "res_df4ebe69b8074cb4958719ee3ad2ca47"
+      }
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-20T15:01:30.207361+08:00",
+  "upstreamFilesChecked": 14,
+  "upstreamUnchanged": true,
+  "skillValidation": [
+    {
+      "skill": "commerce-video-replica",
+      "validatorExitCode": 0,
+      "result": "Skill is valid!"
+    },
+    {
+      "skill": "commerce-replica-review",
+      "validatorExitCode": 0,
+      "result": "Skill is valid!"
+    }
+  ],
+  "localLinksChecked": 46,
+  "localLinks": [
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\业务规则_v006.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\制作流程_v006.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\部署与接续_v001.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": ".agents\\skills\\commerce-video-replica\\SKILL.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\产品素材总表_v001.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\视频时长与对白适配_v001.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "制作任务\\002试跑_11\\审核记录\\音频处理与关键帧接续_v001.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\业务规则_v002.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\公共参考\\包装归属备注_v002.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\公共参考\\人物与画质\\人物参考索引_v007.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\业务规则_v004.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\制作流程_v001.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\业务规则_v004.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\制作流程_v002.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\业务规则_v005.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\制作流程_v004.md"
+    },
+    {
+      "source": "AGENTS.md",
+      "target": "公共规则\\制作流程_v005.md"
+    },
+    {
+      "source": "公共规则\\业务规则_v006.md",
+      "target": "公共规则\\业务规则_v005.md"
+    },
+    {
+      "source": "公共规则\\业务规则_v006.md",
+      "target": "公共规则\\制作流程_v006.md"
+    },
+    {
+      "source": "公共规则\\业务规则_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md"
+    },
+    {
+      "source": "公共规则\\业务规则_v006.md",
+      "target": "公共规则\\今日制作复盘与规则修改_v001.md"
+    },
+    {
+      "source": "公共规则\\制作流程_v006.md",
+      "target": "公共规则\\制作流程_v004.md"
+    },
+    {
+      "source": "公共规则\\制作流程_v006.md",
+      "target": "公共规则\\制作流程_v005.md"
+    },
+    {
+      "source": "公共规则\\制作流程_v006.md",
+      "target": "公共规则\\业务规则_v006.md"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\资料原件\\高开叉介绍.png"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\产品说明_v002.md"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\产品图\\实拍平铺"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\产品图\\白底正面"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\建模图\\假模参考"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\资料原件\\高开叉介绍.png"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\包装图\\1016_独立包装_用户指定_v001.png"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "公共规则\\公共参考\\包装归属备注_v002.md"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "公共规则\\1016标签位置与背面检查_v001.md"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\建模图\\假模参考\\高开叉建模上身图.png"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\产品图\\白底正面\\秒提 (2).png"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (4).png"
+    },
+    {
+      "source": "产品档案\\高腰高开叉纯棉款\\产品说明_v006.md",
+      "target": "制作任务\\015试跑_爱哭的1120_1016\\审核记录\\爱哭的1120_款式错误复核_v002.json"
+    },
+    {
+      "source": ".agents\\skills\\commerce-video-replica\\SKILL.md",
+      "target": ".agents\\skills\\commerce-video-replica\\upstream\\a36d41e109218bb016a5cf0fbfa2ca1168628bfb\\SKILL.md"
+    },
+    {
+      "source": ".agents\\skills\\commerce-video-replica\\SKILL.md",
+      "target": "公共规则\\业务规则_v006.md"
+    },
+    {
+      "source": ".agents\\skills\\commerce-video-replica\\SKILL.md",
+      "target": "公共规则\\制作流程_v006.md"
+    },
+    {
+      "source": ".agents\\skills\\commerce-video-replica\\SKILL.md",
+      "target": ".agents\\skills\\commerce-video-replica\\references\\video-prompting\\55e1e56889aae74e2c16c1961c60473f4d5622b8\\SKILL.md"
+    },
+    {
+      "source": ".agents\\skills\\commerce-video-replica\\SKILL.md",
+      "target": "公共规则\\制作Skill备查_v002.md"
+    },
+    {
+      "source": ".agents\\skills\\commerce-video-replica\\SKILL.md",
+      "target": "公共规则\\今日制作复盘与规则修改_v001.md"
+    },
+    {
+      "source": ".agents\\skills\\commerce-replica-review\\SKILL.md",
+      "target": "公共规则\\业务规则_v006.md"
+    },
+    {
+      "source": ".agents\\skills\\commerce-replica-review\\SKILL.md",
+      "target": "公共规则\\制作流程_v006.md"
+    }
+  ],
+  "validationScope": "本地Skill格式、入口链接与固定上游不变性；不证明新规则已使新样片成功",
+  "mediaGeneratedOrUploaded": false
+}

@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/012试跑_AI1120_9655/原始素材/AI 9655 1016.mp4",
+    "bytes": 16195296,
+    "sha256": "6dd4a1c14f33483d63caff0ecce0f70cb502f989cd769198d8d7228d1a6c0a83",
+    "duration_seconds": 12.8,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "sampling_timestamps": [
+      0.0,
+      0.5,
+      0.766667,
+      1.0,
+      1.3333333333333333,
+      1.5,
+      1.6666666666666667,
+      2.266667,
+      2.6666666666666665,
+      2.8333333333333335,
+      3.0,
+      3.1666666666666665,
+      3.3333333333333335,
+      3.5,
+      3.766667,
+      3.8333333333333335,
+      4.166666666666667,
+      4.5,
+      5.0,
+      5.266667,
+      5.5,
+      6.0,
+      6.5,
+      6.766667,
+      6.833333333333333,
+      7.166666666666667,
+      7.5,
+      8.0,
+      8.266667,
+      8.5,
+      9.0,
+      9.5,
+      9.766667,
+      10.0,
+      10.5,
+      11.0,
+      11.266667,
+      11.5,
+      12.0,
+      12.5,
+      12.766667
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "车站一位女主与画外提问者进行价格福利对话",
+    "identity_anchors": [
+      "源灰背心丸子头",
+      "源白裤与粉色外露腰边"
+    ],
+    "wardrobe_material_anchors": [
+      "灰短背心白裤",
+      "银灰拉杆箱与银灰手机",
+      "粉色硬礼盒和原粉色产品"
+    ],
+    "environment": "有顶棚的列车站台，列车右背景，黄色警示线沿右侧纵深",
+    "foreground_midground_background": "主角前中景，箱右前侧，列车右、柱顶棚纵深、少量路人后方",
+    "time_and_weather": "日间室内外站台，具体天气未知",
+    "lighting": {
+      "type": "透棚日光和站台环境光",
+      "direction": "上方及侧方",
+      "intensity": "明亮",
+      "color_temperature": "中性，精确值未知",
+      "contrast": "中等"
+    },
+    "palette_and_materials": "灰白衣服、银色箱和列车、粉色产品、黄色线",
+    "visual_style": "竖屏写实AI带货短片",
+    "narrative_logic": "夸贵与品牌→问常规价→解释活动→拆出实物→说明特点并展示腰边→要链接→举手机",
+    "pacing_logic": "快速问答、连续道具流转、推近腰部及拉回人物手机",
+    "continuity_invariants": [
+      "同一手机在箱顶放下和取回",
+      "同一取出商品连续展示和单手侧持，不等于脱下身上商品",
+      "原片粉盒和粉品不作本款真实素材依据"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 2.833333,
+      "shot_size": "近侧后景转正面",
+      "camera_angle": "平视附近至腰部俯视裁切，准确焦距未知",
+      "composition": "列车在右背景，人物在站台通道，箱在人物右前侧，按源帧",
+      "opening_frame": "延续前段姿态和当前持物",
+      "subject_action": "人物右手持银灰手机靠拉杆箱把手，粉礼盒在箱顶；镜头由局部拉出，女子侧后身回头转正，回应画外夸贵和品牌。",
+      "motion_trajectory": "转身、放手机、开包装取同品、展开、侧持、捏腰边、取回手机依序",
+      "expression_change": "从疑惑回头到自然热情说明、低头确认物品，再笑着给链接",
+      "camera_motion": "由侧后近景拉开，跟随回身，源是否数字裁切不确定",
+      "camera_speed": "较快自然跟随和推拉",
+      "ending_frame": "接下一动作或手机展示结束",
+      "transition_in": "源连续运动，未确认硬切",
+      "transition_out": "源连续运动或结束",
+      "sound_and_music": "配套TXT与原始机器ASR分别保存，未人工听辨",
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        0
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 2.833333,
+      "end": 4.5,
+      "shot_size": "拆包装中景",
+      "camera_angle": "平视附近至腰部俯视裁切，准确焦距未知",
+      "composition": "列车在右背景，人物在站台通道，箱在人物右前侧，按源帧",
+      "opening_frame": "延续前段姿态和当前持物",
+      "subject_action": "女子把手机放到箱顶靠前/靠把手处，再抬起原粉礼盒开盖，低头从盒内取同一条粉色内裤，空盒回箱顶。",
+      "motion_trajectory": "转身、放手机、开包装取同品、展开、侧持、捏腰边、取回手机依序",
+      "expression_change": "从疑惑回头到自然热情说明、低头确认物品，再笑着给链接",
+      "camera_motion": "画面跟随靠近手部，保持站台同向",
+      "camera_speed": "较快自然跟随和推拉",
+      "ending_frame": "接下一动作或手机展示结束",
+      "transition_in": "源连续运动，未确认硬切",
+      "transition_out": "源连续运动或结束",
+      "sound_and_music": "配套TXT与原始机器ASR分别保存，未人工听辨",
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        2.833333
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 4.5,
+      "end": 6.5,
+      "shot_size": "正面实物展示",
+      "camera_angle": "平视附近至腰部俯视裁切，准确焦距未知",
+      "composition": "列车在右背景，人物在站台通道，箱在人物右前侧，按源帧",
+      "opening_frame": "延续前段姿态和当前持物",
+      "subject_action": "女子两手连续展开同一条内裤，腰头朝上正面朝镜头，回答价格。",
+      "motion_trajectory": "转身、放手机、开包装取同品、展开、侧持、捏腰边、取回手机依序",
+      "expression_change": "从疑惑回头到自然热情说明、低头确认物品，再笑着给链接",
+      "camera_motion": "趋近正面中近景",
+      "camera_speed": "较快自然跟随和推拉",
+      "ending_frame": "接下一动作或手机展示结束",
+      "transition_in": "源连续运动，未确认硬切",
+      "transition_out": "源连续运动或结束",
+      "sound_and_music": "配套TXT与原始机器ASR分别保存，未人工听辨",
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        4.5
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 6.5,
+      "end": 10.5,
+      "shot_size": "腰部细节",
+      "camera_angle": "平视附近至腰部俯视裁切，准确焦距未知",
+      "composition": "列车在右背景，人物在站台通道，箱在人物右前侧，按源帧",
+      "opening_frame": "延续前段姿态和当前持物",
+      "subject_action": "女子将手持产品交单手低位侧持，另一手在穿着的腰边上轻拉、松回；原粉色大字花纹可见，原功能和明星话术见文稿。",
+      "motion_trajectory": "转身、放手机、开包装取同品、展开、侧持、捏腰边、取回手机依序",
+      "expression_change": "从疑惑回头到自然热情说明、低头确认物品，再笑着给链接",
+      "camera_motion": "快速推近/裁切到上衣下缘与裤腰，无法断言真实镜头设备",
+      "camera_speed": "较快自然跟随和推拉",
+      "ending_frame": "接下一动作或手机展示结束",
+      "transition_in": "源连续运动，未确认硬切",
+      "transition_out": "源连续运动或结束",
+      "sound_and_music": "配套TXT与原始机器ASR分别保存，未人工听辨",
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        6.5
+      ]
+    },
+    {
+      "id": "S05",
+      "start": 10.5,
+      "end": 12.8,
+      "shot_size": "手机给链接收尾",
+      "camera_angle": "平视附近至腰部俯视裁切，准确焦距未知",
+      "composition": "列车在右背景，人物在站台通道，箱在人物右前侧，按源帧",
+      "opening_frame": "延续前段姿态和当前持物",
+      "subject_action": "女子放开穿着的腰边，仍单手拿展示品，空出的手从箱顶取回同一手机，屏幕朝镜头，微笑回应画外要链接。",
+      "motion_trajectory": "转身、放手机、开包装取同品、展开、侧持、捏腰边、取回手机依序",
+      "expression_change": "从疑惑回头到自然热情说明、低头确认物品，再笑着给链接",
+      "camera_motion": "画面拉回人物再随手机举起靠近脸部；未发现明确硬切候选",
+      "camera_speed": "较快自然跟随和推拉",
+      "ending_frame": "接下一动作或手机展示结束",
+      "transition_in": "源连续运动，未确认硬切",
+      "transition_out": "源连续运动或结束",
+      "sound_and_music": "配套TXT与原始机器ASR分别保存，未人工听辨",
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        10.5
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.766667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000023_000.766667s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "开场回身前，手机与原礼盒在箱旁",
+      "caption_en": "Opening phone and suitcase setup"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S02",
+      "timestamp": 3.3333333333333335,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\拉片分析\\动作加密_v001\\extra_008.png",
+      "role": "unedited-source-evidence",
+      "caption_zh": "放手机后开原盒",
+      "caption_en": "Phone set down and source box opened"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S03",
+      "timestamp": 6.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000180_006.000000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "展开实物正面",
+      "caption_en": "Same item unfolded toward camera"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S04",
+      "timestamp": 8.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\拉片分析\\动作加密_v001\\extra_020.png",
+      "role": "unedited-source-evidence",
+      "caption_zh": "轻拉穿着的腰边",
+      "caption_en": "Small pull on worn waistband"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S05",
+      "timestamp": 12.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000360_012.000000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "举手机给链接",
+      "caption_en": "Phone screen raised toward camera"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "不沿用源人物身份而声称已换人"
+    ],
+    "anatomy": [
+      "不臆造被遮挡的抓握"
+    ],
+    "wardrobe_props": [
+      "不把粉盒、Ufeel或LEMON SECRET当9655/1016包装"
+    ],
+    "environment": [
+      "保留列车与站台布局"
+    ],
+    "motion_physics": [
+      "同物取放顺序可追溯"
+    ],
+    "camera_editing": [
+      "未确认硬切不得补写为确定切镜"
+    ],
+    "rendering": [
+      "目标去掉源字幕与水印"
+    ]
+  },
+  "english_prompt": {
+    "positive": "A vertical realistic railway-platform commerce dialogue with one visible woman and an offscreen questioner. Start with a side/back detail of her phone and suitcase, pull out as she turns to respond. She rests the same phone on the suitcase, opens a pink box, extracts and unfolds one matching pink brief. The camera moves closer to her worn waistband as she lightly pinches it, with the displayed product held to the side. It returns to her as she retrieves the same phone and shows its screen with a smile. This records the original, not the replacement-product execution prompt.",
+    "negative": "No invented lens specifications, independent listening proof, unseen grips or assured unbroken take. Do not transfer source brand, thousand-plus price, less-than-ten-percent discount, celebrity association or unconfirmed fit claims to the replacement products."
+  },
+  "uncertainties": [
+    "机器识别YOU FEEL/U FEEL有分词，词序与少数字同TXT有差别，未人工听辨",
+    "画面推近与裁切方式未知，没有明显硬切检测候选但不保证无切点",
+    "具体包装内部固定方式和遮挡手指待核",
+    "本轮将粉硬盒改为款号真实薄白包装，开盖改为开封为制作适配，非原片观察"
+  ]
+}

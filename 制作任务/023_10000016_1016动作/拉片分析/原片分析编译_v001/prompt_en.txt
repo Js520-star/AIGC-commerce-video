@@ -1,0 +1,7 @@
+English Positive Prompt
+
+Vertical six-second realistic apparel try-on. Keep the actual adult model, out-of-frame face, clothes, jewelry, framing, rooms and cut. Replace only the worn briefs with the same opaque light-pink 1016 in both shots: continuous wide waistband, lower horizontal seam, diagonal front construction, high-cut bound sides and the small badge only at the actual front position. Enter from screen left with both hands already on the opened white trousers, draw both waistband edges outward and down, then release the screen-right hand and sweep the waist. Hard cut at 2.60 seconds. Turn from three-quarter to nearly frontal. With the screen-right thumb and index finger visibly pinch the actual 1016 waistband, draw it outward and slightly up, hold briefly, release, show the elastic rebound and withdraw the hand. Match the source motion and cadence and preserve original audio in the delivered edit.
+
+English Negative Prompt
+
+No identity change, face reveal, jewelry change, fused fingers, extra limbs or replaced background. No source briefs' ties, lace, cutouts, bow or wrong construction, rear badge, wrong hand-to-fabric contact, skipped waist sweep or missing pinch, stretch or rebound. No extra shot, unmotivated zoom, overlay, original brand watermark, subtitles or packaging.

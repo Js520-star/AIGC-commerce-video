@@ -1,0 +1,301 @@
+{
+  "scope": "已交付034—051，其中039为本地合成；不包含后来新增052—054",
+  "nodes": [
+    {
+      "task": "034_1124_1_9655",
+      "projectId": "2b017c3fabf54536a61092415c360743",
+      "nodeId": "v-vupdh8FT0t",
+      "taskId": "20261124101303990927450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [
+        "v-JjtqpCaosX"
+      ],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-WOABX3iJeR",
+        "i-2oVcRdfKh5",
+        "i-suH77EXmx1",
+        "i-H3hjZSMN0s"
+      ]
+    },
+    {
+      "task": "035_1124_1_1016",
+      "projectId": "5376ce4776b342c7a86fadce3c2a515c",
+      "nodeId": "v-y2H66Lx1gl",
+      "taskId": "20261124102403694207450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [
+        "v-6C4INFpTW1"
+      ],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-BymE8GRN4r",
+        "i-3qTtPphMoC",
+        "i-GznyXcdpXd"
+      ]
+    },
+    {
+      "task": "036_1124_1_2662",
+      "projectId": "6f335b72ce094518ae0b1259ee13f46e",
+      "nodeId": "v-3bNAQqdmwg",
+      "taskId": "20261124101603560877450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [
+        "v-OvLXzuGW3p"
+      ],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-EnCbRQfm03",
+        "i-IsMIRoCKBO",
+        "i-Hka9q2KMMw",
+        "i-4XZdwcLK9w"
+      ]
+    },
+    {
+      "task": "037_1124_9655-1016_9655",
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "v-gdHuMBFGMO",
+      "taskId": "20261124102803050227450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-Rd7B16UQT7",
+        "i-crJXLeMMf5",
+        "i-p6cDUBpkXT",
+        "i-aMH29zNmib"
+      ]
+    },
+    {
+      "task": "038_1124_9655-1016_1016",
+      "projectId": "2fa39a668c824e3688e058dbc4273d21",
+      "nodeId": "v-17W6tnaNQO",
+      "taskId": "20261124103003621517450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-Tx3jqGflnp",
+        "i-onMUG0xbKw",
+        "i-3uHJOeClDZ",
+        "i-3UL1fzrTWQ"
+      ]
+    },
+    {
+      "task": "040_1124_三个_1016六色",
+      "projectId": "76bc99fddf274bf6ac45effb0783c052",
+      "nodeId": "v-Ixx5YdICeg",
+      "taskId": "20261124105403051077450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-2QDAHITrD7",
+        "i-CzJUGbLu4B",
+        "i-vvg5zUQIq5",
+        "i-EtMiF5e6af",
+        "i-IWKTuhUkBI",
+        "i-5AEpjyhL3O",
+        "i-t6op7AFYHZ",
+        "i-Vykz3zFgPt",
+        "i-SqBiMKhnbM"
+      ]
+    },
+    {
+      "task": "041_1124_三个_2662六色",
+      "projectId": "d67b42de4e4b496c8842a2e8eac75f27",
+      "nodeId": "v-KFcystaGS0",
+      "taskId": "20261124105103550557450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-rOgczcxYGL",
+        "i-n4AV38fOp2",
+        "i-D7kQUd4fii",
+        "i-AC2ordPv7E",
+        "i-8IKHOOKlpc",
+        "i-2SWiPbH2HZ",
+        "i-xXYXa8b340",
+        "i-0fLmtvPJ3W",
+        "i-3UK9e8hY4O"
+      ]
+    },
+    {
+      "task": "042_1124_三个_9655六色",
+      "projectId": "fafc182f37764b2e9398950733591809",
+      "nodeId": "v-TTVAMNVt72",
+      "taskId": "20261124105603563447450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-ajoSFO6Kje",
+        "i-SgYqxNrs1P",
+        "i-KeBNyNHe6M",
+        "i-oKkT7zr2sA",
+        "i-GCDbPMlXBS",
+        "i-rvCp0VOqZo",
+        "i-7lJ27JJLMe",
+        "i-MteMM68Rpx",
+        "i-O8ykG0sj7c"
+      ]
+    },
+    {
+      "task": "043_1124_10_9655",
+      "projectId": "8113ae3bf3424137b826c4b39b69a8bb",
+      "nodeId": "v-DoaWV9esq4",
+      "taskId": "20261124112003728247450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-WxUMmDTVWM",
+        "i-sFa3i7KV3p",
+        "i-PIYZ7QR1rV"
+      ]
+    },
+    {
+      "task": "044_1124_10_1016",
+      "projectId": "9959740a7d864a1fa8391d5a856cf264",
+      "nodeId": "v-RQSiPj9dQu",
+      "taskId": "20261124112503984527450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-NbCvi8M3SL",
+        "i-Su6T1cxbyz",
+        "i-gYPMnXBTbR"
+      ]
+    },
+    {
+      "task": "045_1124_10_2662",
+      "projectId": "c06af1eea1994019a651b9d0dff9808d",
+      "nodeId": "v-FOFrJIDrgU",
+      "taskId": "20261124112303697607450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-SKHk9XY6z8",
+        "i-9VzhiGJJTb",
+        "i-tzvvZyqY97"
+      ]
+    },
+    {
+      "task": "046_1124_大大_1016",
+      "projectId": "2fa39a668c824e3688e058dbc4273d21",
+      "nodeId": "v-N7w0obXqKs",
+      "taskId": "20261124112103129937450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-TRhKGeWXVZ",
+        "i-vVXFHho8lF",
+        "i-MOU8EZZrko",
+        "i-L765q36w0S",
+        "i-PcDBl48K0R",
+        "i-hgVTEjIkTN",
+        "i-EcsYKf9r3Q"
+      ]
+    },
+    {
+      "task": "047_1124_大大_9655",
+      "projectId": "fafc182f37764b2e9398950733591809",
+      "nodeId": "v-6vPVejoSsJ",
+      "taskId": "20261124113003148667450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-6SgSPjixsG",
+        "i-BhTLL1QIvH",
+        "i-opoxWOyzhN",
+        "i-0BjogI8Ru1",
+        "i-oKkT7zr2sA",
+        "i-KeBNyNHe6M",
+        "i-WihBeR2BiY"
+      ]
+    },
+    {
+      "task": "048_1124_大大_2662",
+      "projectId": "d67b42de4e4b496c8842a2e8eac75f27",
+      "nodeId": "v-aaobx9MmVH",
+      "taskId": "20261124113303580287450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-olwoBjOavz",
+        "i-Oip4thlkBs",
+        "i-JMI9ZBeS4z",
+        "i-iWv6EfA0Dk",
+        "i-3UK9e8hY4O",
+        "i-D7kQUd4fii",
+        "i-C8ZE7UIMCW"
+      ]
+    },
+    {
+      "task": "049_1124_333333_2662",
+      "projectId": "d67b42de4e4b496c8842a2e8eac75f27",
+      "nodeId": "v-21MUaIdmqR",
+      "taskId": "20261124141703794177450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-IesUWR3gdk",
+        "i-iWv6EfA0Dk",
+        "i-3UK9e8hY4O"
+      ]
+    },
+    {
+      "task": "050_1124_333333_9655",
+      "projectId": "fafc182f37764b2e9398950733591809",
+      "nodeId": "v-B2ccyYCoSM",
+      "taskId": "20261124141003522497450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-QCXl1Qlekw",
+        "i-0BjogI8Ru1",
+        "i-oKkT7zr2sA"
+      ]
+    },
+    {
+      "task": "051_1124_333333_1016",
+      "projectId": "2fa39a668c824e3688e058dbc4273d21",
+      "nodeId": "v-bFWLkJQw8p",
+      "taskId": "20261124141303976027450",
+      "model": "wanx3.0",
+      "status": 2,
+      "videoNodes": [],
+      "audioNodes": [],
+      "imageNodes": [
+        "i-5RWWB4hNeh",
+        "i-L765q36w0S",
+        "i-PcDBl48K0R"
+      ]
+    }
+  ],
+  "remoteReadOnly": true
+}

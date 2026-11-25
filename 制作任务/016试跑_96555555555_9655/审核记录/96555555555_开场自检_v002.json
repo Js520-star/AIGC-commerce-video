@@ -1,0 +1,24 @@
+{
+  "version": "v002",
+  "frame": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\关键帧\\96555555555_9655_opening_袋内未取出_v002.png",
+    "bytes": 4989109,
+    "nodeId": "i-Rq0PVHRXVv",
+    "resourceId": "res_bc57d545d88d410398904e1bb372775f",
+    "taskId": "20261120160903776287450",
+    "hashOutput": "\r\nHash\r\n----\r\nC6080DDA6CFEE144A7881B4043930B8C7B665B1BF0B1668848ED967A403D17EC\r\n\r\n"
+  },
+  "reviewType": "助手自检",
+  "actuallyViewed": true,
+  "sourceBasis": "原片0秒截图i-iS8ockw4yY",
+  "observed": {
+    "bag": "白色薄软袋完整，不是摊平上下页；前有草本初色印刷",
+    "product": "完全被不透明袋体遮住，无外露商品或腰头",
+    "hands": "双手仍捏袋口，原片机位/构图及接触状态保留",
+    "extraText": "仅原包装印刷，未见字幕",
+    "motion": "静帧仅证明动作起点；袋内取出与翻面连贯仍需实际成片检查"
+  },
+  "decision": "开场自检通过，已展示；用户当次授权再试13秒版本，继续一条视频",
+  "retainedFrames": "v001正面、背面、五条铺排及用户已接受腰头暗纹偏差",
+  "excluded": "旧opening_v001，已摊开袋面且商品外露"
+}

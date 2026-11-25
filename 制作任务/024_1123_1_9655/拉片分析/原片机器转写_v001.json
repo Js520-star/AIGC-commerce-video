@@ -1,0 +1,311 @@
+{
+  "engine": "Local GrowASR ONNX / CTC",
+  "text": "哪个女人要说她不想胸挺腰细▁S曲线那指定是她没买对调整型内衣哎你看我买的这个美佳挺的缎面前扣调整内衣上身就是完美胸型现在反季啊一折到手你去看看两件才多少钱",
+  "tokens": [
+    {
+      "token": "哪",
+      "time": 0.0
+    },
+    {
+      "token": "个",
+      "time": 0.12
+    },
+    {
+      "token": "女",
+      "time": 0.24
+    },
+    {
+      "token": "人",
+      "time": 0.4
+    },
+    {
+      "token": "要",
+      "time": 0.52
+    },
+    {
+      "token": "说",
+      "time": 0.68
+    },
+    {
+      "token": "她",
+      "time": 0.84
+    },
+    {
+      "token": "不",
+      "time": 0.96
+    },
+    {
+      "token": "想",
+      "time": 1.08
+    },
+    {
+      "token": "胸",
+      "time": 1.28
+    },
+    {
+      "token": "挺",
+      "time": 1.44
+    },
+    {
+      "token": "腰",
+      "time": 1.64
+    },
+    {
+      "token": "细",
+      "time": 1.84
+    },
+    {
+      "token": "▁S",
+      "time": 2.04
+    },
+    {
+      "token": "曲",
+      "time": 2.32
+    },
+    {
+      "token": "线",
+      "time": 2.48
+    },
+    {
+      "token": "那",
+      "time": 2.72
+    },
+    {
+      "token": "指",
+      "time": 2.88
+    },
+    {
+      "token": "定",
+      "time": 3.0
+    },
+    {
+      "token": "是",
+      "time": 3.16
+    },
+    {
+      "token": "她",
+      "time": 3.28
+    },
+    {
+      "token": "没",
+      "time": 3.4
+    },
+    {
+      "token": "买",
+      "time": 3.56
+    },
+    {
+      "token": "对",
+      "time": 3.68
+    },
+    {
+      "token": "调",
+      "time": 3.84
+    },
+    {
+      "token": "整",
+      "time": 4.0
+    },
+    {
+      "token": "型",
+      "time": 4.16
+    },
+    {
+      "token": "内",
+      "time": 4.32
+    },
+    {
+      "token": "衣",
+      "time": 4.48
+    },
+    {
+      "token": "哎",
+      "time": 4.92
+    },
+    {
+      "token": "你",
+      "time": 5.08
+    },
+    {
+      "token": "看",
+      "time": 5.2
+    },
+    {
+      "token": "我",
+      "time": 5.32
+    },
+    {
+      "token": "买",
+      "time": 5.44
+    },
+    {
+      "token": "的",
+      "time": 5.6
+    },
+    {
+      "token": "这",
+      "time": 5.72
+    },
+    {
+      "token": "个",
+      "time": 5.88
+    },
+    {
+      "token": "美",
+      "time": 6.28
+    },
+    {
+      "token": "佳",
+      "time": 6.44
+    },
+    {
+      "token": "挺",
+      "time": 6.6
+    },
+    {
+      "token": "的",
+      "time": 6.76
+    },
+    {
+      "token": "缎",
+      "time": 6.88
+    },
+    {
+      "token": "面",
+      "time": 7.04
+    },
+    {
+      "token": "前",
+      "time": 7.2
+    },
+    {
+      "token": "扣",
+      "time": 7.36
+    },
+    {
+      "token": "调",
+      "time": 7.6
+    },
+    {
+      "token": "整",
+      "time": 7.76
+    },
+    {
+      "token": "内",
+      "time": 7.88
+    },
+    {
+      "token": "衣",
+      "time": 8.04
+    },
+    {
+      "token": "上",
+      "time": 8.24
+    },
+    {
+      "token": "身",
+      "time": 8.4
+    },
+    {
+      "token": "就",
+      "time": 8.56
+    },
+    {
+      "token": "是",
+      "time": 8.64
+    },
+    {
+      "token": "完",
+      "time": 8.8
+    },
+    {
+      "token": "美",
+      "time": 8.92
+    },
+    {
+      "token": "胸",
+      "time": 9.08
+    },
+    {
+      "token": "型",
+      "time": 9.24
+    },
+    {
+      "token": "现",
+      "time": 9.6
+    },
+    {
+      "token": "在",
+      "time": 9.72
+    },
+    {
+      "token": "反",
+      "time": 9.88
+    },
+    {
+      "token": "季",
+      "time": 10.08
+    },
+    {
+      "token": "啊",
+      "time": 10.28
+    },
+    {
+      "token": "一",
+      "time": 10.44
+    },
+    {
+      "token": "折",
+      "time": 10.56
+    },
+    {
+      "token": "到",
+      "time": 10.76
+    },
+    {
+      "token": "手",
+      "time": 10.92
+    },
+    {
+      "token": "你",
+      "time": 11.12
+    },
+    {
+      "token": "去",
+      "time": 11.24
+    },
+    {
+      "token": "看",
+      "time": 11.36
+    },
+    {
+      "token": "看",
+      "time": 11.52
+    },
+    {
+      "token": "两",
+      "time": 11.8
+    },
+    {
+      "token": "件",
+      "time": 11.96
+    },
+    {
+      "token": "才",
+      "time": 12.16
+    },
+    {
+      "token": "多",
+      "time": 12.32
+    },
+    {
+      "token": "少",
+      "time": 12.44
+    },
+    {
+      "token": "钱",
+      "time": 12.56
+    }
+  ],
+  "humanListening": false
+}

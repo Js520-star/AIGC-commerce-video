@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-18",
+  "projectId": "148a26219f46409788a059bd9248e8b0",
+  "spaceId": 16355884,
+  "nodeId": "v-f1EwJaUJa3",
+  "taskId": "20261118170003212497450",
+  "resourceId": "res_0ede111735b14714933a2c0e760357d8",
+  "status": "completed_downloaded_awaiting_user_review",
+  "settings": {
+    "duration": 16,
+    "resolution": "480P",
+    "ratio": "9:16",
+    "enableSound": "on",
+    "count": 1
+  },
+  "idempotencyKey": "commerce-004-333-wan3-16s-v002-14a18123b1ac372c",
+  "references": [
+    {
+      "role": "人物场景",
+      "file": "制作任务/004试跑_333/关键帧/333_四袋开场_v002.png",
+      "sha256": "f686bafcddd5d623438fb5f5e714383c60d050dba437f67e2d796155dcb5a393",
+      "nodeId": "i-TcGGgDJmCN",
+      "resourceId": "res_ea98e2cad4934b03b764a1e0e10b091a",
+      "review": "passed"
+    },
+    {
+      "role": "真实商品",
+      "file": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (9).png",
+      "sha256": "6e827301b40cd8d3d699e6627a0733549a7969d2da36336e5e7aca1f5ada36c4",
+      "nodeId": "i-DVvf3LXRNk",
+      "resourceId": "res_a17926ad4cd44ef399aefdc93485cada",
+      "review": "passed"
+    },
+    {
+      "role": "真实包装",
+      "file": "公共规则/公共参考/包装图/三个产品产品白底图.png",
+      "sha256": "126903bcb13a3f8d7500d27c417f707c63908d86ba09e9ce44529b6fc55c7817",
+      "nodeId": "i-XaKOOAEdoz",
+      "resourceId": "res_466db55fb2644bcd99811f48d86a6f60",
+      "review": "passed"
+    }
+  ],
+  "referenceVideoNodes": [],
+  "delivery": {
+    "path": "制作任务/004试跑_333/生成视频/333_蕾丝款燕麦肤_Wan3_16秒_v002.mp4",
+    "bytes": 13735210,
+    "sha256": "a06c58288f885ca6c1b4cfdd966cad809b7c4ef480071e9fd8d5b081282c3cc6",
+    "source": "resource-permanent-original",
+    "serviceWatermarkClaim": false
+  },
+  "localChecks": {
+    "source": {
+      "path": "制作任务/004试跑_333/生成视频/333_蕾丝款燕麦肤_Wan3_16秒_v002.mp4",
+      "bytes": 13735210,
+      "sha256": "a06c58288f885ca6c1b4cfdd966cad809b7c4ef480071e9fd8d5b081282c3cc6",
+      "duration_seconds": 16.0,
+      "fps": 30.0,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "containerSeconds": 16.020998,
+    "strictFullDecode": {
+      "status": "passed",
+      "video_frames": 480,
+      "audio_streams": 1
+    },
+    "extractedFrames": 63,
+    "actuallyViewedFrames": 63,
+    "actuallyViewedContactSheets": 7,
+    "sceneCandidates": [
+      6.733333
+    ],
+    "subtitlesAndWatermark": "已查看63帧未见字幕、营销浮字或明显水印；非全480帧OCR"
+  },
+  "audioReview": {
+    "rawFile": "审核记录/333_成片机器转写_v002.json",
+    "engine": "Local GrowASR v2 ONNX CPU / NumPy Kaldi-style / greedy CTC",
+    "modelScore": [
+      0.9631730914115906
+    ],
+    "rawText": "哪个女人要说她冬天不爱穿内裤啊那指定是她老公不会买哎你看我买的这个草本出色棉感蕾丝的波点网纱内裤这个穿着真的老舒服了以前三位数现在两位数拍一发五你去看看五条才多少钱",
+    "targetLines": 9,
+    "targetHan": 82,
+    "comparisonAfterBrandHomophoneMapping": true,
+    "normalization": "仅对照时将草本出色同音选字映射到草本初色；原始机器文件保持原样，不补词",
+    "independentListening": false,
+    "userAccepted": false,
+    "lastToken": {
+      "token": "钱",
+      "timeSeconds": 15.72
+    }
+  },
+  "visualReview": {
+    "mainActions": "能看到放下整叠、取顶部一袋、入袋抽出同一件、左手放空袋、返回回握并展开、最后展示的关键状态",
+    "issue": "开袋简化，约6.7秒切近景时右手已在袋口，未完整展示撕/打开过程",
+    "packaging": "维持偏方形扁平白袋；转向时部分层数和封边不清，不宣布每帧数量稳定",
+    "product": "燕麦肤颜色、蕾丝腰口、网纱前片大体可见，细花纹待用户审阅",
+    "identityWardrobe": "已查看样本人物、主要服装与场景大体稳定",
+    "qualification": "静态序列不等于所有动态口型、手指、布料均验收"
+  },
+  "furtherGenerationAuthorized": false
+}

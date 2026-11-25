@@ -1,0 +1,52 @@
+{
+  "source": {
+    "taskId": "20261124102403694207450",
+    "nodeId": "v-y2H66Lx1gl",
+    "projectId": "5376ce4776b342c7a86fadce3c2a515c",
+    "resourceId": "res_612e392d22f54d929a68897e2355e156",
+    "previousRejectedTaskId": "20261124101003710467450"
+  },
+  "delivery": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\035_1124_1_1016\\生成视频\\1016_奶绿_拉腿口提腰头_画布成片_v002.mp4",
+    "source": {
+      "path": "制作任务/035_1124_1_1016/生成视频/1016_奶绿_拉腿口提腰头_画布成片_v002.mp4",
+      "bytes": 479363,
+      "sha256": "7c009dc04a36f90c9c87360a5aa15c10593fb8c2cb4fed93c86be0b9cd05dd84",
+      "duration_seconds": 4,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 120,
+      "audio_streams": 1
+    },
+    "sampling": {
+      "interval_seconds": 0.33,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [],
+      "dense_windows_seconds": [],
+      "dense_interval_seconds": 0.25
+    },
+    "contact": [
+      "制作任务/035_1124_1_1016/审核记录/画布成片证据_v002/contact_01.jpg",
+      "制作任务/035_1124_1_1016/审核记录/画布成片证据_v002/contact_02.jpg"
+    ]
+  },
+  "checks": {
+    "captions": "画面下方抽样从首帧到尾帧有白字，开头含 Uncle Peter，中后段包括价格短句和乱码。四个去字幕子节点没有输出。",
+    "movement": "约0.7秒松手，约1.7秒转正，2.3秒开始双手提拉腰头，到尾部仍有明显外拉，片长4秒。",
+    "audio": {
+      "rawText": "先看腿口拉一下松手再看腰头两边一起提一下",
+      "humanListening": false
+    }
+  },
+  "userAcceptance": "待用户验收",
+  "reason": "用户指出画布已有成片。按当前可交付资源确认与下载，未发起生成。"
+}

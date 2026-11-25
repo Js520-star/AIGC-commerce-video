@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-24",
+  "count": 18,
+  "scope": "原展示十五条最新版本，加视频制作4新增三条健身房问答；只复制，不修改素材或验收状态。",
+  "files": [
+    {
+      "number": 1,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\034_1124_1_9655\\生成视频\\9655_优雅黑_拉腿口提腰头_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_01_9655优雅黑_拉腿口提腰头.mp4",
+      "bytes": 451063,
+      "sha256": "47e407477b818e242f4b96a18ff66c10fd1165148bb903c7c68a59d92d994578",
+      "copied": true
+    },
+    {
+      "number": 2,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\035_1124_1_1016\\生成视频\\1016_奶绿_拉腿口提腰头_画布成片_v002.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_02_1016奶绿_拉腿口提腰头.mp4",
+      "bytes": 479363,
+      "sha256": "7c009dc04a36f90c9c87360a5aa15c10593fb8c2cb4fed93c86be0b9cd05dd84",
+      "copied": true
+    },
+    {
+      "number": 3,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\036_1124_1_2662\\生成视频\\2662_豆沙紫_拉腿口提腰头_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_03_2662豆沙紫_拉腿口提腰头.mp4",
+      "bytes": 529263,
+      "sha256": "f6a3ac4fd51e04eab56e11cedb8f29b31615d7b532d299949b39ebb0be54b5a5",
+      "copied": true
+    },
+    {
+      "number": 4,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\037_1124_9655-1016_9655\\生成视频\\9655_优雅黑_沙发双人对话_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_04_9655优雅黑_沙发双人对话.mp4",
+      "bytes": 724323,
+      "sha256": "7cc30f63bc461e71ad1c28958172cc4ed4fe37890f26c85c8dfe7868ddde1bcd",
+      "copied": true
+    },
+    {
+      "number": 5,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\038_1124_9655-1016_1016\\生成视频\\1016_浅灰_沙发双人对话_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_05_1016浅灰_沙发双人对话.mp4",
+      "bytes": 663162,
+      "sha256": "a9faca3804fb4be9502be2b22fd6552a2dfc6b1c5de20acd9f4dc9bbb94d440c",
+      "copied": true
+    },
+    {
+      "number": 6,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\039_1124_3_随机圆脸\\生成视频\\3_新生成圆脸_原声_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_06_圆脸换脸版_原声.mp4",
+      "bytes": 4475182,
+      "sha256": "64dbaee9203407000e77e4bd13988d4f4bd4e0ddd377c7dda3363637e77eb89d",
+      "copied": true
+    },
+    {
+      "number": 7,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\生成视频\\1016_窗前六色卡点_顺帧_v002.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_07_1016窗前六色卡点_顺帧.mp4",
+      "bytes": 765129,
+      "sha256": "a7e44fb18aa14defe9bc5809ab7b9b894bf1af0b4e0cf6d9896bb8b66ddebbbd",
+      "copied": true
+    },
+    {
+      "number": 8,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\041_1124_三个_2662六色\\生成视频\\2662_窗前六色卡点_顺帧_v002.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_08_2662窗前六色卡点_顺帧.mp4",
+      "bytes": 845086,
+      "sha256": "880bd0502c0a0e03ebf5898b6cb1d5239cc71b0ffdd3b93204db67c09209bd6f",
+      "copied": true
+    },
+    {
+      "number": 9,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\042_1124_三个_9655六色\\生成视频\\9655_窗前六色卡点_顺帧_v002.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_09_9655窗前六色卡点_顺帧.mp4",
+      "bytes": 761614,
+      "sha256": "2ee70919705e2d1b60e93ce1c36dfb486e37aa5833125d6ed3640c03d2e3b2df",
+      "copied": true
+    },
+    {
+      "number": 10,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\043_1124_10_9655\\生成视频\\9655_夫妻快节奏_7秒_Wan3_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_10_9655夫妻快节奏_7秒.mp4",
+      "bytes": 857241,
+      "sha256": "6c1ba239a580cff52dc0cb781c2ce7b00ac23cdecf879a156016d2df56882351",
+      "copied": true
+    },
+    {
+      "number": 11,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\044_1124_10_1016\\生成视频\\1016_夫妻快节奏_7秒_Wan3_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_11_1016夫妻快节奏_7秒.mp4",
+      "bytes": 892883,
+      "sha256": "7cfec2f8a2d9fd9ee939de633d6096b6186731ff253f760c60193f7e8cca523b",
+      "copied": true
+    },
+    {
+      "number": 12,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\045_1124_10_2662\\生成视频\\2662_夫妻快节奏_7秒_Wan3_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_12_2662夫妻快节奏_7秒.mp4",
+      "bytes": 910390,
+      "sha256": "97dd66fb04b8b554d93d1aac0aef5ab9f51ca6c5547f83c9966a2ab4c60ddc40",
+      "copied": true
+    },
+    {
+      "number": 13,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\生成视频\\1016_奶绿_打电话取货_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_13_1016奶绿_打电话取货.mp4",
+      "bytes": 847068,
+      "sha256": "4db578c0c314cf0fe7c737837a5c1df0335d538f238de16f856f136e31affc84",
+      "copied": true
+    },
+    {
+      "number": 14,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\047_1124_大大_9655\\生成视频\\9655_粉底肤_打电话取货_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_14_9655粉底肤_打电话取货.mp4",
+      "bytes": 894318,
+      "sha256": "362743ccada16b808a123496e74d2029a85bcc0b7ffd339214d7105e0d349da4",
+      "copied": true
+    },
+    {
+      "number": 15,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\048_1124_大大_2662\\生成视频\\2662_雾屿灰_打电话取货_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_15_2662雾屿灰_打电话取货.mp4",
+      "bytes": 989011,
+      "sha256": "ddda0f0d13a5647ec69dd616c621883e2b6b757ea67a93a547290118b4eccbb4",
+      "copied": true
+    },
+    {
+      "number": 16,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\049_1124_333333_2662\\生成视频\\2662_雾屿灰_健身房双人问答_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_16_2662雾屿灰_健身房双人问答.mp4",
+      "bytes": 5070992,
+      "sha256": "f4d968e824fe249f9cbf7ca77fbf0333cc865e7b03c61d7fe8307d020e554697",
+      "copied": true
+    },
+    {
+      "number": 17,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\050_1124_333333_9655\\生成视频\\9655_粉底肤_健身房双人问答_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_17_9655粉底肤_健身房双人问答.mp4",
+      "bytes": 5133205,
+      "sha256": "a2afc7467843662c114a1fbe11e31e7d601b66e93c2ea261845936a1801006f4",
+      "copied": true
+    },
+    {
+      "number": 18,
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\051_1124_333333_1016\\生成视频\\1016_奶绿_健身房双人问答_v001.mp4",
+      "desktop": "C:\\Users\\剪辑2\\Desktop\\11月24日_18_1016奶绿_健身房双人问答.mp4",
+      "bytes": 5957674,
+      "sha256": "61ae2b9537ce741004e5518ae9cd37b5537954cba75f704fe7ec24e92531cf2d",
+      "copied": true
+    }
+  ]
+}

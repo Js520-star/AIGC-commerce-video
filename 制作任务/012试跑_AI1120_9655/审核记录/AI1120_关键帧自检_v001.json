@@ -1,0 +1,58 @@
+{
+  "status": "9655可继续；1016排除错误特写后按用户没事继续推进",
+  "frames": [
+    {
+      "file": "制作任务/012试跑_AI1120_9655/关键帧/AI1120_9655_opening_v001.png",
+      "bytes": 5792998,
+      "sha256": "770bb9bac1a6a6ee1d23353cdcd55d9cb6c32f6c221664f3fb42a2e39b067dad",
+      "imageDecode": "passed",
+      "nodeId": "i-2SdxaQILJo",
+      "taskId": "20261120113003728627450",
+      "status": "助手自检通过",
+      "actuallyViewed": "实际查看与源帧并排对照的完整合图",
+      "observations": [
+        "按本款指定轮换人物替换身份、发型及服装",
+        "开场手机与包装在原位置；展示双手持物与箱顶手机/空包装归属可见",
+        "去除原字幕和Ufeel/LEMON SECRET，包装外观按对应款参考"
+      ],
+      "issue": "细纹及小印刷为生成近似，不能逐字逐针验收"
+    },
+    {
+      "file": "制作任务/012试跑_AI1120_9655/关键帧/AI1120_9655_display_v001.png",
+      "bytes": 5856323,
+      "sha256": "d5184b57c6eaec1dbc003f50d7c80f80928265c392f81d050229e56025cc6f93",
+      "imageDecode": "passed",
+      "nodeId": "i-EZ2bQlVSHl",
+      "taskId": "20261120113003181497450",
+      "status": "助手自检通过",
+      "actuallyViewed": "实际查看与源帧并排对照的完整合图",
+      "observations": [
+        "按本款指定轮换人物替换身份、发型及服装",
+        "开场手机与包装在原位置；展示双手持物与箱顶手机/空包装归属可见",
+        "去除原字幕和Ufeel/LEMON SECRET，包装外观按对应款参考"
+      ],
+      "issue": "细纹及小印刷为生成近似，不能逐字逐针验收"
+    },
+    {
+      "file": "制作任务/012试跑_AI1120_9655/关键帧/AI1120_9655_waist_v001.png",
+      "bytes": 5956821,
+      "sha256": "d4fd4d2602c851a3234c8749d5b607fe3b3fe29d5946d6e92cd2da4514b06b34",
+      "imageDecode": "passed",
+      "nodeId": "i-YioTO5oeeS",
+      "taskId": "20261120113003693387450",
+      "status": "助手自检通过",
+      "actuallyViewed": "实际查看与源帧并排对照的完整合图",
+      "observations": [
+        "按本款指定轮换人物替换身份、发型及服装",
+        "开场手机与包装在原位置；展示双手持物与箱顶手机/空包装归属可见",
+        "去除原字幕和Ufeel/LEMON SECRET，包装外观按对应款参考"
+      ],
+      "issue": "细纹及小印刷为生成近似，不能逐字逐针验收"
+    }
+  ],
+  "userInstruction": "9655跟1016人物换着用，不要一直使用一个；1016特写问题用户答复没事继续",
+  "userApprovalScope": "授权按建议舍弃1016错误特写继续，不记为用户认可该错误图",
+  "videoInputDecision": "9655用3张关键帧+商品+包装；1016用opening/display两张+真实商品/包装/腰边裁片，不用错误waist图",
+  "person": "9655-1 v011",
+  "sourceValidation": "384帧严格解码通过；18张全片抽样及29张加密均已实际查看，集合有重叠，不相加为独立帧数。"
+}

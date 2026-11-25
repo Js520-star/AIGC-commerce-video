@@ -1,0 +1,16 @@
+{
+  "README.md": "65663c645ee41b391bbf95e9b61f9a9b06773378a812c30bb09ba8ee2daf7db9",
+  "SKILL.md": "4de82316c2717ff1b529cff46472b48b6b70c9a9631017ee8f9389904c3fbd7a",
+  "agents\\openai.yaml": "5840f6079da286a108b59d2ac2f236f8c17566b18f81fa8a2107c8436f7940a0",
+  "references\\analysis-contract.md": "07f4f46f1d7262ed7ecaf56ceba6fead5796b496147f29434bb54e8bc96543ec",
+  "references\\closed_loop_config.example.json": "efe89dbd252e9aa440b5d82d2192a6215e9a0d3c3fa2d698a2c48c6577701c6a",
+  "references\\model-adapters.md": "e05488be332ee8b757620203a5a5f88df4ddc9be7f4bd0a14b5adf43095d3863",
+  "references\\model_profiles.json": "fdefe32daeacdf5ec499661370934d1ba4b66ab64c19c47fab4bf7604d048727",
+  "references\\optimization-loop.md": "a07efc9262f2b284e8f4c91ab0bad4f9ce39e4ab4bd31c03bc2fde9ab10eedfe",
+  "scripts\\closed_loop.py": "2baafcf1211033983dcf820292bc76ed034ef0274c9960c89b2fc459524cb21b",
+  "scripts\\compile_prompt.py": "33b2400c775a744e4a2278288cb53a40f2ca00bb30a54b5188b5fa0f3ea8d522",
+  "scripts\\probe_video.py": "91c39aef284df26e092ee426d13c35b5403a1a680afc6f782783fec57ed462f9",
+  "scripts\\validate_spec.py": "86a8ccab99d661cc8372a071b9fad4ce2ed9eb2276106f2cfe89edd78312ed42",
+  "scripts\\__pycache__\\probe_video.cpython-312.pyc": "a8b0336d63f08b159c9ed88096d9a2b2c12bc4baf6c5f54e822afbb13eebe3f8",
+  "scripts\\__pycache__\\validate_spec.cpython-312.pyc": "4954276ca6d83782e8db14143794935e3a92dd2b3ed20577bf8323563dabb03a"
+}

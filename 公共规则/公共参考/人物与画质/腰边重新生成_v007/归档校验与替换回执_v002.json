@@ -1,0 +1,293 @@
+{
+  "date": "2026-11-19",
+  "model": "doubao-seedream-5-5",
+  "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+  "tasks": [
+    {
+      "id": "1016-1",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-p9VxKIAsuW",
+      "taskId": "20261119095703213047450",
+      "idempotencyKey": "commerce-waist-fresh-1016-1-20261119-v001",
+      "resourceId": "res_711bf54e1f8846edba319bb085757fc6",
+      "file": "产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-1_实物腰头重新生成_v004.png",
+      "status": "succeeded",
+      "selected": true,
+      "userApproval": "pending",
+      "external": "C:\\yjm\\三视图\\高开叉三视图 (1).png",
+      "sha256": "de734d54fef7983b1efe3454e3fd177e09f4bdd038ed88865960296bfd92d1fc",
+      "bytes": 5393296,
+      "size": [
+        2496,
+        1664
+      ],
+      "visuallyViewed": true,
+      "viewCount": 7,
+      "approval": "pending"
+    },
+    {
+      "id": "9655-1",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-JQGbrTeY56",
+      "taskId": "20261119095803303297450",
+      "idempotencyKey": "commerce-waist-fresh-9655-1-20261119-v001",
+      "resourceId": "res_bdf5ee6917a94e538e7b6d40383a5ed9",
+      "file": "C:/AIGC带货视频复刻/产品档案/暖暖裤/建模图/人物露腰边/9655-1_实物腰头重新生成_v009.png",
+      "status": "succeeded",
+      "selected": false,
+      "userApproval": "pending"
+    },
+    {
+      "id": "9655-3",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-ZHBgWk3l4c",
+      "taskId": "20261119095803738767450",
+      "idempotencyKey": "commerce-waist-fresh-9655-3-20261119-v001",
+      "resourceId": "res_5f3253f745ca4395ba13ad905733de7f",
+      "file": "产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-3_实物腰头重新生成_v009.png",
+      "status": "succeeded",
+      "selected": true,
+      "userApproval": "pending",
+      "external": "C:\\yjm\\三视图\\暖暖库三视图 (3).png",
+      "sha256": "5bd62d3a7de6ff3a38eecc64297ef0cb755f4e205fe99631903acaeaf071c7d7",
+      "bytes": 5385233,
+      "size": [
+        2496,
+        1664
+      ],
+      "visuallyViewed": true,
+      "viewCount": 7,
+      "approval": "pending"
+    },
+    {
+      "id": "9655-4",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-UrQvma0me4",
+      "taskId": "20261119095803884557450",
+      "idempotencyKey": "commerce-waist-fresh-9655-4-20261119-v001",
+      "resourceId": "res_3369d61d3d234afab7bd24681b5c55db",
+      "file": "产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-4_实物腰头重新生成_v009.png",
+      "status": "succeeded",
+      "selected": true,
+      "userApproval": "approved",
+      "external": "C:\\yjm\\三视图\\暖暖库三视图 (4).png",
+      "sha256": "90945da687af079673082b7feea21d1fe57a12942207ff1cc25eb50be54433ae",
+      "bytes": 5276208,
+      "size": [
+        2496,
+        1664
+      ],
+      "visuallyViewed": true,
+      "viewCount": 7,
+      "approval": "approved"
+    },
+    {
+      "id": "9655-4",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-VSinld6cah",
+      "taskId": "20261119100803400437450",
+      "idempotencyKey": "commerce-waist-fresh-9655-4-20261119-v002",
+      "resourceId": "res_bde0d3040eb84f428c8a8f80807ae05d",
+      "file": "C:/AIGC带货视频复刻/产品档案/暖暖裤/建模图/人物露腰边/9655-4_实物腰头重新生成_v010.png",
+      "status": "SUCCEEDED",
+      "selected": false,
+      "userApproval": "pending"
+    },
+    {
+      "id": "9655-3",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-xurOB7W6lK",
+      "taskId": "20261119102503199367450",
+      "idempotencyKey": "commerce-waist-fresh-9655-3-20261119-v002",
+      "resourceId": "res_33a523a8daf94c21b2bcc9b373f66135",
+      "file": "C:/AIGC带货视频复刻/产品档案/暖暖裤/建模图/人物露腰边/9655-3_实物腰头重新生成_v010.png",
+      "status": "SUCCEEDED",
+      "selected": false,
+      "userApproval": "pending"
+    },
+    {
+      "id": "9655-1",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-Nk2BLxJyPG",
+      "taskId": "20261119102803247187450",
+      "idempotencyKey": "commerce-waist-fresh-9655-1-20261119-v002",
+      "resourceId": "res_566eceecf1714d65b1959e2806d1d459",
+      "file": "C:/AIGC带货视频复刻/产品档案/暖暖裤/建模图/人物露腰边/9655-1_实物腰头重新生成_v010.png",
+      "status": "SUCCEEDED",
+      "selected": false,
+      "userApproval": "pending"
+    },
+    {
+      "id": "9655-1",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-MnsDBQb6wc",
+      "taskId": "20261119103603895847450",
+      "idempotencyKey": "commerce-waist-fresh-9655-1-20261119-v003",
+      "resourceId": "res_f81d057e7ab2448e8e7f8638b25ae8b6",
+      "file": "产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-1_实物腰头重新生成_v011.png",
+      "status": "SUCCEEDED",
+      "selected": true,
+      "userApproval": "pending",
+      "external": "C:\\yjm\\三视图\\暖暖库三视图 (1).png",
+      "sha256": "82472eec320778d1c4f34192db43c05b619f4afb15dbab638df64c97d084159a",
+      "bytes": 5339712,
+      "size": [
+        2496,
+        1664
+      ],
+      "visuallyViewed": true,
+      "viewCount": 7,
+      "approval": "pending"
+    }
+  ],
+  "finalRequest": {
+    "id": "9655-1",
+    "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+    "model": "doubao-seedream-5-5",
+    "name": "9655-1｜无叠边无皮带 单圈窄露边｜重生_v011",
+    "nodeType": "image",
+    "params": {
+      "count": 1,
+      "ratio": "3:2",
+      "background": "opaque"
+    },
+    "left": [
+      "i-vdlEzu2FF3",
+      "i-pavXw8OcLE"
+    ],
+    "prompt": "重新生成一张干净写实成年女性七视图，横向3:2白色影棚。不沿用旧七视图。人物面容、长卷发、灰色短背心参考 {{Node i-vdlEzu2FF3}}，这只是人物身份和上衣，不是修改底图。穿灰色百褶短裙和原灰背心，赤足，手自然下垂。灰裙是普通灰布腰头，禁止加皮带、腰袢、前扣、腰带扣、黑色饰带或任何额外腰间配饰。\n腰边只有一圈连续黑色织物：上边紧接皮肤，下边直接接灰色裙布。黑色织物从最上边到最下边均匀带有 {{Node i-pavXw8OcLE}} 的同色不规则暗纹，此参考仅为真实商品表面材料样本。露出高度约两指宽，正面、侧面、背面一致。关键：上边不做黑色素包边、不做窄条、不卷边、不翻折，不加与上口平行的内部横线。没有第二层、没有叠带、没有细黑条压在纹理布上，整个可见黑色区域必须是一整块连续纹理。商品下部所有拼接缝藏在裙内。纹样细小而可辨，保持黑色，不做蕾丝、不泛灰。\n版式：左侧大幅脸部正面特写包含完整发顶，右侧上排正面、侧面、背面三个同一人等比例全身，头脚完整入画；右下排三个与上排严格对应的正面、侧面、背面腰部放大图。每个腰部放大图中仅见皮肤、一块连续黑色纹理窄边、灰裙三种相邻区域，不能将黑色窄边再分为两种材质或上下两条。全身图和腰部放大图的裙腰都不加皮带或纽扣。七视图同一人物同一发型同一衣着，清爽自然淡妆，保留皮肤发丝细节，柔和均匀光线，不要文字、边框、水印或素材拼贴。生成1张。",
+    "run": true,
+    "idempotencyKey": "commerce-waist-fresh-9655-1-20261119-v003",
+    "x": 900,
+    "y": 1800,
+    "output": "C:/AIGC带货视频复刻/产品档案/暖暖裤/建模图/人物露腰边/9655-1_实物腰头重新生成_v011.png"
+  },
+  "selectionNotes": [
+    "9655-4 v009 橙色长裙用户通过，v010短裙不选",
+    "9655-3 v009原新生款保留，用户后续更正问题实际针对9655-1；v010只备选",
+    "9655-1 v010因额外皮带与前后不一致不选；v011已查看上沿无额外细黑条且无皮带，待用户审核",
+    "1016-1 v004新生已去除旧暗花，外裙增加深色腰头及纽扣为模型补全，用户待审核"
+  ],
+  "selected": [
+    {
+      "id": "1016-1",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-p9VxKIAsuW",
+      "taskId": "20261119095703213047450",
+      "idempotencyKey": "commerce-waist-fresh-1016-1-20261119-v001",
+      "resourceId": "res_711bf54e1f8846edba319bb085757fc6",
+      "file": "产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-1_实物腰头重新生成_v004.png",
+      "status": "succeeded",
+      "selected": true,
+      "userApproval": "pending",
+      "external": "C:\\yjm\\三视图\\高开叉三视图 (1).png",
+      "sha256": "de734d54fef7983b1efe3454e3fd177e09f4bdd038ed88865960296bfd92d1fc",
+      "bytes": 5393296,
+      "size": [
+        2496,
+        1664
+      ],
+      "visuallyViewed": true,
+      "viewCount": 7,
+      "approval": "pending"
+    },
+    {
+      "id": "9655-3",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-ZHBgWk3l4c",
+      "taskId": "20261119095803738767450",
+      "idempotencyKey": "commerce-waist-fresh-9655-3-20261119-v001",
+      "resourceId": "res_5f3253f745ca4395ba13ad905733de7f",
+      "file": "产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-3_实物腰头重新生成_v009.png",
+      "status": "succeeded",
+      "selected": true,
+      "userApproval": "pending",
+      "external": "C:\\yjm\\三视图\\暖暖库三视图 (3).png",
+      "sha256": "5bd62d3a7de6ff3a38eecc64297ef0cb755f4e205fe99631903acaeaf071c7d7",
+      "bytes": 5385233,
+      "size": [
+        2496,
+        1664
+      ],
+      "visuallyViewed": true,
+      "viewCount": 7,
+      "approval": "pending"
+    },
+    {
+      "id": "9655-4",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-UrQvma0me4",
+      "taskId": "20261119095803884557450",
+      "idempotencyKey": "commerce-waist-fresh-9655-4-20261119-v001",
+      "resourceId": "res_3369d61d3d234afab7bd24681b5c55db",
+      "file": "产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-4_实物腰头重新生成_v009.png",
+      "status": "succeeded",
+      "selected": true,
+      "userApproval": "approved",
+      "external": "C:\\yjm\\三视图\\暖暖库三视图 (4).png",
+      "sha256": "90945da687af079673082b7feea21d1fe57a12942207ff1cc25eb50be54433ae",
+      "bytes": 5276208,
+      "size": [
+        2496,
+        1664
+      ],
+      "visuallyViewed": true,
+      "viewCount": 7,
+      "approval": "approved"
+    },
+    {
+      "id": "9655-1",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "nodeId": "i-MnsDBQb6wc",
+      "taskId": "20261119103603895847450",
+      "idempotencyKey": "commerce-waist-fresh-9655-1-20261119-v003",
+      "resourceId": "res_f81d057e7ab2448e8e7f8638b25ae8b6",
+      "file": "产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-1_实物腰头重新生成_v011.png",
+      "status": "SUCCEEDED",
+      "selected": true,
+      "userApproval": "pending",
+      "external": "C:\\yjm\\三视图\\暖暖库三视图 (1).png",
+      "sha256": "82472eec320778d1c4f34192db43c05b619f4afb15dbab638df64c97d084159a",
+      "bytes": 5339712,
+      "size": [
+        2496,
+        1664
+      ],
+      "visuallyViewed": true,
+      "viewCount": 7,
+      "approval": "pending"
+    }
+  ],
+  "copies": [
+    {
+      "id": "1016-1",
+      "file": "C:\\yjm\\三视图\\高开叉三视图 (1).png",
+      "beforeSha256": "eb57e002193ef9d16b9e956b8e11ef31556fd1294bce0d514574265d2eaa6f2b",
+      "afterSha256": "de734d54fef7983b1efe3454e3fd177e09f4bdd038ed88865960296bfd92d1fc",
+      "changed": true
+    },
+    {
+      "id": "9655-3",
+      "file": "C:\\yjm\\三视图\\暖暖库三视图 (3).png",
+      "beforeSha256": "b89a095d79922bb1f3805ae005b861e77f9e7485778f53422c53f6853c36fc9d",
+      "afterSha256": "5bd62d3a7de6ff3a38eecc64297ef0cb755f4e205fe99631903acaeaf071c7d7",
+      "changed": true
+    },
+    {
+      "id": "9655-4",
+      "file": "C:\\yjm\\三视图\\暖暖库三视图 (4).png",
+      "beforeSha256": "90945da687af079673082b7feea21d1fe57a12942207ff1cc25eb50be54433ae",
+      "afterSha256": "90945da687af079673082b7feea21d1fe57a12942207ff1cc25eb50be54433ae",
+      "changed": false
+    },
+    {
+      "id": "9655-1",
+      "file": "C:\\yjm\\三视图\\暖暖库三视图 (1).png",
+      "beforeSha256": "61a3225ab848b24d0da8cdd7e41fa5993a0da3d834db28f4b38172ac78822b3d",
+      "afterSha256": "82472eec320778d1c4f34192db43c05b619f4afb15dbab638df64c97d084159a",
+      "changed": true
+    }
+  ],
+  "unchangedOtherFiles": 35,
+  "externalNotesFiles": 0
+}

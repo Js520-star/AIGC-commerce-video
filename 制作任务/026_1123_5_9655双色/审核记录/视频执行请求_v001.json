@@ -1,0 +1,110 @@
+{
+  "request": {
+    "projectId": "45e4796c1c05419eaec827b439a8d6b3",
+    "model": "wanx3.0",
+    "name": "9655 卧室镜前 两镜双色 4秒 v001",
+    "intent": "reference",
+    "params": {
+      "duration": 4,
+      "ratio": "9:16",
+      "resolution": "480P",
+      "enableSound": "off",
+      "extendPrompt": 0,
+      "count": 1
+    },
+    "referenceVideoNodes": [
+      "v-ZvtJXLe5cD"
+    ],
+    "referenceImageNodes": [
+      "i-idgNU45mfG",
+      "i-dTQQuVdhqe",
+      "i-bqkkKd8r7H",
+      "i-y7LCFHtBHA"
+    ],
+    "prompt": "4 秒竖屏静音带货开头，两个画面，约 1.6 秒只硬切一次。{{Node v-ZvtJXLe5cD}} 只提供双手整理衣摆、机位切换和镜前换重心的动作。两镜是同一成年女模特，保持灰色短背心、炭灰百褶短裙和长卷发。\n\n0–1.6 秒，按卧室起手图 {{Node i-idgNU45mfG}}，双手捏住上衣两侧下摆，向下理平后松手。{{Node i-dTQQuVdhqe}} 锁优雅黑 9655 的宽腰头。衣摆整理完，优雅黑腰边仍独立露在灰色裙腰上方，手与衣摆同步移动。\n\n1.6–4 秒，切到镜前参考 {{Node i-bqkkKd8r7H}}。右侧真人半背对镜，左侧镜像是同一人的正面。一手持手机，一手放松，照动作参考完成一次自然换重心与小幅侧转，随后停稳。{{Node i-y7LCFHtBHA}} 锁摩卡灰的腰头和前后结构。镜像与真人同步，持同一部手机、穿同一色，摩卡灰腰边在裙腰上方清楚可见。\n\n每镜各一个颜色。保留完整穿搭和独立腰边，画面干净，无原片文字、字幕、时间字或广告浮字。无声音。",
+    "run": true,
+    "idempotencyKey": "aigc-1123-5-9655-two-scenes-wan3-v001",
+    "x": 1270,
+    "y": 410
+  },
+  "rules": {
+    "readAt": "2026-11-23T11:14:27.3782204+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "6efd9c7992b9c8b9e913126469c93b0e2bf365f9eb8bfdf61a947a3b66822ea1"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/制作经验速查_v004.md",
+        "sha256": "37c99c6d3c8669ae86243abcaf47924e7c537bd52e5d0d03f912dbaf109a5d50"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/公共参考/人物与画质/人物参考索引_v007.md",
+        "sha256": "36aa32dcdeb5c10ff0719e91471c41d38767bdd6599cb5c69c90c77843f64416"
+      },
+      {
+        "file": "公共规则/1016标签位置与背面检查_v001.md",
+        "sha256": "7c135d2f38af5c87c844bce25fcc4b3d8856dd7a3ab0f5f4d63e9488bcd4eb8e"
+      },
+      {
+        "file": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      }
+    ]
+  },
+  "motion": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\026_1123_5_9655双色\\拉片分析\\卧室与镜前_两段静音动作参考_v002.mp4",
+    "length": 699768,
+    "sha": "a9b926d9322c112c5d0d0bf93fe465e9f8ccbccecdac9a04edb0241db369bfb7",
+    "nodeId": "v-ZvtJXLe5cD",
+    "resourceId": "res_ba2652d4f86c4d3eb54f4427b6560b00",
+    "originalVideoUploaded": false,
+    "referenceAudioConnected": false
+  },
+  "keyframes": [
+    {
+      "sku": "9655",
+      "key": "room",
+      "node": "i-idgNU45mfG",
+      "resource": "res_7c1a7433e5dd40c6a0ec256013713c31",
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\026_1123_5_9655双色\\关键帧\\9655_卧室起手_关键帧_v001.png",
+      "bytes": 3743174,
+      "sha256": "adf6ba8251994100078e41fade23d7f15a345316dd8f6dd34ff61cd3c73cbfcb"
+    },
+    {
+      "sku": "9655",
+      "key": "gym",
+      "node": "i-bqkkKd8r7H",
+      "resource": "res_318b162eea6e44e9bea1a41c04c90fc1",
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\026_1123_5_9655双色\\关键帧\\9655_镜前起手_关键帧_v001.png",
+      "bytes": 4832014,
+      "sha256": "295385505fbc4f5579d381fd0c3845c5f65cad51d418e39d726b38f828d8d646"
+    }
+  ],
+  "decision": "卧室起手与镜前双关键帧均保留一次真实腰边，人物全身、暗纹结构和两个颜色实物经实际核对。",
+  "shownToUser": true
+}

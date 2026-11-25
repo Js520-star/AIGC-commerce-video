@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\037_1124_9655-1016_9655\\原始素材\\9655 1016.mp4",
+    "bytes": 6294422,
+    "sha256": "5a3d8793ca134c4e860123ab9af59abe4453217eac1456ff22272d4082d0dc75",
+    "duration_seconds": 5.8,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "sampling_timestamps": [
+      0,
+      1,
+      2.5,
+      3.5,
+      4,
+      4.5,
+      5,
+      5.766667
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "两位成年女性室内沙发短对话；左侧是主推款的人物，右侧是短发的成年搭档",
+    "identity_anchors": [
+      "左女按对应商品七视图",
+      "右女短黑发和浅灰针织衫，动作中不换人"
+    ],
+    "wardrobe_material_anchors": [
+      "左女保留人物整套外装和独立腰头，腰头由真实商品图确认",
+      "右女浅灰上衣",
+      "两人手上各一台不同手机"
+    ],
+    "environment": "米色布沙发，浅色靠垫、白帘和木窗框",
+    "foreground_midground_background": "近处是两台手机；中间两名成年女性和沙发；后景为帘和暖窗。",
+    "time_and_weather": "室内窗光，白天感",
+    "lighting": {
+      "type": "暖日光为主",
+      "direction": "左后侧窗",
+      "intensity": "中间亮度",
+      "color_temperature": "偏暖",
+      "contrast": "柔和"
+    },
+    "palette_and_materials": "米色沙发、灰米上衣、深黑及浅色手机、暖日光",
+    "visual_style": "真人竖屏生活带货短剧情景",
+    "narrative_logic": "左女询问换购，右女先回复已经买，左女发现活动并举手机指给右女看",
+    "pacing_logic": "快速接话，抬手机与福利重叠，末尾短反应",
+    "continuity_invariants": [
+      "手机不交换",
+      "坐位不互换",
+      "关键时段露出左女对应腰边"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 5.8,
+      "shot_size": "腰部至头顶的双人中近景",
+      "camera_angle": "略高平视，微俯",
+      "focal_length": "无法由画面确认",
+      "composition": "两位成年女性并肩坐在米色沙发，左女画左，短发右女画右。两只手机在各自身前。暖窗光来自后左。",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "两人各自低头看自己的手机，左浅色手机，右黑色手机；手不交换物品。",
+      "subject_action": "左女先低头问话；右女视线仍在手机并回答。左女发现活动抬眉睁眼，把自己的浅色手机由腿上举到两人之间，用右手食指指点屏幕。右女继续拿黑手机，转头抬眼，末尾二人对看。",
+      "motion_trajectory": "左手机从低位向中间上抬并向右女轻转，右手机留在自己胸腹前，右女只转头凝视。",
+      "expression_change": "平常→左女惊讶兴奋→右女错愕，最后相互对视。",
+      "camera_motion": "同一个固定镜头，极轻自然动感。",
+      "camera_speed": "基本不变",
+      "lighting_change": "无明显变化",
+      "ending_frame": "浅色手机在两人之间且左女仍拿着，黑手机在右女自己的手里，两人转头反应。",
+      "transition_in": "直接开场",
+      "transition_out": "直接结束",
+      "speech_function": "左女问是否已经购入，右女说买了，左女要求退掉并指出眼前福利。",
+      "subtitle_function": "原片口播字幕、品牌角标和底部说明在目标画面移除。",
+      "sound_and_music": "本地机器转写与文稿相合。双人短促对话，左→右→左。",
+      "effects": "目标无字卡。",
+      "continuity_anchors": [
+        "双人一镜到底",
+        "左右手机归属不变",
+        "起初各自看；左手机抬起并指点后右女才抬眼"
+      ],
+      "confidence": 0.95,
+      "evidence_timestamps": [
+        0,
+        1,
+        2.5,
+        3.5,
+        4,
+        4.5,
+        5,
+        5.766667
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E1",
+      "shot_id": "S01",
+      "timestamp": 0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\037_1124_9655-1016_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "双人各看各自手机，开始对话",
+      "caption_en": "Both looking at own phones"
+    },
+    {
+      "id": "E2",
+      "shot_id": "S01",
+      "timestamp": 1,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\037_1124_9655-1016_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000030_001.000000s.jpg",
+      "role": "action",
+      "caption_zh": "双人各看各自手机，开始对话",
+      "caption_en": "Both looking at own phones"
+    },
+    {
+      "id": "E3",
+      "shot_id": "S01",
+      "timestamp": 2.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\037_1124_9655-1016_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000075_002.500000s.jpg",
+      "role": "action",
+      "caption_zh": "双人各看各自手机，开始对话",
+      "caption_en": "Both looking at own phones"
+    },
+    {
+      "id": "E4",
+      "shot_id": "S01",
+      "timestamp": 3.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\037_1124_9655-1016_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000105_003.500000s.jpg",
+      "role": "action",
+      "caption_zh": "左女反应、开始举起自己的浅色机",
+      "caption_en": "Left phone rises and is pointed at, right woman reacts"
+    },
+    {
+      "id": "E5",
+      "shot_id": "S01",
+      "timestamp": 4,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\037_1124_9655-1016_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000120_004.000000s.jpg",
+      "role": "action",
+      "caption_zh": "左女反应、开始举起自己的浅色机",
+      "caption_en": "Left phone rises and is pointed at, right woman reacts"
+    },
+    {
+      "id": "E6",
+      "shot_id": "S01",
+      "timestamp": 4.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\037_1124_9655-1016_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000135_004.500000s.jpg",
+      "role": "action",
+      "caption_zh": "左女点指，右女转头并留住自己的黑色机",
+      "caption_en": "Left phone rises and is pointed at, right woman reacts"
+    },
+    {
+      "id": "E7",
+      "shot_id": "S01",
+      "timestamp": 5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\037_1124_9655-1016_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000150_005.000000s.jpg",
+      "role": "action",
+      "caption_zh": "左女点指，右女转头并留住自己的黑色机",
+      "caption_en": "Left phone rises and is pointed at, right woman reacts"
+    },
+    {
+      "id": "E8",
+      "shot_id": "S01",
+      "timestamp": 5.766667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\037_1124_9655-1016_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000173_005.766667s.jpg",
+      "role": "ending",
+      "caption_zh": "左女点指，右女转头并留住自己的黑色机",
+      "caption_en": "Left phone rises and is pointed at, right woman reacts"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "换人或服饰跳变"
+    ],
+    "anatomy": [
+      "多手、手指穿过手机"
+    ],
+    "wardrobe_props": [
+      "两手机互换、持实物包装、遮独立腰边"
+    ],
+    "environment": [
+      "地点变化"
+    ],
+    "motion_physics": [
+      "提前展示手机、没举起就转头"
+    ],
+    "camera_editing": [
+      "切镜或突进特写"
+    ],
+    "rendering": [
+      "竞品标识、价格字卡、字幕、角标、说明"
+    ]
+  },
+  "english_prompt": {
+    "positive": "A single warm realistic vertical sofa two shot. Two adult women first look at their own distinct phones while speaking. The woman on the left raises her light phone between them and taps the screen. Only then the short-haired woman turns toward it while holding her own black phone. Preserve the left woman’s complete outfit and the visible separate product waistband. No captions.",
+    "negative": "No extra props, no phone swap, no extra fingers, no cuts or overlays."
+  },
+  "uncertainties": [
+    "具体所持手机品牌不可靠且无必要复现",
+    "不从文稿继承竞品的价格、赠量、活动名称"
+  ]
+}

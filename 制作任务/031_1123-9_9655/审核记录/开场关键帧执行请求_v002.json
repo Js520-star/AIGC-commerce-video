@@ -1,0 +1,93 @@
+{
+  "request": {
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "model": "doubao-seedream-5-5",
+    "nodeType": "image",
+    "name": "11.23/9 9655 开场补图｜书放腿侧露腰边",
+    "prompt": "从原片开场截图 {{Node i-n1st6uHOYA}} 重建一张 9:16 真人画面。原图只定卧室、两人位置、方桌和杯子。女主按 {{Node i-JOeQ5tLJxK}} 的同一成年人、发型和腰部细节，穿白色细肩带短上衣和原版低位浅色牛仔短裤，其间露出参考中的粉底肤商品腰边。腰边布料、颜色和上缘对照实物 {{Node i-7u21m64RzY}}。让女生上身坐直，稍转向镜头，打开的书平放在左腿外侧的床面，双手轻碰书角，前臂和书都避开腹部。镜头必须看清短上衣下、牛仔短裤上方有一条独立的粉底肤布料带，布带上沿和下方的蓝色裤腰分界都可见，不能是皮肤、皮带或牛仔裤加高。男主坐地上双手捧白杯。只有一只 {{Node i-YOiZaQeGUX}} 的草本初色白软袋，左上绿色小标，下部草本初色 Herbfree，底边贴桌靠书堆，桌仍在左前景且不遮女主腰。保留暖光、双人构图和自然表情，去除原紫袋、字幕和底字。",
+    "left": [
+      "i-n1st6uHOYA",
+      "i-JOeQ5tLJxK",
+      "i-7u21m64RzY",
+      "i-YOiZaQeGUX"
+    ],
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "run": true,
+    "idempotencyKey": "1123-9-9655-seed-opening-v002",
+    "x": 6400,
+    "y": 3000
+  },
+  "rules": {
+    "readAt": "2026-11-23T15:20:52.9255187+08:00",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "a206c3a5b6ef0229759374373b4b4b8764d32369d74f0861c77efd8f9e4684a2"
+      },
+      {
+        "path": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "path": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "path": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "path": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "path": "公共规则/制作经验速查_v006.md",
+        "sha256": "6a74f71138027f066d96d395799b6aeff9904d18721a379b93cd1116bfb6909a"
+      },
+      {
+        "path": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "path": "公共规则/活动口径_v001.md",
+        "sha256": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138"
+      },
+      {
+        "path": "公共规则/公共参考/包装归属备注_v002.md",
+        "sha256": "08da8c95adf0fb54867e6044944436bfaebf9b553f9e69f334e90401ab7f303c"
+      },
+      {
+        "path": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "path": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "path": "公共规则/公共参考/人物与画质/人物参考索引_v007.md",
+        "sha256": "36aa32dcdeb5c10ff0719e91471c41d38767bdd6599cb5c69c90c77843f64416"
+      },
+      {
+        "path": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      },
+      {
+        "path": "公共规则/视频时长与对白适配_v001.md",
+        "sha256": "3c290b22114d9130720860c0d7a37383b05fd52aed4c95b51e8258c90e149b7a"
+      },
+      {
+        "path": "公共规则/直接投视频接单_v001.md",
+        "sha256": "43c94866482f79356c1a7a05cbb65a1838fb5ca6b733e29cb169a7d7fc373ed5"
+      }
+    ]
+  },
+  "referenceVideoConnected": false,
+  "referenceAudioConnected": false,
+  "decision": "用户明确授权一张开场补图，旧图书和牛仔裤挡住腰边；改书位与坐姿，直接用原始图与真实款号资料。"
+}

@@ -1,0 +1,80 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "b8954decd409c6e18fd1c0e400161c03791320e1d998df7cb064e284db3c7a56",
+  "spec_sha256": "ae5fe341c543d610cf49a249368c41f391267fc0eaab161fb1144a9e59a66cdf",
+  "prompt_zh_bundle_sha256": "a03d3658f90c7091cc618f57a111b6dea4a7e39d703685711beff28df49c7e1a",
+  "prompt_en_bundle_sha256": "76b5b7c0d2f20a7d43cb42174951e0b46a340ccd5f20bbb7c20b1970789fd0f8",
+  "prompt_zh_positive_sha256": "23bbd93b77fc405210ab21afc45cdfe6967200fb88b438b63ef7108f05c4d683",
+  "prompt_zh_negative_sha256": "8dc7e53ee6be180daf16b1710ec3d714aaadf892bf2f8b695cd2f70992d14084",
+  "prompt_en_positive_sha256": "fd676cc015184a045caf3cfc8f26aeea878eb0a2171a7d2ab18152280be9d6d8",
+  "prompt_en_negative_sha256": "0b20a6649f415777a12680ca82a1cafb75a81735dc86687b8eaa877e1d316fac",
+  "prompt_zh_sha256": "23bbd93b77fc405210ab21afc45cdfe6967200fb88b438b63ef7108f05c4d683",
+  "prompt_native_sha256": "7c1ed379fbb188a4e728fd62c78d27de685fb5fa767b603b9603eaa14ac11014",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "b93ff25d67fa3b8817209dcd211e38550f84bff932cbdbda3638e95eb210d8d7"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 0.666667,
+      "sha256": "783824d6d452e18b25ec906ce631f582bf7aa90a93e820f8a55e9f413da22b01"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S01",
+      "timestamp": 1.666667,
+      "sha256": "ce8d355b0b05d007e5dc92e330c52839069a5de1a81e55b766b841ad6cadfa47"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S01",
+      "timestamp": 2.3,
+      "sha256": "f7cb7501a348e81aeec5123685819772b654c228de2a18924a5951c48a026bca"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S02",
+      "timestamp": 2.6,
+      "sha256": "ffcf7307e006e5eb4f0764b92fff7fd34729aa2ecda678733d2a331fd4b019b2"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S02",
+      "timestamp": 3.966667,
+      "sha256": "b6de49871fdc2c0863e77fbc68dd5b840ebbfcf55fa3904b1629b05a33a7ba03"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S02",
+      "timestamp": 4.966667,
+      "sha256": "e4d9c26dc2db505a80b792047708b3a6009cacf6d0625ec150296b58c59ebac2"
+    },
+    {
+      "id": "E08",
+      "shot_id": "S02",
+      "timestamp": 5.6,
+      "sha256": "fdf251847644772e6a271e8af1c1dea4695d172a20a94cc3df8372977bc7e614"
+    },
+    {
+      "id": "E09",
+      "shot_id": "S02",
+      "timestamp": 5.666667,
+      "sha256": "5df71cf46e4e551f2d43d316d7ef0089cbf4386ebe464f124ffebd9fed3a243b"
+    },
+    {
+      "id": "E10",
+      "shot_id": "S02",
+      "timestamp": 6.0,
+      "sha256": "3957934094d5d570dd7a1a98b4e2a2145fa2d5591bf6b130e2b24b1dbe819656"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "视角以源图为准，不推断被外装遮挡的下半片；源音内容以本地转写可识别范围为准。"
+  ]
+}

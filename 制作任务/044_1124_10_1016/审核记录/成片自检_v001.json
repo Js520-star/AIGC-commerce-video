@@ -1,0 +1,66 @@
+{
+  "sku": "1016",
+  "color": "奶绿",
+  "request": "视频执行请求_v001.json",
+  "platform": {
+    "task": "20261124112503984527450",
+    "node": "v-RQSiPj9dQu",
+    "resource": "res_0f263104ec1d4d20a0834532d5397d6f"
+  },
+  "source": {
+    "file": "C:\\yjm\\已调整的开头\\11.24\\10\\10.mp4",
+    "sha256": "438430e02a9468401754539f80e68e362ca128d3423aea158d7565083064d7f6",
+    "textSha256": "efd08fa1863bbda1ad372f1106fad32973a91010bbb3902084ac66dc00ce2aa7"
+  },
+  "delivery": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\044_1124_10_1016\\生成视频\\1016_夫妻快节奏_7秒_Wan3_v001.mp4",
+    "source": {
+      "path": "制作任务/044_1124_10_1016/生成视频/1016_夫妻快节奏_7秒_Wan3_v001.mp4",
+      "bytes": 892883,
+      "sha256": "7cfec2f8a2d9fd9ee939de633d6096b6186731ff253f760c60193f7e8cca523b",
+      "duration_seconds": 7,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 210,
+      "audio_streams": 1
+    },
+    "sampling": {
+      "interval_seconds": 0.29,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [
+        1.866667,
+        2.633333,
+        3.766667,
+        5.733333
+      ],
+      "dense_windows_seconds": [],
+      "dense_interval_seconds": 0.25
+    },
+    "sheets": [
+      "制作任务/044_1124_10_1016/审核记录/成片核验_v001/contact_01.jpg",
+      "制作任务/044_1124_10_1016/审核记录/成片核验_v001/contact_02.jpg",
+      "制作任务/044_1124_10_1016/审核记录/成片核验_v001/contact_03.jpg"
+    ]
+  },
+  "checkedVisuals": "五镜的起中尾实际查看，手机上对应色款可辨，点屏、举屏、妻子接手机在抽样中均可见。平台AI标识保留。",
+  "notes": "约0.9–2.6秒的画面下方见乱码字幕，后面已查样本无叠字。尾镜丈夫松手、妻子持手机可见。",
+  "audio": {
+    "rawMachineText": "老婆以后你的内裤再也不用省着穿了我给你买了八条买那么多干嘛多浪费啊现在自由周末直播间只要三十九点九到手八条真的吗那得赶紧多买点",
+    "lastRecognized": {
+      "tApprox": 6.86,
+      "t": "点"
+    },
+    "humanListening": false,
+    "wordsCoverAllPlannedLines": true
+  },
+  "userAcceptance": "待用户验收"
+}

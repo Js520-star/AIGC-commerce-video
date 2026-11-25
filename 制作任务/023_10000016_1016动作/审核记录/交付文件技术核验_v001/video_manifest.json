@@ -1,0 +1,189 @@
+{
+  "manifest_version": "commerce-v001",
+  "source": {
+    "path": "制作任务/023_10000016_1016动作/成片/10000016_1016浅粉_保留原声_v001.mp4",
+    "bytes": 3726956,
+    "sha256": "545c58f2da7f81c767e37a286ebbdebd8234a80df584f1525d834661ad07f38f",
+    "duration_seconds": 6.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 480,
+      "height": 854,
+      "coded_width": 480,
+      "coded_height": 854,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 92160,
+      "duration": "6.000000",
+      "bit_rate": "4763597",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "180",
+      "extradata_size": 46,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "creation_time": "2026-11-22T06:30:48.000000Z",
+        "modification_time": "2026-11-22T06:30:48.000000Z",
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]",
+        "encoder": "Lavc60.31.102 libx264"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "sample_fmt": "fltp",
+      "sample_rate": "44100",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 0,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/44100",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 265217,
+      "duration": "6.013991",
+      "bit_rate": "193995",
+      "nb_frames": "260",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "creation_time": "2026-11-22T06:30:48.000000Z",
+        "modification_time": "2026-11-22T06:30:48.000000Z",
+        "language": "und",
+        "handler_name": "SoundHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    }
+  ],
+  "container_duration_seconds": 6.013991,
+  "full_decode": {
+    "status": "passed",
+    "video_frames": 180,
+    "audio_streams": 1
+  },
+  "sampling": {
+    "interval_seconds": 2.0,
+    "scene_threshold": 0.3,
+    "scene_candidates_seconds": [
+      2.6
+    ],
+    "dense_windows_seconds": [],
+    "dense_interval_seconds": 0.25
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "elapsed_seconds": 0.0,
+      "path": "制作任务/023_10000016_1016动作/审核记录/交付文件技术核验_v001/frames/frame_000000_000.000000s.jpg",
+      "sha256": "83a3f8c74f08cae31c42a778dbe7cc9b752c398e44fdc6a2db1257b2a73d5ab3"
+    },
+    {
+      "index": 60,
+      "timestamp": 2.0,
+      "elapsed_seconds": 2.0,
+      "path": "制作任务/023_10000016_1016动作/审核记录/交付文件技术核验_v001/frames/frame_000060_002.000000s.jpg",
+      "sha256": "b95cbc6573e08f9f85abac1c9580abc4d3dbb2a98ee05b837e7aaa46ddd52803"
+    },
+    {
+      "index": 78,
+      "timestamp": 2.6,
+      "elapsed_seconds": 2.6,
+      "path": "制作任务/023_10000016_1016动作/审核记录/交付文件技术核验_v001/frames/frame_000078_002.600000s.jpg",
+      "sha256": "02db0a5d78590a05a5aded0c42f7b4c396c8377c0ccb0fdb663dd4b881cca47d"
+    },
+    {
+      "index": 120,
+      "timestamp": 4.0,
+      "elapsed_seconds": 4.0,
+      "path": "制作任务/023_10000016_1016动作/审核记录/交付文件技术核验_v001/frames/frame_000120_004.000000s.jpg",
+      "sha256": "8fed6dc3dfe415c334c454fc98326f732409a3338ece3fa3598be56844aad19e"
+    },
+    {
+      "index": 179,
+      "timestamp": 5.966667,
+      "elapsed_seconds": 5.966667,
+      "path": "制作任务/023_10000016_1016动作/审核记录/交付文件技术核验_v001/frames/frame_000179_005.966667s.jpg",
+      "sha256": "d7e62c7722421262d7ab4e25c4b2a3afcba9b025ce9c3f15906db6ee02a4cb05"
+    }
+  ],
+  "contact_sheets": [],
+  "visual_review": "recorded separately after viewing"
+}

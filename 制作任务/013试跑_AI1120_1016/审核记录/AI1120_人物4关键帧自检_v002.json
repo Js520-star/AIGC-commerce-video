@@ -1,0 +1,30 @@
+{
+  "person": {
+    "path": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-4_用户补充七视图_v002.png",
+    "bytes": 2711054,
+    "sha1": "fc1518590c3c28e99044b43ecb645e8d44007252",
+    "sha256": "1fc63a53571a41b8f404fbd018707c0539942596fc669d090852a83a8000bf72"
+  },
+  "projectId": "b8a5c943c57445d78c8f0f7aeaa4971b",
+  "selectedUserPerson": "1016-4 v002",
+  "imageResults": {
+    "opening": {
+      "nodeId": "i-XY2XNPybWJ",
+      "taskId": "20261120123203891697450",
+      "resourceId": "res_a99de055bd3e4226af608d1c73bb3d76",
+      "sha256": "ce0c04dfb631b5a519e116eba903d9a16d6f88ecb7a02ac95cb8d6fd2b62a65a",
+      "bytes": 6009121,
+      "review": "已实际查看；人物外搭、侧后构图、手机与包装出场符合；画面比源帧略宽，腰边背侧出现圆标，不作为商品细节权威，后续以真实商品为准。"
+    },
+    "display": {
+      "nodeId": "i-BN9LXgfD6g",
+      "taskId": "20261120123203672867450",
+      "resourceId": "res_5ce197a71bf5449b8a9bc108a6bbb8da",
+      "sha256": "14ebf7dd17a7f11d9eda8bdb2580d570f2e65c95139d7b38fbd55bc2355873f8",
+      "bytes": 6119721,
+      "review": "人物/产品/包装已替换，但原片近景错误拉为全身，已排除，未接入视频。"
+    }
+  },
+  "decision": "已展示两张；按用户出错交用户规则询问舍弃展示帧继续或先重做；等待答复，尚未派发人物4视频",
+  "sourceVideoUploaded": false
+}

@@ -1,0 +1,101 @@
+{
+  "model": "Video Depth Anything Small (relative)",
+  "upstream_revision": "4f5ae23172ba60fd7bc11ef671cca678842c7072",
+  "checkpoint_sha256": "13379300b739e659f076a59d52e9801bd8d38c541a7e71f73bbca4dcfb013609",
+  "source_sha256": "8a1b35a513062c9420c1524431e1ee60b213edf64689ab955130f03181201bd9",
+  "inference_input_minimum_px": 252,
+  "frames": 67,
+  "fps": 30,
+  "depth_resolution": [
+    360,
+    640
+  ],
+  "display_percentile_range": [
+    0.7734960860013962,
+    10.175765047073364
+  ],
+  "segments": [
+    {
+      "segment": 1,
+      "first": 0,
+      "last": 26,
+      "rgb_grip": {
+        "left": {
+          "down_px": 111.5,
+          "down_pct_of_height": 17.4
+        },
+        "right": {
+          "down_px": 96.4,
+          "down_pct_of_height": 15.1
+        }
+      },
+      "depth_only_tracking": {
+        "left": {
+          "start_features": 8,
+          "surviving_features": 5,
+          "end_down_px": 118.8
+        },
+        "right": {
+          "start_features": 4,
+          "surviving_features": 1,
+          "end_down_px": null
+        }
+      }
+    },
+    {
+      "segment": 2,
+      "first": 27,
+      "last": 47,
+      "rgb_grip": {
+        "left": {
+          "down_px": 88.6,
+          "down_pct_of_height": 13.8
+        },
+        "right": {
+          "down_px": 87.4,
+          "down_pct_of_height": 13.7
+        }
+      },
+      "depth_only_tracking": {
+        "left": {
+          "start_features": 3,
+          "surviving_features": 3,
+          "end_down_px": 93.5
+        },
+        "right": {
+          "start_features": 0,
+          "surviving_features": 0,
+          "end_down_px": null
+        }
+      }
+    },
+    {
+      "segment": 3,
+      "first": 48,
+      "last": 66,
+      "rgb_grip": {
+        "left": {
+          "down_px": 79.6,
+          "down_pct_of_height": 12.4
+        },
+        "right": {
+          "down_px": 72.7,
+          "down_pct_of_height": 11.4
+        }
+      },
+      "depth_only_tracking": {
+        "left": {
+          "start_features": 8,
+          "surviving_features": 4,
+          "end_down_px": 73.5
+        },
+        "right": {
+          "start_features": 3,
+          "surviving_features": 2,
+          "end_down_px": null
+        }
+      }
+    }
+  ],
+  "note": "Depth is relative perspective. Source RGB grip curves are reused from the identical original hash. Separate depth-only KLT uses min 3 surviving local features; measurement is exploratory."
+}

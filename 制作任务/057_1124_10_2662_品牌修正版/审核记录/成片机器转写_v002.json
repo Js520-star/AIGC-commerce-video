@@ -1,0 +1,251 @@
+{
+  "method": "本地 GrowASR ONNX / NumPy Mel 滤波，近似词元时间",
+  "humanListening": false,
+  "text": "老婆以后你的内裤再也不用省着穿了我给你买了五条买那么多干嘛多浪费啊草本出色以前三位数现在两位数拍一发五真的吗那得赶紧多买点",
+  "tokens": [
+    {
+      "token": "老",
+      "timeApproxSeconds": 0.0
+    },
+    {
+      "token": "婆",
+      "timeApproxSeconds": 0.12
+    },
+    {
+      "token": "以",
+      "timeApproxSeconds": 0.4
+    },
+    {
+      "token": "后",
+      "timeApproxSeconds": 0.52
+    },
+    {
+      "token": "你",
+      "timeApproxSeconds": 0.6
+    },
+    {
+      "token": "的",
+      "timeApproxSeconds": 0.68
+    },
+    {
+      "token": "内",
+      "timeApproxSeconds": 0.76
+    },
+    {
+      "token": "裤",
+      "timeApproxSeconds": 0.88
+    },
+    {
+      "token": "再",
+      "timeApproxSeconds": 1.0
+    },
+    {
+      "token": "也",
+      "timeApproxSeconds": 1.08
+    },
+    {
+      "token": "不",
+      "timeApproxSeconds": 1.16
+    },
+    {
+      "token": "用",
+      "timeApproxSeconds": 1.24
+    },
+    {
+      "token": "省",
+      "timeApproxSeconds": 1.36
+    },
+    {
+      "token": "着",
+      "timeApproxSeconds": 1.44
+    },
+    {
+      "token": "穿",
+      "timeApproxSeconds": 1.56
+    },
+    {
+      "token": "了",
+      "timeApproxSeconds": 1.68
+    },
+    {
+      "token": "我",
+      "timeApproxSeconds": 1.76
+    },
+    {
+      "token": "给",
+      "timeApproxSeconds": 1.84
+    },
+    {
+      "token": "你",
+      "timeApproxSeconds": 1.92
+    },
+    {
+      "token": "买",
+      "timeApproxSeconds": 1.96
+    },
+    {
+      "token": "了",
+      "timeApproxSeconds": 2.08
+    },
+    {
+      "token": "五",
+      "timeApproxSeconds": 2.16
+    },
+    {
+      "token": "条",
+      "timeApproxSeconds": 2.28
+    },
+    {
+      "token": "买",
+      "timeApproxSeconds": 2.48
+    },
+    {
+      "token": "那",
+      "timeApproxSeconds": 2.6
+    },
+    {
+      "token": "么",
+      "timeApproxSeconds": 2.68
+    },
+    {
+      "token": "多",
+      "timeApproxSeconds": 2.76
+    },
+    {
+      "token": "干",
+      "timeApproxSeconds": 2.88
+    },
+    {
+      "token": "嘛",
+      "timeApproxSeconds": 3.0
+    },
+    {
+      "token": "多",
+      "timeApproxSeconds": 3.16
+    },
+    {
+      "token": "浪",
+      "timeApproxSeconds": 3.28
+    },
+    {
+      "token": "费",
+      "timeApproxSeconds": 3.44
+    },
+    {
+      "token": "啊",
+      "timeApproxSeconds": 3.6
+    },
+    {
+      "token": "草",
+      "timeApproxSeconds": 3.76
+    },
+    {
+      "token": "本",
+      "timeApproxSeconds": 3.88
+    },
+    {
+      "token": "出",
+      "timeApproxSeconds": 4.0
+    },
+    {
+      "token": "色",
+      "timeApproxSeconds": 4.12
+    },
+    {
+      "token": "以",
+      "timeApproxSeconds": 4.24
+    },
+    {
+      "token": "前",
+      "timeApproxSeconds": 4.32
+    },
+    {
+      "token": "三",
+      "timeApproxSeconds": 4.44
+    },
+    {
+      "token": "位",
+      "timeApproxSeconds": 4.52
+    },
+    {
+      "token": "数",
+      "timeApproxSeconds": 4.64
+    },
+    {
+      "token": "现",
+      "timeApproxSeconds": 4.8
+    },
+    {
+      "token": "在",
+      "timeApproxSeconds": 4.88
+    },
+    {
+      "token": "两",
+      "timeApproxSeconds": 5.0
+    },
+    {
+      "token": "位",
+      "timeApproxSeconds": 5.08
+    },
+    {
+      "token": "数",
+      "timeApproxSeconds": 5.2
+    },
+    {
+      "token": "拍",
+      "timeApproxSeconds": 5.36
+    },
+    {
+      "token": "一",
+      "timeApproxSeconds": 5.48
+    },
+    {
+      "token": "发",
+      "timeApproxSeconds": 5.6
+    },
+    {
+      "token": "五",
+      "timeApproxSeconds": 5.68
+    },
+    {
+      "token": "真",
+      "timeApproxSeconds": 5.84
+    },
+    {
+      "token": "的",
+      "timeApproxSeconds": 5.96
+    },
+    {
+      "token": "吗",
+      "timeApproxSeconds": 6.04
+    },
+    {
+      "token": "那",
+      "timeApproxSeconds": 6.24
+    },
+    {
+      "token": "得",
+      "timeApproxSeconds": 6.36
+    },
+    {
+      "token": "赶",
+      "timeApproxSeconds": 6.44
+    },
+    {
+      "token": "紧",
+      "timeApproxSeconds": 6.56
+    },
+    {
+      "token": "多",
+      "timeApproxSeconds": 6.64
+    },
+    {
+      "token": "买",
+      "timeApproxSeconds": 6.76
+    },
+    {
+      "token": "点",
+      "timeApproxSeconds": 6.88
+    }
+  ]
+}

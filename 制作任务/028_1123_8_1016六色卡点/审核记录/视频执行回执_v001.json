@@ -1,0 +1,12 @@
+{
+  "sku": "1016",
+  "projectId": "76bc99fddf274bf6ac45effb0783c052",
+  "idempotencyKey": "aigc-1123-8-1016-six-beat-wan3-v001",
+  "status": "completed",
+  "node": "v-wLWGmOKLdj",
+  "task": "20261123145803626177450",
+  "resources": [
+    "res_b89a3476493a4886b2e06fca058c4237"
+  ],
+  "isError": false
+}

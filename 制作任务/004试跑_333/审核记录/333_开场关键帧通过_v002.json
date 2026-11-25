@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-18",
+  "approvalVerbatim": "这个没问题",
+  "evidence": "用户回附图片与项目v002字节哈希完全一致",
+  "keyframe": {
+    "path": "制作任务/004试跑_333/关键帧/333_四袋开场_v002.png",
+    "sha256": "f686bafcddd5d623438fb5f5e714383c60d050dba437f67e2d796155dcb5a393",
+    "bytes": 2596147,
+    "status": "approved",
+    "scope": "本张人物、服装、场景、四袋包装开场状态"
+  },
+  "oldKeyframeV001": "仍为用户拒绝，不用于生成",
+  "dialogue": {
+    "path": "制作任务/004试跑_333/口播改写/333_蕾丝款口播_v001.md",
+    "lines": 9,
+    "han": 82,
+    "status": "pending_user_review"
+  },
+  "prompt": {
+    "path": "制作任务/004试跑_333/视频提示词/333_蕾丝款_Wan3_参考图版_v002.txt",
+    "sha256": "14a18123b1ac372cc3c0d75e65f3f9127df565830067fd7312061ab1facef416",
+    "status": "pending_user_review"
+  },
+  "proposedSettings": {
+    "model": "Wan 3.0",
+    "resolution": "480P",
+    "seconds": 16,
+    "ratio": "9:16",
+    "sound": true,
+    "count": 1
+  },
+  "generation": "not_submitted",
+  "uploads": 0,
+  "referenceVideoPlanned": false
+}

@@ -1,0 +1,570 @@
+{
+  "manifest_version": "commerce-v001",
+  "source": {
+    "path": "制作任务/020_333_9655卡点/生成视频/333_9655_原片动作_无字幕试版_v004.mp4",
+    "bytes": 489014,
+    "sha256": "b4f7c187168ce1135c6a188e11c6a89fc36bfcc56bf54017c0a697cf8ec82ecf",
+    "duration_seconds": 2.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 480,
+      "height": 854,
+      "coded_width": 480,
+      "coded_height": 854,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 30720,
+      "duration": "2.000000",
+      "bit_rate": "1810208",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "60",
+      "extradata_size": 50,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]",
+        "encoder": "Lavc63.1.102 libx264"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "sample_fmt": "fltp",
+      "sample_rate": "44100",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 0,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/44100",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 89082,
+      "duration": "2.020000",
+      "bit_rate": "128734",
+      "nb_frames": "88",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "SoundHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    }
+  ],
+  "container_duration_seconds": 2.02,
+  "full_decode": {
+    "status": "passed",
+    "video_frames": 60,
+    "audio_streams": 1
+  },
+  "sampling": {
+    "interval_seconds": 0.03333333333333333,
+    "scene_threshold": 0.3,
+    "scene_candidates_seconds": [],
+    "dense_windows_seconds": [],
+    "dense_interval_seconds": 0.25
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "elapsed_seconds": 0.0,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000000_000.000000s.jpg",
+      "sha256": "d36e131db1717eda88e91fb0a30af607387ed6cba2c019751a03433040fbe9e7"
+    },
+    {
+      "index": 1,
+      "timestamp": 0.033333,
+      "elapsed_seconds": 0.033333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000001_000.033333s.jpg",
+      "sha256": "bc2946aa73c7eb7ed2c52e84f189cd5d9a6abd8225fc2236ecdf23c176f1c217"
+    },
+    {
+      "index": 2,
+      "timestamp": 0.066667,
+      "elapsed_seconds": 0.066667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000002_000.066667s.jpg",
+      "sha256": "fb4ba6c304d0c677ded64f66aff7f2979aae84a4374fcee586f7b104ca472319"
+    },
+    {
+      "index": 3,
+      "timestamp": 0.1,
+      "elapsed_seconds": 0.1,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000003_000.100000s.jpg",
+      "sha256": "cad9478080d881ae6770a5311d2c62c66ed5b0b343709d461de8c61f5f6a8ece"
+    },
+    {
+      "index": 4,
+      "timestamp": 0.133333,
+      "elapsed_seconds": 0.133333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000004_000.133333s.jpg",
+      "sha256": "0ac16f8615ef44ec9859fbcdbb5eb4eec49756e5afd22563e38661e1e24d29de"
+    },
+    {
+      "index": 5,
+      "timestamp": 0.166667,
+      "elapsed_seconds": 0.166667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000005_000.166667s.jpg",
+      "sha256": "971ffa19bc6c3708f24dbb3665a19589d8b01451cf18e52b7d705e3cb75e3578"
+    },
+    {
+      "index": 6,
+      "timestamp": 0.2,
+      "elapsed_seconds": 0.2,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000006_000.200000s.jpg",
+      "sha256": "bcf04fc2b29400e42e463f3b15d0904dade409257ce7b287812b1dcdba5453cb"
+    },
+    {
+      "index": 7,
+      "timestamp": 0.233333,
+      "elapsed_seconds": 0.233333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000007_000.233333s.jpg",
+      "sha256": "435101ba6ab5edfe59bb1cec7602e720fca7215fb4ceed8ebb1761aea4652edd"
+    },
+    {
+      "index": 8,
+      "timestamp": 0.266667,
+      "elapsed_seconds": 0.266667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000008_000.266667s.jpg",
+      "sha256": "b187aa0fb388ec07560e3d8b42e614e55826b34456cf9a84d12eb2c64426afe0"
+    },
+    {
+      "index": 9,
+      "timestamp": 0.3,
+      "elapsed_seconds": 0.3,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000009_000.300000s.jpg",
+      "sha256": "fcc0d2d459456ac488bded079394503f07a4a94270f9e2b866ae3d39663df09c"
+    },
+    {
+      "index": 10,
+      "timestamp": 0.333333,
+      "elapsed_seconds": 0.333333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000010_000.333333s.jpg",
+      "sha256": "7dfc8dc2314509621587dbb1fed8345c1e4c812552ede2428a9754887e4dd570"
+    },
+    {
+      "index": 11,
+      "timestamp": 0.366667,
+      "elapsed_seconds": 0.366667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000011_000.366667s.jpg",
+      "sha256": "e6baed1819ea6c79ef542c91f70ad760320924f3ffe86fe7b8e63778142e35d7"
+    },
+    {
+      "index": 12,
+      "timestamp": 0.4,
+      "elapsed_seconds": 0.4,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000012_000.400000s.jpg",
+      "sha256": "e1138d06d8f76ba2f49de2fb48eea4be4591bdff3aea67ed40024538fa7a8362"
+    },
+    {
+      "index": 13,
+      "timestamp": 0.433333,
+      "elapsed_seconds": 0.433333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000013_000.433333s.jpg",
+      "sha256": "eb16a2738b58f8af1f0f85275a4282b6288215836ea12308783494a7629ef0d5"
+    },
+    {
+      "index": 14,
+      "timestamp": 0.466667,
+      "elapsed_seconds": 0.466667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000014_000.466667s.jpg",
+      "sha256": "4f6a145b526f3baad74d56b3e473669525f24835a15cc4d944037cc411af6f5b"
+    },
+    {
+      "index": 15,
+      "timestamp": 0.5,
+      "elapsed_seconds": 0.5,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000015_000.500000s.jpg",
+      "sha256": "721327b92095aaa51aa0b6b8033d96377d74b64ef2cf85c0d2d352aa5247e69a"
+    },
+    {
+      "index": 16,
+      "timestamp": 0.533333,
+      "elapsed_seconds": 0.533333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000016_000.533333s.jpg",
+      "sha256": "e4111bdbc02411fceb9aeb37f96a05ec5fd625dde6f5ad4473b783fc2eff8cba"
+    },
+    {
+      "index": 17,
+      "timestamp": 0.566667,
+      "elapsed_seconds": 0.566667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000017_000.566667s.jpg",
+      "sha256": "37cf02b0fd76bb82287dbdb380807f690184a1781b2108b9cf1c8197b7a9062d"
+    },
+    {
+      "index": 18,
+      "timestamp": 0.6,
+      "elapsed_seconds": 0.6,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000018_000.600000s.jpg",
+      "sha256": "39ddcb2229286219ca31deec7cb0e127eb364c208f531670ee40af195c924ebc"
+    },
+    {
+      "index": 19,
+      "timestamp": 0.633333,
+      "elapsed_seconds": 0.633333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000019_000.633333s.jpg",
+      "sha256": "e850df38ec897ed4e311f2361d138d0349b5baa6fbef0f9bfcae297c9fcb8068"
+    },
+    {
+      "index": 20,
+      "timestamp": 0.666667,
+      "elapsed_seconds": 0.666667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000020_000.666667s.jpg",
+      "sha256": "724338ad6885981e30d800471dc843dd868dae5d116249d8e8a9d38095cbf04d"
+    },
+    {
+      "index": 21,
+      "timestamp": 0.7,
+      "elapsed_seconds": 0.7,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000021_000.700000s.jpg",
+      "sha256": "ec8f674f6ed39219f6ac4a95b8c08eb2aef3a6643ca64692245821b44e446848"
+    },
+    {
+      "index": 22,
+      "timestamp": 0.733333,
+      "elapsed_seconds": 0.733333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000022_000.733333s.jpg",
+      "sha256": "6eef40e10e26ad5a245bcb8772a487d03437ac1ce01fe1140e0a6f308ea39722"
+    },
+    {
+      "index": 23,
+      "timestamp": 0.766667,
+      "elapsed_seconds": 0.766667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000023_000.766667s.jpg",
+      "sha256": "4eba583633c5a0ab49d5213714b2896f80aec3ae14de9c8c5ddbdf8f316241da"
+    },
+    {
+      "index": 24,
+      "timestamp": 0.8,
+      "elapsed_seconds": 0.8,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000024_000.800000s.jpg",
+      "sha256": "0c2ab1a9bcc3bd32c6dc01bbcbe9c929082db500cc8b538fb53e13f2ccf369ee"
+    },
+    {
+      "index": 25,
+      "timestamp": 0.833333,
+      "elapsed_seconds": 0.833333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000025_000.833333s.jpg",
+      "sha256": "1b030c3c55379ccad3c7448d40ba405f94ba28ff8df66d795169b0363f5eac63"
+    },
+    {
+      "index": 26,
+      "timestamp": 0.866667,
+      "elapsed_seconds": 0.866667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000026_000.866667s.jpg",
+      "sha256": "33d42ad96e5e10047a4a8f886d52a6e72e1b2c389b25c5946f8fb1cf3461ebc9"
+    },
+    {
+      "index": 27,
+      "timestamp": 0.9,
+      "elapsed_seconds": 0.9,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000027_000.900000s.jpg",
+      "sha256": "4f2c0b6a1d174b0469073218fe4061ddbe81353cff96a0dd393a5c533917152c"
+    },
+    {
+      "index": 28,
+      "timestamp": 0.933333,
+      "elapsed_seconds": 0.933333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000028_000.933333s.jpg",
+      "sha256": "4279d19a01727751c8bc4161519484c95fa9cb816018f00b6dd71e9bca771b8f"
+    },
+    {
+      "index": 29,
+      "timestamp": 0.966667,
+      "elapsed_seconds": 0.966667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000029_000.966667s.jpg",
+      "sha256": "be834a32ab2c2dfe68599235408aa0b6b1ebc2d5af4a0920e7e15c04d82c3245"
+    },
+    {
+      "index": 30,
+      "timestamp": 1.0,
+      "elapsed_seconds": 1.0,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000030_001.000000s.jpg",
+      "sha256": "0c1b5f8a25a427fdc60e2f7f4404178d4c207ecf9824efd0d08315f409905554"
+    },
+    {
+      "index": 31,
+      "timestamp": 1.033333,
+      "elapsed_seconds": 1.033333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000031_001.033333s.jpg",
+      "sha256": "e7e9183af0dddbb64ae6cfdf391afa18dfd9e64f50746d2a165c9e7dd274c167"
+    },
+    {
+      "index": 32,
+      "timestamp": 1.066667,
+      "elapsed_seconds": 1.066667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000032_001.066667s.jpg",
+      "sha256": "b83a6eb084f736c18621c54d5c380cc0dff09e011b8287513a7b297b64c9b262"
+    },
+    {
+      "index": 33,
+      "timestamp": 1.1,
+      "elapsed_seconds": 1.1,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000033_001.100000s.jpg",
+      "sha256": "6a20ac16c1a11fed316bbb20a740328aa066166062966f8afc6e1ba2950a3943"
+    },
+    {
+      "index": 34,
+      "timestamp": 1.133333,
+      "elapsed_seconds": 1.133333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000034_001.133333s.jpg",
+      "sha256": "1c3d834c877ec12bbb3e525b6bc01875b830c763f6e320ea02724156367fd265"
+    },
+    {
+      "index": 35,
+      "timestamp": 1.166667,
+      "elapsed_seconds": 1.166667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000035_001.166667s.jpg",
+      "sha256": "7316aa57750fdbbfae38b45a96ca5b933121d6084dd3d8e68bd16ddaf7ebfab7"
+    },
+    {
+      "index": 36,
+      "timestamp": 1.2,
+      "elapsed_seconds": 1.2,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000036_001.200000s.jpg",
+      "sha256": "80d235cf4c6bb8781a5c2f5673d9d724dab13527954906bab0f42292d29fd0b5"
+    },
+    {
+      "index": 37,
+      "timestamp": 1.233333,
+      "elapsed_seconds": 1.233333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000037_001.233333s.jpg",
+      "sha256": "de3e579c43417d2404fe65b58ec343acef99b64b97a262da953248925e8bb2e6"
+    },
+    {
+      "index": 38,
+      "timestamp": 1.266667,
+      "elapsed_seconds": 1.266667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000038_001.266667s.jpg",
+      "sha256": "303ab1130b43ba8f403ff0b4152fa3ef451a3d268eeddca3de54f8520dfaba23"
+    },
+    {
+      "index": 39,
+      "timestamp": 1.3,
+      "elapsed_seconds": 1.3,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000039_001.300000s.jpg",
+      "sha256": "d29aaaae6f41170ab30d9eda7d4a37871012d30580ce6720bdaed5f9fa86bc15"
+    },
+    {
+      "index": 40,
+      "timestamp": 1.333333,
+      "elapsed_seconds": 1.333333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000040_001.333333s.jpg",
+      "sha256": "23eba6ae1585cd286f83a1ae2c2df78b749a7a9fd8764e4467ebbee4d6c47bf4"
+    },
+    {
+      "index": 41,
+      "timestamp": 1.366667,
+      "elapsed_seconds": 1.366667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000041_001.366667s.jpg",
+      "sha256": "c2cb0e86243a0f17766d552ef1047f959b944402e61653ea9a3a40561beaffd7"
+    },
+    {
+      "index": 42,
+      "timestamp": 1.4,
+      "elapsed_seconds": 1.4,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000042_001.400000s.jpg",
+      "sha256": "d3ce2a11d2cb702d05d54794eb031b80dafa672abdcc06feeb05b57e97bb7436"
+    },
+    {
+      "index": 43,
+      "timestamp": 1.433333,
+      "elapsed_seconds": 1.433333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000043_001.433333s.jpg",
+      "sha256": "d45417ea1b62445812162611f1254aa3a7062842aed60c8ed7143f4ffa47e261"
+    },
+    {
+      "index": 44,
+      "timestamp": 1.466667,
+      "elapsed_seconds": 1.466667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000044_001.466667s.jpg",
+      "sha256": "4e52d39e3a7ebdd9136ba1efe7cd4070a9296d328f79eda000edea0748455717"
+    },
+    {
+      "index": 45,
+      "timestamp": 1.5,
+      "elapsed_seconds": 1.5,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000045_001.500000s.jpg",
+      "sha256": "3e74b5e705223e47f1ef345fdfb6464b06613edab76ebad3371b6be1f3243ace"
+    },
+    {
+      "index": 46,
+      "timestamp": 1.533333,
+      "elapsed_seconds": 1.533333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000046_001.533333s.jpg",
+      "sha256": "74854ad9cee9fd5db1f7080480740fb5ea35512d55add85bbaa8a6c42721b970"
+    },
+    {
+      "index": 47,
+      "timestamp": 1.566667,
+      "elapsed_seconds": 1.566667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000047_001.566667s.jpg",
+      "sha256": "035f63cf221bd23b5c1b6df5adc1912fa062686078d7437302e8f4cc9963e772"
+    },
+    {
+      "index": 48,
+      "timestamp": 1.6,
+      "elapsed_seconds": 1.6,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000048_001.600000s.jpg",
+      "sha256": "348c1a95b07c8c33528af0d3f59322e1287b22b647178f74ec61d401db9c65f5"
+    },
+    {
+      "index": 49,
+      "timestamp": 1.633333,
+      "elapsed_seconds": 1.633333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000049_001.633333s.jpg",
+      "sha256": "ddaa464eae7bb7a3b74097bf4983b608c886c839fdab9b4874a7f7fa7af96b60"
+    },
+    {
+      "index": 50,
+      "timestamp": 1.666667,
+      "elapsed_seconds": 1.666667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000050_001.666667s.jpg",
+      "sha256": "0cb859bf2be050b53ae2980ffbb301a807ba97608b10d25819e6dba3f2a7f0ae"
+    },
+    {
+      "index": 51,
+      "timestamp": 1.7,
+      "elapsed_seconds": 1.7,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000051_001.700000s.jpg",
+      "sha256": "46a887efcf8833a09b7e822a50fd8a11d1aa4bc82b3db0bb536eb8db2c295b4e"
+    },
+    {
+      "index": 52,
+      "timestamp": 1.733333,
+      "elapsed_seconds": 1.733333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000052_001.733333s.jpg",
+      "sha256": "9261aa8b8d43370ed273ed04db37b46b354176155d6f3ab3baf39ef65fecd278"
+    },
+    {
+      "index": 53,
+      "timestamp": 1.766667,
+      "elapsed_seconds": 1.766667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000053_001.766667s.jpg",
+      "sha256": "e8c5efa26525b5ea9e4fd2464977aee12b2310a03239419ed471986a708e11ca"
+    },
+    {
+      "index": 54,
+      "timestamp": 1.8,
+      "elapsed_seconds": 1.8,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000054_001.800000s.jpg",
+      "sha256": "52382a500e9a1f2a6d31715633f0d71dd1dce3a5a9084f120ab0cf9929bcc528"
+    },
+    {
+      "index": 55,
+      "timestamp": 1.833333,
+      "elapsed_seconds": 1.833333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000055_001.833333s.jpg",
+      "sha256": "ecd31b97e15d5f5f478a569fd56301ef415bc9a0eb5026d482df1de184b8d71a"
+    },
+    {
+      "index": 56,
+      "timestamp": 1.866667,
+      "elapsed_seconds": 1.866667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000056_001.866667s.jpg",
+      "sha256": "f527a081f0f992dae3c473d69ae76b10c704b8d4b1421d44f4ebc87ff80a1ce6"
+    },
+    {
+      "index": 57,
+      "timestamp": 1.9,
+      "elapsed_seconds": 1.9,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000057_001.900000s.jpg",
+      "sha256": "1c5bafdb1b3e2244b8e8f123548d7c1f65f4a94727b2ca967c7e880afb2068ec"
+    },
+    {
+      "index": 58,
+      "timestamp": 1.933333,
+      "elapsed_seconds": 1.933333,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000058_001.933333s.jpg",
+      "sha256": "f4edd2b7616ee45c3018851c103f638f1f6d3c5665cd13f5b36ff980b4b61881"
+    },
+    {
+      "index": 59,
+      "timestamp": 1.966667,
+      "elapsed_seconds": 1.966667,
+      "path": "制作任务/020_333_9655卡点/审核记录/动作清理版证据_v004/frames/frame_000059_001.966667s.jpg",
+      "sha256": "5cfb63cf1c2c5108efa6b81a94263c7902522f57d312b2dceea7aac74c4c338b"
+    }
+  ],
+  "contact_sheets": [],
+  "visual_review": "recorded separately after viewing"
+}

@@ -1,0 +1,21 @@
+{
+  "version": "v001",
+  "completedDate": "2026-11-20",
+  "status": "角色已保存，格式验证及现有成片行为试跑完成",
+  "scope": "项目内按需调用的子助手角色，不是后台常驻服务。",
+  "roleFile": ".agents/skills/commerce-replica-review/SKILL.md",
+  "roleSHA256": "b31d9e9547d4af28c0ccb344e0f1c62ba823cd5192de6a890faf63f7e050dbc5",
+  "workflow": "公共规则/制作流程_v005.md",
+  "projectEntry": "AGENTS.md",
+  "validation": {
+    "tool": "skill-creator/scripts/quick_validate.py",
+    "result": "Skill is valid!",
+    "initialIssue": "运行时缺少yaml；已安装到隔离target目录后通过。",
+    "dependency": "PyYAML==6.0.3",
+    "dependencyLocation": "C:/Users/剪辑2/AppData/Local/AIGCCommerceReplica/review-skill-validator/deps",
+    "globalInstall": false
+  },
+  "behaviorTrial": "制作任务/009试跑_12_9655/审核记录/12_独立复核试跑_v001.json",
+  "nextUse": "复杂道具来源、交接、多人动作或切镜任务按需调用一次；主助手继续负责制作、文件落盘和最终判断。",
+  "costScope": "未触发媒体生成收费任务；子助手调用本身使用模型资源，不声称零成本或已实现提速。"
+}

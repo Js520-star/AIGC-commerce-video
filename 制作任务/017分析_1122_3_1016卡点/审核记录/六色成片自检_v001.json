@@ -1,0 +1,150 @@
+{
+  "version": "v001",
+  "projectId": "2fa39a668c824e3688e058dbc4273d21",
+  "videoNodeId": "v-r9FRWqYYJ5",
+  "taskId": "20261122103903275457450",
+  "resourceId": "res_1406d283156a41739761eb18fca673c4",
+  "idempotencyKey": "commerce-017-1122-1016-wan3-six-colors-8s-v001",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 8,
+    "enableSound": "on",
+    "extendPrompt": false,
+    "count": 1
+  },
+  "file": {
+    "path": "制作任务/017分析_1122_3_1016卡点/生成视频/1016_六色卡点素材_Wan3_8秒_v001.mp4",
+    "bytes": 4461211,
+    "sha256": "0b38f1876bf6ae29b6e81b03050a90bc829f9e5d09dd9c49752572d204a70c48",
+    "duration_seconds": 8.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "containerDurationSeconds": 8.033991,
+  "fullDecode": {
+    "status": "passed",
+    "video_frames": 240,
+    "audio_streams": 1
+  },
+  "extractedFrames": 42,
+  "actuallyViewedFrames": 42,
+  "viewedSheets": [
+    "制作任务/017分析_1122_3_1016卡点/审核记录/成片抽帧_v001/contact_01.jpg",
+    "制作任务/017分析_1122_3_1016卡点/审核记录/成片抽帧_v001/contact_02.jpg",
+    "制作任务/017分析_1122_3_1016卡点/审核记录/成片抽帧_v001/contact_03.jpg",
+    "制作任务/017分析_1122_3_1016卡点/审核记录/成片抽帧_v001/contact_04.jpg",
+    "制作任务/017分析_1122_3_1016卡点/审核记录/成片抽帧_v001/contact_05.jpg"
+  ],
+  "viewedTimestamps": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0,
+    2.2,
+    2.4,
+    2.6,
+    2.8,
+    3.0,
+    3.2,
+    3.4,
+    3.6,
+    3.8,
+    3.9,
+    4.0,
+    4.2,
+    4.4,
+    4.6,
+    4.8,
+    5.0,
+    5.2,
+    5.4,
+    5.6,
+    5.8,
+    6.0,
+    6.2,
+    6.4,
+    6.6,
+    6.8,
+    7.0,
+    7.2,
+    7.4,
+    7.6,
+    7.8,
+    7.966667
+  ],
+  "sixColors": "六色齐全，按奶绿、奶黄、浅灰、黑、灰、浅粉顺序，无观察到的整段漏色或重复",
+  "structure": "抽样可见目标款宽腰头、斜向前幅拼接及高开叉腿口，未沿用源款侧边透明网纱；穿着比例与细节仍以用户观看实际片段评价为准，不认定逐帧完全一致。",
+  "motion": "沿用源片正面轻摆动、双手扶已下拉牛仔裤两侧，未出现新的脱换衣或转背镜头；切换时姿态略有跳动，后期可选稳定短段。",
+  "remainingIssue": "每色正面的小圆形贴标仍保留，违反本轮提示词去标要求；不写无logo或全项通过。",
+  "textReview": "已查看42张画面未见源片左上/底部字卡或额外字幕；圆形商品贴标另列，不用无水印回执代替画面检查。",
+  "audio": "AAC音轨存在并解码通过；本条为后期视觉卡点素材，未人工听辨音乐或验证精确踩拍，不声称无口播/音乐已验收。",
+  "suggestedEditWindows": [
+    {
+      "color": "奶绿",
+      "suggestedIn": 0.2,
+      "suggestedOut": 1.1
+    },
+    {
+      "color": "奶黄",
+      "suggestedIn": 1.5,
+      "suggestedOut": 2.3
+    },
+    {
+      "color": "浅灰",
+      "suggestedIn": 2.7,
+      "suggestedOut": 3.6
+    },
+    {
+      "color": "黑",
+      "suggestedIn": 4.1,
+      "suggestedOut": 5.0
+    },
+    {
+      "color": "灰",
+      "suggestedIn": 5.5,
+      "suggestedOut": 6.1
+    },
+    {
+      "color": "浅粉",
+      "suggestedIn": 6.7,
+      "suggestedOut": 7.7
+    }
+  ],
+  "windowLimit": "根据0.2秒抽样选取较稳的候选区间，不是听音乐后校准的节拍，不是逐帧无瑕疵保证。",
+  "references": {
+    "imageNodes": [
+      "i-PcDBl48K0R",
+      "i-46fzWPUz3y",
+      "i-3uHJOeClDZ",
+      "i-RHRMdQwfAw",
+      "i-mrtWgNK9k9",
+      "i-TfSKUvTAGL",
+      "i-hgVTEjIkTN"
+    ],
+    "videoNodes": [
+      "v-gct5fiK8Hp"
+    ],
+    "pinkReferenceGap": "已由用户提供原图补齐，已归档到产品档案并实际上传审核入画布。",
+    "sourceVideoAuthorization": "用户指定视频参考换款方案；未默认扩大到其他任务。"
+  },
+  "generation": {
+    "images": 0,
+    "videos": 1,
+    "additionalRetries": 0
+  },
+  "acceptance": "助手已检查并交付，用户未评价；圆标问题已如实说明，不自动追加付费重试。"
+}

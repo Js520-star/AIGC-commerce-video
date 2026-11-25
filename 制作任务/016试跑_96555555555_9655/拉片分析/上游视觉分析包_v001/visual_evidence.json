@@ -1,0 +1,42 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "本条真实源帧 S01",
+    "caption_en": "Unedited actual source frame S01",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E01_000000.000s.jpg",
+    "sha256": "04def9830956f35518eaf078aae2ee98fc83517983257fc9821fe3cde3e5d871"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S01",
+    "timestamp": 2.266667,
+    "role": "action",
+    "caption_zh": "本条真实源帧 S01",
+    "caption_en": "Unedited actual source frame S01",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E02_000002.267s.jpg",
+    "sha256": "3cba4a770219e554a8c7d2a9a22c870b541abf95ea1f643f93c91acc0a674b53"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S02",
+    "timestamp": 9.0,
+    "role": "detail",
+    "caption_zh": "本条真实源帧 S02",
+    "caption_en": "Unedited actual source frame S02",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E03_000009.000s.jpg",
+    "sha256": "5712782aa21f01751c0cd95af7cefe7758634a5212b60e5320a8fa367375a090"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S04",
+    "timestamp": 13.5,
+    "role": "ending",
+    "caption_zh": "本条真实源帧 S04",
+    "caption_en": "Unedited actual source frame S04",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E04_000013.500s.jpg",
+    "sha256": "11604e0553ec4f4c6ef4ebb4f4212336d107388c20449cf6035e4e898cc8f0f5"
+  }
+]

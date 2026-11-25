@@ -1,0 +1,87 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "f6690d8f3dba3c4dacb7ba9f73157b69e375f3a14f6e23bff573a5ff8036a72d",
+  "spec_sha256": "6cd71700808fcbf1c2804ba6c7a31e4431a4019a042656318be02b90a1e51793",
+  "prompt_zh_bundle_sha256": "a5ab9879f962f9b6843325175d87dda749d7b61ea0bc35b6b9e3d38bf6a1a812",
+  "prompt_en_bundle_sha256": "eabaff14e8a34067a5ffc56c3a4ba7fc0383b27b65e64c8667be7d2f04ffbf69",
+  "prompt_zh_positive_sha256": "4e1c996d6fc952899a49e537e0c76f6d2fd59987bd6042db73adbc70b79ad61b",
+  "prompt_zh_negative_sha256": "cad5e1ff8005ab1fa4d08dd088231ba7e087d712c132c57836492847b19b0536",
+  "prompt_en_positive_sha256": "d8eb0cba629841dbb125b75694900fbd5b7303cfbc1e55eba3dd7ed3bfce6f62",
+  "prompt_en_negative_sha256": "46d48e3319b975052219ad016faa0df07cc5fa9676054720a29ae30112cab021",
+  "prompt_zh_sha256": "4e1c996d6fc952899a49e537e0c76f6d2fd59987bd6042db73adbc70b79ad61b",
+  "prompt_native_sha256": "a793da02460fe18a9167d14bb57f40834cbb8d47e708f3efd92c403fe6078539",
+  "visual_evidence": [
+    {
+      "id": "E1",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "ae1fc5beebf5f02504c26b5aaef43d16608f2e3db043d89f7a52137923c1a846"
+    },
+    {
+      "id": "E2",
+      "shot_id": "S01",
+      "timestamp": 0.5,
+      "sha256": "4bb4bc513dae45ba14f43db906e6540e6c89dec7a85b0afa4f620aa432528185"
+    },
+    {
+      "id": "E3",
+      "shot_id": "S01",
+      "timestamp": 1.0,
+      "sha256": "1e11f13e7736663d07552d83d3a4066264259d3fe735ed6bb5c6b028176dcf03"
+    },
+    {
+      "id": "E4",
+      "shot_id": "S01",
+      "timestamp": 1.5,
+      "sha256": "e5ceed35c825c0fd17dd492dd73371faeda8e7ffb4990fb8acb0186fe192015a"
+    },
+    {
+      "id": "E5",
+      "shot_id": "S01",
+      "timestamp": 2.0,
+      "sha256": "331d6189f62be852f50fe91f992f6e0ea7e7504f4e0ecd82a02737c5606a42ad"
+    },
+    {
+      "id": "E6",
+      "shot_id": "S01",
+      "timestamp": 2.5,
+      "sha256": "cd7d0e884f56ce1e31eb47dd89bf0b82527cf7bbcd0609d02047eedf48dca2cd"
+    },
+    {
+      "id": "E7",
+      "shot_id": "S01",
+      "timestamp": 3.0,
+      "sha256": "ac009e5a5b04efe17b07340e569139223272589101956ca2073199a77e23b39f"
+    },
+    {
+      "id": "E8",
+      "shot_id": "S01",
+      "timestamp": 3.5,
+      "sha256": "534806d35edd84bd1634cc6c92ed5c231e7f67987c27b668f1f4e10c65fb53d1"
+    },
+    {
+      "id": "E9",
+      "shot_id": "S01",
+      "timestamp": 4.0,
+      "sha256": "871224d3e9e522e111e5280b4f916286664ae8112494be207571a5f9437a8ce9"
+    },
+    {
+      "id": "E10",
+      "shot_id": "S01",
+      "timestamp": 4.5,
+      "sha256": "d747bcd4ad733645f2c7e31f88230c66b180971ced8431287a06f7101e60dc5b"
+    },
+    {
+      "id": "E11",
+      "shot_id": "S02",
+      "timestamp": 4.833333,
+      "sha256": "6e0d9d41e22d44b27b670235c38ade69bf669bf52e76e3d6215b05174cda0ef8"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "源最后一帧回宽对目标叙事无实质作用",
+    "原片品名材质和价格为竞品，不从附件推定本款活动"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "request": {
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "model": "wanx3.0",
+    "name": "020_333_9655_原片动作无字幕_2秒_v002",
+    "intent": "reference",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 2,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": 0
+    },
+    "prompt": "2秒，9:16竖屏，固定正面机位的服装试穿卡点。用动作参考 {{Node v-Ib0Xbe0Rd1}} 复刻三段原片的动作和切点，逐段跟随双臂的起势、向外摆与自然收回、躯干重心偏移和膝部轻屈。双手空着，手臂有连续位移。每段从参考对应的开场姿态开始，跟完该段原有的摆动轨迹与终点，下一段按参考硬切复位。人物位置和背景门缝锁住机位，不用运镜代替肢体动作。\n\n{{Node i-qC7X8N0GwD}} 负责人物外观、白色圆领短袖、棕色竖纹木门和颈下至膝下的构图，成年模特面孔始终在画外。动作参考只用于人体动作、摆幅、速度与剪辑节奏，目标商品用这三张图。\n0–0.67秒粉底肤 {{Node i-7u21m64RzY}}，0.67–1.33秒摩卡灰 {{Node i-2X1I3pagcr}}，1.33–2秒枫叶橙 {{Node i-CuyJcJryUq}}。保持三色各一、硬切换色、同一个人。正面结构按 {{Node i-eICsWW25uk}}，连续宽腰头、腰下微弧缝、平整素面和低开叉弧形包边。整件换成9655，没有参考视频原款的压花叶纹。假模及包装不出现。\n\n成年女声画外音按三拍分别念：“粉底肤，摩卡灰，枫叶橙。” 节奏紧凑，末字完整，轻节拍托住两处剪切。语音只在音轨中，所有画面绝对无字幕、无色名字卡、无自动转写、无叠字、无角标或营销贴纸。",
+    "referenceImageNodes": [
+      "i-qC7X8N0GwD",
+      "i-7u21m64RzY",
+      "i-2X1I3pagcr",
+      "i-CuyJcJryUq",
+      "i-eICsWW25uk"
+    ],
+    "referenceVideoNodes": [
+      "v-Ib0Xbe0Rd1"
+    ],
+    "run": true,
+    "idempotencyKey": "task333-9655-motion-reference-no-captions-wan-v2",
+    "x": 2900,
+    "y": 2110
+  },
+  "motionReference": {
+    "status": "completed",
+    "nodeId": "v-Ib0Xbe0Rd1",
+    "resourceId": "res_255a59cca0d544ecaaefc58c5a8d0f23",
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "errorCode": null,
+    "path": "制作任务/020_333_9655卡点/拉片分析/333_三段原片动作_2秒无字幕静音参考_v001.mp4",
+    "bytes": 484477,
+    "sha256": "34ffde587b375f940032cc70978505ea03d0b1dc922f9152bcc459c3821dd8b4",
+    "duration_seconds": 2,
+    "fps": 30,
+    "width": 540,
+    "height": 960,
+    "video_codec": "h264",
+    "has_audio": false,
+    "audio_codecs": [],
+    "decoded": true
+  },
+  "sourceAudioConnected": false,
+  "authorization": "用户先同意上传并重做三款，后明确先做一版本给我看。本轮仅9655一条。",
+  "reviewBeforeSubmit": true
+}

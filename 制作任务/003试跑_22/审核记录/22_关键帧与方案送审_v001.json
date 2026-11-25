@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-18",
+  "keyframe": {
+    "path": "制作任务/003试跑_22/关键帧/22_情侣沙发开场_v001.png",
+    "sha256": "ce0afbc52bf0735cf29462b4f4ae244dc4d8f426b8e5dcf270e14829e997939b",
+    "bytes": 2354629,
+    "dimensions": [
+      941,
+      1672
+    ],
+    "status": "awaiting_user_review",
+    "checks": [
+      "两位成年人，女左男右",
+      "女主银色手机双手持有",
+      "男主深色壳手机开场可见于外侧坐垫",
+      "未提前坐起或开始购物",
+      "外搭和发型与选定人物参考一致",
+      "未加入商品包装或实物展示",
+      "无可见字幕水印"
+    ]
+  },
+  "dialogue": {
+    "file": "口播改写/22_蕾丝款口播_v001.md",
+    "lines": 8,
+    "han": 71,
+    "status": "awaiting_user_review"
+  },
+  "prompt": {
+    "file": "视频提示词/22_蕾丝款_Wan3_单图参考_v001.txt",
+    "sha256": "6deca0fd8b987a59fbc06edbca156c65670e47bd3380111b26279a3a59d58121",
+    "status": "awaiting_user_review"
+  },
+  "generation": "not_submitted",
+  "independentSourceListening": false,
+  "sourceAudio": "AAC track decodes to all-zero samples",
+  "sourceAnalysisVersion": "22_原片结构化观察_v002.json",
+  "sourceValidatorScope": "原片观察结构校验，不证明对白准确或生成效果"
+}

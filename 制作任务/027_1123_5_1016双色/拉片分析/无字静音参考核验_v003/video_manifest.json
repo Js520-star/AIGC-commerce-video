@@ -1,0 +1,205 @@
+{
+  "manifest_version": "commerce-v001",
+  "source": {
+    "path": "制作任务/027_1123_5_1016双色/拉片分析/卧室与镜前_去叠字静音动作参考_v003.mp4",
+    "bytes": 1308683,
+    "sha256": "e1fa718baa54a2282a9a671a31afb10fe3b02d515158672eddc8416a3bf670d4",
+    "duration_seconds": 3.133333,
+    "fps": 30.0,
+    "width": 540,
+    "height": 960,
+    "video_codec": "h264",
+    "has_audio": false,
+    "audio_codecs": []
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "Constrained Baseline",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 540,
+      "height": 960,
+      "coded_width": 540,
+      "coded_height": 960,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 0,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 48128,
+      "duration": "3.133333",
+      "bit_rate": "3338114",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "94",
+      "extradata_size": 39,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "creation_time": "2026-11-23T03:32:21.000000Z",
+        "modification_time": "2026-11-23T03:32:21.000000Z",
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]",
+        "encoder": "Lavc61.3.100 h264_mf"
+      }
+    }
+  ],
+  "container_duration_seconds": 3.133333,
+  "full_decode": {
+    "status": "passed",
+    "video_frames": 94,
+    "audio_streams": 0
+  },
+  "sampling": {
+    "interval_seconds": 0.4,
+    "scene_threshold": 0.3,
+    "scene_candidates_seconds": [
+      1.3
+    ],
+    "dense_windows_seconds": [
+      [
+        1.2,
+        1.45
+      ]
+    ],
+    "dense_interval_seconds": 0.08
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "elapsed_seconds": 0.0,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000000_000.000000s.jpg",
+      "sha256": "735d09c87bf00b6cc3606fe48a56ea8a31ae03592098aaa40ae6b6ce416daa0a"
+    },
+    {
+      "index": 12,
+      "timestamp": 0.4,
+      "elapsed_seconds": 0.4,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000012_000.400000s.jpg",
+      "sha256": "099fd83cd9b3ed297592f9e08037e86d8f3e5e9fe2eaba723f22b20bd3710d7c"
+    },
+    {
+      "index": 24,
+      "timestamp": 0.8,
+      "elapsed_seconds": 0.8,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000024_000.800000s.jpg",
+      "sha256": "83572480ec3f13662c3dc942232d6feedc20d73a80a976789e7ea6ad2da62a28"
+    },
+    {
+      "index": 36,
+      "timestamp": 1.2,
+      "elapsed_seconds": 1.2,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000036_001.200000s.jpg",
+      "sha256": "d65bf98052e17fd23e77ee5aa33b632b7ceb7f3443e949c8d653f8dbe0983b23"
+    },
+    {
+      "index": 38,
+      "timestamp": 1.266667,
+      "elapsed_seconds": 1.266667,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000038_001.266667s.jpg",
+      "sha256": "1bd8595cb274ff2e9603edfb5876ccb56d318e56d35ba570b8a40454cd8b38f4"
+    },
+    {
+      "index": 39,
+      "timestamp": 1.3,
+      "elapsed_seconds": 1.3,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000039_001.300000s.jpg",
+      "sha256": "adc5e61e6cc170db4dce0ed059f521c62feeae8cf1137ca0e517694613fbc38f"
+    },
+    {
+      "index": 41,
+      "timestamp": 1.366667,
+      "elapsed_seconds": 1.366667,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000041_001.366667s.jpg",
+      "sha256": "c0d0037feabac2eb7dab46a57d091cf52d567614d37a2c58e5c0e6186738b53f"
+    },
+    {
+      "index": 43,
+      "timestamp": 1.433333,
+      "elapsed_seconds": 1.433333,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000043_001.433333s.jpg",
+      "sha256": "63498b94a040f93dd1f05cf7b5322db5b2e8a26f60891fd3796fcd72ec99d087"
+    },
+    {
+      "index": 44,
+      "timestamp": 1.466667,
+      "elapsed_seconds": 1.466667,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000044_001.466667s.jpg",
+      "sha256": "14b1d34f3ab88e0e7377b3b4d219c38f4b256c4031a90d90e10049a841b923cb"
+    },
+    {
+      "index": 48,
+      "timestamp": 1.6,
+      "elapsed_seconds": 1.6,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000048_001.600000s.jpg",
+      "sha256": "69801a80bd93a9df27ac70c65ced9f786615051280c04e2a2cea464f4a0f92a0"
+    },
+    {
+      "index": 60,
+      "timestamp": 2.0,
+      "elapsed_seconds": 2.0,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000060_002.000000s.jpg",
+      "sha256": "d52343148ee59120aebf465afdbf929912c879d6644c45e2483005fe519d562b"
+    },
+    {
+      "index": 72,
+      "timestamp": 2.4,
+      "elapsed_seconds": 2.4,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000072_002.400000s.jpg",
+      "sha256": "70f54b1cb84c64a3be1a758d107278bf28c515f0d1842de20b75f4d6a9656fcd"
+    },
+    {
+      "index": 84,
+      "timestamp": 2.8,
+      "elapsed_seconds": 2.8,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000084_002.800000s.jpg",
+      "sha256": "12561f4c322e79e68e43109e1c45f9becece7962190ed2329600880a3a072e65"
+    },
+    {
+      "index": 93,
+      "timestamp": 3.1,
+      "elapsed_seconds": 3.1,
+      "path": "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/frames/frame_000093_003.100000s.jpg",
+      "sha256": "1458eba64980015c5989c3494a952a34e9aa0f15731e799a2332f96365bc227f"
+    }
+  ],
+  "contact_sheets": [
+    "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/contact_01.jpg",
+    "制作任务/027_1123_5_1016双色/拉片分析/无字静音参考核验_v003/contact_02.jpg"
+  ],
+  "visual_review": "recorded separately after viewing"
+}

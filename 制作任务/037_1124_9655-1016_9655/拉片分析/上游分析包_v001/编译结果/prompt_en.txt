@@ -1,0 +1,7 @@
+English Positive Prompt
+
+A single warm realistic vertical sofa two shot. Two adult women first look at their own distinct phones while speaking. The woman on the left raises her light phone between them and taps the screen. Only then the short-haired woman turns toward it while holding her own black phone. Preserve the left woman’s complete outfit and the visible separate product waistband. No captions.
+
+English Negative Prompt
+
+No extra props, no phone swap, no extra fingers, no cuts or overlays.

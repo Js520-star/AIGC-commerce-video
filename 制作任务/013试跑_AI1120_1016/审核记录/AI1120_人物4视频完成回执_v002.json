@@ -1,0 +1,32 @@
+{
+  "projectId": "b8a5c943c57445d78c8f0f7aeaa4971b",
+  "nodeId": "v-sLjDCtVRg1",
+  "taskId": "20261120125303842407450",
+  "resourceId": "res_d74f4d3db460467b954d332c29ca71a9",
+  "status": "completed",
+  "model": "wanx3.0",
+  "idempotencyKey": "commerce-013-ai1120-1016-person4-wan3-16s-v002",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 16,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  },
+  "referenceImageNodes": [
+    "i-XY2XNPybWJ",
+    "i-BN9LXgfD6g",
+    "i-k2NwYrjeAU",
+    "i-ZiAvO6HYdV",
+    "i-NPr6XP0so0"
+  ],
+  "sourceVideoUploaded": false,
+  "deliveryManifest": {
+    "status": "blocked",
+    "errorCode": "DELIVERY_REQUEST_FAILED",
+    "automaticResendAllowed": false,
+    "resubmitted": false
+  },
+  "localDownload": "由read_node回读当前节点持久原件URL下载，实际文件已解码和哈希，不虚构prepare_project_delivery清单成功；无重复生成"
+}

@@ -1,0 +1,235 @@
+{
+  "method": "本地 GrowASR ONNX / NumPy Mel 滤波，近似词元时间",
+  "humanListening": false,
+  "text": "自由点卫生巾上错链接了一百九十九块一箱上错成七十九块九三箱了等等多少钱七十九块九多少箱三箱啊再不囤就没了我现在就买",
+  "tokens": [
+    {
+      "token": "自",
+      "timeApproxSeconds": 0.32
+    },
+    {
+      "token": "由",
+      "timeApproxSeconds": 0.44
+    },
+    {
+      "token": "点",
+      "timeApproxSeconds": 0.56
+    },
+    {
+      "token": "卫",
+      "timeApproxSeconds": 0.68
+    },
+    {
+      "token": "生",
+      "timeApproxSeconds": 0.8
+    },
+    {
+      "token": "巾",
+      "timeApproxSeconds": 0.88
+    },
+    {
+      "token": "上",
+      "timeApproxSeconds": 1.0
+    },
+    {
+      "token": "错",
+      "timeApproxSeconds": 1.12
+    },
+    {
+      "token": "链",
+      "timeApproxSeconds": 1.28
+    },
+    {
+      "token": "接",
+      "timeApproxSeconds": 1.4
+    },
+    {
+      "token": "了",
+      "timeApproxSeconds": 1.52
+    },
+    {
+      "token": "一",
+      "timeApproxSeconds": 1.92
+    },
+    {
+      "token": "百",
+      "timeApproxSeconds": 2.04
+    },
+    {
+      "token": "九",
+      "timeApproxSeconds": 2.2
+    },
+    {
+      "token": "十",
+      "timeApproxSeconds": 2.28
+    },
+    {
+      "token": "九",
+      "timeApproxSeconds": 2.4
+    },
+    {
+      "token": "块",
+      "timeApproxSeconds": 2.52
+    },
+    {
+      "token": "一",
+      "timeApproxSeconds": 2.64
+    },
+    {
+      "token": "箱",
+      "timeApproxSeconds": 2.76
+    },
+    {
+      "token": "上",
+      "timeApproxSeconds": 2.88
+    },
+    {
+      "token": "错",
+      "timeApproxSeconds": 3.0
+    },
+    {
+      "token": "成",
+      "timeApproxSeconds": 3.12
+    },
+    {
+      "token": "七",
+      "timeApproxSeconds": 3.24
+    },
+    {
+      "token": "十",
+      "timeApproxSeconds": 3.32
+    },
+    {
+      "token": "九",
+      "timeApproxSeconds": 3.44
+    },
+    {
+      "token": "块",
+      "timeApproxSeconds": 3.52
+    },
+    {
+      "token": "九",
+      "timeApproxSeconds": 3.64
+    },
+    {
+      "token": "三",
+      "timeApproxSeconds": 3.8
+    },
+    {
+      "token": "箱",
+      "timeApproxSeconds": 3.96
+    },
+    {
+      "token": "了",
+      "timeApproxSeconds": 4.16
+    },
+    {
+      "token": "等",
+      "timeApproxSeconds": 4.72
+    },
+    {
+      "token": "等",
+      "timeApproxSeconds": 4.84
+    },
+    {
+      "token": "多",
+      "timeApproxSeconds": 5.0
+    },
+    {
+      "token": "少",
+      "timeApproxSeconds": 5.08
+    },
+    {
+      "token": "钱",
+      "timeApproxSeconds": 5.2
+    },
+    {
+      "token": "七",
+      "timeApproxSeconds": 5.52
+    },
+    {
+      "token": "十",
+      "timeApproxSeconds": 5.68
+    },
+    {
+      "token": "九",
+      "timeApproxSeconds": 5.8
+    },
+    {
+      "token": "块",
+      "timeApproxSeconds": 5.92
+    },
+    {
+      "token": "九",
+      "timeApproxSeconds": 6.08
+    },
+    {
+      "token": "多",
+      "timeApproxSeconds": 6.44
+    },
+    {
+      "token": "少",
+      "timeApproxSeconds": 6.56
+    },
+    {
+      "token": "箱",
+      "timeApproxSeconds": 6.72
+    },
+    {
+      "token": "三",
+      "timeApproxSeconds": 7.12
+    },
+    {
+      "token": "箱",
+      "timeApproxSeconds": 7.32
+    },
+    {
+      "token": "啊",
+      "timeApproxSeconds": 7.56
+    },
+    {
+      "token": "再",
+      "timeApproxSeconds": 7.76
+    },
+    {
+      "token": "不",
+      "timeApproxSeconds": 7.88
+    },
+    {
+      "token": "囤",
+      "timeApproxSeconds": 8.04
+    },
+    {
+      "token": "就",
+      "timeApproxSeconds": 8.24
+    },
+    {
+      "token": "没",
+      "timeApproxSeconds": 8.36
+    },
+    {
+      "token": "了",
+      "timeApproxSeconds": 8.56
+    },
+    {
+      "token": "我",
+      "timeApproxSeconds": 9.16
+    },
+    {
+      "token": "现",
+      "timeApproxSeconds": 9.28
+    },
+    {
+      "token": "在",
+      "timeApproxSeconds": 9.4
+    },
+    {
+      "token": "就",
+      "timeApproxSeconds": 9.52
+    },
+    {
+      "token": "买",
+      "timeApproxSeconds": 9.64
+    }
+  ]
+}

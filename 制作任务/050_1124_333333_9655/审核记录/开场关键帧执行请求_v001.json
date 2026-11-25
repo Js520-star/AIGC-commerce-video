@@ -1,0 +1,89 @@
+{
+  "request": {
+    "projectId": "fafc182f37764b2e9398950733591809",
+    "nodeType": "image",
+    "model": "doubao-seedream-5-5",
+    "name": "11.24 333333 9655 粉底肤 健身房开场",
+    "prompt": "以 {{Node i-qXQwYdUj8k}} 0.4秒原片截图为编辑底图，保留原有健身房、玻璃落地窗、后景器械、窗光、竖屏眼平双人构图及人物左右与前后距离，写实自然。左侧成年女性沿用原图的位置、灰棕无袖运动上衣、灰色抽绳运动裤和扎发，快步到场但仍在右侧人物左边、身体略向她靠近，双手自然空着。右侧成年女性换成 {{Node i-0BjogI8Ru1}} 的完整人物及穿搭：长深棕发、白色细吊带短上衣、低腰蓝色牛仔短裤，上衣和牛仔裤之间露出原本独立的粉底肤哑光布腰头。保留原图右侧成年人开场面向前方斜角、手在身侧、姿态放松，略调整取景到头顶至大腿中上部，确保腰部没有被人、手或道具遮挡。真实商品 {{Node i-oKkT7zr2sA}} 只用于对照腰边，粉底肤不透明素面腰头，保留连续实物窄幅露边、可见上缘和接缝，靠接缝与皮肤清楚分开。上衣下缘、独立布腰边和外装上缘三个边界分开。开场两人空手，没有裸品、包装或手机露出。移除原片两行字幕、底部推广说明和额外叠字，交付单张9:16真人画面。",
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "left": [
+      "i-qXQwYdUj8k",
+      "i-0BjogI8Ru1",
+      "i-oKkT7zr2sA"
+    ],
+    "run": true,
+    "idempotencyKey": "1124-333333-9655-seed-open-v001",
+    "x": 10050,
+    "y": 7550
+  },
+  "ruleRead": {
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "path": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "path": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "path": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "path": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "path": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "path": "公共规则/活动口径_v001.md",
+        "sha256": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138"
+      },
+      {
+        "path": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "path": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "path": "公共规则/公共参考/包装归属备注_v002.md",
+        "sha256": "08da8c95adf0fb54867e6044944436bfaebf9b553f9e69f334e90401ab7f303c"
+      },
+      {
+        "path": "公共规则/公共参考/人物与画质/人物参考索引_v007.md",
+        "sha256": "36aa32dcdeb5c10ff0719e91471c41d38767bdd6599cb5c69c90c77843f64416"
+      },
+      {
+        "path": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      },
+      {
+        "path": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      }
+    ],
+    "application": "经验v007：保留完整穿搭与独立腰边；0.4秒为双人问答起点。保留左侧入场、右侧转头和末段拿手机，无包装或裸品出场。",
+    "readAt": "2026-11-24T14:08:05.5340911+08:00"
+  },
+  "sourceFrame": {
+    "status": "completed",
+    "nodeId": "i-qXQwYdUj8k",
+    "resourceId": "res_582026994bc24716b7e07a14abdbbf59"
+  },
+  "sourceVideoUploaded": false,
+  "sourceAudioUploaded": false
+}

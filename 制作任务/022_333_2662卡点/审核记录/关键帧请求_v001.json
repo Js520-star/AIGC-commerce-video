@@ -1,0 +1,33 @@
+{
+  "request": {
+    "projectId": "e80862cebe3d4be699c12f1f8489d953",
+    "nodeType": "image",
+    "name": "22_333_2662_安克拉红_无字关键帧",
+    "model": "doubao-seedream-5-5",
+    "params": {
+      "ratio": "9:16",
+      "quality": "1.5K",
+      "count": 1
+    },
+    "idempotencyKey": "task333-2662-clean-start-image-v1",
+    "left": [
+      "i-7DKFv1CF4O",
+      "i-jO9IOH6FH1",
+      "i-kRIMmcQ8Vz"
+    ],
+    "prompt": "以原片去字截图 {{Node i-7DKFv1CF4O}} 为编辑底图，制作一张9:16写实电商服装试穿关键帧。保留原截图固定正面机位、从颈下到膝下的画幅、棕色竖纹木门、白色圆领短袖、成年模特和面部在画外。保持两手空着，双臂从身体两侧自然略向斜下方打开，腿站定；保留身体在木门前的相对位置和开场姿态。只将截图里的商品整体换为 2662 安克拉红，商品图 {{Node i-jO9IOH6FH1}} 用于实物外观，假模图 {{Node i-kRIMmcQ8Vz}} 只用于正面穿着轮廓。2662雾影波点柔纱裤的正面穿着：按实物保留波点网纱、蕾丝花纹与花边、腰边和正面拼接。面料层次遵循实物图与上身轮廓，保持商品的正常遮盖，蕾丝花纹沿边缘连续。 清楚呈现腰头、前片和腿口。去除原款前片的浮雕叶纹，保留商品实物结构，不换衣装、背景或景别，不渲染任何字幕、色名字卡、角标、免责声明、价格、营销文字、标题、其他商品或包装。",
+    "run": true,
+    "x": 2050,
+    "y": 2890
+  },
+  "sourceReference": {
+    "key": "crop2662",
+    "status": "completed",
+    "projectId": "e80862cebe3d4be699c12f1f8489d953",
+    "nodeId": "i-7DKFv1CF4O",
+    "resourceId": "res_be5ee689d54e44758ba891dbab3e9751",
+    "path": "制作任务/020_333_9655卡点/拉片分析/333_开场构图底图_v001.png",
+    "sha256": "bc422706e74f5f49b2df9a7bf8d9b293d3d5208c17881fd4f7532917a2636b5a",
+    "errorCode": null
+  }
+}

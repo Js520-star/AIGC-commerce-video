@@ -1,0 +1,430 @@
+{
+  "engine": "Local GrowASR v2 ONNX CPU / NumPy Kaldi-style features / greedy CTC",
+  "modelScore": [
+    0.9458661079406738
+  ],
+  "text": "啊怎么了这腰边好服帖啊这圈蕾丝真好看你从哪里买的太好穿了就在草本出色直播间波点网纱蕾丝拼接棉感蕾丝挺透气那你给个链接我也要买两件可以啊以前三位数现在两位数拍一发五巨划算",
+  "tokens": [
+    {
+      "token": "啊",
+      "id": 1858,
+      "timeSeconds": 0.04
+    },
+    {
+      "token": "怎",
+      "id": 2838,
+      "timeSeconds": 0.48
+    },
+    {
+      "token": "么",
+      "id": 1046,
+      "timeSeconds": 0.6
+    },
+    {
+      "token": "了",
+      "id": 1072,
+      "timeSeconds": 0.72
+    },
+    {
+      "token": "这",
+      "id": 6782,
+      "timeSeconds": 1.24
+    },
+    {
+      "token": "腰",
+      "id": 5688,
+      "timeSeconds": 1.4
+    },
+    {
+      "token": "边",
+      "id": 6765,
+      "timeSeconds": 1.52
+    },
+    {
+      "token": "好",
+      "id": 2246,
+      "timeSeconds": 1.72
+    },
+    {
+      "token": "服",
+      "id": 3502,
+      "timeSeconds": 1.92
+    },
+    {
+      "token": "帖",
+      "id": 2649,
+      "timeSeconds": 2.04
+    },
+    {
+      "token": "啊",
+      "id": 1858,
+      "timeSeconds": 2.24
+    },
+    {
+      "token": "这",
+      "id": 6782,
+      "timeSeconds": 2.56
+    },
+    {
+      "token": "圈",
+      "id": 2028,
+      "timeSeconds": 2.72
+    },
+    {
+      "token": "蕾",
+      "id": 6052,
+      "timeSeconds": 2.92
+    },
+    {
+      "token": "丝",
+      "id": 1025,
+      "timeSeconds": 3.04
+    },
+    {
+      "token": "真",
+      "id": 4881,
+      "timeSeconds": 3.2
+    },
+    {
+      "token": "好",
+      "id": 2246,
+      "timeSeconds": 3.4
+    },
+    {
+      "token": "看",
+      "id": 4876,
+      "timeSeconds": 3.56
+    },
+    {
+      "token": "你",
+      "id": 1202,
+      "timeSeconds": 3.88
+    },
+    {
+      "token": "从",
+      "id": 1120,
+      "timeSeconds": 4.04
+    },
+    {
+      "token": "哪",
+      "id": 1822,
+      "timeSeconds": 4.16
+    },
+    {
+      "token": "里",
+      "id": 6997,
+      "timeSeconds": 4.28
+    },
+    {
+      "token": "买",
+      "id": 1068,
+      "timeSeconds": 4.4
+    },
+    {
+      "token": "的",
+      "id": 4824,
+      "timeSeconds": 4.52
+    },
+    {
+      "token": "太",
+      "id": 2207,
+      "timeSeconds": 4.76
+    },
+    {
+      "token": "好",
+      "id": 2246,
+      "timeSeconds": 4.96
+    },
+    {
+      "token": "穿",
+      "id": 5145,
+      "timeSeconds": 5.08
+    },
+    {
+      "token": "了",
+      "id": 1072,
+      "timeSeconds": 5.28
+    },
+    {
+      "token": "就",
+      "id": 2497,
+      "timeSeconds": 5.72
+    },
+    {
+      "token": "在",
+      "id": 2034,
+      "timeSeconds": 5.84
+    },
+    {
+      "token": "草",
+      "id": 5876,
+      "timeSeconds": 6
+    },
+    {
+      "token": "本",
+      "id": 3514,
+      "timeSeconds": 6.16
+    },
+    {
+      "token": "出",
+      "id": 1444,
+      "timeSeconds": 6.32
+    },
+    {
+      "token": "色",
+      "id": 5764,
+      "timeSeconds": 6.44
+    },
+    {
+      "token": "直",
+      "id": 4867,
+      "timeSeconds": 6.6
+    },
+    {
+      "token": "播",
+      "id": 3298,
+      "timeSeconds": 6.72
+    },
+    {
+      "token": "间",
+      "id": 7217,
+      "timeSeconds": 6.84
+    },
+    {
+      "token": "波",
+      "id": 4015,
+      "timeSeconds": 7.16
+    },
+    {
+      "token": "点",
+      "id": 4349,
+      "timeSeconds": 7.32
+    },
+    {
+      "token": "网",
+      "id": 5490,
+      "timeSeconds": 7.48
+    },
+    {
+      "token": "纱",
+      "id": 5372,
+      "timeSeconds": 7.68
+    },
+    {
+      "token": "蕾",
+      "id": 6052,
+      "timeSeconds": 7.92
+    },
+    {
+      "token": "丝",
+      "id": 1025,
+      "timeSeconds": 8.04
+    },
+    {
+      "token": "拼",
+      "id": 3137,
+      "timeSeconds": 8.24
+    },
+    {
+      "token": "接",
+      "id": 3210,
+      "timeSeconds": 8.36
+    },
+    {
+      "token": "棉",
+      "id": 3704,
+      "timeSeconds": 8.68
+    },
+    {
+      "token": "感",
+      "id": 2963,
+      "timeSeconds": 8.84
+    },
+    {
+      "token": "蕾",
+      "id": 6052,
+      "timeSeconds": 9
+    },
+    {
+      "token": "丝",
+      "id": 1025,
+      "timeSeconds": 9.16
+    },
+    {
+      "token": "挺",
+      "id": 3166,
+      "timeSeconds": 9.4
+    },
+    {
+      "token": "透",
+      "id": 6814,
+      "timeSeconds": 9.56
+    },
+    {
+      "token": "气",
+      "id": 3908,
+      "timeSeconds": 9.72
+    },
+    {
+      "token": "那",
+      "id": 6878,
+      "timeSeconds": 10
+    },
+    {
+      "token": "你",
+      "id": 1202,
+      "timeSeconds": 10.16
+    },
+    {
+      "token": "给",
+      "id": 5407,
+      "timeSeconds": 10.24
+    },
+    {
+      "token": "个",
+      "id": 1032,
+      "timeSeconds": 10.36
+    },
+    {
+      "token": "链",
+      "id": 7112,
+      "timeSeconds": 10.48
+    },
+    {
+      "token": "接",
+      "id": 3210,
+      "timeSeconds": 10.6
+    },
+    {
+      "token": "我",
+      "id": 3016,
+      "timeSeconds": 10.8
+    },
+    {
+      "token": "也",
+      "id": 1063,
+      "timeSeconds": 10.92
+    },
+    {
+      "token": "要",
+      "id": 6331,
+      "timeSeconds": 11
+    },
+    {
+      "token": "买",
+      "id": 1068,
+      "timeSeconds": 11.12
+    },
+    {
+      "token": "两",
+      "id": 1028,
+      "timeSeconds": 11.28
+    },
+    {
+      "token": "件",
+      "id": 1143,
+      "timeSeconds": 11.4
+    },
+    {
+      "token": "可",
+      "id": 1664,
+      "timeSeconds": 11.68
+    },
+    {
+      "token": "以",
+      "id": 1135,
+      "timeSeconds": 11.84
+    },
+    {
+      "token": "啊",
+      "id": 1858,
+      "timeSeconds": 11.96
+    },
+    {
+      "token": "以",
+      "id": 1135,
+      "timeSeconds": 12.16
+    },
+    {
+      "token": "前",
+      "id": 1489,
+      "timeSeconds": 12.28
+    },
+    {
+      "token": "三",
+      "id": 1009,
+      "timeSeconds": 12.44
+    },
+    {
+      "token": "位",
+      "id": 1186,
+      "timeSeconds": 12.56
+    },
+    {
+      "token": "数",
+      "id": 3345,
+      "timeSeconds": 12.72
+    },
+    {
+      "token": "现",
+      "id": 4563,
+      "timeSeconds": 12.92
+    },
+    {
+      "token": "在",
+      "id": 2034,
+      "timeSeconds": 13.04
+    },
+    {
+      "token": "两",
+      "id": 1028,
+      "timeSeconds": 13.2
+    },
+    {
+      "token": "位",
+      "id": 1186,
+      "timeSeconds": 13.32
+    },
+    {
+      "token": "数",
+      "id": 3345,
+      "timeSeconds": 13.48
+    },
+    {
+      "token": "拍",
+      "id": 3108,
+      "timeSeconds": 13.76
+    },
+    {
+      "token": "一",
+      "id": 1004,
+      "timeSeconds": 13.92
+    },
+    {
+      "token": "发",
+      "id": 1644,
+      "timeSeconds": 14.08
+    },
+    {
+      "token": "五",
+      "id": 1083,
+      "timeSeconds": 14.24
+    },
+    {
+      "token": "巨",
+      "id": 2623,
+      "timeSeconds": 14.52
+    },
+    {
+      "token": "划",
+      "id": 1459,
+      "timeSeconds": 14.72
+    },
+    {
+      "token": "算",
+      "id": 5243,
+      "timeSeconds": 14.88
+    }
+  ],
+  "qualification": "原始机器结果；非人工听辨；特征近似实现，时间约值；未输入定稿台词补齐。"
+}

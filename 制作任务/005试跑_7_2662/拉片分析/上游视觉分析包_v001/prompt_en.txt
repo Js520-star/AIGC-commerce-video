@@ -1,0 +1,7 @@
+English Positive Prompt
+
+A vertical reference-analysis reconstruction: one adult woman with shoulder-length dark hair, a taupe sleeveless top and loose ivory trousers stands on the left of an open dark SUV trunk. In one apparent continuous take she holds a stack of blue pouches, turns toward the trunk and sets them down, picks up one pouch, opens its mouth, removes a folded black vest, places the empty pouch back, unfolds that same vest and presents its front to the camera. The framing tightens toward the ending smile. Keep prop ownership and the right-side trunk layout continuous. This is a visual reconstruction specification; the actual source audio decodes to digital silence.
+
+English Negative Prompt
+
+No invented audible speech, emotion in the voice, background music or sound effects attributed to the source. No assumed focal length, invisible hand actions, teleporting products or fabricated hard cuts. Do not confuse the source blue packaging with the target commercial pouches.

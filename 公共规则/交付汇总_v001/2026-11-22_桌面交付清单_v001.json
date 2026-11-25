@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-22",
+  "completedAt": "2026-11-22T15:09:13.589561+08:00",
+  "desktop": "C:\\Users\\剪辑2\\Desktop",
+  "count": 7,
+  "scope": "017—023各任务最新交付版；旧试错版和原件保留项目，桌面直放、不建文件夹",
+  "items": [
+    {
+      "source": "制作任务/017分析_1122_3_1016卡点/生成视频/1016_六色卡点素材_Wan3_8秒_v001.mp4",
+      "desktopFile": "C:\\Users\\剪辑2\\Desktop\\11月22日_01_1016六色卡点_8秒.mp4",
+      "bytes": 4461211,
+      "sha256": "0b38f1876bf6ae29b6e81b03050a90bc829f9e5d09dd9c49752572d204a70c48",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "制作任务/018_9-1_1016六色/生成视频/1016_9-1_六色下放动作_5秒_清理版_v004.mp4",
+      "desktopFile": "C:\\Users\\剪辑2\\Desktop\\11月22日_02_1016六色下放_5秒.mp4",
+      "bytes": 1450303,
+      "sha256": "32ce48a4df328178780ef9398e3a57c4ab4068c7c8ebc5ac8683711befbbb6c0",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "制作任务/019_9-1_9655六色/生成视频/9655_六色下放动作_6秒_v004.mp4",
+      "desktopFile": "C:\\Users\\剪辑2\\Desktop\\11月22日_03_9655六色下放_6秒.mp4",
+      "bytes": 1232237,
+      "sha256": "b5f19f57c97b2faa69a4323995e5add2740b5bc1ecdcb3dd30689c30af9fa5d5",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "制作任务/020_333_9655卡点/生成视频/333_9655_原片动作_无字幕试版_v004.mp4",
+      "desktopFile": "C:\\Users\\剪辑2\\Desktop\\11月22日_04_9655三色摆臂_2秒.mp4",
+      "bytes": 489014,
+      "sha256": "b4f7c187168ce1135c6a188e11c6a89fc36bfcc56bf54017c0a697cf8ec82ecf",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "制作任务/021_333_1016卡点/生成视频/333_1016_六色原片动作_Wan3原始_v002.mp4",
+      "desktopFile": "C:\\Users\\剪辑2\\Desktop\\11月22日_05_1016六色摆臂_4秒.mp4",
+      "bytes": 1868612,
+      "sha256": "6adc47380b584955a4e1aeedaa8f1b38450467acb45371bca00276655d1db6a3",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "制作任务/022_333_2662卡点/生成视频/333_2662_六色原片动作_Wan3原始_v002.mp4",
+      "desktopFile": "C:\\Users\\剪辑2\\Desktop\\11月22日_06_2662蕾丝六色摆臂_4秒.mp4",
+      "bytes": 1862074,
+      "sha256": "33950d264b6df11bbd8f166baf6353b41c13e7be54bae1e25c94a2c14d0ee549",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "制作任务/023_10000016_1016动作/成片/10000016_1016浅粉_保留原声_v001.mp4",
+      "desktopFile": "C:\\Users\\剪辑2\\Desktop\\11月22日_07_1016浅粉动作_原声_6秒.mp4",
+      "bytes": 3726956,
+      "sha256": "545c58f2da7f81c767e37a286ebbdebd8234a80df584f1525d834661ad07f38f",
+      "status": "copied",
+      "verified": true
+    }
+  ]
+}

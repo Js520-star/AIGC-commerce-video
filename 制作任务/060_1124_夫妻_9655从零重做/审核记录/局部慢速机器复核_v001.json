@@ -1,0 +1,47 @@
+{
+  "method": "本地 GrowASR ONNX / NumPy Mel 滤波，近似词元时间",
+  "humanListening": false,
+  "text": "一发五真的那得多码点",
+  "tokens": [
+    {
+      "token": "一",
+      "timeApproxSeconds": 0.0
+    },
+    {
+      "token": "发",
+      "timeApproxSeconds": 0.08
+    },
+    {
+      "token": "五",
+      "timeApproxSeconds": 0.24
+    },
+    {
+      "token": "真",
+      "timeApproxSeconds": 0.48
+    },
+    {
+      "token": "的",
+      "timeApproxSeconds": 0.64
+    },
+    {
+      "token": "那",
+      "timeApproxSeconds": 1.04
+    },
+    {
+      "token": "得",
+      "timeApproxSeconds": 1.24
+    },
+    {
+      "token": "多",
+      "timeApproxSeconds": 1.36
+    },
+    {
+      "token": "码",
+      "timeApproxSeconds": 1.52
+    },
+    {
+      "token": "点",
+      "timeApproxSeconds": 1.68
+    }
+  ]
+}

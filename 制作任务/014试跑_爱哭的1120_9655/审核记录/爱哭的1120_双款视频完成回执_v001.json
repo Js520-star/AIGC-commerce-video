@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-20",
+  "sourceReview": {
+    "sourceVideoSHA256": "759a6b4541f01be3c3a160523e4f14422a7e1e7b46b7e85d6a012fdf5e6dcdc5",
+    "fullDecode": 659,
+    "regularExtracted": 31,
+    "regularActuallyViewed": 31,
+    "denseExtracted": 37,
+    "denseActuallyViewed": 37,
+    "uniqueNote": "两组有重叠，不直接相加为独立帧数",
+    "machineTranscription": "爱哭的1120_原片机器转写_v001.json",
+    "manualListening": false,
+    "observed": "多镜头商品演示，人物仅手臂与局部躯干，无可见哭泣表演或人物对白口型。文件名不作为画面事实。",
+    "adaptation": "保持镜头与动作顺序；不转移未知尺寸/底裆结构/不卷边等说法；9655底裆版本未定，6.1–8.4s用真实商品腿口/外侧走线微距替代未核实的内层白补片结构；1016亦不宣称15厘米或双层。黑底字幕尾改为干净包装定格，以避免空黑字幕卡，不加新剧情。"
+  },
+  "doctor": {
+    "status": "ready",
+    "executionAdmission": {
+      "canvasRun": true,
+      "agentStart": true,
+      "videoSelection": true
+    }
+  },
+  "modelContractsChecked": [
+    "doubao-seedream-5-5",
+    "wanx3.0"
+  ],
+  "results": [
+    {
+      "sku": "9655",
+      "projectId": "a676145365ab42f5b8edb8fb0baae138",
+      "nodeId": "v-bW3XT6253H",
+      "taskId": "20261120140903262807450",
+      "resourceId": "res_cdba371b5d5943ada58ae841cfe228e8",
+      "status": "completed",
+      "model": "wanx3.0",
+      "idempotencyKey": "commerce-014-cry1120-9655-wan3-22s-v001",
+      "params": {
+        "ratio": "9:16",
+        "resolution": "480P",
+        "duration": 22,
+        "enableSound": "on",
+        "count": 1,
+        "extendPrompt": false
+      },
+      "referenceImageNodes": [
+        "i-aeJfiLri0m",
+        "i-M95u9RHUqZ",
+        "i-p32C42SUJR",
+        "i-OOoaRmwffH",
+        "i-FrN3ObxQxj"
+      ],
+      "sourceVideoUploaded": false,
+      "delivery": {
+        "status": "ready",
+        "filename": "爱哭的1120_9655_商品展示_Wan3_22秒_v001.mp4",
+        "expectedBytes": 11438240,
+        "source": "resource-permanent-original"
+      },
+      "userVideoApproval": "pending"
+    },
+    {
+      "sku": "1016",
+      "projectId": "2ada1306930f43e685f96f8e643621d6",
+      "nodeId": "v-PG6acTBVbl",
+      "taskId": "20261120142003418987450",
+      "resourceId": "res_47ee4791a27e48c29f1f7cec16dee49c",
+      "status": "completed",
+      "model": "wanx3.0",
+      "idempotencyKey": "commerce-015-cry1120-1016-wan3-22s-v001",
+      "params": {
+        "ratio": "9:16",
+        "resolution": "480P",
+        "duration": 22,
+        "enableSound": "on",
+        "count": 1,
+        "extendPrompt": false
+      },
+      "referenceImageNodes": [
+        "i-5kmi7mDQ5v",
+        "i-Shwu4MZizp",
+        "i-JJtsb87t1X",
+        "i-PBRAWgZtqJ",
+        "i-3BBI15gBqZ"
+      ],
+      "sourceVideoUploaded": false,
+      "delivery": {
+        "status": "ready",
+        "filename": "爱哭的1120_1016_商品展示_Wan3_22秒_v001.mp4",
+        "expectedBytes": 9985847,
+        "source": "resource-permanent-original"
+      },
+      "userVideoApproval": "pending"
+    }
+  ]
+}

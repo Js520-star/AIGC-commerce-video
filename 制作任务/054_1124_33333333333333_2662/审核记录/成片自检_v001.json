@@ -1,0 +1,50 @@
+{
+  "sku": "2662",
+  "color": "雾屿灰",
+  "delivery": {
+    "projectId": "cc0be1cc598c465b8b3a62cea9251e37",
+    "nodeId": "v-iXChxwPxFH",
+    "taskId": "20261124170203069067450",
+    "resourceId": "res_f13257051ddb4f8ab4cdc3d642ce9e74",
+    "idempotencyKey": "aigc-1124-633c0e-2662-unbox-wan3-v1",
+    "filename": "2662_雾屿灰_拆包快节奏_v001.mp4",
+    "platformBytes": 9527643,
+    "sourceIdentity": "sha256-54239658675848ba63b70cb573dee5a46010516c92b1b877c3e841fe15e6188f"
+  },
+  "referenceImageNodes": [
+    "i-6OPFv4iL9m",
+    "i-8OjjEEmrl8",
+    "i-i4rBmCbKIZ"
+  ],
+  "source": {
+    "path": "制作任务/054_1124_33333333333333_2662/生成视频/2662_雾屿灰_拆包快节奏_v001.mp4",
+    "bytes": 9527643,
+    "sha256": "6ad83da2e37651dcce34c92b296614e3cfed8e27e6102b93fbee76dac0a59543",
+    "duration_seconds": 13.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "decoded": {
+    "status": "passed",
+    "video_frames": 390,
+    "audio_streams": 1
+  },
+  "visuallyReviewedFrames": 24,
+  "action": "约2.1秒打开包装，2.6秒袋口露出商品，3.9秒折好的蕾丝裤完全离袋，空袋随后下放，5.87秒展平。7.93秒起推近触摸波浪边和蕾丝，约10.9秒回中景收尾。",
+  "product": "同一件雾屿灰，波浪腰缘、波点和纹样可辨，白色草本初色袋跟随开场。腰头有参考原图中央印记，生成文字不宜当作可读品牌凭据。",
+  "captionReview": "实际抽帧未见外挂字幕、贴纸和营销浮字",
+  "dialogue": {
+    "transcript": "我从来不穿杂牌子的内裤但我一点都不心疼因为我都趁品牌做活动专门去狠狠薅一波羊毛你就看我手上这条慈本出色蕾丝内裤现在到手才多少钱",
+    "firstApprox": 0.08,
+    "lastApprox": 12.36,
+    "observation": "机器转写覆盖五段及问句，品牌识别成「慈本出色」，实际发音待听辨。",
+    "humanListening": false
+  },
+  "userReview": "待用户确认"
+}

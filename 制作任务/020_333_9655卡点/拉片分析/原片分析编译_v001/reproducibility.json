@@ -1,0 +1,57 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "c85b675a4723c0dcdf4d922bdaf1494b0ab378d88276b4b5d1346f660007d855",
+  "spec_sha256": "37375f57fa80374b93702c767a972c7897e40a473f19f38938d6e5b0baf17d66",
+  "prompt_zh_bundle_sha256": "6841b7b416395651ec30f0047fe5b6095322f284b17f8710325c19b659194f6b",
+  "prompt_en_bundle_sha256": "ca60063d00a939252bf5571f3eecfc6d73f2ee0f724aaf6f232bf0acd3e5eeda",
+  "prompt_zh_positive_sha256": "c541ecf8d4bcb250f0d02f4b39d5a5e26f79901e87b21865fc440d3beb318ab0",
+  "prompt_zh_negative_sha256": "638655ad747e47a83cbd770611bdd2f4d45c37297242208fe983509b600b39fe",
+  "prompt_en_positive_sha256": "f5c8738dc226ae5f18c73ace092624b1547f727a2d24a284fc6a72e533204142",
+  "prompt_en_negative_sha256": "3dfe710a584db068c69bd36964f146d8d5aac94608172dd249786dde353bcf19",
+  "prompt_zh_sha256": "c541ecf8d4bcb250f0d02f4b39d5a5e26f79901e87b21865fc440d3beb318ab0",
+  "prompt_native_sha256": "871619d2b147f9342bf5cec546de13a2afc909305ea9a46c08df016db45aa35d",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "4ec4a59ddb89d95e7ab3cfe57db6972f10704d0a09ed63a6bf1684e7001046cf"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 0.6,
+      "sha256": "b33e95ae408d8b7689e05a653d92237e814347be2447c51341e7f8144bb4dae6"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S02",
+      "timestamp": 0.633333,
+      "sha256": "178a0773bc56bfc611f9a7ddcd6b6d615aeb317ae715828d1c2ebeff49f04109"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S02",
+      "timestamp": 1.233333,
+      "sha256": "cf1d5f4dfd99e6320a75bf7e14efdef5f5a83c0d0178d31d579a7990a7bc6139"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S03",
+      "timestamp": 1.266667,
+      "sha256": "6aefdaf44e2af594341a677e749c204d8dde7cd498b7c16ea7227d8b8618fc7e"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S03",
+      "timestamp": 1.8,
+      "sha256": "ecde2ccc643fc301b014be72c9fcaaf709fc527a15c8a37dde9b9477db60778a"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "无人工听辨；原片色名为机器转写并对照可见字幕。",
+    "主要起落动作位于双手和重心，手在部分边缘帧被裁切。"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "request": {
+    "projectId": "e5edebbad4804241952f124e793339e0",
+    "nodeType": "image",
+    "name": "9655 车尾箱 开场持两包 v002",
+    "model": "doubao-seedream-5-5",
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "left": [
+      "i-IaFJsaaY8h",
+      "i-DQGAKjgvJF",
+      "i-Hu7HhatwCA"
+    ],
+    "prompt": "编辑真实开场截图 {{Node i-IaFJsaaY8h}}。保持原片白天室外停车区、左侧深色车辆边缘、米色楼房/窗、黑色铁栏与天空光线，保持相机的竖屏全身机位、人物在画面中央朝镜头走近的单步位置、双手在腰前持袋、自然张口说话和直视镜头。将源人物换成 {{Node i-DQGAKjgvJF}} 的同一成年女性，只用这张图的脸、发型和上衣，采用白色不透的方领家居背心、保持原片黑白横条纹长裙及白色平底鞋，长深棕发；原片的红色刺绣文胸不保留。\n将手里的红色包装全部换成 {{Node i-Hu7HhatwCA}} 的白色半哑光薄款自封袋，保留草本初色及 Herbfree 的正确版面，包装薄而柔软。两只手真实托着两袋完整封口的重叠包装，略有错开，手指不贯穿，物品在腰前，人还在走，包装内的商品此时完全没有拿出来。镜头保持原片开场同样的站位和景别，双手和鞋均在画内。去掉原片广告字幕、账号、品牌叠字，干净电商视频起始帧；包装真实设计作为实物表面印刷。无额外人物、悬浮文字、旧红包装、夸张滤镜。",
+    "run": true,
+    "idempotencyKey": "aigc-1123-9655-seedream-opening-v002",
+    "x": 800,
+    "y": 355
+  },
+  "rules": {
+    "readAt": "2026-11-23T09:47:24.8699018+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "f9daab0fa27d730ee81e3c2de049fd8a16fa39c6b1cfd051c638c83e18fc83ea"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/制作经验速查_v002.md",
+        "sha256": "10672ab940c3171d17df82c664d2bcee68931eca34ac83dc4107dd92bc1ad1b5"
+      },
+      {
+        "file": "公共规则/活动口径_v001.md",
+        "sha256": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138"
+      },
+      {
+        "file": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      }
+    ]
+  },
+  "authorization": "用户明确：1016没毛病；9655再生成开场；节奏稍微快一点。仅补一张必要开场图，成片预计12秒。",
+  "sourceDecision": "开场两包白包装封闭，货物在袋内。保留取物与展开因果，后续用实际单品图提供安可拉红手持结构，优先收紧走近和结尾。"
+}

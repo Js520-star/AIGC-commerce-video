@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-19",
+  "projectId": "2ac39ae8305b4c89b75fd030df6f067b",
+  "oldVideo": {
+    "taskId": "20261119140103632757450",
+    "nodeId": "v-vRzHQgm8Bw",
+    "resourceId": "res_3fe598a68bd74dcdabe287454dfab736",
+    "status": "succeeded",
+    "file": "制作任务/007试跑_8_9655/生成视频/8_9655_旧方案勿用_Wan3_16秒_v001.mp4",
+    "bytes": 8322127,
+    "sha256": "dfa80603eb00745f590a457e3413c7869f5cfdb853632c7811e6b1cb23634bb0",
+    "usage": "旧错误方案归档，不作为修正版成片；未进行成片内容验收"
+  },
+  "repairImage": {
+    "taskId": "20261119141903914397450",
+    "nodeId": "i-OGDnT5fs81",
+    "idempotencyKey": "commerce-007-8-9655-keyframe-source0-edit-v002",
+    "sourceNodeId": "i-NSMpL0WUak",
+    "sourceTime": 0,
+    "model": "doubao-seedream-5-5",
+    "count": 1
+  },
+  "newVideoSubmitted": false,
+  "next": "修正图先与原片0秒底图并排检查，给用户看后接续；不自动派发第二条视频"
+}

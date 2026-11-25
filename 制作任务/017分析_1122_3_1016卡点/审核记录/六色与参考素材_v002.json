@@ -1,0 +1,86 @@
+{
+  "pinkSource": "C:\\yjm\\11111111111\\xwechat_files\\wxid_spk94eloaonb22_85ad\\temp\\RWTemp\\2026-11\\9e20f478899dc29eb19741386f9343c8\\fcb7fa01960dceb11506d7c957258f60.jpg",
+  "decision": "用户补图后六色齐全，作为本轮浅粉实物外观依据；不据图推断新材质或功效",
+  "inputs": [
+    {
+      "role": "mint",
+      "label": "奶绿",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (4).png",
+      "relativePath": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (4).png",
+      "bytes": 2988399,
+      "sha1": "0c94514e967ea4979fadb4b7ef20aeb7aeecb0a6",
+      "sha256": "237bfeea493709b4a52983f8b907c6377af6e790bb91ea00907d1d839086ca3f",
+      "mediaType": "image"
+    },
+    {
+      "role": "yellow",
+      "label": "奶黄",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (5).png",
+      "relativePath": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (5).png",
+      "bytes": 2738221,
+      "sha1": "e1bb91962c274cb19aede22eacf51b6c56af441d",
+      "sha256": "b57c334a79efe89022defba4958c64ef1f0fdc6affd7b25ca47c255d3146de8f",
+      "mediaType": "image"
+    },
+    {
+      "role": "lightgray",
+      "label": "浅灰",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (3).png",
+      "relativePath": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (3).png",
+      "bytes": 3011996,
+      "sha1": "6b821d98d9411ea825d011903853abe4d405b432",
+      "sha256": "07ab0503407820365e378dc89a301f295d0cf6a62b321041f2415736a03a499f",
+      "mediaType": "image"
+    },
+    {
+      "role": "black",
+      "label": "黑",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (2).png",
+      "relativePath": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (2).png",
+      "bytes": 3330164,
+      "sha1": "fd860f50c6d40a62fea24365460cd19fd8503195",
+      "sha256": "afcd037ddc2a420c80c7aaf772a118d0dce14549c6ea6e22dd7013a897620c33",
+      "mediaType": "image"
+    },
+    {
+      "role": "gray",
+      "label": "灰",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (1).png",
+      "relativePath": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (1).png",
+      "bytes": 3526710,
+      "sha1": "455a8ffdc915d4c5781d9e96d29c706ba7846228",
+      "sha256": "80927d2f48288b2dae362f28c3c3eec03dccd70a36e77706c14a3bfa418b36e7",
+      "mediaType": "image"
+    },
+    {
+      "role": "pink",
+      "label": "浅粉",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\1016_浅粉_用户补充_v001.jpg",
+      "relativePath": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\1016_浅粉_用户补充_v001.jpg",
+      "bytes": 60156,
+      "sha1": "2990f62ae066fdab648117154d94aace49901546",
+      "sha256": "39d166bd99ee32fe4bf495da4e93147f28d9be7d9c23b13916b2fa2e5d98e8fc",
+      "mediaType": "image"
+    },
+    {
+      "role": "mannequin",
+      "label": "正面假模：只锁穿着结构",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\假模参考\\高开叉建模上身图.png",
+      "relativePath": "产品档案\\高腰高开叉纯棉款\\建模图\\假模参考\\高开叉建模上身图.png",
+      "bytes": 4203283,
+      "sha1": "2b8de58b9064df72ea7e03d4ea5ede6472a3760d",
+      "sha256": "898932be362c425516ce2c3da9c3b61cd7c994ca4802e781edb127786b34714b",
+      "mediaType": "image"
+    },
+    {
+      "role": "motion",
+      "label": "原片：动作/机位参考，不沿用原四色循环",
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\017分析_1122_3_1016卡点\\原始素材\\3.mp4",
+      "relativePath": "制作任务\\017分析_1122_3_1016卡点\\原始素材\\3.mp4",
+      "bytes": 6517384,
+      "sha1": "f429a6bb748d9a65e48b734a2905123d72352def",
+      "sha256": "d1e340ba79754d617d25a39c879d6d74caab85faec73838b37c969e81db6b405",
+      "mediaType": "video"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "scope": "用户仅要求分析方案，未授权本轮上传或生成",
+  "baseline": "LunarXuan/video-prompt-reverse@a36d41e109218bb016a5cf0fbfa2ca1168628bfb的动作/镜头/证据分离原则；本轮未编译正式生成提示词规格",
+  "source": {
+    "path": "制作任务/017分析_1122_3_1016卡点/原始素材/3.mp4",
+    "bytes": 6517384,
+    "sha256": "d1e340ba79754d617d25a39c879d6d74caab85faec73838b37c969e81db6b405",
+    "duration_seconds": 4.933333,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "fullDecode": {
+    "status": "passed",
+    "video_frames": 148,
+    "audio_streams": 1
+  },
+  "regularFrames": 24,
+  "denseFrames": 14,
+  "actualViewedUnique": 34,
+  "actualViewedIndices": [
+    0,
+    8,
+    15,
+    21,
+    22,
+    23,
+    30,
+    38,
+    40,
+    41,
+    45,
+    53,
+    58,
+    59,
+    60,
+    68,
+    74,
+    75,
+    83,
+    90,
+    96,
+    97,
+    98,
+    105,
+    113,
+    114,
+    115,
+    120,
+    128,
+    132,
+    133,
+    135,
+    143,
+    147
+  ],
+  "observations": [
+    "正面头部裁出，白色短上衣及外搭、长发、项链；双手扶住已下拉的深色牛仔裤两侧，身体微摆，背景与机位基本固定。",
+    "源款有侧边镂空/网纱及宽腰结构；不能只改色而保留源款结构，需换成1016斜向前幅拼接及高开叉包边。",
+    "红、肤、灰、黑四种外观依次出现两轮，约2.467秒回到红色；不是六色源片。",
+    "左上及底部自带文字/标记，生成画面需按本条要求排除额外字幕、小字及logo。"
+  ],
+  "audio": "音轨存在且随全片解码；未实际听辨音乐，不能声称精确鼓点或音乐节拍已核准。",
+  "userEvidence": "截图显示6色商品图+正面假模+视频参考，示例为Minimax H3全能参考。截图是用户示范，不是本轮上传回执。",
+  "toolCheck": {
+    "doctor": "ready; canvasRun/agentStart/videoSelection true",
+    "model": "MiniMax-Hailuo-H3",
+    "generationDurationRange": [
+      5,
+      15
+    ],
+    "resolution": [
+      "768P",
+      "2K"
+    ],
+    "referenceModeAvailable": true,
+    "inputVideoMinimumSeconds": "本次实时inputContract未返回，不把生成最短5秒或用户经验3秒推广成统一上传限制。",
+    "referenceCountLimit": "本次契约未返回具体上限，不猜。"
+  },
+  "referenceGap": "项目白底6编号中(2)与(4)哈希相同，只有5种独立色图；截图浅粉色独立商品图未在这组中找到。其余5张立体图也未含粉色。不能用重复绿图冒充第六色。",
+  "recommendedWorkflow": "一条六色作为首个候选思路，保留每色清楚稳定片段，由用户后期按原音乐精确卡点；缺哪色只评估补哪色，未自动授权补生成。",
+  "alternatives": [
+    "六条单色素材：颜色和款式可控，单色失败局部重做；调用/等待较多。",
+    "一条六色素材：减少调用，可能漏色、串色、顺序或结构漂移，需逐色验收，可接受少量过渡瑕疵。",
+    "六张同姿态上身图后期硬切/微推拉：适合极短曝光，但衣料/身体真实运动更少，用户要求真实运动时不替代视频。"
+  ],
+  "generationCount": 0,
+  "uploads": 0
+}

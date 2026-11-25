@@ -1,0 +1,69 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "5a3d8793ca134c4e860123ab9af59abe4453217eac1456ff22272d4082d0dc75",
+  "spec_sha256": "3e0a29d620e054e2c4953507bf02c942512cf9051df8739c7ed8383b239c44c1",
+  "prompt_zh_bundle_sha256": "fb6b9870b84285c2364c7ec7c8d15aa1aed2eabd444a19ba627789dd100894d5",
+  "prompt_en_bundle_sha256": "a46270083f6ff9b5aa7a02786e3f231336f3de3fa36d6dc515ecbcba7500de90",
+  "prompt_zh_positive_sha256": "67f97604fa304c0cee2323ab71afd8ab623ccd84ad344fc507d3febe78970203",
+  "prompt_zh_negative_sha256": "e97fc238dc99e44111e211c419b57b3d5a54f5f03a1db4582cda12c2d6784955",
+  "prompt_en_positive_sha256": "e7dcc850b273ea5c76fe96522507968b7f3fb3a9533197df2bf9fe4fa48b2245",
+  "prompt_en_negative_sha256": "d49ce5a65e717e5e292bd0fbbbcaf275c4975aa10c55a3db35c59180fe600d5a",
+  "prompt_zh_sha256": "67f97604fa304c0cee2323ab71afd8ab623ccd84ad344fc507d3febe78970203",
+  "prompt_native_sha256": "8c476cce290c43b8977cfeca9ccfb400d0727bfe8f3f956f14ac4cab6a31edfb",
+  "visual_evidence": [
+    {
+      "id": "E1",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "dcd2fef664479d53ab69770bdc2e90e48a1553d9b2f8db84e59f7f28f015e37b"
+    },
+    {
+      "id": "E2",
+      "shot_id": "S01",
+      "timestamp": 1.0,
+      "sha256": "23c5074e083455188415b12f1abb588d7f9eb22990035c247a5acb43db29455f"
+    },
+    {
+      "id": "E3",
+      "shot_id": "S01",
+      "timestamp": 2.5,
+      "sha256": "ae453c888bebedd917f90663b86764199d15b355f8f62845d67310ee8e8c5af8"
+    },
+    {
+      "id": "E4",
+      "shot_id": "S01",
+      "timestamp": 3.5,
+      "sha256": "1c87bf7584829f46aadf36ca8b215ac7b0563637534b7dfefb2a06c50ba61c9e"
+    },
+    {
+      "id": "E5",
+      "shot_id": "S01",
+      "timestamp": 4.0,
+      "sha256": "8e22f0bde6c99f929fce0546920475ab476b45a1fec99e11adac17cd3c25d700"
+    },
+    {
+      "id": "E6",
+      "shot_id": "S01",
+      "timestamp": 4.5,
+      "sha256": "088763dd9c51987072d1f4dc924af0c0525463a428a2f233c11bed51cf19f085"
+    },
+    {
+      "id": "E7",
+      "shot_id": "S01",
+      "timestamp": 5.0,
+      "sha256": "3bc098573ef85a1b17846d939ef76f138a2f76a4c7b780a1b1c4e2c387a44bac"
+    },
+    {
+      "id": "E8",
+      "shot_id": "S01",
+      "timestamp": 5.766667,
+      "sha256": "cbcaa368824e5a36d01291db216878ed5885effc99c376d2f21dee77d225f5d9"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "具体所持手机品牌不可靠且无必要复现",
+    "不从文稿继承竞品的价格、赠量、活动名称"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "0625c5afca2dfad48248c3703c6a196fb8e26bf331c3f58d8281a027603a7217",
+  "spec_sha256": "5098fc832b565b8ee7c75e4cafd0f34d4ef8df58073f4b21b33f99b8427849a9",
+  "prompt_zh_bundle_sha256": "23fda25672b8883198658af15034edb0ee2cf29837e81cd12d1826a8ec9973c7",
+  "prompt_en_bundle_sha256": "48d987b36bb30ba9fab82ad94145268f4f23b83337ac27a0be30c50b87ea3cc2",
+  "prompt_zh_positive_sha256": "65c6ab7b95d57e1da7d9058ccdc12f4d78962b19758fbbaef3509a4a8ea1a242",
+  "prompt_zh_negative_sha256": "4b5d3cf82c4ee14a8e76fa8dbd31adec0cf1396208c346b3e759ffc6a4c47b12",
+  "prompt_en_positive_sha256": "a071b46cacce5331a28e97e6c8ed8d6939377fcd871857e81c927fd0d50698b4",
+  "prompt_en_negative_sha256": "279b469501d303003255c03faaecdec84be35e35841105173c72a0cd914eb248",
+  "prompt_zh_sha256": "65c6ab7b95d57e1da7d9058ccdc12f4d78962b19758fbbaef3509a4a8ea1a242",
+  "prompt_native_sha256": "cd837e45030dbd282ab682d092846cbc4816da326c60192c4f31b6a13c18b10f",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "58aca4acac9782c5973bcbb3b950148e34374088fd9f648a99cb760d365b25b2"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 2.766667,
+      "sha256": "1e852c3ac84dbb48f430cd723c3f9a2d333dd8d6fa858ee9c9fc2cb3b40bcc0d"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S01",
+      "timestamp": 3.866667,
+      "sha256": "c210a6791f3d72cd27045eae0bca17fad736c09e0ba862cadcb2b19c0612da64"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S01",
+      "timestamp": 5.5,
+      "sha256": "b7dae8881a0fb78eb44a4667b7049fb7192d9890e700b3e34410f12ee6d37952"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S01",
+      "timestamp": 7.166667,
+      "sha256": "964429def3d019ac182972b2e96055a39b45494bbc06163a9c85fcddf21b84b2"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S01",
+      "timestamp": 8.8,
+      "sha256": "411ab481007a6a4cdbea900e033cbcedff0577bd06ebbc2ba1281a86631c8009"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S01",
+      "timestamp": 10.466667,
+      "sha256": "73545c567c8735d61afae80ad37bce5e380bcc106c451634ec2859e64ca90f0c"
+    },
+    {
+      "id": "E08",
+      "shot_id": "S01",
+      "timestamp": 12.766667,
+      "sha256": "4ec8901c1554b05922f4e606c10f206071548b3a45f9f0e26ac6b086bf290c73"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "多包层数有遮挡；制作固定为两包使因果可控",
+    "临时活动未确认，使用不报价格或件数的引导"
+  ]
+}

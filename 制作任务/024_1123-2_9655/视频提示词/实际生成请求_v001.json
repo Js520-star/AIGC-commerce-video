@@ -1,0 +1,90 @@
+{
+  "request": {
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "name": "24_1123-2_9655_安可拉红_单色口播_18秒_v001",
+    "model": "wanx3.0",
+    "intent": "reference",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 18,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": 0
+    },
+    "prompt": "18秒，9:16，生活化商场口播，暖光，两镜。9655 只用安可拉红这一色。门口关键帧 {{Node i-H6NxUAjD2t}} 锁开场人物、无字购物袋与门柱，店内关键帧 {{Node i-owujQj44O2}} 锁切入时同一人物、低手位和室内货架。真人穿白色素面细肩带日常上衣，黑色高腰直筒长裤。实物 {{Node i-yT4eGZa8KH}} 锁单件颜色和商品正面，{{Node i-eICsWW25uk}} 仅辅助商品轮廓。手持商品保持一体连续宽腰头、腰头下微弧接缝、平整棉感前幅和低开叉弧形腿口包边，保持不透且没有前扣，按实物比例完整露出，和人身上的上衣分开。\n\n动作与镜头\n0–3.1秒，门口中景。主角戴墨镜，先微侧身，右手触金色柱，唯一一只深红无字购物袋挂左前臂，货折在袋内。画外人提问时，她转向镜头，右手离柱；左手扶住袋口，右手伸入，货仍从袋里来。\n3.1–6秒，她开始答话。右手捏裤腰一角，从原袋口连续提起同一件商品。商品完全离开袋口后，原袋继续挂在同一左前臂；左手托住裤子的另一侧下缘，正面自然展开。货物、提袋各自独立，手不穿透布边。\n6–9.8秒，镜头逐步收近手中的商品，保持右手腰角和左手托位，正面版型清楚，商品不要挡住整张脸。\n9.8–14.1秒硬切到店内正面中近景。同一人摘了墨镜，衣服不换，双手在腰际下方，胸前空，商品起初在画框下。先讲价格对比，按原片节奏逐渐加重语气。\n14.1–18秒，她双手从画框下方举起同一件同色商品，捏腰头两端，在胸前展开给镜头，正面持续可见。末句完整说完后稳住，动作上下轨迹清楚。\n\n完整对白按顺序念一次\n画外女声，0–3.1秒：“为啥你买的草本初色暖暖裤这么便宜呢？”\n出镜女主，约3.1–6秒：“肯定要趁着品牌做活动的时候买呀！”\n出镜女主，约6–9.8秒：“你看，这就是我手里这款。现在来活动了，这个价格我都惊呆了。”\n出镜女主，约9.8–14.1秒：“以前三位数的时候我能忍，两位数的时候我也会犹豫一下。”\n出镜女主，约14.1–18秒：“你现在跟我说这个价格，居然拍一发五，那我真的忍不了！”\n第一句为画外提问，其余为出镜女主答话并同步嘴型。品牌「草本初色」读 cǎo běn chū sè，拼音不念。 用正常商场随拍的自然说话节奏，背景店内声轻，不盖住口播。无字幕、无自动转写、无价格数字、无营销浮字、无原店品牌字，无包装特写、无其他商品混入焦点、无多拿一件、无换脸、无仿原款胸衣。",
+    "referenceImageNodes": [
+      "i-H6NxUAjD2t",
+      "i-owujQj44O2",
+      "i-yT4eGZa8KH",
+      "i-eICsWW25uk"
+    ],
+    "run": true,
+    "idempotencyKey": "task1123-2-9655-single-color-copy-wan-v1",
+    "x": 2910,
+    "y": 3070
+  },
+  "ruleRead": {
+    "readAt": "2026-11-23T09:42:38.9300228+08:00",
+    "verifiedHashes": {
+      "AGENTS.md": "f9daab0fa27d730ee81e3c2de049fd8a16fa39c6b1cfd051c638c83e18fc83ea",
+      "项目接续入口_v005.md": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778",
+      "公共规则/每次制作读取最新规则_v001.md": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b",
+      "公共规则/业务规则_v007.md": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573",
+      "公共规则/制作流程_v007.md": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557",
+      "公共规则/制作经验速查_v002.md": "10672ab940c3171d17df82c664d2bcee68931eca34ac83dc4107dd92bc1ad1b5",
+      ".agents/skills/commerce-video-replica/SKILL.md": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce",
+      "公共规则/活动口径_v001.md": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138",
+      "公共规则/公共参考/包装归属备注_v002.md": "08da8c95adf0fb54867e6044944436bfaebf9b553f9e69f334e90401ab7f303c",
+      "产品档案/暖暖裤/产品说明_v004.md": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179",
+      "产品档案/高腰高开叉纯棉款/产品说明_v006.md": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392",
+      "公共规则/公共参考/人物与画质/人物参考索引_v007.md": "36aa32dcdeb5c10ff0719e91471c41d38767bdd6599cb5c69c90c77843f64416",
+      "公共规则/同类经验索引_v004.md": "c33a7b8694adb9a86e7c74126e8e3eb198557f13e4991e04490d6d5481781341"
+    }
+  },
+  "relevantExperience": "同源证据跨两款复用；016避免提前取出、核对手和货起止；010开头画外提问与出镜答话分别核对。用户选择关键帧，本轮不接原视频、原音；失败的手持附加帧无可用产物，门口袋内起点及店内再举前状态图正确，手持非上身，已有真实产品及正面结构可给取出后的形态。",
+  "approvedScope": "各一条同款单色18秒，无字幕。",
+  "sourceHash": "88f9ceec201fe012bfd6d9d882196811f5a85c108c72c695ea934da4ce4edf29",
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "startStateRefs": [
+    {
+      "key": "9655_0",
+      "status": "saved",
+      "taskId": "20261123093503727067450",
+      "nodeId": "i-H6NxUAjD2t",
+      "error": false,
+      "outcome": "SUCCEEDED",
+      "ready": "TERMINAL_READY",
+      "resourceId": "res_57506aaeab51499eaf76f4513d62bc6d",
+      "marker": "watermark-service-result",
+      "path": "制作任务/024_1123-2_9655/关键帧/1123-2_9655_状态1_v001.png",
+      "bytes": 5207652,
+      "sha256": "5b16913862f5366ca9bc1d61d1b7a0eb8c7b86ce73704fd388610d8d93e23396"
+    },
+    {
+      "key": "9655_2",
+      "status": "saved",
+      "taskId": "20261123093503111387450",
+      "nodeId": "i-owujQj44O2",
+      "error": false,
+      "outcome": "SUCCEEDED",
+      "ready": "TERMINAL_READY",
+      "resourceId": "res_7ed4996caa3140f090b9ed1dd4a82c00",
+      "marker": "watermark-service-result",
+      "path": "制作任务/024_1123-2_9655/关键帧/1123-2_9655_状态3_v001.png",
+      "bytes": 4348881,
+      "sha256": "00641472091de946d2d73855923b359f2c16b867e6c4a25dab82b6889b0b40c0"
+    }
+  ],
+  "unselectedPreview": {
+    "key": "9655_1",
+    "status": "accepted",
+    "taskId": "20261123093503774997450",
+    "nodeId": "i-j3ryx7Vpav",
+    "error": false,
+    "outcome": "FAILED",
+    "ready": "TERMINAL_READY",
+    "errorCode": "UNKNOWN"
+  }
+}

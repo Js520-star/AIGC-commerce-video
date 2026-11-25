@@ -1,0 +1,7 @@
+English Positive Prompt
+
+Vertical photorealistic dialogue at an elevator lobby. Two foreground women gossip while a third woman in a navy fur-collar parka faces away toward the elevator. Cut to the lead turning and responding confidently. Reverse to the two women questioning her. Return to the lead explaining the offer, with a small hand gesture. Reverse to the pair reacting in surprise. Finish on the lead smiling and pointing sideways to the livestream entry. Preserve this dialogue and reaction shot structure. This describes the source, not the final underwear adaptation.
+
+English Negative Prompt
+
+Do not invent exact lenses, unseen actions or independently verified audio. Do not transfer parka, duck down, three-discount, free bag/hat or weather-based urgency claims to underwear. Source has no handheld underwear or packaging; handheld product is a user-requested creative adaptation.

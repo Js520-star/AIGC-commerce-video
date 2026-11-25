@@ -1,0 +1,7 @@
+English Positive Prompt
+
+A photorealistic 22-second multi-shot indoor product demonstration. Keep the original sequence of folded stack touch/lift, handheld front stretch, fabric detail, cropped adult wearing demonstration, chair-stack put-down/lift, clean product still and package still. Use only the actual target product and correct package, preserving hand contacts and warm home geometry. Any change from unverified source gusset construction is explicitly an adaptation. Finish on a clean package hold rather than a black subtitle card. Mandarin voiceover is an adapted approved product-information script, no visible lip-sync actor.
+
+English Negative Prompt
+
+No subtitles, marketing overlays, source brand, watermark, extra hands, new facial performance, body reshaping, invented technical specifications or 1016 rear label.

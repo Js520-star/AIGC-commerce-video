@@ -1,0 +1,150 @@
+{
+  "state": "已本地交付待用户验收，腰边和收尾商品连续性有可见偏差",
+  "sourceSha256": "410f0d0e493e7482c88074316b017fa675f2754228e5834c5ca6c34f8b21847f",
+  "sourceUploadedAsVideo": false,
+  "sourceAudioUploaded": false,
+  "product": "9655",
+  "color": "粉底肤",
+  "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+  "generation": {
+    "taskId": "20261123152203734147450",
+    "nodeId": "v-tNCX8Sn2El",
+    "resourceId": "res_ac40c2e335e14f388ff0b73fdc39313d",
+    "idempotencyKey": "1123-9-9655-wan-v001",
+    "recoveredByExactCanvasNode": true
+  },
+  "media": {
+    "taskId": "20261123152203734147450",
+    "nodeId": "v-tNCX8Sn2El",
+    "resourceId": "res_ac40c2e335e14f388ff0b73fdc39313d",
+    "path": "制作任务/031_1123-9_9655/生成视频/9655_粉底肤_床边对话_Wan3_12秒_v001.mp4",
+    "frames": "制作任务/031_1123-9_9655/审核记录/成片证据帧_v001",
+    "bytes": 1081894,
+    "sha256": "ff81965bb399aed09832bda6865a434347545f121665dd6f46103e9bd2c2d022",
+    "deliverySource": "watermark-service-result",
+    "sourceSizeBytes": 4959200,
+    "derivation": {
+      "kind": "watermark",
+      "operationId": "wop_41c1e2932ad4375c782ae898d1b0e02b2a85c1e8261f1e2ac8a154bf98b6aaaf",
+      "watermark": true,
+      "communityWatermark": false
+    }
+  },
+  "technical": {
+    "durationSeconds": 12,
+    "width": 480,
+    "height": 854,
+    "decodedVideoFrames": 360,
+    "audioTrack": true,
+    "visualSamples": 43
+  },
+  "visualAndDialogueReview": {
+    "waist": "补图确认上沿、布料与蓝裤交界。成片2.000、11.767秒局部仍不能可靠区分粉底肤布带与皮肤，不按腰边通过。",
+    "motion": "4.933秒袋贴桌，约6.0秒捏住，6.5秒离桌并停。9.5秒杯落桌，9.77秒手松，10.77秒拿起手机。",
+    "package": "正面可辨为草本初色 Herbfree。回到双人景后白袋没出现在原桌位，与原片不同。",
+    "dialogue": "本地机器识别覆盖全部目标句，未作人工听辨。",
+    "captions": "抽查43帧未见新增字幕或底部数字；本地交付版左上有平台AI生成标记。"
+  },
+  "referenceUploads": [
+    {
+      "id": "9655",
+      "role": "opening",
+      "status": "completed",
+      "nodeId": "i-n1st6uHOYA",
+      "resourceId": "res_ff2863cc1ba149199d013cb99b08549b",
+      "errorCode": null,
+      "sha1": "f340a65299dd4ed2e61f1d402e0cdb811c1e6fa7",
+      "name": "11.23/9 9655 双人开场原片截图仅供机位"
+    },
+    {
+      "id": "9655",
+      "role": "lift",
+      "status": "completed",
+      "nodeId": "i-GFxQSi0uJs",
+      "resourceId": "res_d78aa68af5b84dedb937b767bae4eb9c",
+      "errorCode": null,
+      "sha1": "c12e9389daf203c2971b2832f12e352900ce5261",
+      "name": "11.23/9 9655 提袋终点原片截图仅供手势"
+    },
+    {
+      "id": "9655",
+      "role": "person",
+      "status": "completed",
+      "nodeId": "i-JOeQ5tLJxK",
+      "resourceId": "res_b00da1d5897047c799e84656acb4fbab",
+      "errorCode": null,
+      "sha1": "19c34c2fa7a75943067577120863a466019a9e80",
+      "name": "11.23/9 9655 完整人物七视图及腰边"
+    },
+    {
+      "id": "9655",
+      "role": "pack",
+      "status": "completed",
+      "nodeId": "i-YOiZaQeGUX",
+      "resourceId": "res_b3e62fdd74454298a3c6effc102208e2",
+      "errorCode": null,
+      "sha1": "6e087a656d76fc9078c56f20f24ed3c8cc6b0287",
+      "name": "11.23/9 9655 对应款原包装"
+    }
+  ],
+  "generatedKeyframes": [
+    {
+      "path": "制作任务/031_1123-9_9655/关键帧/开场_v001.png",
+      "bytes": 4368819,
+      "sha256": "83e2aec8c2cc4889541ec298e2f080e60e52bd6a9eaf872f2ff3ca3d8d607315",
+      "nodeId": "i-2FhG8gXOng",
+      "resourceId": "res_79886161e76d4940931eb385842b6266",
+      "remoteBytes": 2875872,
+      "remoteHash": null
+    },
+    {
+      "path": "制作任务/031_1123-9_9655/关键帧/提袋_v001.png",
+      "bytes": 3706106,
+      "sha256": "b557bd112d249f745f8c8c61614ee006e391217adde663f046d3b8c1cca45a08",
+      "nodeId": "i-UINaN1f2sM",
+      "resourceId": "res_3bc2ef200d0f421fbcaadc01f964abe4",
+      "remoteBytes": 2633986,
+      "remoteHash": null
+    },
+    {
+      "bytes": 4472817,
+      "sha256": "8f9319e85ec5b6e28580c213dda1f2410a613ee0012dcc0b0424180ea86826ee",
+      "path": "制作任务/031_1123-9_9655/关键帧/开场_v002.png",
+      "artifact": {
+        "artifact_id": "libtv-task-artifact:278739075",
+        "kind": "image",
+        "node_key": "i-sghLkoDdyz",
+        "resource_id": "res_8d747b5027984b6c8008ace7efc97c34"
+      }
+    }
+  ],
+  "request": "视频执行请求_v001.json",
+  "reviewSources": [
+    "成片证据帧_v001/video_manifest.json",
+    "成片腰边对照_v001.jpg",
+    "成片机器转写_v001.json"
+  ],
+  "userAccepted": false,
+  "recoveryProof": {
+    "rows": [
+      {
+        "itemType": "node",
+        "nodeId": "v-tNCX8Sn2El",
+        "name": "11.23/9 9655 粉底肤｜床边对话",
+        "type": "video",
+        "position": {
+          "x": 7100,
+          "y": 2600
+        },
+        "task": {
+          "taskId": "20261123152203734147450",
+          "loading": false,
+          "status": 2,
+          "progressPercent": 0
+        }
+      }
+    ],
+    "readAt": "2026-11-23T15:34:16.3177799+08:00",
+    "ruleHash": "a206c3a5b6ef0229759374373b4b4b8764d32369d74f0861c77efd8f9e4684a2"
+  }
+}

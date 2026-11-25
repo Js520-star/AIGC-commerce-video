@@ -1,0 +1,41 @@
+{
+  "status": "generated_pending_user_review",
+  "before": "043_1124_10_9655",
+  "source": {
+    "sha256": "438430e02a9468401754539f80e68e362ca128d3423aea158d7565083064d7f6",
+    "textSha256": "efd08fa1863bbda1ad372f1106fad32973a91010bbb3902084ac66dc00ce2aa7",
+    "videoConnected": false,
+    "audioConnected": false
+  },
+  "selection": {
+    "sku": "9655",
+    "color": "安可拉红",
+    "brand": "草本初色"
+  },
+  "actualOutput": {
+    "projectId": "8113ae3bf3424137b826c4b39b69a8bb",
+    "taskId": "20261124170303775927450",
+    "nodeId": "v-0bYM1Bjnqt",
+    "resourceId": "res_6e0ec0c722094bdd82d0674bf2aeca72",
+    "idempotencyKey": "aigc-1124-10-9655-fast-couple-brand-fix-wan3-v002"
+  },
+  "review": {
+    "action": "丈夫点击手机、举屏，妻子反问并睁眼接机。末尾丈夫手已退开，由妻子持同一部手机。",
+    "product": "手机显示安可拉红暖暖裤正面主图，约2秒有短暂红色小弹层；未见换款或换色。",
+    "text": "约0.3–2.2秒、2.6–3.6秒和4.2秒至片尾，画面下方多段有对白字幕。开场最下缘有细字，部分镜头左上有“AI生成”标识。",
+    "audio": "本地机器转写识别为同音字“草本出色”，五条、拍一发五及最后一句齐。实际品牌读音未作人工听辨。",
+    "humanListening": false,
+    "visualScope": "全片28帧，含首尾及自动转场候选"
+  },
+  "media": {
+    "path": "制作任务/055_1124_10_9655_品牌修正版/生成视频/9655_安可拉红_夫妻快节奏_品牌修正_v002.mp4",
+    "sha256": "f594de7891fc03ace2c7ef5a4818e5e9ad5b257ee839c769e71257fb80d67afb",
+    "seconds": 7.0,
+    "width": 480,
+    "height": 854,
+    "audioCodecs": [
+      "aac"
+    ],
+    "framesDecoded": 210
+  }
+}

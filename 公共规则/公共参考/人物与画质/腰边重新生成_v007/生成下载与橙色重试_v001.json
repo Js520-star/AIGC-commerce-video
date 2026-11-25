@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-19",
+  "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+  "model": "doubao-seedream-5-5",
+  "files": [
+    {
+      "id": "1016-1",
+      "output": "C:/AIGC带货视频复刻/产品档案/高腰高开叉纯棉款/建模图/人物露腰边/1016-1_实物腰头重新生成_v004.png",
+      "sha256": "de734d54fef7983b1efe3454e3fd177e09f4bdd038ed88865960296bfd92d1fc",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "status": "accepted",
+      "taskId": "20261119095703213047450",
+      "nodeId": "i-p9VxKIAsuW",
+      "idempotencyKey": "commerce-waist-fresh-1016-1-20261119-v001",
+      "resourceId": "res_711bf54e1f8846edba319bb085757fc6",
+      "downloadBytes": 5393296,
+      "outcome": "SUCCEEDED"
+    },
+    {
+      "id": "9655-1",
+      "output": "C:/AIGC带货视频复刻/产品档案/暖暖裤/建模图/人物露腰边/9655-1_实物腰头重新生成_v009.png",
+      "sha256": "53af8236cab0c8963bd67584acbbb61832676b6a4ae8059b75ace3111b558c70",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "status": "accepted",
+      "taskId": "20261119095803303297450",
+      "nodeId": "i-JQGbrTeY56",
+      "idempotencyKey": "commerce-waist-fresh-9655-1-20261119-v001",
+      "resourceId": "res_bdf5ee6917a94e538e7b6d40383a5ed9",
+      "downloadBytes": 5261133,
+      "outcome": "SUCCEEDED"
+    },
+    {
+      "id": "9655-3",
+      "output": "C:/AIGC带货视频复刻/产品档案/暖暖裤/建模图/人物露腰边/9655-3_实物腰头重新生成_v009.png",
+      "sha256": "5bd62d3a7de6ff3a38eecc64297ef0cb755f4e205fe99631903acaeaf071c7d7",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "status": "accepted",
+      "taskId": "20261119095803738767450",
+      "nodeId": "i-ZHBgWk3l4c",
+      "idempotencyKey": "commerce-waist-fresh-9655-3-20261119-v001",
+      "resourceId": "res_5f3253f745ca4395ba13ad905733de7f",
+      "downloadBytes": 5385233,
+      "outcome": "SUCCEEDED"
+    },
+    {
+      "id": "9655-4",
+      "output": "C:/AIGC带货视频复刻/产品档案/暖暖裤/建模图/人物露腰边/9655-4_实物腰头重新生成_v009.png",
+      "sha256": "90945da687af079673082b7feea21d1fe57a12942207ff1cc25eb50be54433ae",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "status": "accepted",
+      "taskId": "20261119095803884557450",
+      "nodeId": "i-UrQvma0me4",
+      "idempotencyKey": "commerce-waist-fresh-9655-4-20261119-v001",
+      "resourceId": "res_3369d61d3d234afab7bd24681b5c55db",
+      "downloadBytes": 5276208,
+      "outcome": "SUCCEEDED"
+    }
+  ],
+  "orangeRetry": {
+    "request": {
+      "id": "9655-4",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "model": "doubao-seedream-5-5",
+      "name": "9655-4｜实物腰头＋原短裙长度｜重新生成_v010",
+      "nodeType": "image",
+      "params": {
+        "count": 1,
+        "ratio": "3:2",
+        "background": "opaque"
+      },
+      "left": [
+        "i-QwCK6meo76",
+        "i-8MKDr0l6zI"
+      ],
+      "prompt": "全新生成一张横向3:2、高清写实成年女性服装人物七视图。不要修补旧七视图，不要沿用任何旧图的腰头。\n人物脸和发型参考={{Node i-QwCK6meo76}}，该参考仅有原人物脸与上衣区域，用于识别同一位成年女性、原发色发型和自然淡妆；不参考它的背景。商品腰头唯一依据={{Node i-8MKDr0l6zI}}，这是未经重绘的真实商品腰头表面局部，只把该表面纹路与颜色用于服装内层露边，不把商品裁切图拼贴进成图。\n穿搭：米白色长袖裹身短上衣、浅米色百褶短纱裙（裙摆明确在大腿中部，远高于膝盖，裙长与最初人物原照相同）、米色鞋配黑色交叉系带，原发夹保留。\n关键商品要求：9655 枫叶橙腰头：按商品局部的低饱和浅杏橙棕颜色，露边完整带有该图细小同色不规则弯曲网络暗纹。不能画成亮橙色平滑带，暗纹必须在三个腰部近景中清晰可辨，但不是夸张粗浮雕，不是蕾丝、花朵、整齐几何印花。\n穿着状态：内层商品绝大部分在裙子或裤子内，只露出上沿一窄圈腰边。正面、侧面、背面是同一件商品，同色、同纹路密度、相同露出高度，顺着腰部自然环绕，不增加露出面积。外穿裙裤腰头和内层商品腰头的材质边界清楚，纽扣、皮带和口袋只在外穿衣服上。\n重新设计七视图版式：左侧约40%宽为同一人的正面脸部大特写，包含完整发顶；右侧上排是正面、90度侧面、背面三个等比例全身站姿，头和脚全部入画，双手自然下垂；右侧下排是与各自全身图严格对应的正面、侧面、背面三个腰部放大近景，范围从上衣下摆到外穿裙裤上部。腰部近景要准确呈现商品原图的小尺度表面纹理，不能只做颜色近似。不要将大特写理解为需要裸露商品主体。\n白色干净影棚背景，均匀柔光，真实皮肤和发丝纹理，清爽自然淡妆、轻度美颜，正常成人比例。七视图同一身份同一穿搭，衣服穿着完整、无多余人物。无标题、字幕、分割线、标签、10A贴纸或水印。只生成1张。\n外搭长度硬约束：这是短裙穿搭，裙子下摆在大腿中部，只到臀线下方一小段，不及膝、不遮膝、不及小腿、不及脚踝。鞋子上方双腿从大腿中部一直到脚踝完整可见。裙子原本为平整浅米腰头，不新增前开襟纽扣，不改成长裙。所有七视图只用该短裙。仍然按人物身份参考和真实商品表面独立生成一张新图。",
+      "run": true,
+      "idempotencyKey": "commerce-waist-fresh-9655-4-20261119-v002",
+      "x": 2700,
+      "y": 1000,
+      "output": "C:/AIGC带货视频复刻/产品档案/暖暖裤/建模图/人物露腰边/9655-4_实物腰头重新生成_v010.png"
+    },
+    "taskId": "20261119100803400437450",
+    "nodeId": "i-VSinld6cah",
+    "reason": "首轮重生将短裙变成长裙；该版本不用作正式替换。"
+  }
+}

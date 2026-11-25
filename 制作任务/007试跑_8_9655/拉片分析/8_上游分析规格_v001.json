@@ -1,0 +1,584 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/007试跑_8_9655/原始素材/8_v002.mp4",
+    "bytes": 18771384,
+    "sha256": "cef45074ad7ce1bf607065f7f2228f6cadd878532718f76675dfdc8c3f4be383",
+    "duration_seconds": 15.033333,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "sampling_timestamps": [
+      0.0,
+      0.2,
+      0.4,
+      0.433333,
+      0.6,
+      0.766667,
+      0.8,
+      1.0,
+      1.2,
+      1.4,
+      1.5,
+      1.6,
+      1.766667,
+      1.8,
+      2.0,
+      2.2,
+      2.266667,
+      2.4,
+      2.6,
+      2.8,
+      3.0,
+      3.1,
+      3.2,
+      3.4,
+      3.6,
+      3.766667,
+      3.8,
+      4.0,
+      4.2,
+      4.4,
+      4.5,
+      4.6,
+      4.8,
+      5.0,
+      5.2,
+      5.266667,
+      5.4,
+      5.6,
+      5.8,
+      5.933333,
+      6.0,
+      6.2,
+      6.4,
+      6.6,
+      6.766667,
+      6.8,
+      7.0,
+      7.2,
+      7.4,
+      7.5,
+      7.6,
+      7.8,
+      8.0,
+      8.1,
+      8.266667,
+      9.0,
+      9.266667,
+      9.766667,
+      10.5,
+      11.266667,
+      12.0,
+      12.066667,
+      12.766667,
+      12.8,
+      13.0,
+      13.2,
+      13.4,
+      13.5,
+      13.6,
+      13.8,
+      14.0,
+      14.2,
+      14.266667,
+      14.4,
+      14.6,
+      14.8,
+      15.0
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "卧室里的成年婆媳双人带货短剧情",
+    "identity_anchors": [
+      "婆婆：棕色短卷发、米灰长袖长裤睡衣",
+      "儿媳：深色及肩长发、浅金细肩带睡裙"
+    ],
+    "wardrobe_material_anchors": [
+      "红色美一点软包装",
+      "卧室双开柜门",
+      "末段银灰手机"
+    ],
+    "environment": "卧室、双开储物柜、房门、床与床头灯",
+    "foreground_midground_background": "人物与手中包装前景，柜门/床中景，墙面与灯背景",
+    "time_and_weather": "室内，无可靠外界天气信息",
+    "lighting": {
+      "type": "暖色卧室柔光",
+      "direction": "画面侧后方与床头局部光源可见，完整布光未知",
+      "intensity": "脸和包装可辨认",
+      "color_temperature": "精确色温未知",
+      "contrast": "柔和"
+    },
+    "palette_and_materials": "米灰丝缎睡衣、浅金睡裙、红色软包装、暖色床品",
+    "visual_style": "竖屏AI写实带货短剧情，多个硬切和产品插镜，叠字幕角标",
+    "narrative_logic": "藏货被问→阻拦→开柜掉袋→捡袋质问→福利解释→态度转变拿手机",
+    "pacing_logic": "约0.4秒开场反应，正反打推进对白，柜门与掉袋插镜制造反应，后段包装特写及福利收束",
+    "continuity_invariants": [
+      "婆媳身份和服装",
+      "双开柜门先闭后开",
+      "包装从柜中落地到儿媳手中",
+      "儿媳由质问转为惊喜并拿手机"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 0.433333,
+      "shot_size": "中景略低机位",
+      "camera_angle": "近似平视或略低；详见景别",
+      "composition": "柜与婆婆主体，年轻人未见",
+      "opening_frame": "婆婆靠住闭合柜门，扶柜顶，转脸看向房门",
+      "subject_action": "婆婆靠住闭合柜门，扶柜顶，转脸看向房门",
+      "motion_trajectory": "按本镜头可见动作；不推断遮挡处的精确路径",
+      "expression_change": "笑容带心虚感为表情推断",
+      "camera_motion": "以固定机位和切镜为主，局部细微变化机制未知",
+      "camera_speed": "无可靠物理运镜速度依据",
+      "ending_frame": "婆婆靠住闭合柜门，扶柜顶，转脸看向房门",
+      "transition_in": "直接开始",
+      "transition_out": "硬切",
+      "sound_and_music": "存在非静音音轨，已做本地机器转写；未做人声独立听辨或音乐分离",
+      "confidence": 0.9,
+      "evidence_timestamps": [
+        0.0
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "背景室内物可辨，光学参数未知",
+      "lighting_change": "室内暖光基本一致",
+      "speech_function": "婆媳问答、阻拦、质问、优惠解释与购买回应，见独立TXT/转写对照",
+      "subtitle_function": "白色中文字幕，部分重复或重叠；含AI声明和边角标",
+      "effects": "掉落包装为原片可见事件，不据此推断真实物理制作方法",
+      "continuity_anchors": [
+        "婆媳身份、柜门开闭与红袋来源"
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 0.433333,
+      "end": 1.766667,
+      "shot_size": "中景",
+      "camera_angle": "近似平视或略低；详见景别",
+      "composition": "门扇左前景遮挡部分身体",
+      "opening_frame": "儿媳扶房门把手探身，抬眉看室内询问",
+      "subject_action": "儿媳扶房门把手探身，抬眉看室内询问",
+      "motion_trajectory": "按本镜头可见动作；不推断遮挡处的精确路径",
+      "expression_change": "好奇、略疑惑",
+      "camera_motion": "以固定机位和切镜为主，局部细微变化机制未知",
+      "camera_speed": "无可靠物理运镜速度依据",
+      "ending_frame": "儿媳扶房门把手探身，抬眉看室内询问",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "存在非静音音轨，已做本地机器转写；未做人声独立听辨或音乐分离",
+      "confidence": 0.9,
+      "evidence_timestamps": [
+        0.8
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "背景室内物可辨，光学参数未知",
+      "lighting_change": "室内暖光基本一致",
+      "speech_function": "婆媳问答、阻拦、质问、优惠解释与购买回应，见独立TXT/转写对照",
+      "subtitle_function": "白色中文字幕，部分重复或重叠；含AI声明和边角标",
+      "effects": "掉落包装为原片可见事件，不据此推断真实物理制作方法",
+      "continuity_anchors": [
+        "婆媳身份、柜门开闭与红袋来源"
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 1.766667,
+      "end": 3.1,
+      "shot_size": "中景略低机位",
+      "camera_angle": "近似平视或略低；详见景别",
+      "composition": "婆婆面对前景儿媳方向",
+      "opening_frame": "婆婆左手扶柜顶，右手抬起阻挡、随后向儿媳伸出",
+      "subject_action": "婆婆左手扶柜顶，右手抬起阻挡、随后向儿媳伸出",
+      "motion_trajectory": "按本镜头可见动作；不推断遮挡处的精确路径",
+      "expression_change": "瞪眼、慌忙摆手",
+      "camera_motion": "以固定机位和切镜为主，局部细微变化机制未知",
+      "camera_speed": "无可靠物理运镜速度依据",
+      "ending_frame": "婆婆左手扶柜顶，右手抬起阻挡、随后向儿媳伸出",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "存在非静音音轨，已做本地机器转写；未做人声独立听辨或音乐分离",
+      "confidence": 0.9,
+      "evidence_timestamps": [
+        2.6
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "背景室内物可辨，光学参数未知",
+      "lighting_change": "室内暖光基本一致",
+      "speech_function": "婆媳问答、阻拦、质问、优惠解释与购买回应，见独立TXT/转写对照",
+      "subtitle_function": "白色中文字幕，部分重复或重叠；含AI声明和边角标",
+      "effects": "掉落包装为原片可见事件，不据此推断真实物理制作方法",
+      "continuity_anchors": [
+        "婆媳身份、柜门开闭与红袋来源"
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 3.1,
+      "end": 3.8,
+      "shot_size": "中景",
+      "camera_angle": "近似平视或略低；详见景别",
+      "composition": "房门背景，身体向画面内移动",
+      "opening_frame": "儿媳微笑，从门口向内迈步",
+      "subject_action": "儿媳微笑，从门口向内迈步",
+      "motion_trajectory": "按本镜头可见动作；不推断遮挡处的精确路径",
+      "expression_change": "好奇转笑",
+      "camera_motion": "以固定机位和切镜为主，局部细微变化机制未知",
+      "camera_speed": "无可靠物理运镜速度依据",
+      "ending_frame": "儿媳微笑，从门口向内迈步",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "存在非静音音轨，已做本地机器转写；未做人声独立听辨或音乐分离",
+      "confidence": 0.9,
+      "evidence_timestamps": [
+        3.4
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "背景室内物可辨，光学参数未知",
+      "lighting_change": "室内暖光基本一致",
+      "speech_function": "婆媳问答、阻拦、质问、优惠解释与购买回应，见独立TXT/转写对照",
+      "subtitle_function": "白色中文字幕，部分重复或重叠；含AI声明和边角标",
+      "effects": "掉落包装为原片可见事件，不据此推断真实物理制作方法",
+      "continuity_anchors": [
+        "婆媳身份、柜门开闭与红袋来源"
+      ]
+    },
+    {
+      "id": "S05",
+      "start": 3.8,
+      "end": 4.8,
+      "shot_size": "手部及柜内近景",
+      "camera_angle": "近似平视或略低；详见景别",
+      "composition": "双拉手居中，随后红包装填满画面",
+      "opening_frame": "双手拉开两扇柜门，柜内红包装和折叠布料滑落",
+      "subject_action": "双手拉开两扇柜门，柜内红包装和折叠布料滑落",
+      "motion_trajectory": "按本镜头可见动作；不推断遮挡处的精确路径",
+      "expression_change": "人物面部不在主要画面",
+      "camera_motion": "以固定机位和切镜为主，局部细微变化机制未知",
+      "camera_speed": "无可靠物理运镜速度依据",
+      "ending_frame": "双手拉开两扇柜门，柜内红包装和折叠布料滑落",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "存在非静音音轨，已做本地机器转写；未做人声独立听辨或音乐分离",
+      "confidence": 0.9,
+      "evidence_timestamps": [
+        4.4
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "背景室内物可辨，光学参数未知",
+      "lighting_change": "室内暖光基本一致",
+      "speech_function": "婆媳问答、阻拦、质问、优惠解释与购买回应，见独立TXT/转写对照",
+      "subtitle_function": "白色中文字幕，部分重复或重叠；含AI声明和边角标",
+      "effects": "掉落包装为原片可见事件，不据此推断真实物理制作方法",
+      "continuity_anchors": [
+        "婆媳身份、柜门开闭与红袋来源"
+      ]
+    },
+    {
+      "id": "S06",
+      "start": 4.8,
+      "end": 5.933333,
+      "shot_size": "双人中全景",
+      "camera_angle": "近似平视或略低；详见景别",
+      "composition": "婆婆左、儿媳右，打开柜门后景，床左侧",
+      "opening_frame": "婆婆站在落袋前，双手抬到头侧；儿媳向下看",
+      "subject_action": "婆婆站在落袋前，双手抬到头侧；儿媳向下看",
+      "motion_trajectory": "按本镜头可见动作；不推断遮挡处的精确路径",
+      "expression_change": "婆婆皱眉闭眼夸张反应",
+      "camera_motion": "以固定机位和切镜为主，局部细微变化机制未知",
+      "camera_speed": "无可靠物理运镜速度依据",
+      "ending_frame": "婆婆站在落袋前，双手抬到头侧；儿媳向下看",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "存在非静音音轨，已做本地机器转写；未做人声独立听辨或音乐分离",
+      "confidence": 0.8,
+      "evidence_timestamps": [
+        5.4
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "背景室内物可辨，光学参数未知",
+      "lighting_change": "室内暖光基本一致",
+      "speech_function": "婆媳问答、阻拦、质问、优惠解释与购买回应，见独立TXT/转写对照",
+      "subtitle_function": "白色中文字幕，部分重复或重叠；含AI声明和边角标",
+      "effects": "掉落包装为原片可见事件，不据此推断真实物理制作方法",
+      "continuity_anchors": [
+        "婆媳身份、柜门开闭与红袋来源"
+      ]
+    },
+    {
+      "id": "S07",
+      "start": 5.933333,
+      "end": 8.1,
+      "shot_size": "中近景",
+      "camera_angle": "近似平视或略低；详见景别",
+      "composition": "儿媳主要占画面，婆婆局部左前景",
+      "opening_frame": "儿媳降低身位拾起一袋并用双手查看，抬头看婆婆",
+      "subject_action": "儿媳降低身位拾起一袋并用双手查看，抬头看婆婆",
+      "motion_trajectory": "按本镜头可见动作；不推断遮挡处的精确路径",
+      "expression_change": "皱眉惊讶转问询",
+      "camera_motion": "以固定机位和切镜为主，局部细微变化机制未知",
+      "camera_speed": "无可靠物理运镜速度依据",
+      "ending_frame": "儿媳降低身位拾起一袋并用双手查看，抬头看婆婆",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "存在非静音音轨，已做本地机器转写；未做人声独立听辨或音乐分离",
+      "confidence": 0.9,
+      "evidence_timestamps": [
+        6.8
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "背景室内物可辨，光学参数未知",
+      "lighting_change": "室内暖光基本一致",
+      "speech_function": "婆媳问答、阻拦、质问、优惠解释与购买回应，见独立TXT/转写对照",
+      "subtitle_function": "白色中文字幕，部分重复或重叠；含AI声明和边角标",
+      "effects": "掉落包装为原片可见事件，不据此推断真实物理制作方法",
+      "continuity_anchors": [
+        "婆媳身份、柜门开闭与红袋来源"
+      ]
+    },
+    {
+      "id": "S08",
+      "start": 8.1,
+      "end": 9.266667,
+      "shot_size": "包装特写",
+      "camera_angle": "近似平视或略低；详见景别",
+      "composition": "红袋居中，后景可见婆婆睡衣与地面散袋",
+      "opening_frame": "儿媳双手持同一红袋，镜头给包装正面特写",
+      "subject_action": "儿媳双手持同一红袋，镜头给包装正面特写",
+      "motion_trajectory": "按本镜头可见动作；不推断遮挡处的精确路径",
+      "expression_change": "脸不在画面",
+      "camera_motion": "以固定机位和切镜为主，局部细微变化机制未知",
+      "camera_speed": "无可靠物理运镜速度依据",
+      "ending_frame": "儿媳双手持同一红袋，镜头给包装正面特写",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "存在非静音音轨，已做本地机器转写；未做人声独立听辨或音乐分离",
+      "confidence": 0.9,
+      "evidence_timestamps": [
+        8.266667
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "背景室内物可辨，光学参数未知",
+      "lighting_change": "室内暖光基本一致",
+      "speech_function": "婆媳问答、阻拦、质问、优惠解释与购买回应，见独立TXT/转写对照",
+      "subtitle_function": "白色中文字幕，部分重复或重叠；含AI声明和边角标",
+      "effects": "掉落包装为原片可见事件，不据此推断真实物理制作方法",
+      "continuity_anchors": [
+        "婆媳身份、柜门开闭与红袋来源"
+      ]
+    },
+    {
+      "id": "S09",
+      "start": 9.266667,
+      "end": 12.066667,
+      "shot_size": "婆婆中近景",
+      "camera_angle": "近似平视或略低；详见景别",
+      "composition": "儿媳局部右前景，袋仍在儿媳手中",
+      "opening_frame": "婆婆看向儿媳讲优惠，伴随轻点头和微笑",
+      "subject_action": "婆婆看向儿媳讲优惠，伴随轻点头和微笑",
+      "motion_trajectory": "按本镜头可见动作；不推断遮挡处的精确路径",
+      "expression_change": "得意分享、笑容增多",
+      "camera_motion": "以固定机位和切镜为主，局部细微变化机制未知",
+      "camera_speed": "无可靠物理运镜速度依据",
+      "ending_frame": "婆婆看向儿媳讲优惠，伴随轻点头和微笑",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "存在非静音音轨，已做本地机器转写；未做人声独立听辨或音乐分离",
+      "confidence": 0.9,
+      "evidence_timestamps": [
+        10.5
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "背景室内物可辨，光学参数未知",
+      "lighting_change": "室内暖光基本一致",
+      "speech_function": "婆媳问答、阻拦、质问、优惠解释与购买回应，见独立TXT/转写对照",
+      "subtitle_function": "白色中文字幕，部分重复或重叠；含AI声明和边角标",
+      "effects": "掉落包装为原片可见事件，不据此推断真实物理制作方法",
+      "continuity_anchors": [
+        "婆媳身份、柜门开闭与红袋来源"
+      ]
+    },
+    {
+      "id": "S10",
+      "start": 12.066667,
+      "end": 15.033333,
+      "shot_size": "儿媳中景到中近景",
+      "camera_angle": "近似平视或略低；详见景别",
+      "composition": "婆婆左前景局部，床及灯后景",
+      "opening_frame": "儿媳惊喜抬眼，随后起身或提高身位，拿出手机低头点按",
+      "subject_action": "儿媳惊喜抬眼，随后起身或提高身位，拿出手机低头点按",
+      "motion_trajectory": "按本镜头可见动作；不推断遮挡处的精确路径",
+      "expression_change": "惊喜、积极回应",
+      "camera_motion": "以固定机位和切镜为主，局部细微变化机制未知",
+      "camera_speed": "无可靠物理运镜速度依据",
+      "ending_frame": "儿媳惊喜抬眼，随后起身或提高身位，拿出手机低头点按",
+      "transition_in": "硬切",
+      "transition_out": "直接结束",
+      "sound_and_music": "存在非静音音轨，已做本地机器转写；未做人声独立听辨或音乐分离",
+      "confidence": 0.9,
+      "evidence_timestamps": [
+        14.6
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "背景室内物可辨，光学参数未知",
+      "lighting_change": "室内暖光基本一致",
+      "speech_function": "婆媳问答、阻拦、质问、优惠解释与购买回应，见独立TXT/转写对照",
+      "subtitle_function": "白色中文字幕，部分重复或重叠；含AI声明和边角标",
+      "effects": "掉落包装为原片可见事件，不据此推断真实物理制作方法",
+      "continuity_anchors": [
+        "婆媳身份、柜门开闭与红袋来源"
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "婆婆靠住闭合柜门，扶柜顶，转脸看向房门",
+      "caption_en": "Source evidence for S01: elder woman at closed cabinet"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S02",
+      "timestamp": 0.8,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000024_000.800000s.jpg",
+      "role": "action",
+      "caption_zh": "儿媳扶房门把手探身，抬眉看室内询问",
+      "caption_en": "Source evidence for S02: daughter-in-law entering"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S03",
+      "timestamp": 2.6,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000078_002.600000s.jpg",
+      "role": "action",
+      "caption_zh": "婆婆左手扶柜顶，右手抬起阻挡、随后向儿媳伸出",
+      "caption_en": "Source evidence for S03: elder woman trying to stop her"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S04",
+      "timestamp": 3.4,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000102_003.400000s.jpg",
+      "role": "action",
+      "caption_zh": "儿媳微笑，从门口向内迈步",
+      "caption_en": "Source evidence for S04: daughter-in-law stepping inside"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S05",
+      "timestamp": 4.4,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000132_004.400000s.jpg",
+      "role": "action",
+      "caption_zh": "双手拉开两扇柜门，柜内红包装和折叠布料滑落",
+      "caption_en": "Source evidence for S05: cabinet opening and pouches falling"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S06",
+      "timestamp": 5.4,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000162_005.400000s.jpg",
+      "role": "action",
+      "caption_zh": "婆婆站在落袋前，双手抬到头侧；儿媳向下看",
+      "caption_en": "Source evidence for S06: elder woman reacting with both hands near her head"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S07",
+      "timestamp": 6.8,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000204_006.800000s.jpg",
+      "role": "action",
+      "caption_zh": "儿媳降低身位拾起一袋并用双手查看，抬头看婆婆",
+      "caption_en": "Source evidence for S07: daughter-in-law picking and examining a pouch"
+    },
+    {
+      "id": "E08",
+      "shot_id": "S08",
+      "timestamp": 8.266667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000248_008.266667s.jpg",
+      "role": "action",
+      "caption_zh": "儿媳双手持同一红袋，镜头给包装正面特写",
+      "caption_en": "Source evidence for S08: pouch front close-up"
+    },
+    {
+      "id": "E09",
+      "shot_id": "S09",
+      "timestamp": 10.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000315_010.500000s.jpg",
+      "role": "action",
+      "caption_zh": "婆婆看向儿媳讲优惠，伴随轻点头和微笑",
+      "caption_en": "Source evidence for S09: elder woman explaining the offer"
+    },
+    {
+      "id": "E10",
+      "shot_id": "S10",
+      "timestamp": 14.6,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000438_014.600000s.jpg",
+      "role": "action",
+      "caption_zh": "儿媳惊喜抬眼，随后起身或提高身位，拿出手机低头点按",
+      "caption_en": "Source evidence for S10: daughter-in-law using her phone"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "不要混淆婆媳年龄、服装与说话人"
+    ],
+    "anatomy": [
+      "不可把未见手指动作认定为已观察"
+    ],
+    "wardrobe_props": [
+      "不可把红包装或源品牌作为9655实际包装"
+    ],
+    "environment": [
+      "保持房门、柜门、床的空间因果"
+    ],
+    "motion_physics": [
+      "不凭字幕补写未见的手机来源或捡袋动作细节"
+    ],
+    "camera_editing": [
+      "不能将原片硬切多镜头误写为一镜到底"
+    ],
+    "rendering": [
+      "原片字幕和角标不是目标允许内容"
+    ]
+  },
+  "english_prompt": {
+    "positive": "A vertical multi-shot bedroom comedy between an adult mother-in-law in ivory-grey satin pyjamas and a younger daughter-in-law in a pale-gold camisole dress. The elder guards a closed two-door cabinet. The younger enters through a room door and questions her; the elder tries to stop her. A close shot shows hands opening the cabinet and many red pouches sliding out. In a wider reaction the elder raises both hands near her head. The younger lowers herself, picks up one pouch and questions the purchase; insert a front packaging close-up. The elder explains a promotion. The younger reacts with delight and subsequently uses a silver-grey phone. Preserve the causal sequence, shot/reverse-shot and package ownership. This is a source-analysis specification, not the final 9655 business prompt.",
+    "negative": "Do not infer unheard exact phonemes from subtitles or machine transcription. Do not claim a precise unseen phone pickup or exact hidden crouching posture. No assumed lens, exact physical light setup, or exact boundary for the manually located falling-pouch-to-wide cut. Do not confuse source-brand packages with the actual 9655 Herbfree packaging."
+  },
+  "uncertainties": [
+    "4.6到4.8秒之间切到双人全景，分析以4.8秒采样上界近似分段，非帧精确定位",
+    "儿媳低位姿态受裁切，精确蹲/坐方式待核；手机此前位置受遮挡，未可靠观察来源",
+    "机器转写把多识别成好、品牌识别成每一点、收腹裤漏腹；未用TXT回填机器结果",
+    "未完成独立人工听辨、声线/音乐/环境声准确性验收"
+  ],
+  "business_adaptation": {
+    "product": "9655草本初色暖暖裤",
+    "source": "正式输入8_v002.mp4与8_v002.txt，旧合集不使用",
+    "targetDuration": 16,
+    "changes": [
+      "儿媳改用9655-4既有人物及长裙服装；婆婆另设计浅蓝睡衣、低盘发",
+      "新卧室和浅木柜，保留开柜掉袋与反应顺序",
+      "红色美一点包装改草本初色白色独立包装；不增加拆袋展开内裤",
+      "活动只改为以前三位数现在两位数拍一发五，删去双十一过时口径",
+      "为手机增加制作安排：床头柜预放，放下包袋后空手拿手机，不声称原片已看见该来源"
+    ]
+  }
+}

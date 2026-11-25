@@ -1,0 +1,130 @@
+{
+  "date": "2026-11-18",
+  "projectId": "6788b83a7c1a4da89ec8a8442e92103c",
+  "spaceId": 16333122,
+  "nodeId": "v-qOLfYwAHOr",
+  "taskId": "20261118152503096347450",
+  "resourceId": "res_e1839a583a7941568aa63a9f03732406",
+  "idempotencyKey": "commerce-003-22-wan3-12s-v004-436e5b2fcb8383d8",
+  "status": "completed_downloaded_qc_pending_dialogue_review",
+  "settings": {
+    "duration": 12,
+    "resolution": "480P",
+    "ratio": "9:16",
+    "enableSound": "on",
+    "count": 1
+  },
+  "referenceImageNodes": [
+    "i-1XyT1WHnv0"
+  ],
+  "referenceVideoNodes": [],
+  "keyframeResourceId": "res_0b4f9cb5a0b24d079b96d17d269efc17",
+  "delivery": {
+    "status": "saved",
+    "source": "resource-permanent-original",
+    "path": "制作任务/003试跑_22/生成视频/22_蕾丝款_Wan3_12秒_v004.mp4",
+    "bytes": 6342077,
+    "sha256": "3891b1a127d35b369277d594118fda59824a5cb84abbc85d59ac51040b89e2d5",
+    "serviceWatermarkClaim": false,
+    "visualWatermark": "not_observed_in_reviewed_samples"
+  },
+  "localValidation": {
+    "source": {
+      "path": "制作任务/003试跑_22/生成视频/22_蕾丝款_Wan3_12秒_v004.mp4",
+      "bytes": 6342077,
+      "sha256": "3891b1a127d35b369277d594118fda59824a5cb84abbc85d59ac51040b89e2d5",
+      "duration_seconds": 12.0,
+      "fps": 30.0,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "containerSeconds": 12.028005,
+    "decode": {
+      "status": "passed",
+      "video_frames": 360,
+      "audio_streams": 1
+    },
+    "extractedFrames": 53,
+    "actuallyViewedFrames": 53,
+    "actuallyViewedSheets": 6,
+    "subtitleFinding": "未见于全部53个已查看样本；非全360帧OCR",
+    "sceneCandidates": [
+      2.933333,
+      4.2,
+      5.6,
+      6.833333,
+      9.933333
+    ]
+  },
+  "asr": {
+    "file": "审核记录/22_机器转写_v004.json",
+    "engine": "Local GrowASR v2 ONNX CPU / NumPy Kaldi-style / greedy CTC",
+    "rawText": "我草本出色的蕾丝内裤要换新的了你给我买了吗这次换季不够穿了买了跟之前一百多赶紧退了草本出色直播间以前三位数现在两位数拍一发五这么划算我现在就下单",
+    "modelScore": [
+      0.9730353355407715
+    ],
+    "independentListening": false,
+    "comparison": [
+      {
+        "speaker": "女",
+        "target": "我草本初色的蕾丝内裤要换新的了。",
+        "rawMachine": "我草本出色的蕾丝内裤要换新的了",
+        "finding": "同音品牌转写；不能据此认定读错"
+      },
+      {
+        "speaker": "女",
+        "target": "你给我买了吗？",
+        "rawMachine": "你给我买了吗",
+        "finding": "机器识别匹配"
+      },
+      {
+        "speaker": "女",
+        "target": "这次换季不够穿了。",
+        "rawMachine": "这次换季不够穿了",
+        "finding": "机器识别匹配"
+      },
+      {
+        "speaker": "男",
+        "target": "买了，跟之前一样，一百多。",
+        "rawMachine": "买了跟之前一百多",
+        "finding": "未识别“一样”，疑似漏词，待独立听辨"
+      },
+      {
+        "speaker": "女",
+        "target": "啊，赶紧退了！",
+        "rawMachine": "赶紧退了",
+        "finding": "未识别句首“啊”，待独立听辨"
+      },
+      {
+        "speaker": "女",
+        "target": "草本初色直播间，以前三位数，现在两位数，拍一发五。",
+        "rawMachine": "草本出色直播间以前三位数现在两位数拍一发五",
+        "finding": "福利三句机器识别齐；品牌同音转写"
+      },
+      {
+        "speaker": "男",
+        "target": "啊，这么划算？",
+        "rawMachine": "这么划算",
+        "finding": "未识别句首“啊”，待独立听辨"
+      },
+      {
+        "speaker": "男",
+        "target": "我现在就下单。",
+        "rawMachine": "我现在就下单",
+        "finding": "末字识别点约11.611秒；发音完整性仍需听辨"
+      }
+    ]
+  },
+  "motionReview": {
+    "shotOrder": "六镜头顺序保持",
+    "characterContinuity": "已查看样本身份与主要服装稳定；部分近景领缘花边有轻微变化",
+    "phoneContinuity": "男主手机开场在坐垫可见，末段举起自己的深色壳手机；抓取瞬间部分处于画外，未完全展示抓握点",
+    "noProductPackagingAdded": true
+  },
+  "furtherGenerationAuthorized": false
+}

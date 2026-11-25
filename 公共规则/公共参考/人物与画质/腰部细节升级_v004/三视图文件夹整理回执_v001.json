@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-19",
+  "request": "全部人物图放入三视图文件夹，按三个产品和序号命名；该文件夹不放备注文档",
+  "destination": "C:\\yjm\\三视图",
+  "files": [
+    {
+      "id": "2662-1",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-1_用户补充七视图_v003.png",
+      "target": "C:\\yjm\\三视图\\蕾丝三视图 (1).png",
+      "sha256": "e8eb2a845c8cf9282124ed0956ba694c905e1d16016230b046e9cdf08b26609d",
+      "action": "copied"
+    },
+    {
+      "id": "2662-2",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-2_七视图腰部细节_v007.png",
+      "target": "C:\\yjm\\三视图\\蕾丝三视图 (2).png",
+      "sha256": "65d0f0e8ece1ff36146596592d34252a91c903c1e6c4966ae7c2cff9a8a83936",
+      "action": "copied"
+    },
+    {
+      "id": "2662-3",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-3_七视图腰部细节_v007.png",
+      "target": "C:\\yjm\\三视图\\蕾丝三视图 (3).png",
+      "sha256": "4dfd1b0c6d1a7d815db823494f5268ca139c4f95cfdab61ba4622f442232df78",
+      "action": "copied"
+    },
+    {
+      "id": "9655-1",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-1_七视图腰部细节_v007.png",
+      "target": "C:\\yjm\\三视图\\暖暖库三视图 (1).png",
+      "sha256": "61a3225ab848b24d0da8cdd7e41fa5993a0da3d834db28f4b38172ac78822b3d",
+      "action": "copied"
+    },
+    {
+      "id": "9655-2",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-2_七视图腰部细节_v007.png",
+      "target": "C:\\yjm\\三视图\\暖暖库三视图 (2).png",
+      "sha256": "c23c48ce1b28575cf186d8bac1b799045f3f73394c067e42d5552466e256bb61",
+      "action": "copied"
+    },
+    {
+      "id": "9655-3",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-3_七视图腰部细节_v007.png",
+      "target": "C:\\yjm\\三视图\\暖暖库三视图 (3).png",
+      "sha256": "b89a095d79922bb1f3805ae005b861e77f9e7485778f53422c53f6853c36fc9d",
+      "action": "copied"
+    },
+    {
+      "id": "9655-4",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-4_七视图腰部细节_v007.png",
+      "target": "C:\\yjm\\三视图\\暖暖库三视图 (4).png",
+      "sha256": "5b1c147568823b4447a9dd9d01dd3a08cfb42827c46c15f35af832af679fc451",
+      "action": "renamed_existing_copy"
+    },
+    {
+      "id": "1016-1",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-1_用户补充七视图_v002.png",
+      "target": "C:\\yjm\\三视图\\高开叉三视图 (1).png",
+      "sha256": "eb57e002193ef9d16b9e956b8e11ef31556fd1294bce0d514574265d2eaa6f2b",
+      "action": "copied"
+    },
+    {
+      "id": "1016-2",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-2_用户补充七视图_v002.png",
+      "target": "C:\\yjm\\三视图\\高开叉三视图 (2).png",
+      "sha256": "25d5a66ddb23c9874f69a1c5fff490f145200603204cfe8260924029f0eb30d3",
+      "action": "copied"
+    },
+    {
+      "id": "1016-3",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-3_用户补充七视图_v002.png",
+      "target": "C:\\yjm\\三视图\\高开叉三视图 (3).png",
+      "sha256": "9cdea28f85b6d745f27926d376324b23f07c3298542da7534619ef84b44afcec",
+      "action": "copied"
+    },
+    {
+      "id": "1016-4",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-4_用户补充七视图_v002.png",
+      "target": "C:\\yjm\\三视图\\高开叉三视图 (4).png",
+      "sha256": "1fc63a53571a41b8f404fbd018707c0539942596fc669d090852a83a8000bf72",
+      "action": "copied"
+    }
+  ],
+  "verifiedImageCopies": 11,
+  "existingFilesUnchanged": 25,
+  "movedNoteTo": "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\外部文件夹整理归档_v001\\9655-4_人物七视图_复核备注_v001.md",
+  "projectOriginalsPreserved": true,
+  "approvalStatus": "本次为复制与命名，不改变图片审核状态"
+}

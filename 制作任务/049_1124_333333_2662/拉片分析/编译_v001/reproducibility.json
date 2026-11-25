@@ -1,0 +1,76 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "ff3e05739b507801c61defdfe9c5dd76d5e0b67714a29abd6ae8efe87492a34e",
+  "spec_sha256": "e39d49c78c121a533f4c1263fe657c33ea287877ae6135c673eb104f3d38855f",
+  "prompt_zh_bundle_sha256": "796b3ecdd764cbcec715663dee253b19104c988a5e9aca99e569fa635f4233c9",
+  "prompt_en_bundle_sha256": "4337383a95376f623b6871ff06b94e39ee3f5c4890a33a93174b77af9fcf7d4a",
+  "prompt_zh_positive_sha256": "ce1f994364b037e0a1bfb35e1f9be13efffc3595145502b041ffdfedcf6f358d",
+  "prompt_zh_negative_sha256": "328951e50fa408f1ac9a856142ae0906f13e20d1acb518075918852e53dc89ba",
+  "prompt_en_positive_sha256": "ac56b0c327a496ed62fd51e8f8f845cd617aa473e82d3bbe7c7d75a4ee6ba7f6",
+  "prompt_en_negative_sha256": "5f9aef1443b3c172a35d8f52701e50af96ad46adac4044f4cb585bf38d002b94",
+  "prompt_zh_sha256": "ce1f994364b037e0a1bfb35e1f9be13efffc3595145502b041ffdfedcf6f358d",
+  "prompt_native_sha256": "438ce87f3ff3c7acce2188b9676604d5d26db7e05ac1e9d0c67611f3423d8280",
+  "visual_evidence": [
+    {
+      "id": "E1",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "af5975fb3304a0c34ac34d8df64e520fd44e9f7d7ac2509b353432e1fdf6a050"
+    },
+    {
+      "id": "E2",
+      "shot_id": "S01",
+      "timestamp": 0.4,
+      "sha256": "34a45c85a5068358a85acef89268733a7226b1ea13d0b27aa16651db091cbee3"
+    },
+    {
+      "id": "E3",
+      "shot_id": "S01",
+      "timestamp": 1.2,
+      "sha256": "97994a15ba33255d7ed2459cb8b24d4c70e0b999639a5821f4c8f5bb59e292ae"
+    },
+    {
+      "id": "E4",
+      "shot_id": "S01",
+      "timestamp": 4.4,
+      "sha256": "4a464e9bcf01b941e29d333a8badc41500ffc30262c568c415c1acc1c67d801d"
+    },
+    {
+      "id": "E5",
+      "shot_id": "S01",
+      "timestamp": 5.2,
+      "sha256": "f81704cbf815176f54e4917dc57542a7d50e9a135193e6a3b409e1f1920295fc"
+    },
+    {
+      "id": "E6",
+      "shot_id": "S01",
+      "timestamp": 6.8,
+      "sha256": "b9484738561bf03340d447315ad682e48b97841559d7582de8e16998ac24077a"
+    },
+    {
+      "id": "E7",
+      "shot_id": "S01",
+      "timestamp": 8.8,
+      "sha256": "f33b8a6c9f249d2ef828be4407c49477788ba84dda25ca0a292c0396ce459b7b"
+    },
+    {
+      "id": "E8",
+      "shot_id": "S01",
+      "timestamp": 9.2,
+      "sha256": "91084649f260fa48937da348ed42384be32335d266f2490f5ed7d26a8a9e2bd9"
+    },
+    {
+      "id": "E9",
+      "shot_id": "S01",
+      "timestamp": 9.867,
+      "sha256": "e1de09a19f3c90aba0509156df42b938f4a1b1cb6bce47f298ddfecc732f3c3c"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "全片抽帧实际查看，音轨全解码；原片口播按配套文稿和字幕定位，听辨另记",
+    "0.4秒作为双人关键帧，成片开头仍表现左侧靠入",
+    "焦段未能从画面精确确定"
+  ]
+}

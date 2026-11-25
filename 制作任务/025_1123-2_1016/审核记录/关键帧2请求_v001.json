@@ -1,0 +1,42 @@
+{
+  "request": {
+    "projectId": "2fa39a668c824e3688e058dbc4273d21",
+    "nodeType": "image",
+    "name": "25_1123-2_1016_门口已取出_替换关键帧",
+    "model": "doubao-seedream-5-5",
+    "params": {
+      "ratio": "9:16",
+      "quality": "1.5K",
+      "count": 1
+    },
+    "idempotencyKey": "task1123-2-1016_1-product-keyframe-v1",
+    "left": [
+      "i-tgqgCbRv7X",
+      "i-rWQ4bQd8E0",
+      "i-PcDBl48K0R",
+      "i-hgVTEjIkTN"
+    ],
+    "prompt": "使用截图 {{Node i-tgqgCbRv7X}} 为编辑底图，参考角色头像 {{Node i-rWQ4bQd8E0}} 替换为同一成年女性的脸、发色和发型，不生成参考图拼版。实际穿着 黑色素面斜肩长袖日常上衣，炭灰色直筒长裤；服装为日常时装，取消原片身上的胸衣、缎绣、杯型和前扣。原片时点4.10秒。人仍在同一个店门口，面向镜头并戴原同款黑墨镜。右手在画面左侧捏着 奶绿 1016 裤腰的一端，左手自然托住对侧下缘，展示完整正面，商品在胸口前悬空。深红色空白购物袋的黑色提带已搭到同一左前臂，袋体仍在画面右下。连续平整宽腰头、左右斜向前幅拼接、高开叉腿口及细包边，正面小圆标如可见只在真实的左前腰，背面无圆标。手里商品按 {{Node i-PcDBl48K0R}} 的实物颜色和结构，{{Node i-hgVTEjIkTN}} 仅辅助轮廓比例。保留袋口与提手，内裤和上衣完全分开。 保留截图的9:16场地、机位和景别。写实商场随拍。画面里清除旧品牌字样、屏幕叠字、字幕、数字、logo、水印及边栏印记，真实商品按其相片，购物袋不上屏印字。",
+    "run": true,
+    "x": 2110,
+    "y": 3400
+  },
+  "ruleRead": {
+    "readAt": "2026-11-23T09:35:02.4136954+08:00",
+    "verifiedHashes": {
+      "AGENTS.md": "f9daab0fa27d730ee81e3c2de049fd8a16fa39c6b1cfd051c638c83e18fc83ea",
+      "项目接续入口_v005.md": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778",
+      "公共规则/每次制作读取最新规则_v001.md": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b",
+      "公共规则/业务规则_v007.md": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573",
+      "公共规则/制作流程_v007.md": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557",
+      "公共规则/制作经验速查_v002.md": "10672ab940c3171d17df82c664d2bcee68931eca34ac83dc4107dd92bc1ad1b5",
+      ".agents/skills/commerce-video-replica/SKILL.md": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce",
+      "公共规则/活动口径_v001.md": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138",
+      "公共规则/公共参考/包装归属备注_v002.md": "08da8c95adf0fb54867e6044944436bfaebf9b553f9e69f334e90401ab7f303c",
+      "产品档案/暖暖裤/产品说明_v004.md": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179",
+      "产品档案/高腰高开叉纯棉款/产品说明_v006.md": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392",
+      "公共规则/公共参考/人物与画质/人物参考索引_v007.md": "36aa32dcdeb5c10ff0719e91471c41d38767bdd6599cb5c69c90c77843f64416"
+    }
+  },
+  "applicableInferences": "先开袋取同一件、再展示；第二镜保留低手位，待末段再举。用户要求只用截图关键帧，本轮无原视频及原音引用。"
+}

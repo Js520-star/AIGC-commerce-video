@@ -1,0 +1,92 @@
+{
+  "request": {
+    "projectId": "1ffb5b50cef84132bc89b3b7eab4a7fe",
+    "model": "wanx3.0",
+    "name": "1016 卧室镜前 两镜双色 4秒 无字幕重抽 v003",
+    "intent": "reference",
+    "params": {
+      "duration": 4,
+      "ratio": "9:16",
+      "resolution": "480P",
+      "enableSound": "off",
+      "extendPrompt": 0,
+      "count": 1
+    },
+    "referenceVideoNodes": [
+      "v-uWxKPR9NzW"
+    ],
+    "referenceImageNodes": [
+      "i-TxEVa4dI97",
+      "i-mzzqh8kvJH",
+      "i-ZootArqrK1",
+      "i-J8lwA76VNq"
+    ],
+    "prompt": "全片硬约束：从第一帧到最后一帧都是干净实拍画面。禁止生成、复刻或闪现任何字幕、字卡、时间数字、竖排小字、底部说明、转写文字或营销贴字。画面上方、左右边缘和下方都不出现叠字；真实商品正面标识只留在实物对应位置。全片静音。\n\n4 秒竖屏，两镜约在 1.6 秒硬切一次，随切镜换一次色。{{Node v-uWxKPR9NzW}} 只取手部、衣摆与身体的运动轨迹，以及机位和切换节奏。{{Node i-TxEVa4dI97}} 锁定同一成年女模特的长直发、灰短袖、牛仔短裤与白色外裤皮带。\n\n0–1.6 秒，卧室。双手捏住上衣两侧下摆，往下理平后松手，手和下摆同步移动。{{Node i-mzzqh8kvJH}} 锁深灰 1016。衣摆落下后，单层深灰商品腰边仍独立露在外裤上方。白皮带留在牛仔裤裤袢上，腰边与外裤之间不加白布边。\n\n1.6–4 秒，按 {{Node i-ZootArqrK1}} 切到镜前。右侧真人半背，左侧是同一人的镜中正面，手机保持在同一只手。自然换一次重心并小幅侧转，真人和镜像同步。{{Node i-J8lwA76VNq}} 锁浅灰 1016，两边都只有同一条浅灰商品腰边。背侧及后片无圆形 10A 标识。画面干净至最后一帧。",
+    "run": true,
+    "idempotencyKey": "aigc-1123-5-1016-two-scenes-no-captions-wan3-v003",
+    "x": 1570,
+    "y": 410
+  },
+  "rules": {
+    "readAt": "2026-11-23T11:33:48.4993565+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "6efd9c7992b9c8b9e913126469c93b0e2bf365f9eb8bfdf61a947a3b66822ea1"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/制作经验速查_v004.md",
+        "sha256": "37c99c6d3c8669ae86243abcaf47924e7c537bd52e5d0d03f912dbaf109a5d50"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/多聊天协作_v003.md",
+        "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+      },
+      {
+        "file": "公共规则/制作复盘机制_v001.md",
+        "sha256": "af261fe1604e5214dd9d8a63b8314447772988d65132880c953502417fc0e3ec"
+      },
+      {
+        "file": "公共规则/1016标签位置与背面检查_v001.md",
+        "sha256": "7c135d2f38af5c87c844bce25fcc4b3d8856dd7a3ab0f5f4d63e9488bcd4eb8e"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      }
+    ],
+    "applied": "沿用双镜换色及独立腰边取证。带字参考预清理再接入，禁止复制叠字，成片重新实查。"
+  },
+  "motion": {
+    "path": "制作任务/027_1123_5_1016双色/拉片分析/卧室与镜前_去叠字静音动作参考_v003.mp4",
+    "sha256": "e1fa718baa54a2282a9a671a31afb10fe3b02d515158672eddc8416a3bf670d4",
+    "nodeId": "v-uWxKPR9NzW",
+    "resourceId": "res_681210c8e56145889ec8e7012c3f0160",
+    "frames": 94,
+    "cutSeconds": 1.3,
+    "originalVideoUploaded": false,
+    "referenceAudioConnected": false
+  },
+  "shownToUser": true,
+  "previousResult": "9655 与 1016 首版均实际接入同源带字参考；原始成片仅1016复现叠字，模型内部差异原因未验证。"
+}

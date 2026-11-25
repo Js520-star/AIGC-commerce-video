@@ -1,0 +1,7 @@
+English Positive Prompt
+
+Overhead tabletop product replication, preserving opening the real individual packet, extracting and unfolding one garment, gently stretching its waist, laying it flat and smoothing, turning to its actual back and indicating fabric, folding and inspecting the seam, then ending on five overlapping same-style units. Natural warm side sunlight and cotton branch at upper right. Use actual target product geometry and correct individual packet. Keep a conversational Mandarin female voiceover with varied cadence and clear complete words. Unconfirmed source posterior lifting bands and gusset specifications are not transferred.
+
+English Negative Prompt
+
+No source brand, invented rear lifting bands, unsupported elongated gusset, extra garment labels or printed product names, subtitles, watermark, extra hands or body shots.

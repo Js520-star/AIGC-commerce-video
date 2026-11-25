@@ -1,0 +1,50 @@
+{
+  "sku": "1016",
+  "color": "浅粉",
+  "delivery": {
+    "projectId": "cc0be1cc598c465b8b3a62cea9251e37",
+    "nodeId": "v-4revtUeiQe",
+    "taskId": "20261124165903889127450",
+    "resourceId": "res_1e2228143dae455ea26101dd3fbdc175",
+    "idempotencyKey": "aigc-1124-633c0e-1016-unbox-wan3-v1",
+    "filename": "1016_浅粉_拆包快节奏_v001.mp4",
+    "platformBytes": 7050654,
+    "sourceIdentity": "sha256-e35cd387af74ca60d01bca75875c01727978ece36b88f604a3b157e8c7dc8cd5"
+  },
+  "referenceImageNodes": [
+    "i-uCQIhEib85",
+    "i-W7OcWLrNsZ",
+    "i-ksIltg47Nj"
+  ],
+  "source": {
+    "path": "制作任务/053_1124_33333333333333_1016/生成视频/1016_浅粉_拆包快节奏_v001.mp4",
+    "bytes": 7050654,
+    "sha256": "a3bd54f0cae5f26cd4fbad32a9ef62f6ab07e86f8b888d69a952456d3ad21a40",
+    "duration_seconds": 13.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "decoded": {
+    "status": "passed",
+    "video_frames": 390,
+    "audio_streams": 1
+  },
+  "visuallyReviewedFrames": 25,
+  "action": "约2.27秒双手开袋，3.9秒折好的浅粉离袋，4.57秒下放袋子。约5.97秒摊开，8.3秒推近，9.77–10.4秒手沿高弧开叉滑下，11.23秒回中景。",
+  "product": "同一件浅粉高开叉，正面圆标和专用MU袋可辨，局部推近切去部分右侧，展示和收尾镜头可见全款。未翻到背面。",
+  "captionReview": "实际抽帧未见外挂字幕、贴纸和营销浮字",
+  "dialogue": {
+    "transcript": "我从来不穿杂牌子的内裤但我一点都不心疼因为我都趁品牌做活动专门去狠狠薅一波羊毛你就看我手上这条高腰高开叉内裤现在到手才多少钱",
+    "firstApprox": 0.16,
+    "lastApprox": 12.6,
+    "observation": "机器转写与定稿五段相符，末句完整。",
+    "humanListening": false
+  },
+  "userReview": "待用户确认"
+}

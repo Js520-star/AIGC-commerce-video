@@ -1,0 +1,310 @@
+{
+  "engine": "Local GrowASR v2 ONNX CPU / NumPy Kaldi-style / greedy CTC",
+  "modelScore": [
+    0.9536371827125549
+  ],
+  "text": "我草本出色的蕾丝内裤要换新的了你给我买了吗这次换季不够穿了买了跟之前一样一百多赶紧退了草本出色直播间以前三位数现在两位数拍一发五啊这么划算我现在就下单",
+  "tokens": [
+    {
+      "token": "我",
+      "timeSeconds": 0
+    },
+    {
+      "token": "草",
+      "timeSeconds": 0.12
+    },
+    {
+      "token": "本",
+      "timeSeconds": 0.239
+    },
+    {
+      "token": "出",
+      "timeSeconds": 0.399
+    },
+    {
+      "token": "色",
+      "timeSeconds": 0.519
+    },
+    {
+      "token": "的",
+      "timeSeconds": 0.639
+    },
+    {
+      "token": "蕾",
+      "timeSeconds": 0.758
+    },
+    {
+      "token": "丝",
+      "timeSeconds": 0.878
+    },
+    {
+      "token": "内",
+      "timeSeconds": 0.998
+    },
+    {
+      "token": "裤",
+      "timeSeconds": 1.117
+    },
+    {
+      "token": "要",
+      "timeSeconds": 1.277
+    },
+    {
+      "token": "换",
+      "timeSeconds": 1.437
+    },
+    {
+      "token": "新",
+      "timeSeconds": 1.596
+    },
+    {
+      "token": "的",
+      "timeSeconds": 1.756
+    },
+    {
+      "token": "了",
+      "timeSeconds": 1.876
+    },
+    {
+      "token": "你",
+      "timeSeconds": 2.115
+    },
+    {
+      "token": "给",
+      "timeSeconds": 2.235
+    },
+    {
+      "token": "我",
+      "timeSeconds": 2.315
+    },
+    {
+      "token": "买",
+      "timeSeconds": 2.434
+    },
+    {
+      "token": "了",
+      "timeSeconds": 2.554
+    },
+    {
+      "token": "吗",
+      "timeSeconds": 2.674
+    },
+    {
+      "token": "这",
+      "timeSeconds": 2.913
+    },
+    {
+      "token": "次",
+      "timeSeconds": 3.033
+    },
+    {
+      "token": "换",
+      "timeSeconds": 3.193
+    },
+    {
+      "token": "季",
+      "timeSeconds": 3.352
+    },
+    {
+      "token": "不",
+      "timeSeconds": 3.472
+    },
+    {
+      "token": "够",
+      "timeSeconds": 3.592
+    },
+    {
+      "token": "穿",
+      "timeSeconds": 3.751
+    },
+    {
+      "token": "了",
+      "timeSeconds": 3.951
+    },
+    {
+      "token": "买",
+      "timeSeconds": 4.27
+    },
+    {
+      "token": "了",
+      "timeSeconds": 4.47
+    },
+    {
+      "token": "跟",
+      "timeSeconds": 4.669
+    },
+    {
+      "token": "之",
+      "timeSeconds": 4.789
+    },
+    {
+      "token": "前",
+      "timeSeconds": 4.909
+    },
+    {
+      "token": "一",
+      "timeSeconds": 5.068
+    },
+    {
+      "token": "样",
+      "timeSeconds": 5.188
+    },
+    {
+      "token": "一",
+      "timeSeconds": 5.348
+    },
+    {
+      "token": "百",
+      "timeSeconds": 5.467
+    },
+    {
+      "token": "多",
+      "timeSeconds": 5.627
+    },
+    {
+      "token": "赶",
+      "timeSeconds": 6.505
+    },
+    {
+      "token": "紧",
+      "timeSeconds": 6.665
+    },
+    {
+      "token": "退",
+      "timeSeconds": 6.784
+    },
+    {
+      "token": "了",
+      "timeSeconds": 6.984
+    },
+    {
+      "token": "草",
+      "timeSeconds": 7.263
+    },
+    {
+      "token": "本",
+      "timeSeconds": 7.423
+    },
+    {
+      "token": "出",
+      "timeSeconds": 7.583
+    },
+    {
+      "token": "色",
+      "timeSeconds": 7.702
+    },
+    {
+      "token": "直",
+      "timeSeconds": 7.862
+    },
+    {
+      "token": "播",
+      "timeSeconds": 7.982
+    },
+    {
+      "token": "间",
+      "timeSeconds": 8.101
+    },
+    {
+      "token": "以",
+      "timeSeconds": 8.381
+    },
+    {
+      "token": "前",
+      "timeSeconds": 8.5
+    },
+    {
+      "token": "三",
+      "timeSeconds": 8.7
+    },
+    {
+      "token": "位",
+      "timeSeconds": 8.86
+    },
+    {
+      "token": "数",
+      "timeSeconds": 9.019
+    },
+    {
+      "token": "现",
+      "timeSeconds": 9.299
+    },
+    {
+      "token": "在",
+      "timeSeconds": 9.378
+    },
+    {
+      "token": "两",
+      "timeSeconds": 9.538
+    },
+    {
+      "token": "位",
+      "timeSeconds": 9.698
+    },
+    {
+      "token": "数",
+      "timeSeconds": 9.817
+    },
+    {
+      "token": "拍",
+      "timeSeconds": 10.057
+    },
+    {
+      "token": "一",
+      "timeSeconds": 10.256
+    },
+    {
+      "token": "发",
+      "timeSeconds": 10.376
+    },
+    {
+      "token": "五",
+      "timeSeconds": 10.536
+    },
+    {
+      "token": "啊",
+      "timeSeconds": 10.895
+    },
+    {
+      "token": "这",
+      "timeSeconds": 11.214
+    },
+    {
+      "token": "么",
+      "timeSeconds": 11.294
+    },
+    {
+      "token": "划",
+      "timeSeconds": 11.414
+    },
+    {
+      "token": "算",
+      "timeSeconds": 11.573
+    },
+    {
+      "token": "我",
+      "timeSeconds": 12.212
+    },
+    {
+      "token": "现",
+      "timeSeconds": 12.371
+    },
+    {
+      "token": "在",
+      "timeSeconds": 12.451
+    },
+    {
+      "token": "就",
+      "timeSeconds": 12.571
+    },
+    {
+      "token": "下",
+      "timeSeconds": 12.691
+    },
+    {
+      "token": "单",
+      "timeSeconds": 12.81
+    }
+  ],
+  "qualification": "原始机器结果，非人工听辨；没有输入定稿补齐；CTC识别点为约值"
+}

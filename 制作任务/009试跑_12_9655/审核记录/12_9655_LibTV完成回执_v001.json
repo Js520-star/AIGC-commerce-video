@@ -1,0 +1,25 @@
+{
+  "projectId": "7ae8b1d0675540bebc215a8f84f74ce7",
+  "nodeId": "v-dE9PDFR0y8",
+  "taskId": "20261119170803802327450",
+  "resourceId": "res_1ab95d6d12f64abbba11d039e03c3643",
+  "status": "completed",
+  "bytes": 10687242,
+  "filename": "12_9655_衣柜囤货_Wan3_17秒_v001.mp4",
+  "idempotencyKey": "commerce-009-12-9655-wan3-17s-v001",
+  "deliverySource": "resource-permanent-original",
+  "sourceVideoUploaded": false,
+  "referenceImageNodes": [
+    "i-EAfj6qPz4z",
+    "i-Ih3p0oxPBh",
+    "i-0GXnP11ibx"
+  ],
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 17,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "role": "opening",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000000_000.000000s.jpg",
+    "timestamp": 0.0,
+    "bytes": 62674,
+    "sha1": "1701021fe1da98507e2cce0da19991c867d3c7fa",
+    "sha256": "10783cd4bf2cfc5e5c426f70c2955c325255e2d337116a66b4a3dfcc9eaa01be"
+  },
+  {
+    "role": "front",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000180_006.000000s.jpg",
+    "timestamp": 6.0,
+    "bytes": 54481,
+    "sha1": "51d99025cb60a08ffb2d930881ebedad901a4a7a",
+    "sha256": "22558723795cea261b91e75e62cfa1d7160e036876858e22befba77267a9ec26"
+  },
+  {
+    "role": "gossip",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000300_010.000000s.jpg",
+    "timestamp": 10.0,
+    "bytes": 81497,
+    "sha1": "f36f91cc1afbdd954632eb434d6781291e764f26",
+    "sha256": "ef76a52d71d449dd12c3eb4feb2cdb34a58202536ec15ee4d5cdee715b3e8b11"
+  },
+  {
+    "role": "woman9655",
+    "path": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-4_实物腰头重新生成_v009.png",
+    "bytes": 5276208,
+    "sha1": "959b5a01aa2412e9c969db22aabd55f6b6693cdc",
+    "sha256": "90945da687af079673082b7feea21d1fe57a12942207ff1cc25eb50be54433ae"
+  },
+  {
+    "role": "woman1016",
+    "path": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-4_用户补充七视图_v002.png",
+    "bytes": 2711054,
+    "sha1": "fc1518590c3c28e99044b43ecb645e8d44007252",
+    "sha256": "1fc63a53571a41b8f404fbd018707c0539942596fc669d090852a83a8000bf72"
+  },
+  {
+    "role": "product9655",
+    "path": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\六色单图\\暖暖库六个颜色 (2).png",
+    "bytes": 2373243,
+    "sha1": "b414b542b2c3277eb820fad8bd8b3da44b5b4b36",
+    "sha256": "6f44afcf03df1011ba16e0dd356bca64dd2b3d7c10c3843bdefce7c82bbcd10b"
+  },
+  {
+    "role": "product1016",
+    "path": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\白底正面\\秒提 (6).png",
+    "bytes": 3598154,
+    "sha1": "b1be1afdac9edee339f94dcdc2931410c1dd02b4",
+    "sha256": "7daacc13bd0e05b1da1563a246fcaf5ea1d30a664928728439a971c5f2368936"
+  }
+]

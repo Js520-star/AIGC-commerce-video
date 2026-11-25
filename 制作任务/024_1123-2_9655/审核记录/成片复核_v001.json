@@ -1,0 +1,129 @@
+{
+  "status": "成片已保存并自检，待用户验收",
+  "product": "9655",
+  "color": "安可拉红",
+  "inputs": {
+    "sourceTask": "制作任务/024_1123-2_9655",
+    "sourceVideoSHA256": "88f9ceec201fe012bfd6d9d882196811f5a85c108c72c695ea934da4ce4edf29",
+    "scriptSHA256": "45fc255d1c0c61b610ce84f5e2ac850274085b4473838238bc959d3986b28975",
+    "sourceVideoUploaded": false,
+    "sourceAudioUploaded": false,
+    "selectedFrameMetadata": [
+      {
+        "key": "9655_0",
+        "status": "saved",
+        "taskId": "20261123093503727067450",
+        "nodeId": "i-H6NxUAjD2t",
+        "error": false,
+        "outcome": "SUCCEEDED",
+        "ready": "TERMINAL_READY",
+        "resourceId": "res_57506aaeab51499eaf76f4513d62bc6d",
+        "marker": "watermark-service-result",
+        "path": "制作任务/024_1123-2_9655/关键帧/1123-2_9655_状态1_v001.png",
+        "bytes": 5207652,
+        "sha256": "5b16913862f5366ca9bc1d61d1b7a0eb8c7b86ce73704fd388610d8d93e23396"
+      },
+      {
+        "key": "9655_2",
+        "status": "saved",
+        "taskId": "20261123093503111387450",
+        "nodeId": "i-owujQj44O2",
+        "error": false,
+        "outcome": "SUCCEEDED",
+        "ready": "TERMINAL_READY",
+        "resourceId": "res_7ed4996caa3140f090b9ed1dd4a82c00",
+        "marker": "watermark-service-result",
+        "path": "制作任务/024_1123-2_9655/关键帧/1123-2_9655_状态3_v001.png",
+        "bytes": 4348881,
+        "sha256": "00641472091de946d2d73855923b359f2c16b867e6c4a25dab82b6889b0b40c0"
+      }
+    ],
+    "unusedHoldingFrame": {
+      "key": "9655_1",
+      "status": "accepted",
+      "taskId": "20261123093503774997450",
+      "nodeId": "i-j3ryx7Vpav",
+      "error": false,
+      "outcome": "FAILED",
+      "ready": "TERMINAL_READY",
+      "errorCode": "UNKNOWN"
+    },
+    "ruleReadRecord": "视频提示词/实际生成请求_v001.json",
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "submissionKey": "task1123-2-9655-single-color-copy-wan-v1"
+  },
+  "platform": {
+    "id": "9655",
+    "status": "saved",
+    "taskId": "20261123094703037937450",
+    "nodeId": "v-pQH5lXx0Iz",
+    "err": false,
+    "resourceId": "res_a5f1edc172354388a5cbf69245622299",
+    "path": "制作任务/024_1123-2_9655/生成视频/1123-2_9655_安可拉红_18秒_v001.mp4",
+    "bytes": 10232457,
+    "sha256": "1aae588edc1ec8ac8fde047842acb6c12bd482bd3e072adea7aff9850cd7b167"
+  },
+  "technical": {
+    "source": {
+      "path": "制作任务/024_1123-2_9655/生成视频/1123-2_9655_安可拉红_18秒_v001.mp4",
+      "bytes": 10232457,
+      "sha256": "1aae588edc1ec8ac8fde047842acb6c12bd482bd3e072adea7aff9850cd7b167",
+      "duration_seconds": 18,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "full_decode": {
+      "status": "passed",
+      "video_frames": 540,
+      "audio_streams": 1
+    },
+    "sampling": {
+      "interval_seconds": 0.5,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [
+        10.133333
+      ],
+      "dense_windows_seconds": [
+        [
+          2,
+          5.5
+        ],
+        [
+          9,
+          10.4
+        ],
+        [
+          13.4,
+          15.7
+        ]
+      ],
+      "dense_interval_seconds": 0.2
+    },
+    "container_duration_seconds": 18.018005
+  },
+  "visualReview": {
+    "sampledFramesViewed": 69,
+    "noCaptionsObserved": true,
+    "noTargetPackageAppeared": true,
+    "visibleFromBagSeconds": 3.4,
+    "unfoldedAroundSeconds": 6.5,
+    "cutSeconds": 10.133333,
+    "secondRaiseSeconds": 14.2,
+    "wideWaist": true,
+    "lowLegBound": true,
+    "note": "右手从提袋里把折件取出，停留在袋口上方一段再展开。第二镜由低位双手举到胸前，腰头和腿口两侧可检查。"
+  },
+  "speech": {
+    "expected": "为啥你买的草本初色暖暖裤这么便宜呢？肯定要趁着品牌做活动的时候买呀！你看，这就是我手里这款。现在来活动了，这个价格我都惊呆了。以前三位数的时候我能忍，两位数的时候我也会犹豫一下。你现在跟我说这个价格，居然拍一发五，那我真的忍不了！",
+    "rawFile": "审核记录/成片机器转写_v001.json",
+    "verifiedWith": "机器转写无脱漏，含问句、拍一发五和收尾",
+    "readingNote": "品牌初字ASR为同音出，实际音频未人工听辨"
+  },
+  "userAcceptance": "待观看"
+}

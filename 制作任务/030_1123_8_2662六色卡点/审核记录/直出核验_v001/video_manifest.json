@@ -1,0 +1,429 @@
+{
+  "manifest_version": "commerce-v001",
+  "source": {
+    "path": "制作任务/030_1123_8_2662六色卡点/生成视频/2662_8六色_Wan3直出_v001.mp4",
+    "bytes": 437306,
+    "sha256": "d415d9718fecc19a6d9f97d2d73cb6ef1e5e0baba1b2f3fdc83f9d285206d8d6",
+    "duration_seconds": 5.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": false,
+    "audio_codecs": []
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 480,
+      "height": 854,
+      "coded_width": 480,
+      "coded_height": 854,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 76800,
+      "duration": "5.000000",
+      "bit_rate": "693704",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "150",
+      "extradata_size": 46,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    }
+  ],
+  "container_duration_seconds": 5.0,
+  "full_decode": {
+    "status": "passed",
+    "video_frames": 150,
+    "audio_streams": 0
+  },
+  "sampling": {
+    "interval_seconds": 0.23,
+    "scene_threshold": 0.3,
+    "scene_candidates_seconds": [],
+    "dense_windows_seconds": [
+      [
+        0.85,
+        0.96
+      ],
+      [
+        1.63,
+        1.76
+      ],
+      [
+        2.43,
+        2.59
+      ],
+      [
+        3.25,
+        3.39
+      ],
+      [
+        4.1,
+        4.26
+      ]
+    ],
+    "dense_interval_seconds": 0.04
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "elapsed_seconds": 0.0,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000000_000.000000s.jpg",
+      "sha256": "25a45ee39ed9aac2ec00304c085c041263c875fc11440034d48bb21f1bf5262f"
+    },
+    {
+      "index": 7,
+      "timestamp": 0.233333,
+      "elapsed_seconds": 0.233333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000007_000.233333s.jpg",
+      "sha256": "fd3e9e254b8bcaed4f27fd4fed2a2996e1ac7146b74cac380bdb8132ecd8cc42"
+    },
+    {
+      "index": 14,
+      "timestamp": 0.466667,
+      "elapsed_seconds": 0.466667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000014_000.466667s.jpg",
+      "sha256": "2839e20389737c4a91c05a250b912c198876c7a6b5e6e82db87b28ce010038cd"
+    },
+    {
+      "index": 21,
+      "timestamp": 0.7,
+      "elapsed_seconds": 0.7,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000021_000.700000s.jpg",
+      "sha256": "07704db11130dce36caeea656aaf2b596fe406e1d63edb118e9551abf9e432e7"
+    },
+    {
+      "index": 26,
+      "timestamp": 0.866667,
+      "elapsed_seconds": 0.866667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000026_000.866667s.jpg",
+      "sha256": "47c925fc9ee53ad2c8043d25a2b2a25f8d2b94b027a8ce6db8a8931717b65baa"
+    },
+    {
+      "index": 27,
+      "timestamp": 0.9,
+      "elapsed_seconds": 0.9,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000027_000.900000s.jpg",
+      "sha256": "71e25920fc549323cbabde8ef92e4a6891a1bd94a98b1232d1dc6de828686345"
+    },
+    {
+      "index": 28,
+      "timestamp": 0.933333,
+      "elapsed_seconds": 0.933333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000028_000.933333s.jpg",
+      "sha256": "cdf7c7982803c72939ec53f622eeb226ca96f5b2cddfb801b55473cf44a0e979"
+    },
+    {
+      "index": 29,
+      "timestamp": 0.966667,
+      "elapsed_seconds": 0.966667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000029_000.966667s.jpg",
+      "sha256": "ce63ee6e70a7f5c20f47e39ff0b439bfe422be16251c7771a1bd35963d6fb93c"
+    },
+    {
+      "index": 35,
+      "timestamp": 1.166667,
+      "elapsed_seconds": 1.166667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000035_001.166667s.jpg",
+      "sha256": "ed2233ead46ce011c1d01c88aedb10d97fa1305a4f745a193aafc064e0451e0e"
+    },
+    {
+      "index": 41,
+      "timestamp": 1.366667,
+      "elapsed_seconds": 1.366667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000041_001.366667s.jpg",
+      "sha256": "9e0246d0d75a7b26ca6a0e0f420f4dfbcf4e9d1923752415725886ca14e28e51"
+    },
+    {
+      "index": 48,
+      "timestamp": 1.6,
+      "elapsed_seconds": 1.6,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000048_001.600000s.jpg",
+      "sha256": "0cb87565fb7d2136072cfd52fea6696459ba9214d0e26c256a144bba33cbf8f3"
+    },
+    {
+      "index": 49,
+      "timestamp": 1.633333,
+      "elapsed_seconds": 1.633333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000049_001.633333s.jpg",
+      "sha256": "f7b0a1ab84eeffd09f375a5f6b160dfcb4f248fba0418689add74cd0ef2b8696"
+    },
+    {
+      "index": 50,
+      "timestamp": 1.666667,
+      "elapsed_seconds": 1.666667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000050_001.666667s.jpg",
+      "sha256": "2ac3cf597aab70c98e05724c5f50b6584ad21c8bba779753a39fa24115ee6816"
+    },
+    {
+      "index": 51,
+      "timestamp": 1.7,
+      "elapsed_seconds": 1.7,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000051_001.700000s.jpg",
+      "sha256": "cd1e2963b19c93a91b24bca2d9395c19562f4f016bf56627b49209af76f39b5f"
+    },
+    {
+      "index": 53,
+      "timestamp": 1.766667,
+      "elapsed_seconds": 1.766667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000053_001.766667s.jpg",
+      "sha256": "57da6e7b8773904d1559a5947d84ccc129d8eee654888ce7b7a0aa7c4ec91fc9"
+    },
+    {
+      "index": 55,
+      "timestamp": 1.833333,
+      "elapsed_seconds": 1.833333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000055_001.833333s.jpg",
+      "sha256": "14050a1f4836b1d4114fcc8c1663f00aede47c7572061e48b9ce5d5fc69a152e"
+    },
+    {
+      "index": 62,
+      "timestamp": 2.066667,
+      "elapsed_seconds": 2.066667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000062_002.066667s.jpg",
+      "sha256": "211da6a39b6caea0adcfe010ed2f547d1a700d6d32ebf19ae61df64c4785e58b"
+    },
+    {
+      "index": 69,
+      "timestamp": 2.3,
+      "elapsed_seconds": 2.3,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000069_002.300000s.jpg",
+      "sha256": "ca04a85b69fdf3637747f418651c364f5c80eac066039ef0e4088f88210d8261"
+    },
+    {
+      "index": 73,
+      "timestamp": 2.433333,
+      "elapsed_seconds": 2.433333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000073_002.433333s.jpg",
+      "sha256": "9f20de3cc7f16defd3a52e822369b9c187f010032e54b262702a3f5af2c333b2"
+    },
+    {
+      "index": 74,
+      "timestamp": 2.466667,
+      "elapsed_seconds": 2.466667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000074_002.466667s.jpg",
+      "sha256": "a888072766f4bc340dc24b770781ae780f06bd8879d36ec5a45d4c83aedcfd05"
+    },
+    {
+      "index": 75,
+      "timestamp": 2.5,
+      "elapsed_seconds": 2.5,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000075_002.500000s.jpg",
+      "sha256": "250a75b3d718faeda64b60d7e07d09d5d581c945ced8caf8b01d294941e833a3"
+    },
+    {
+      "index": 76,
+      "timestamp": 2.533333,
+      "elapsed_seconds": 2.533333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000076_002.533333s.jpg",
+      "sha256": "65afa5cab3fd3078a5fa69b7fa7c5a62c28d8ae37eeaa6e5411575c118a8711f"
+    },
+    {
+      "index": 77,
+      "timestamp": 2.566667,
+      "elapsed_seconds": 2.566667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000077_002.566667s.jpg",
+      "sha256": "31702ec918e0ca3bc5f5e5d3b3e585760b8c03b32a59939e7193808647d10358"
+    },
+    {
+      "index": 78,
+      "timestamp": 2.6,
+      "elapsed_seconds": 2.6,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000078_002.600000s.jpg",
+      "sha256": "95f5ea34096eb574f57fbd682709aecf954c728bc54893011df9c05127c8571a"
+    },
+    {
+      "index": 83,
+      "timestamp": 2.766667,
+      "elapsed_seconds": 2.766667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000083_002.766667s.jpg",
+      "sha256": "fd595b137e6231b9134fd4b27292027ff5cae391e5258e0655c06e5c90048163"
+    },
+    {
+      "index": 90,
+      "timestamp": 3.0,
+      "elapsed_seconds": 3.0,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000090_003.000000s.jpg",
+      "sha256": "060482a4e5585e360752504abf6ce3fe0e050e141c8463873f868f35aea50ca3"
+    },
+    {
+      "index": 97,
+      "timestamp": 3.233333,
+      "elapsed_seconds": 3.233333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000097_003.233333s.jpg",
+      "sha256": "8a9131d3e86f57bf0da24aff4490327cb649a7e6e4dc01e90ec8fb668243b4ed"
+    },
+    {
+      "index": 98,
+      "timestamp": 3.266667,
+      "elapsed_seconds": 3.266667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000098_003.266667s.jpg",
+      "sha256": "483511781ddc1fb2b4b40c9e81d613d5731e7192f16f9692b5181d2133216f24"
+    },
+    {
+      "index": 99,
+      "timestamp": 3.3,
+      "elapsed_seconds": 3.3,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000099_003.300000s.jpg",
+      "sha256": "800fe977ca0d3e487c47f57888e908f4e00d77ae07e635564d039fe10f3d6218"
+    },
+    {
+      "index": 100,
+      "timestamp": 3.333333,
+      "elapsed_seconds": 3.333333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000100_003.333333s.jpg",
+      "sha256": "a0bdb4bffe64144204889bc7f6cba7e19ce30decb8d12d55368b370ea766790a"
+    },
+    {
+      "index": 101,
+      "timestamp": 3.366667,
+      "elapsed_seconds": 3.366667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000101_003.366667s.jpg",
+      "sha256": "31011472965dd9ad24fb2d43484569f06fa0e81ca06494f17b319c84bed361fa"
+    },
+    {
+      "index": 102,
+      "timestamp": 3.4,
+      "elapsed_seconds": 3.4,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000102_003.400000s.jpg",
+      "sha256": "5ed4d468ed89eba046bc0427458326378e3a6261a1d755e5f8e221464213fb1f"
+    },
+    {
+      "index": 104,
+      "timestamp": 3.466667,
+      "elapsed_seconds": 3.466667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000104_003.466667s.jpg",
+      "sha256": "77021e1058dccec45431e79de57564278d1d46f9278b071ba8fb917a94953a1e"
+    },
+    {
+      "index": 110,
+      "timestamp": 3.666667,
+      "elapsed_seconds": 3.666667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000110_003.666667s.jpg",
+      "sha256": "342a6c693ccc0bedf603c851cb6cf1b84493d01c84eb02c6457ec9e4c5271c46"
+    },
+    {
+      "index": 117,
+      "timestamp": 3.9,
+      "elapsed_seconds": 3.9,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000117_003.900000s.jpg",
+      "sha256": "aa4206557452a952359fa24f3a4cbe22fb60de050fdd10029cedad01bfafae78"
+    },
+    {
+      "index": 123,
+      "timestamp": 4.1,
+      "elapsed_seconds": 4.1,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000123_004.100000s.jpg",
+      "sha256": "ac1f90d6d7429bf785958130471228616bd75c8a56f9fe673ceab4a3a18bf176"
+    },
+    {
+      "index": 124,
+      "timestamp": 4.133333,
+      "elapsed_seconds": 4.133333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000124_004.133333s.jpg",
+      "sha256": "efb93d59ab73a241e5c460bac7a44f15d2d7386388c344ddb33e0027e708b6c0"
+    },
+    {
+      "index": 125,
+      "timestamp": 4.166667,
+      "elapsed_seconds": 4.166667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000125_004.166667s.jpg",
+      "sha256": "f6a0785682b2bff1fc20211fbaf3ac36a38451d3544b988e9138920636d1b082"
+    },
+    {
+      "index": 127,
+      "timestamp": 4.233333,
+      "elapsed_seconds": 4.233333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000127_004.233333s.jpg",
+      "sha256": "221c6848c23a3d55ace2ffee7739d4c8668603e085bf64f0941bec5c97ffd66a"
+    },
+    {
+      "index": 128,
+      "timestamp": 4.266667,
+      "elapsed_seconds": 4.266667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000128_004.266667s.jpg",
+      "sha256": "428f6d799c5f09d0f9473d8023dc8a359f5c1c66badddb32e2d5adbd1e2bb68b"
+    },
+    {
+      "index": 131,
+      "timestamp": 4.366667,
+      "elapsed_seconds": 4.366667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000131_004.366667s.jpg",
+      "sha256": "8bcbb1840c9b6d66ba0d51530520170812a0eac499d685eb49589888842ab010"
+    },
+    {
+      "index": 138,
+      "timestamp": 4.6,
+      "elapsed_seconds": 4.6,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000138_004.600000s.jpg",
+      "sha256": "357fc0a898702cfe51be70a6777426c8a98a399111501ec92c62a2f94143e66d"
+    },
+    {
+      "index": 145,
+      "timestamp": 4.833333,
+      "elapsed_seconds": 4.833333,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000145_004.833333s.jpg",
+      "sha256": "bac13f78f5973f6d370225d32288c0bbe9897234abb21e00b66ce12871177c6d"
+    },
+    {
+      "index": 149,
+      "timestamp": 4.966667,
+      "elapsed_seconds": 4.966667,
+      "path": "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/frames/frame_000149_004.966667s.jpg",
+      "sha256": "ede100e148aa3211f253841ad5a742eb18cdf51c53f6617f44f7d35ab17b7ef3"
+    }
+  ],
+  "contact_sheets": [
+    "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/contact_01.jpg",
+    "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/contact_02.jpg",
+    "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/contact_03.jpg",
+    "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/contact_04.jpg",
+    "制作任务/030_1123_8_2662六色卡点/审核记录/直出核验_v001/contact_05.jpg"
+  ],
+  "visual_review": "recorded separately after viewing"
+}

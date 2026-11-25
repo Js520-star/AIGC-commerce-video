@@ -1,0 +1,92 @@
+{
+  "ruleRead": {
+    "readAt": "2026-11-24T11:03:41.5399180+08:00",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "path": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "path": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "path": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "path": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "path": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "path": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      }
+    ]
+  },
+  "userObservation": "交付版有点卡帧，原视频没有这种感觉",
+  "source": "制作任务/041_1124_三个_2662六色/生成视频/2662_窗前六色_Wan3直出_v001.mp4",
+  "previousVersion": "制作任务/041_1124_三个_2662六色/生成视频/2662_窗前六色卡点_v001.mp4",
+  "result": {
+    "id": "2662",
+    "base": "制作任务/041_1124_三个_2662六色",
+    "dest": "制作任务/041_1124_三个_2662六色/生成视频/2662_窗前六色卡点_顺帧_v002.mp4",
+    "qa": "制作任务/041_1124_三个_2662六色/审核记录/顺帧版证据_v002",
+    "metrics": {
+      "old": {
+        "count": 108,
+        "near_repeats_inside_color": 34,
+        "median_inside_color": 1.4360279733959311
+      },
+      "new": {
+        "count": 108,
+        "near_repeats_inside_color": 0,
+        "median_inside_color": 1.7943564162754304
+      },
+      "cut_frames": [
+        0,
+        18,
+        36,
+        54,
+        72,
+        90
+      ],
+      "audio_copy": true
+    },
+    "check": {
+      "source": {
+        "path": "制作任务/041_1124_三个_2662六色/生成视频/2662_窗前六色卡点_顺帧_v002.mp4",
+        "bytes": 845086,
+        "sha256": "880bd0502c0a0e03ebf5898b6cb1d5239cc71b0ffdd3b93204db67c09209bd6f",
+        "duration_seconds": 3.6,
+        "fps": 30,
+        "width": 480,
+        "height": 854,
+        "video_codec": "h264",
+        "has_audio": true,
+        "audio_codecs": [
+          "aac"
+        ]
+      },
+      "decode": {
+        "status": "passed",
+        "video_frames": 108,
+        "audio_streams": 1
+      },
+      "audio": "SHA256=c616e7d7ba177a6332aebebfc9cb48fbb02ebd66eb4bdd7e5630b91c8f5c226b"
+    }
+  },
+  "method": "使用原版同色动作的相邻实帧做双向光流补帧。按旧版6色段、0.6秒切点和108帧长度重新编码，音轨原样流复制。",
+  "freeLocalEdit": true,
+  "uploadsPerformed": false,
+  "generationPerformed": false,
+  "visualNotes": "已查看两张抽帧合图。第四和第五色为原生成近景，切回全身仍有景别变化。"
+}

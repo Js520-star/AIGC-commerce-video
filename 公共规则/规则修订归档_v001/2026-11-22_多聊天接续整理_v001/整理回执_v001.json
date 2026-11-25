@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-22",
+  "timezone": "Asia/Shanghai",
+  "scope": "本地入口与接续整理，无媒体上传、生成或新聊天",
+  "root": "C:\\AIGC带货视频复刻",
+  "originalAgentsBytes": 9704,
+  "originalAgentsSha256": "6c70f7591e38615172f4e43e6ea114d54518f2b99af1278c616eeaf17ba29875",
+  "archivedAgents": "公共规则\\规则修订归档_v001\\2026-11-22_多聊天接续整理_v001\\AGENTS_整理前_v001.md",
+  "currentAgentsBytes": 4648,
+  "tasks": [
+    {
+      "task": "001实验任务",
+      "statusSnapshot": "历史A/B已存在；对白仍有待核",
+      "entry": "制作任务/001实验任务/审核记录/历史接续_v001.md",
+      "savedMp4Count": 2
+    },
+    {
+      "task": "002试跑_11",
+      "statusSnapshot": "已有成片；后续提出对白少/字幕等问题，未登记全部验收",
+      "entry": "制作任务/002试跑_11/审核记录/1111_试跑问题_v001.md",
+      "savedMp4Count": 1
+    },
+    {
+      "task": "003试跑_22",
+      "statusSnapshot": "已保存12秒/13秒版本；旧版用户确认漏“一样”，以最新复核为准",
+      "entry": "制作任务/003试跑_22/审核记录/22_成片本地复核_v005.md",
+      "savedMp4Count": 2
+    },
+    {
+      "task": "004试跑_333",
+      "statusSnapshot": "已有16秒成片，最新接续记待用户成片反馈",
+      "entry": "制作任务/004试跑_333/审核记录/333_接续入口_v004.md",
+      "savedMp4Count": 1
+    },
+    {
+      "task": "005试跑_7_2662",
+      "statusSnapshot": "已生成；006接续记第一批2662用户已验收，005旧入口仍停留送审，不据此重生",
+      "entry": "制作任务/005试跑_7_2662/审核记录/7_接续入口_v001.md",
+      "savedMp4Count": 1
+    },
+    {
+      "task": "006试跑_7_9655",
+      "statusSnapshot": "已有18秒成片，最新记录待用户验收",
+      "entry": "制作任务/006试跑_7_9655/审核记录/7_接续入口_v003.md",
+      "savedMp4Count": 1
+    },
+    {
+      "task": "007试跑_8_9655",
+      "statusSnapshot": "v002用户接受，后半切镜小偏差可用，不再重生",
+      "entry": "制作任务/007试跑_8_9655/审核记录/8_接续入口_v004.md",
+      "savedMp4Count": 2
+    },
+    {
+      "task": "008试跑_9_9655",
+      "statusSnapshot": "已有17秒成片，待用户验收",
+      "entry": "制作任务/008试跑_9_9655/审核记录/9_接续入口_v001.md",
+      "savedMp4Count": 1
+    },
+    {
+      "task": "009试跑_12_9655",
+      "statusSnapshot": "已有17秒成片，待用户验收",
+      "entry": "制作任务/009试跑_12_9655/审核记录/12_接续入口_v001.md",
+      "savedMp4Count": 1
+    },
+    {
+      "task": "010试跑_1120_9655",
+      "statusSnapshot": "22秒v002用户“没毛病”，旧v001对白错位留档",
+      "entry": "制作任务/010试跑_1120_9655/审核记录/1120_接续入口_v005.md",
+      "savedMp4Count": 2
+    },
+    {
+      "task": "011试跑_1120_1016",
+      "statusSnapshot": "已有22秒成片，待用户验收；拿入过程部分遮挡",
+      "entry": "制作任务/011试跑_1120_1016/审核记录/1120_接续入口_v003.md",
+      "savedMp4Count": 1
+    },
+    {
+      "task": "012试跑_AI1120_9655",
+      "statusSnapshot": "已有16秒成片，待用户评价；腰部动作及末句有待核",
+      "entry": "制作任务/012试跑_AI1120_9655/审核记录/AI1120_接续入口_v001.md",
+      "savedMp4Count": 1
+    },
+    {
+      "task": "013试跑_AI1120_1016",
+      "statusSnapshot": "人物4成片v002已有；后腰圆标为已知错误，非全部通过",
+      "entry": "制作任务/013试跑_AI1120_1016/审核记录/AI1120_接续入口_v004.md",
+      "savedMp4Count": 2
+    },
+    {
+      "task": "014试跑_爱哭的1120_9655",
+      "statusSnapshot": "已有22秒成片，待用户；腰口动作变腿口、开头偏长",
+      "entry": "制作任务/014试跑_爱哭的1120_9655/审核记录/爱哭的1120_接续入口_v001.md",
+      "savedMp4Count": 1
+    },
+    {
+      "task": "015试跑_爱哭的1120_1016",
+      "statusSnapshot": "已有22秒成片；上身款式错误未修复，色差已接受",
+      "entry": "制作任务/015试跑_爱哭的1120_1016/审核记录/爱哭的1120_接续入口_v003.md",
+      "savedMp4Count": 1
+    },
+    {
+      "task": "016试跑_96555555555_9655",
+      "statusSnapshot": "13秒v003用户接受现版，读音/近景方向疑点保留，不再重生",
+      "entry": "制作任务/016试跑_96555555555_9655/审核记录/96555555555_接续入口_v005.md",
+      "savedMp4Count": 3
+    },
+    {
+      "task": "017分析_1122_3_1016卡点",
+      "statusSnapshot": "8秒六色v001用户观看通过，一次生成一条，不再重抽",
+      "entry": "制作任务/017分析_1122_3_1016卡点/审核记录/接续入口_v002.md",
+      "savedMp4Count": 1
+    }
+  ],
+  "savedMp4Versions": 24,
+  "newChatCreated": false,
+  "projectBindingChanged": false,
+  "paidTaskSubmitted": false,
+  "crossChatGenerationTested": false
+}

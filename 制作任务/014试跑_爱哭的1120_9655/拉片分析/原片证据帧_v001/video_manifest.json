@@ -1,0 +1,388 @@
+{
+  "manifest_version": "commerce-v001",
+  "source": {
+    "path": "制作任务/014试跑_爱哭的1120_9655/原始素材/9655 1016 爱哭的.mp4",
+    "bytes": 24120859,
+    "sha256": "759a6b4541f01be3c3a160523e4f14422a7e1e7b46b7e85d6a012fdf5e6dcdc5",
+    "duration_seconds": 21.966667,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "Main",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 1080,
+      "height": 1920,
+      "coded_width": 1080,
+      "coded_height": 1920,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 1,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "9:16",
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/30",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 659,
+      "duration": "21.966667",
+      "bit_rate": "8578898",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "659",
+      "extradata_size": 55,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "creation_time": "2026-11-20T03:43:27.000000Z",
+        "modification_time": "2026-11-20T03:43:28.000000Z",
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "sample_fmt": "fltp",
+      "sample_rate": "44100",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 0,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/44100",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 969715,
+      "duration": "21.989002",
+      "bit_rate": "196388",
+      "nb_frames": "948",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "creation_time": "2026-11-20T03:43:27.000000Z",
+        "modification_time": "2026-11-20T03:43:28.000000Z",
+        "language": "und",
+        "handler_name": "SoundHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    }
+  ],
+  "container_duration_seconds": 21.989002,
+  "full_decode": {
+    "status": "passed",
+    "video_frames": 659,
+    "audio_streams": 1
+  },
+  "sampling": {
+    "interval_seconds": 1.0,
+    "scene_threshold": 0.3,
+    "scene_candidates_seconds": [
+      0.1,
+      2.8,
+      6.066667,
+      8.4,
+      13.233333,
+      17.366667,
+      18.266667,
+      20.866667
+    ],
+    "dense_windows_seconds": [],
+    "dense_interval_seconds": 0.25
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "elapsed_seconds": 0.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000000_000.000000s.jpg",
+      "sha256": "41eb74b5ccccf88e0b4d22200600e370d1caa2f147d284fff13119c0670403ed"
+    },
+    {
+      "index": 3,
+      "timestamp": 0.1,
+      "elapsed_seconds": 0.1,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000003_000.100000s.jpg",
+      "sha256": "5feccc0ee26591d9f9612977aa0e8fc401f28fb65d8f954aae7f1b3087403be1"
+    },
+    {
+      "index": 30,
+      "timestamp": 1.0,
+      "elapsed_seconds": 1.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000030_001.000000s.jpg",
+      "sha256": "bc328dd729a339bfb078f302bdd24e4ae28c0eca2ffbc10336359a90f2a9f7d2"
+    },
+    {
+      "index": 60,
+      "timestamp": 2.0,
+      "elapsed_seconds": 2.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000060_002.000000s.jpg",
+      "sha256": "47e02b1ca33ee4e7773cd8cfd0f1c1b67ba0f99066eb831a5c185c4267753427"
+    },
+    {
+      "index": 84,
+      "timestamp": 2.8,
+      "elapsed_seconds": 2.8,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000084_002.800000s.jpg",
+      "sha256": "4773553ec64a3df73ed2b082c25986b7b7af7b53bd4e49e2d7fe0a74fd77bf19"
+    },
+    {
+      "index": 90,
+      "timestamp": 3.0,
+      "elapsed_seconds": 3.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000090_003.000000s.jpg",
+      "sha256": "6bc20604bc9e78559b6ac1df67581727ff9be1ac103df42922a123e2cef288e6"
+    },
+    {
+      "index": 120,
+      "timestamp": 4.0,
+      "elapsed_seconds": 4.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000120_004.000000s.jpg",
+      "sha256": "56aee83d6276a9e1ba85053693e605d98afb64d7da90d8c2527ac436dcf47c0f"
+    },
+    {
+      "index": 150,
+      "timestamp": 5.0,
+      "elapsed_seconds": 5.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000150_005.000000s.jpg",
+      "sha256": "cdbc69a1993d10b3a20854346c0628922a0134230d0ff98ab07ef853a86eeec5"
+    },
+    {
+      "index": 180,
+      "timestamp": 6.0,
+      "elapsed_seconds": 6.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000180_006.000000s.jpg",
+      "sha256": "c45c05c6fd87cf8f0767e94032984c69b21680e5ba9fc3ccbefa484aac943b16"
+    },
+    {
+      "index": 182,
+      "timestamp": 6.066667,
+      "elapsed_seconds": 6.066667,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000182_006.066667s.jpg",
+      "sha256": "ae691c30a6aca4cec01f9cd55efe5b95485895e57ca5a23b0fa3fabc859bcd0a"
+    },
+    {
+      "index": 210,
+      "timestamp": 7.0,
+      "elapsed_seconds": 7.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000210_007.000000s.jpg",
+      "sha256": "e508ae16b506a8f9cf9aa4927eea7d84c952347481efc6f97b09785edf2bcf61"
+    },
+    {
+      "index": 240,
+      "timestamp": 8.0,
+      "elapsed_seconds": 8.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000240_008.000000s.jpg",
+      "sha256": "327116c2ca776613f454279c38e686560e5779a078ec7230c5b977d7b6397e78"
+    },
+    {
+      "index": 252,
+      "timestamp": 8.4,
+      "elapsed_seconds": 8.4,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000252_008.400000s.jpg",
+      "sha256": "5fe962de9ebbcecf540b66d00c112b6713e0bd7407abe02967a9a22889cab2c1"
+    },
+    {
+      "index": 270,
+      "timestamp": 9.0,
+      "elapsed_seconds": 9.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000270_009.000000s.jpg",
+      "sha256": "9b515b1ad2e90ed5074f0d32a87039e50b0f560935d93fbdbbe603821d11d919"
+    },
+    {
+      "index": 300,
+      "timestamp": 10.0,
+      "elapsed_seconds": 10.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000300_010.000000s.jpg",
+      "sha256": "b4450b3ba67379f0223e21e0a4c2795a5be95cc57a4229af3bc3b1453501d64b"
+    },
+    {
+      "index": 330,
+      "timestamp": 11.0,
+      "elapsed_seconds": 11.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000330_011.000000s.jpg",
+      "sha256": "1d69fb22311ae946195979a1b1763c9c106a712470ad471ed18e4a0bd4111c1c"
+    },
+    {
+      "index": 360,
+      "timestamp": 12.0,
+      "elapsed_seconds": 12.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000360_012.000000s.jpg",
+      "sha256": "270f21e554280b280ed8322c700711b78aa1f91962b5dee46f4b4f1542f6ac8b"
+    },
+    {
+      "index": 390,
+      "timestamp": 13.0,
+      "elapsed_seconds": 13.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000390_013.000000s.jpg",
+      "sha256": "af969d14e0dfab885888beba50656ac8967489c74091aa97d79546b1ffaa1fe1"
+    },
+    {
+      "index": 397,
+      "timestamp": 13.233333,
+      "elapsed_seconds": 13.233333,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000397_013.233333s.jpg",
+      "sha256": "10a1dba6f83f34606fd4f9cd2c25ce374472bbc6427161f0370ed5881091a702"
+    },
+    {
+      "index": 420,
+      "timestamp": 14.0,
+      "elapsed_seconds": 14.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000420_014.000000s.jpg",
+      "sha256": "fe505a6a8a1a217481f52fb737ae4f93dade21496b026ba069abc36a3ed37a5c"
+    },
+    {
+      "index": 450,
+      "timestamp": 15.0,
+      "elapsed_seconds": 15.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000450_015.000000s.jpg",
+      "sha256": "935fe93c8b68da4979305282155e02729e6ae5ef431cef86d1b594de57b94b71"
+    },
+    {
+      "index": 480,
+      "timestamp": 16.0,
+      "elapsed_seconds": 16.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000480_016.000000s.jpg",
+      "sha256": "6032afe01ccb36582de46929458bc0122183929b9a2fd51352b3a40c14b67679"
+    },
+    {
+      "index": 510,
+      "timestamp": 17.0,
+      "elapsed_seconds": 17.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000510_017.000000s.jpg",
+      "sha256": "e8b1bbab4d264efb837b43af07a1da71e88e33559aabebead1921e83a90106ae"
+    },
+    {
+      "index": 521,
+      "timestamp": 17.366667,
+      "elapsed_seconds": 17.366667,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000521_017.366667s.jpg",
+      "sha256": "b0fffdaf86f1d86ed51856a7fab219eb012bfe4a78c762b8a33e245db6b6c26c"
+    },
+    {
+      "index": 540,
+      "timestamp": 18.0,
+      "elapsed_seconds": 18.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000540_018.000000s.jpg",
+      "sha256": "7a30d3a0d03db6b22293c8b59c983907da5762a0025e563f400d112c56354c9e"
+    },
+    {
+      "index": 548,
+      "timestamp": 18.266667,
+      "elapsed_seconds": 18.266667,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000548_018.266667s.jpg",
+      "sha256": "ab33926f099c7178343f4b2886cb00bf6468e633bae8de002cb994eed8c798ae"
+    },
+    {
+      "index": 570,
+      "timestamp": 19.0,
+      "elapsed_seconds": 19.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000570_019.000000s.jpg",
+      "sha256": "26b0a0910ace1d2b10707528240d1fd5d463c9588f84f872812e53b1320c6c84"
+    },
+    {
+      "index": 600,
+      "timestamp": 20.0,
+      "elapsed_seconds": 20.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000600_020.000000s.jpg",
+      "sha256": "9d6f3bff65f5d889f9d90e8036a2cc82c407ef82aa1ec7d2cff4f7a26dc88480"
+    },
+    {
+      "index": 626,
+      "timestamp": 20.866667,
+      "elapsed_seconds": 20.866667,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000626_020.866667s.jpg",
+      "sha256": "ed095a8a63223a3503ba2e399bc33d2226eaa1fdeb11f5b3362a6945167ebd89"
+    },
+    {
+      "index": 630,
+      "timestamp": 21.0,
+      "elapsed_seconds": 21.0,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000630_021.000000s.jpg",
+      "sha256": "c417ddfcdc3654ad3988b4f20ee0258c33afee94fb3200cbe4f6b35728a719ac"
+    },
+    {
+      "index": 658,
+      "timestamp": 21.933333,
+      "elapsed_seconds": 21.933333,
+      "path": "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/frames/frame_000658_021.933333s.jpg",
+      "sha256": "e0cda8372b2763d62a82ad7d4d799b35b93fff53c16faa3aecfda7f0260f3fbd"
+    }
+  ],
+  "contact_sheets": [
+    "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/contact_01.jpg",
+    "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/contact_02.jpg",
+    "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/contact_03.jpg",
+    "制作任务/014试跑_爱哭的1120_9655/拉片分析/原片证据帧_v001/contact_04.jpg"
+  ],
+  "visual_review": "recorded separately after viewing"
+}

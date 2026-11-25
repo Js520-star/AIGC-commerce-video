@@ -1,0 +1,83 @@
+{
+  "method": "本地 GrowASR ONNX / NumPy Mel 滤波，近似词元时间",
+  "humanListening": false,
+  "text": "多多浪费啊以前三位数现在两位数拍一发五",
+  "tokens": [
+    {
+      "token": "多",
+      "timeApproxSeconds": 0.04
+    },
+    {
+      "token": "多",
+      "timeApproxSeconds": 0.2
+    },
+    {
+      "token": "浪",
+      "timeApproxSeconds": 0.4
+    },
+    {
+      "token": "费",
+      "timeApproxSeconds": 0.6
+    },
+    {
+      "token": "啊",
+      "timeApproxSeconds": 0.88
+    },
+    {
+      "token": "以",
+      "timeApproxSeconds": 1.2
+    },
+    {
+      "token": "前",
+      "timeApproxSeconds": 1.36
+    },
+    {
+      "token": "三",
+      "timeApproxSeconds": 1.56
+    },
+    {
+      "token": "位",
+      "timeApproxSeconds": 1.72
+    },
+    {
+      "token": "数",
+      "timeApproxSeconds": 1.88
+    },
+    {
+      "token": "现",
+      "timeApproxSeconds": 2.16
+    },
+    {
+      "token": "在",
+      "timeApproxSeconds": 2.28
+    },
+    {
+      "token": "两",
+      "timeApproxSeconds": 2.48
+    },
+    {
+      "token": "位",
+      "timeApproxSeconds": 2.6
+    },
+    {
+      "token": "数",
+      "timeApproxSeconds": 2.8
+    },
+    {
+      "token": "拍",
+      "timeApproxSeconds": 3.08
+    },
+    {
+      "token": "一",
+      "timeApproxSeconds": 3.28
+    },
+    {
+      "token": "发",
+      "timeApproxSeconds": 3.4
+    },
+    {
+      "token": "五",
+      "timeApproxSeconds": 3.56
+    }
+  ]
+}

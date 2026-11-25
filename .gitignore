@@ -1,0 +1,11 @@
+# Local caches and credentials
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+.env.*
+credentials.json
+cookies.json
+*.pem
+*.p12

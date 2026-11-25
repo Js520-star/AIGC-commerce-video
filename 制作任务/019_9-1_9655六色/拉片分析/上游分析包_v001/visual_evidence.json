@@ -1,0 +1,72 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "第一色开场，双手抓住外裤",
+    "caption_en": "First color opens with both hands gripping the jeans",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\019_9-1_9655六色\\拉片分析\\上游分析包_v001\\evidence_frames\\E01_000000.000s.jpg",
+    "sha256": "04e5b883a5110219cbbb5802ee787c402a8e44b6ae176918808e43d6d9ac54a2"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S01",
+    "timestamp": 0.3,
+    "role": "action",
+    "caption_zh": "向外下方拉裤腰，实际关键帧底图",
+    "caption_en": "Outward and downward pull, actual base for keyframe",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\019_9-1_9655六色\\拉片分析\\上游分析包_v001\\evidence_frames\\E02_000000.300s.jpg",
+    "sha256": "43dc094d64bef469a769b66689da30614020784a98cdaa2fd46eef616645ca28"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S01",
+    "timestamp": 0.6,
+    "role": "pre-cut",
+    "caption_zh": "第一色稳定清楚",
+    "caption_en": "First color holds clearly",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\019_9-1_9655六色\\拉片分析\\上游分析包_v001\\evidence_frames\\E03_000000.600s.jpg",
+    "sha256": "2305d55b82f330e9eaf683e36a2a810781efc87d4ce95b4f8d3728368b615c97"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S02",
+    "timestamp": 0.9,
+    "role": "cut",
+    "caption_zh": "硬切第二色，双手同样抓持",
+    "caption_en": "Hard cut to color two, similar grip",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\019_9-1_9655六色\\拉片分析\\上游分析包_v001\\evidence_frames\\E04_000000.900s.jpg",
+    "sha256": "2b1d23997cad06ba5e6d0141e69a41b23377a2f60ee4b0cc8f7046bd4d7bd6fa"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S02",
+    "timestamp": 1.5,
+    "role": "pre-cut",
+    "caption_zh": "黑色段末，手与外裤留在大腿上",
+    "caption_en": "End of the black segment, hands and jeans stay at the thighs",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\019_9-1_9655六色\\拉片分析\\上游分析包_v001\\evidence_frames\\E05_000001.500s.jpg",
+    "sha256": "898c6ba8272514dcd1d4b9c2c1ab058ca8f79e4d3370be8403e9c3c998055cae"
+  },
+  {
+    "id": "E06",
+    "shot_id": "S03",
+    "timestamp": 1.6,
+    "role": "cut",
+    "caption_zh": "硬切第三色，正面构图延续",
+    "caption_en": "Hard cut to color three, same front-view framing",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\019_9-1_9655六色\\拉片分析\\上游分析包_v001\\evidence_frames\\E06_000001.600s.jpg",
+    "sha256": "a4b65d4eaca6d1832eeddd0a2759c1de5b1541513246c0cb13861e09e38b5e71"
+  },
+  {
+    "id": "E07",
+    "shot_id": "S03",
+    "timestamp": 2.2,
+    "role": "ending",
+    "caption_zh": "第三色收稳",
+    "caption_en": "Stable final pose in the third color",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\019_9-1_9655六色\\拉片分析\\上游分析包_v001\\evidence_frames\\E07_000002.200s.jpg",
+    "sha256": "7c186771480032d2737a6f053aa24eb8222dc054183517c27a5b6fb2af7fbec6"
+  }
+]

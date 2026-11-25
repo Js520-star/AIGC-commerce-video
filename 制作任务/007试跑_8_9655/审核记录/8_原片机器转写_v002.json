@@ -1,0 +1,331 @@
+{
+  "engine": "Local GrowASR ONNX CPU / approximate NumPy features / greedy CTC",
+  "text": "妈你在干嘛呢没事没事儿媳妇你别看哎呀跟你说了不要看你疯了买这么好每一点暖绒收裤现在每一点直播间双十一大促买一条到手五条价格特别划算这么划算那我赶紧再给你多囤一点",
+  "tokens": [
+    {
+      "token": "妈",
+      "timeSeconds": 0.68
+    },
+    {
+      "token": "你",
+      "timeSeconds": 0.92
+    },
+    {
+      "token": "在",
+      "timeSeconds": 1.04
+    },
+    {
+      "token": "干",
+      "timeSeconds": 1.16
+    },
+    {
+      "token": "嘛",
+      "timeSeconds": 1.28
+    },
+    {
+      "token": "呢",
+      "timeSeconds": 1.44
+    },
+    {
+      "token": "没",
+      "timeSeconds": 2
+    },
+    {
+      "token": "事",
+      "timeSeconds": 2.12
+    },
+    {
+      "token": "没",
+      "timeSeconds": 2.24
+    },
+    {
+      "token": "事",
+      "timeSeconds": 2.36
+    },
+    {
+      "token": "儿",
+      "timeSeconds": 2.6
+    },
+    {
+      "token": "媳",
+      "timeSeconds": 2.76
+    },
+    {
+      "token": "妇",
+      "timeSeconds": 2.92
+    },
+    {
+      "token": "你",
+      "timeSeconds": 3.12
+    },
+    {
+      "token": "别",
+      "timeSeconds": 3.24
+    },
+    {
+      "token": "看",
+      "timeSeconds": 3.4
+    },
+    {
+      "token": "哎",
+      "timeSeconds": 3.8
+    },
+    {
+      "token": "呀",
+      "timeSeconds": 4.04
+    },
+    {
+      "token": "跟",
+      "timeSeconds": 4.24
+    },
+    {
+      "token": "你",
+      "timeSeconds": 4.4
+    },
+    {
+      "token": "说",
+      "timeSeconds": 4.6
+    },
+    {
+      "token": "了",
+      "timeSeconds": 4.76
+    },
+    {
+      "token": "不",
+      "timeSeconds": 4.92
+    },
+    {
+      "token": "要",
+      "timeSeconds": 5.04
+    },
+    {
+      "token": "看",
+      "timeSeconds": 5.24
+    },
+    {
+      "token": "你",
+      "timeSeconds": 5.8
+    },
+    {
+      "token": "疯",
+      "timeSeconds": 5.96
+    },
+    {
+      "token": "了",
+      "timeSeconds": 6.2
+    },
+    {
+      "token": "买",
+      "timeSeconds": 6.64
+    },
+    {
+      "token": "这",
+      "timeSeconds": 6.84
+    },
+    {
+      "token": "么",
+      "timeSeconds": 6.96
+    },
+    {
+      "token": "好",
+      "timeSeconds": 7.08
+    },
+    {
+      "token": "每",
+      "timeSeconds": 7.32
+    },
+    {
+      "token": "一",
+      "timeSeconds": 7.48
+    },
+    {
+      "token": "点",
+      "timeSeconds": 7.64
+    },
+    {
+      "token": "暖",
+      "timeSeconds": 7.8
+    },
+    {
+      "token": "绒",
+      "timeSeconds": 7.96
+    },
+    {
+      "token": "收",
+      "timeSeconds": 8.12
+    },
+    {
+      "token": "裤",
+      "timeSeconds": 8.32
+    },
+    {
+      "token": "现",
+      "timeSeconds": 8.76
+    },
+    {
+      "token": "在",
+      "timeSeconds": 8.88
+    },
+    {
+      "token": "每",
+      "timeSeconds": 9.04
+    },
+    {
+      "token": "一",
+      "timeSeconds": 9.12
+    },
+    {
+      "token": "点",
+      "timeSeconds": 9.24
+    },
+    {
+      "token": "直",
+      "timeSeconds": 9.36
+    },
+    {
+      "token": "播",
+      "timeSeconds": 9.48
+    },
+    {
+      "token": "间",
+      "timeSeconds": 9.6
+    },
+    {
+      "token": "双",
+      "timeSeconds": 9.8
+    },
+    {
+      "token": "十",
+      "timeSeconds": 9.96
+    },
+    {
+      "token": "一",
+      "timeSeconds": 10.08
+    },
+    {
+      "token": "大",
+      "timeSeconds": 10.2
+    },
+    {
+      "token": "促",
+      "timeSeconds": 10.36
+    },
+    {
+      "token": "买",
+      "timeSeconds": 10.64
+    },
+    {
+      "token": "一",
+      "timeSeconds": 10.8
+    },
+    {
+      "token": "条",
+      "timeSeconds": 10.92
+    },
+    {
+      "token": "到",
+      "timeSeconds": 11.08
+    },
+    {
+      "token": "手",
+      "timeSeconds": 11.24
+    },
+    {
+      "token": "五",
+      "timeSeconds": 11.4
+    },
+    {
+      "token": "条",
+      "timeSeconds": 11.52
+    },
+    {
+      "token": "价",
+      "timeSeconds": 11.76
+    },
+    {
+      "token": "格",
+      "timeSeconds": 11.88
+    },
+    {
+      "token": "特",
+      "timeSeconds": 12
+    },
+    {
+      "token": "别",
+      "timeSeconds": 12.12
+    },
+    {
+      "token": "划",
+      "timeSeconds": 12.28
+    },
+    {
+      "token": "算",
+      "timeSeconds": 12.4
+    },
+    {
+      "token": "这",
+      "timeSeconds": 12.68
+    },
+    {
+      "token": "么",
+      "timeSeconds": 12.8
+    },
+    {
+      "token": "划",
+      "timeSeconds": 12.96
+    },
+    {
+      "token": "算",
+      "timeSeconds": 13.08
+    },
+    {
+      "token": "那",
+      "timeSeconds": 13.36
+    },
+    {
+      "token": "我",
+      "timeSeconds": 13.52
+    },
+    {
+      "token": "赶",
+      "timeSeconds": 13.64
+    },
+    {
+      "token": "紧",
+      "timeSeconds": 13.76
+    },
+    {
+      "token": "再",
+      "timeSeconds": 13.92
+    },
+    {
+      "token": "给",
+      "timeSeconds": 14.04
+    },
+    {
+      "token": "你",
+      "timeSeconds": 14.16
+    },
+    {
+      "token": "多",
+      "timeSeconds": 14.28
+    },
+    {
+      "token": "囤",
+      "timeSeconds": 14.44
+    },
+    {
+      "token": "一",
+      "timeSeconds": 14.6
+    },
+    {
+      "token": "点",
+      "timeSeconds": 14.72
+    }
+  ],
+  "sourceFile": "制作任务/007试跑_8_9655/原始素材/8_v002.mp4",
+  "limitations": [
+    "机器转写不是人工听辨，未用TXT补写识别缺口",
+    "词元时间近似；说话者由画面与剧情辅助标注，非独立声纹识别"
+  ]
+}

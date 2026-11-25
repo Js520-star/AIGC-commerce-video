@@ -1,0 +1,22 @@
+{
+  "method": "GrowASR v2 CTC, local CPU, approximate timestamps, machine evidence only",
+  "text": " ONE TWO THREE FOUR",
+  "tokens": [
+    {
+      "approx_s": 0.04,
+      "text": " ONE"
+    },
+    {
+      "approx_s": 0.64,
+      "text": " TWO"
+    },
+    {
+      "approx_s": 1.28,
+      "text": " THREE"
+    },
+    {
+      "approx_s": 1.92,
+      "text": " FOUR"
+    }
+  ]
+}

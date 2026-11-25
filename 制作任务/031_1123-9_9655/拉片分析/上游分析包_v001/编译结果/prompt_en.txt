@@ -1,0 +1,7 @@
+English Positive Prompt
+
+Natural vertical bedroom dialogue in four cuts: opening two-shot, male reaction, one real white SKU pouch picked up from the tabletop, and a return two-shot where the man places his mug down before retrieving and tapping a black phone. Preserve clothing and the distinctive waistband. No captions or promotional overlays.
+
+English Negative Prompt
+
+No extra people or captions, no old purple pouch, no disappearing mug, no doubled waistband.

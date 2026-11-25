@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-23",
+  "projectId": "2fa39a668c824e3688e058dbc4273d21",
+  "nodeId": "v-CJ3K29CJel",
+  "nodeName": "11.23/9 1016 浅灰｜床边对话",
+  "resourceId": "res_bfe9e6ff5b2b4a038582c2fe64bd01fc",
+  "taskId": "20261123152003573637450",
+  "durationSec": 12.029,
+  "generationState": "complete",
+  "localDownloadConfirmed": false,
+  "deliveryOperationId": "wop_11369691e915cce4b8943baacd0282fed59ad79ffe53b34c5008ef7368ff02b7",
+  "deliveryOperationState": "unknown",
+  "errorCode": "DELIVERY_RESULT_INVALID",
+  "automaticResendAllowed": false,
+  "browserObservation": "内置浏览器未登录，画布链接跳回首页并显示注册/登录；未能核实节点下载按钮。",
+  "canvasUrl": "https://www.liblib.tv/canvas?projectId=2fa39a668c824e3688e058dbc4273d21&spaceId=16813657&focusNodeId=v-CJ3K29CJel",
+  "note": "未重复生成、未重新派发下载处理、未替换为原始播放地址绕过原下载状态。"
+}

@@ -1,0 +1,27 @@
+{
+  "reason": "用户纠正：必须截原片关键画面作为编辑底图，不重新设计整个场景和机位",
+  "rejectedKeyframe": "关键帧/8_9655_婆媳开场_v001.png",
+  "oldVideoRequest": "已发请求遇Transport closed，受理结果未知；先恢复原任务，不追加视频",
+  "sourceFile": "原始素材/8_v002.mp4",
+  "selectedOriginalFrames": [
+    {
+      "state": "婆婆藏柜",
+      "timestamp": 0.0,
+      "path": "制作任务/007试跑_8_9655/拉片分析/原片证据帧_v004/frames/frame_000000_000.000000s.jpg",
+      "sha256": "23416e4227d6b55a20a9580db5b95de6de3959cbef88d3d6e07dadeddc509eea"
+    },
+    {
+      "state": "儿媳门口",
+      "timestamp": 0.8,
+      "path": "制作任务/007试跑_8_9655/拉片分析/原片证据帧_v004/frames/frame_000024_000.800000s.jpg",
+      "sha256": "e4ea1242bb7de00332e7d9efe552594a5d4e5206f64855ba66ae86e3629e3a32"
+    },
+    {
+      "state": "开柜后双人反应",
+      "timestamp": 5.4,
+      "path": "制作任务/007试跑_8_9655/拉片分析/原片证据帧_v004/frames/frame_000162_005.400000s.jpg",
+      "sha256": "d9d659fe8319eeee1035eb7db0f87ecc424a760d3af14691305ea1a691e363af"
+    }
+  ],
+  "plan": "分别以原图为编辑目标；保留机位、构图、站位、姿态、手势、视线、动作状态、空间结构，仅替换人物身份/服装、相应包装和背景外观；改好交用户看"
+}

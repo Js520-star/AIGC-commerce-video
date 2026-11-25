@@ -1,0 +1,70 @@
+{
+  "source": {
+    "path": "制作任务/005试跑_7_2662/原始素材/7.mp4",
+    "bytes": 22197530,
+    "sha256": "f922450bac554cb2e346527598230406a52be46d468f0e994bf6484c2c08cb30",
+    "duration_seconds": 18.033333,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "fullDecode": {
+    "status": "passed",
+    "video_frames": 541,
+    "audio_streams": 1
+  },
+  "extractedFramesV001": 25,
+  "extractedFramesV002": 73,
+  "viewedFramesV001": 25,
+  "viewedFramesV002": 73,
+  "viewedSheetsV001": [
+    1,
+    2,
+    3
+  ],
+  "viewedSheetsV002": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "denseRanges": [
+    [
+      2.5,
+      10.5
+    ],
+    [
+      11.0,
+      13.0
+    ]
+  ],
+  "audio": "AAC存在，但解码后288671个16kHz单声道采样全0；无可听原声，不做ASR或听辨通过声明。",
+  "keyframe": {
+    "file": "制作任务\\005试跑_7_2662\\关键帧\\7_2662_五袋开场_v001.png",
+    "bytes": 2660994,
+    "sha256": "a682afb1dcf1d391ebdfcfd6dfa9ad3953782eff8905145900a16bd5015fb75a",
+    "size": [
+      941,
+      1672
+    ],
+    "engine": "built-in ImageGen",
+    "viewed": true,
+    "status": "awaiting_user_review",
+    "checks": [
+      "人物位于画面左、后备箱右侧；双手持多袋白色软包装",
+      "仅包装出场，未提前拆袋或展产品",
+      "脸、盘发、米白吊带、深灰长裤与自有人物参考对应",
+      "包装呈薄而近方的草本初色白袋，未引用1016新包装",
+      "手持五层近似可辨，实际视频需检查袋数与连续性"
+    ]
+  }
+}

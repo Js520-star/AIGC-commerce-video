@@ -1,0 +1,51 @@
+{
+  "status": "generated_pending_user_review",
+  "style": "雾屿灰",
+  "source": {
+    "path": "制作任务/049_1124_333333_2662/原始素材/333333.mp4",
+    "sha256": "ff3e05739b507801c61defdfe9c5dd76d5e0b67714a29abd6ae8efe87492a34e"
+  },
+  "resultSource": "LibTV真实画布持久视频节点，保存原始生成MP4用于交付与核查",
+  "platform": {
+    "projectId": "d67b42de4e4b496c8842a2e8eac75f27",
+    "taskId": "20261124141703794177450",
+    "nodeId": "v-21MUaIdmqR",
+    "resourceId": "res_28551f552b0d473d93794bce238c8c43",
+    "idempotencyKey": "1124-333333-2662-wan-v001"
+  },
+  "keyframe": {
+    "taskId": "20261124140803882857450",
+    "nodeId": "i-IesUWR3gdk",
+    "resourceId": "res_e9cc3a21845c44d1822a7bc5e80e001c"
+  },
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "review": {
+    "action": "左侧开场已到画面左缘并走近，右侧约4秒转头。手机开场露出袋口，约7.6–8.4秒由右侧在原袋口附近抽离并举到胸前，右侧低头操作收尾。",
+    "product": "右侧灰色波浪蕾丝腰边在皮带和牛仔裤上缘之上，独立可见。掏手机时手短暂覆盖腰部局部，举机后重现。未安排裸品或包装镜头。",
+    "text": "全片抽帧未见字幕、额外叠字或平台标识。",
+    "continuity": "同一机位连续渐进，角色左右和各自外搭保持。开场比用户原片更早露左侧人物。",
+    "visualScope": "0.4秒全片间隔抽帧与首尾，实际查看26帧",
+    "audio": "机器转写覆盖完整问答和末句，品牌识别为“草本出色”，实际读音待听辨。",
+    "asrFile": "成片机器转写_v001.json",
+    "humanListening": false
+  },
+  "userAcceptance": "pending",
+  "technical": {
+    "file": "制作任务/049_1124_333333_2662/生成视频/2662_雾屿灰_健身房双人问答_v001.mp4",
+    "sha256": "f4d968e824fe249f9cbf7ca77fbf0333cc865e7b03c61d7fe8307d020e554697",
+    "bytes": 5070992,
+    "durationSeconds": 10.0,
+    "width": 480,
+    "height": 854,
+    "videoCodec": "h264",
+    "audioCodecs": [
+      "aac"
+    ],
+    "decode": {
+      "status": "passed",
+      "video_frames": 300,
+      "audio_streams": 1
+    }
+  }
+}

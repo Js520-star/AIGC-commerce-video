@@ -1,0 +1,12 @@
+{
+  "sku": "1016",
+  "project": "9959740a7d864a1fa8391d5a856cf264",
+  "status": "completed",
+  "task": "20261124112503984527450",
+  "node": "v-RQSiPj9dQu",
+  "resources": [
+    "res_0f263104ec1d4d20a0834532d5397d6f"
+  ],
+  "outcome": "SUCCEEDED",
+  "error": false
+}

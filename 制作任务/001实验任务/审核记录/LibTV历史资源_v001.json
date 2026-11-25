@@ -1,0 +1,203 @@
+{
+  "recordVersion": "v001",
+  "verifiedDate": "2026-11-18",
+  "projectId": "8955cfb61d9443a0836e175ef3888a86",
+  "projectName": "AIGC带货视频复刻｜001蕾丝奶霜白",
+  "projectDescription": "用户审核通过v002人物换装关键帧；Wan3.0，480P，15秒，9:16，有声，全能参考；B版提示词，保留用户六句定稿对白，画面无字幕。",
+  "projectRevision": "e5e82ebd0a3af9233f9ea443837583d70e31892569735486c95e66891e90c969",
+  "doctor": {
+    "status": "ready",
+    "environment": "prod",
+    "serviceVersion": "0.1.0",
+    "executionAdmission": {
+      "canvasRun": true,
+      "agentStart": true,
+      "videoSelection": true
+    }
+  },
+  "model": {
+    "model": "wanx3.0",
+    "confirmedSettings": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 15,
+      "enableSound": "on",
+      "count": 1
+    },
+    "contractOptions": {
+      "ratio": {
+        "description": "",
+        "enum": [
+          "adaptive",
+          "16:9",
+          "4:3",
+          "1:1",
+          "3:4",
+          "9:16"
+        ],
+        "type": [
+          "string",
+          "number",
+          "boolean"
+        ],
+        "default": "adaptive"
+      },
+      "resolution": {
+        "description": "",
+        "enum": [
+          "480P",
+          "720P",
+          "1080P"
+        ],
+        "type": [
+          "string",
+          "number",
+          "boolean"
+        ],
+        "default": "720P"
+      },
+      "duration": {
+        "description": "",
+        "minimum": 2,
+        "maximum": 30,
+        "type": "number",
+        "default": 5
+      },
+      "enableSound": {
+        "description": "",
+        "enum": [
+          "on",
+          "off"
+        ],
+        "type": [
+          "string",
+          "number",
+          "boolean"
+        ],
+        "default": "on"
+      },
+      "count": {
+        "enum": [
+          1,
+          2,
+          4
+        ],
+        "type": "integer",
+        "minimum": 1,
+        "default": 1
+      }
+    },
+    "frameInputIntents": [
+      "generate",
+      "interpolate"
+    ],
+    "mixedReferencesVerifiedInExistingNodes": "four image roles and one video role",
+    "referenceLimit": "未宣称数量上限"
+  },
+  "media": [
+    {
+      "role": "动作参考视频",
+      "nodeId": "v-fz2fpJOlEh",
+      "resourceId": "res_a941b47cb6cd4b5ab307a0350bc8f273",
+      "path": "制作任务\\001实验任务\\原始素材\\动作参考视频_v001.mp4",
+      "localBytes": 14469707,
+      "sha256": "09b8d7d860c9554f3ede3f85c186c94d45ab735c167212a5993abdba520ba763"
+    },
+    {
+      "role": "人物场景参考图",
+      "nodeId": "i-moaxn3Vxqr",
+      "resourceId": "res_651d5421e3fd4097a8586306fb0471e8",
+      "path": "制作任务\\001实验任务\\关键帧\\人物场景参考_v002.png",
+      "localBytes": 2068454,
+      "sha256": "6ec1c0be4fa0aacd3d1e3e21f9c4b5e02a12e967e35d4f5c1be10c8fda773197"
+    },
+    {
+      "role": "展示状态参考图",
+      "nodeId": "i-FwsJ2PG8MQ",
+      "resourceId": "res_f4d746abcc374fb794dd56cd7860811f",
+      "path": "制作任务\\001实验任务\\关键帧\\展示状态参考_归档v001.png",
+      "localBytes": 2114544,
+      "sha256": "317a6ffa10d3662c4e579a55a9a44852fc18632b8e11b1d57724c80342320e08"
+    },
+    {
+      "role": "产品实拍图",
+      "nodeId": "i-ApXNJd9YoT",
+      "resourceId": "res_a1824d6a34204937b3378fb25de9e26e",
+      "path": "产品档案\\蕾丝款\\产品图\\奶霜白_产品实拍_归档v001.jpeg",
+      "localBytes": 656899,
+      "sha256": "e121c34a8c114ab0043bd8916c0dd0eb989d6d30526f18fad30a6513108bd483"
+    },
+    {
+      "role": "包装实拍图",
+      "nodeId": "i-m59110iG26",
+      "resourceId": "res_1aa8ac85bcb2464ba692347fd89bfb4b",
+      "path": "产品档案\\蕾丝款\\包装图\\奶霜白_包装实拍_归档v001.jpg",
+      "localBytes": 11962,
+      "sha256": "09483ea1259058d492b75666e6ab7f145b36154e8df1406b6b9525df8de0d83a"
+    },
+    {
+      "role": "001_A版_Wan3.0_480P_15秒_全能参考_v001",
+      "nodeId": "v-UT2yezvsKU",
+      "resourceId": "res_32bad3270a6743499750fc7b9ac2a7ab",
+      "taskId": "20261117212103234377450",
+      "path": "制作任务\\001实验任务\\生成视频\\001_A版_Wan3_480P_v001_平台水印下载版.mp4",
+      "localBytes": 1808088,
+      "sha256": "cead7132ef9ca8a939013414f08110f7fa32f7a58b7e3313baa577f122c736c8",
+      "deliverySource": "watermark-service-result",
+      "operationId": "wop_47345d05197a6cbfb371cd7c0d26c10f9b3ffa82d60ebac864ccc6e335d13e57",
+      "exportIdempotencyKey": "commerce-replica-001-existing-wan-ab-download-v001",
+      "watermarkRequested": "keep",
+      "originalGenerationIdempotencyKey": null,
+      "model": "wanx3.0",
+      "mode": "mixed2video",
+      "count": 1,
+      "settings": {
+        "duration": 15,
+        "enableSound": "on",
+        "ratio": "9:16",
+        "resolution": "480P"
+      },
+      "imageNodeIds": [
+        "i-moaxn3Vxqr",
+        "i-FwsJ2PG8MQ",
+        "i-ApXNJd9YoT",
+        "i-m59110iG26"
+      ],
+      "videoNodeIds": [
+        "v-fz2fpJOlEh"
+      ]
+    },
+    {
+      "role": "001_B版_Wan3.0_480P_15秒_全能参考_v001",
+      "nodeId": "v-4Q0aBFMK8d",
+      "resourceId": "res_30f643ce990946319dbca973d45a0351",
+      "taskId": "20261117212803774077450",
+      "path": "制作任务\\001实验任务\\生成视频\\001_B版_Wan3_480P_v001_平台水印下载版.mp4",
+      "localBytes": 1869290,
+      "sha256": "3cd22638b78d6b62b0f9f3c19d7caf77151f4d9bf009b7e0a27f4a2bd3dbb61c",
+      "deliverySource": "watermark-service-result",
+      "operationId": "wop_5c303fdddec13c6c5c05aff11b1e0d26b1e4c002a532c97f5452f069fd58bfe2",
+      "exportIdempotencyKey": "commerce-replica-001-existing-wan-ab-download-v001",
+      "watermarkRequested": "keep",
+      "originalGenerationIdempotencyKey": null,
+      "model": "wanx3.0",
+      "mode": "mixed2video",
+      "count": 1,
+      "settings": {
+        "duration": 15,
+        "enableSound": "on",
+        "ratio": "9:16",
+        "resolution": "480P"
+      },
+      "imageNodeIds": [
+        "i-moaxn3Vxqr",
+        "i-FwsJ2PG8MQ",
+        "i-ApXNJd9YoT",
+        "i-m59110iG26"
+      ],
+      "videoNodeIds": [
+        "v-fz2fpJOlEh"
+      ]
+    }
+  ]
+}

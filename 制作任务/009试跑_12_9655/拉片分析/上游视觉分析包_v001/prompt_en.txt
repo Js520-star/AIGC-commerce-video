@@ -1,0 +1,7 @@
+English Positive Prompt
+
+A vertical photorealistic domestic comedy. A woman presses both palms against a closed ornate wardrobe in the foreground. Her husband enters through the rear door pulling a dark suitcase, leaves it and approaches. She tries to stop him. He opens the wardrobe; a stockpile of blue cosmetic jars spills onto the floor. She covers her head and crouches; he closes the wardrobe and crouches. Cut closer as he picks up a jar and questions her. Reverse to the woman holding her head and explaining the offer. Cut to his astonished face, then a low two-shot with him left and her right; she holds his forearm and repeats the offer. He brings out a phone and operates it as they smile. This is observed source analysis, not the final 9655 generation prompt.
+
+English Negative Prompt
+
+Do not infer exact focal lengths, hidden phone pocket, unseen grips or manual dialogue verification. Do not transfer cosmetic claims, Double Eleven dates or the source buy-two offer to 9655. Do not confuse subject and cabinet motion with camera motion.

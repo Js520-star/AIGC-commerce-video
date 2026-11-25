@@ -1,0 +1,7 @@
+English Positive Prompt
+
+In one daylight gym take, the left adult woman walks in and delivers the news. The right woman turns and confirms the price and quantity. End with her actually pulling a phone from her own pocket, raising it and tapping to buy. Keep wardrobe and the independent waistband clear, with quick Mandarin responses and a short ending hold.
+
+English Negative Prompt
+
+No speaker swaps, extra props, duplicated phone, hidden waistband, abrupt cuts, subtitles, or promotion overlays.

@@ -1,0 +1,36 @@
+{
+  "destination": "C:\\yjm\\三视图",
+  "operation": "按用户再次要求刷新同步自己的三视图文件夹，覆盖四张已选版本的副本，简短文件名保持不变",
+  "files": [
+    {
+      "id": "1016-1",
+      "target": "C:\\yjm\\三视图\\高开叉三视图 (1).png",
+      "sha256": "de734d54fef7983b1efe3454e3fd177e09f4bdd038ed88865960296bfd92d1fc",
+      "bytes": 5393296,
+      "matchesProject": true
+    },
+    {
+      "id": "9655-3",
+      "target": "C:\\yjm\\三视图\\暖暖库三视图 (3).png",
+      "sha256": "5bd62d3a7de6ff3a38eecc64297ef0cb755f4e205fe99631903acaeaf071c7d7",
+      "bytes": 5385233,
+      "matchesProject": true
+    },
+    {
+      "id": "9655-4",
+      "target": "C:\\yjm\\三视图\\暖暖库三视图 (4).png",
+      "sha256": "90945da687af079673082b7feea21d1fe57a12942207ff1cc25eb50be54433ae",
+      "bytes": 5276208,
+      "matchesProject": true
+    },
+    {
+      "id": "9655-1",
+      "target": "C:\\yjm\\三视图\\暖暖库三视图 (1).png",
+      "sha256": "82472eec320778d1c4f34192db43c05b619f4afb15dbab638df64c97d084159a",
+      "bytes": 5339712,
+      "matchesProject": true
+    }
+  ],
+  "otherFilesUnchanged": 35,
+  "notesInDestination": false
+}

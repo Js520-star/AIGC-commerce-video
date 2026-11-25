@@ -1,0 +1,129 @@
+{
+  "status": "成片已保存并自检，待用户验收",
+  "product": "1016",
+  "color": "奶绿",
+  "inputs": {
+    "sourceTask": "制作任务/024_1123-2_9655",
+    "sourceVideoSHA256": "88f9ceec201fe012bfd6d9d882196811f5a85c108c72c695ea934da4ce4edf29",
+    "scriptSHA256": "45fc255d1c0c61b610ce84f5e2ac850274085b4473838238bc959d3986b28975",
+    "sourceVideoUploaded": false,
+    "sourceAudioUploaded": false,
+    "selectedFrameMetadata": [
+      {
+        "key": "1016_2",
+        "status": "saved",
+        "taskId": "20261123093503640577450",
+        "nodeId": "i-CN3VQVnggS",
+        "error": false,
+        "outcome": "SUCCEEDED",
+        "ready": "TERMINAL_READY",
+        "resourceId": "res_ca7e1bfe03904ad994d0d9ecfda7dca2",
+        "marker": "watermark-service-result",
+        "path": "制作任务/025_1123-2_1016/关键帧/1123-2_1016_状态3_v001.png",
+        "bytes": 4468541,
+        "sha256": "e86c63186a427153972aa38899f12bb3e71a2de89ec5d5ea82f8fc70538e6080"
+      },
+      {
+        "key": "1016_0",
+        "status": "saved",
+        "taskId": "20261123093503198247450",
+        "nodeId": "i-lfrQF7TF8J",
+        "error": false,
+        "outcome": "SUCCEEDED",
+        "ready": "TERMINAL_READY",
+        "resourceId": "res_d8b57f55f1884eb8b2c06fe70ab0644b",
+        "marker": "watermark-service-result",
+        "path": "制作任务/025_1123-2_1016/关键帧/1123-2_1016_状态1_v001.png",
+        "bytes": 5109809,
+        "sha256": "8237316925e34d05c3872f11904443575d2de0845e62023fafc1d791f9422eec"
+      }
+    ],
+    "unusedHoldingFrame": {
+      "key": "1016_1",
+      "status": "accepted",
+      "taskId": "20261123093503288517450",
+      "nodeId": "i-5v6WonqUQE",
+      "error": false,
+      "outcome": "FAILED",
+      "ready": "TERMINAL_READY",
+      "errorCode": "UNKNOWN"
+    },
+    "ruleReadRecord": "视频提示词/实际生成请求_v001.json",
+    "projectId": "2fa39a668c824e3688e058dbc4273d21",
+    "submissionKey": "task1123-2-1016-single-color-copy-wan-v1"
+  },
+  "platform": {
+    "id": "1016",
+    "status": "saved",
+    "taskId": "20261123094203871787450",
+    "nodeId": "v-qfDh4NNGhB",
+    "err": false,
+    "resourceId": "res_6912a95d8a1e48039dee9f8bd95f29f8",
+    "path": "制作任务/025_1123-2_1016/生成视频/1123-2_1016_奶绿_18秒_v001.mp4",
+    "bytes": 10624824,
+    "sha256": "4c3d73e92ffa6b57d24e1317ca6aab8de5e204daadf6024b4a0af13417799236"
+  },
+  "technical": {
+    "source": {
+      "path": "制作任务/025_1123-2_1016/生成视频/1123-2_1016_奶绿_18秒_v001.mp4",
+      "bytes": 10624824,
+      "sha256": "4c3d73e92ffa6b57d24e1317ca6aab8de5e204daadf6024b4a0af13417799236",
+      "duration_seconds": 18,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "full_decode": {
+      "status": "passed",
+      "video_frames": 540,
+      "audio_streams": 1
+    },
+    "sampling": {
+      "interval_seconds": 0.5,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [
+        10.1
+      ],
+      "dense_windows_seconds": [
+        [
+          2,
+          5.5
+        ],
+        [
+          9,
+          10.4
+        ],
+        [
+          13.4,
+          15.7
+        ]
+      ],
+      "dense_interval_seconds": 0.2
+    },
+    "container_duration_seconds": 18.018005
+  },
+  "visualReview": {
+    "sampledFramesViewed": 69,
+    "noCaptionsObserved": true,
+    "noTargetPackageAppeared": true,
+    "visibleFromBagSeconds": 4.4,
+    "unfoldedAroundSeconds": 6.5,
+    "cutSeconds": 10.1,
+    "secondRaiseSeconds": 14.2,
+    "wideWaist": true,
+    "highLegBound": true,
+    "note": "右手取出后逐步举离袋口，6.5秒上下展开，镜头随后推到手持正面。第二镜低位举起，斜向拼接、高开叉和左前腰圆标可见。店内较暖。"
+  },
+  "speech": {
+    "expected": "为啥你买的这条高开叉内裤这么便宜呢？肯定要趁着品牌做活动的时候买呀！你看，这就是我手里这款。现在来活动了，这个价格我都惊呆了。以前三位数的时候我能忍，两位数的时候我也会犹豫一下。你现在跟我说这个价格，居然拍一发五，那我真的忍不了！",
+    "rawFile": "审核记录/成片机器转写_v001.json",
+    "verifiedWith": "机器转写无脱漏，含问句、拍一发五和收尾",
+    "readingNote": "同定稿文字一致，实际音频未人工听辨"
+  },
+  "userAcceptance": "待观看"
+}

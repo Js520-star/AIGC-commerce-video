@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-18",
+  "authorization": "用户在关键帧通过、口播改为指定版本后说：可以 下一步",
+  "createProject": {
+    "name": "AIGC带货视频复刻｜003试跑22·蕾丝款情侣对话",
+    "description": "22参考视频的六镜头情侣沙发对白复刻；用户已通过开场关键帧v001及76字口播v002。Wan3.0 480P 15秒9:16有声1条；仅开场关键帧参考，不上传原片。",
+    "idempotencyKey": "commerce-003-22-project-v001-ce0afbc52bf0735c",
+    "openInBrowser": false,
+    "teamId": 0
+  },
+  "uploadKey": "commerce-003-22-opening-ce0afbc52bf0735c",
+  "generationKey": "commerce-003-22-wan3-v002-34ad7c0f322232f5",
+  "status": "preparing"
+}

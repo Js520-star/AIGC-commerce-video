@@ -1,0 +1,28 @@
+{
+  "projectId": "b8a5c943c57445d78c8f0f7aeaa4971b",
+  "nodeId": "v-jA0LpHhi44",
+  "taskId": "20261120114603248707450",
+  "resourceId": "res_f227f35009354997a198c0dd82fb85de",
+  "status": "completed",
+  "filename": "AI1120_1016_车站轮换人物_Wan3_16秒_v001.mp4",
+  "idempotencyKey": "commerce-013-ai1120-1016-wan3-16s-v001",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 16,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  },
+  "images": [
+    "i-8eiqvZKhOA",
+    "i-3TuHPu9G8c",
+    "i-k2NwYrjeAU",
+    "i-ZiAvO6HYdV",
+    "i-NPr6XP0so0"
+  ],
+  "sourceVideoUploaded": false,
+  "deliveryStatus": "ready",
+  "downloadMethod": "prepared original",
+  "expectedBytes": 14219661
+}

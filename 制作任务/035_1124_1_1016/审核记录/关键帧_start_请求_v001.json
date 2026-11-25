@@ -1,0 +1,99 @@
+{
+  "request": {
+    "projectId": "5376ce4776b342c7a86fadce3c2a515c",
+    "nodeType": "image",
+    "model": "doubao-seedream-5-5",
+    "name": "1016 奶绿 侧身拉腿口 v001",
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "left": [
+      "i-oSPTGwb5c2",
+      "i-3qTtPphMoC",
+      "i-GznyXcdpXd"
+    ],
+    "prompt": "以原片实帧 {{Node i-oSPTGwb5c2}} 编辑一张9:16服装带货关键帧。保留同一成年模特的白色长袖打结短上衣、头发、暖色商场背景、光线及颈下至大腿的画幅，头脸始终画外。复刻截图开头的微侧身站姿及固定略低机位。双手分别捏在实际左右腿口外沿，各把布沿向两侧拉开一点，保持正在拉开的一刻，给后续视频留出松手回弹。腿口位置随替换款式调整到实物对应的高低，拉的是布，不拉裸露皮肤。 把截图里有大字和蜂窝纹的长腿塑身裤整体替换成 {{Node i-3qTtPphMoC}} 的 1016 奶绿。{{Node i-GznyXcdpXd}} 只参考正面穿着结构及比例，颜色以同色实物图为准。连续平整宽腰头、双侧斜向前幅拼接、高开叉腿口和细包边。真实圆标仅在穿着者左前腰实物位置，后腰无圆标。 正常服装试穿，商品完整穿着，保持真实遮盖。清除原片字幕、商标叠字和宣传小字，不添加新字幕、包装、腰带或其他道具。只生成一张。",
+    "run": true,
+    "idempotencyKey": "aigc-1124-1-1016-KF-start-v001",
+    "x": 980,
+    "y": 200
+  },
+  "rules": {
+    "readAt": "2026-11-24T10:06:14.2644557+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "file": "公共规则/多聊天协作_v003.md",
+        "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+      },
+      {
+        "file": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "file": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "file": "公共规则/1016标签位置与背面检查_v001.md",
+        "sha256": "7c135d2f38af5c87c844bce25fcc4b3d8856dd7a3ab0f5f4d63e9488bcd4eb8e"
+      },
+      {
+        "file": "公共规则/制作复盘机制_v001.md",
+        "sha256": "af261fe1604e5214dd9d8a63b8314447772988d65132880c953502417fc0e3ec"
+      },
+      {
+        "file": "公共规则/直接投视频接单_v001.md",
+        "sha256": "43c94866482f79356c1a7a05cbb65a1838fb5ca6b733e29cb169a7d7fc373ed5"
+      },
+      {
+        "file": "公共规则/公共参考/人物与画质/人物参考索引_v007.md",
+        "sha256": "36aa32dcdeb5c10ff0719e91471c41d38767bdd6599cb5c69c90c77843f64416"
+      },
+      {
+        "file": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "file": "产品档案/蕾丝款/产品说明_v004.md",
+        "sha256": "95897e2ba6c8d825ec34c92576a695551391b4a8cc75a74fd0fed07cd832b20f"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      }
+    ]
+  },
+  "sourceSha256": "729e31c9350dee28be2e40bcf9f37dadd4881ad4724d1c97e557cb098b42dd50",
+  "baseFrame": 0
+}

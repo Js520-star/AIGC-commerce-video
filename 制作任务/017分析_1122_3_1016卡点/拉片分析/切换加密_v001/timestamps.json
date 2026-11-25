@@ -1,0 +1,72 @@
+[
+  {
+    "index": 21,
+    "timestamp": 0.7,
+    "path": "f_001.jpg"
+  },
+  {
+    "index": 22,
+    "timestamp": 0.7333333333333333,
+    "path": "f_002.jpg"
+  },
+  {
+    "index": 40,
+    "timestamp": 1.3333333333333333,
+    "path": "f_003.jpg"
+  },
+  {
+    "index": 41,
+    "timestamp": 1.3666666666666667,
+    "path": "f_004.jpg"
+  },
+  {
+    "index": 58,
+    "timestamp": 1.9333333333333333,
+    "path": "f_005.jpg"
+  },
+  {
+    "index": 59,
+    "timestamp": 1.9666666666666666,
+    "path": "f_006.jpg"
+  },
+  {
+    "index": 74,
+    "timestamp": 2.466666666666667,
+    "path": "f_007.jpg"
+  },
+  {
+    "index": 75,
+    "timestamp": 2.5,
+    "path": "f_008.jpg"
+  },
+  {
+    "index": 96,
+    "timestamp": 3.2,
+    "path": "f_009.jpg"
+  },
+  {
+    "index": 97,
+    "timestamp": 3.2333333333333334,
+    "path": "f_010.jpg"
+  },
+  {
+    "index": 114,
+    "timestamp": 3.8,
+    "path": "f_011.jpg"
+  },
+  {
+    "index": 115,
+    "timestamp": 3.8333333333333335,
+    "path": "f_012.jpg"
+  },
+  {
+    "index": 132,
+    "timestamp": 4.4,
+    "path": "f_013.jpg"
+  },
+  {
+    "index": 133,
+    "timestamp": 4.433333333333334,
+    "path": "f_014.jpg"
+  }
+]

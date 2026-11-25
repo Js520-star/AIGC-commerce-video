@@ -1,0 +1,256 @@
+{
+  "engine": "Local GrowASR ONNX CPU / approximate NumPy features / greedy CTC",
+  "text": "我去你怎么飞起来了别管我先看骆驼现在才三折三折对就今天快上车去直播间抢开车飞去直播间吗点开头像进入直播间赶紧的现在还送包包",
+  "tokens": [
+    {
+      "token": "我",
+      "timeSeconds": 1.48
+    },
+    {
+      "token": "去",
+      "timeSeconds": 1.68
+    },
+    {
+      "token": "你",
+      "timeSeconds": 1.96
+    },
+    {
+      "token": "怎",
+      "timeSeconds": 2.08
+    },
+    {
+      "token": "么",
+      "timeSeconds": 2.2
+    },
+    {
+      "token": "飞",
+      "timeSeconds": 2.28
+    },
+    {
+      "token": "起",
+      "timeSeconds": 2.44
+    },
+    {
+      "token": "来",
+      "timeSeconds": 2.56
+    },
+    {
+      "token": "了",
+      "timeSeconds": 2.72
+    },
+    {
+      "token": "别",
+      "timeSeconds": 3.08
+    },
+    {
+      "token": "管",
+      "timeSeconds": 3.2
+    },
+    {
+      "token": "我",
+      "timeSeconds": 3.36
+    },
+    {
+      "token": "先",
+      "timeSeconds": 3.56
+    },
+    {
+      "token": "看",
+      "timeSeconds": 3.68
+    },
+    {
+      "token": "骆",
+      "timeSeconds": 3.84
+    },
+    {
+      "token": "驼",
+      "timeSeconds": 3.96
+    },
+    {
+      "token": "现",
+      "timeSeconds": 4.2
+    },
+    {
+      "token": "在",
+      "timeSeconds": 4.32
+    },
+    {
+      "token": "才",
+      "timeSeconds": 4.44
+    },
+    {
+      "token": "三",
+      "timeSeconds": 4.6
+    },
+    {
+      "token": "折",
+      "timeSeconds": 4.72
+    },
+    {
+      "token": "三",
+      "timeSeconds": 6.64
+    },
+    {
+      "token": "折",
+      "timeSeconds": 6.88
+    },
+    {
+      "token": "对",
+      "timeSeconds": 7.36
+    },
+    {
+      "token": "就",
+      "timeSeconds": 7.68
+    },
+    {
+      "token": "今",
+      "timeSeconds": 7.84
+    },
+    {
+      "token": "天",
+      "timeSeconds": 7.96
+    },
+    {
+      "token": "快",
+      "timeSeconds": 8.16
+    },
+    {
+      "token": "上",
+      "timeSeconds": 8.32
+    },
+    {
+      "token": "车",
+      "timeSeconds": 8.48
+    },
+    {
+      "token": "去",
+      "timeSeconds": 8.6
+    },
+    {
+      "token": "直",
+      "timeSeconds": 8.72
+    },
+    {
+      "token": "播",
+      "timeSeconds": 8.8
+    },
+    {
+      "token": "间",
+      "timeSeconds": 8.92
+    },
+    {
+      "token": "抢",
+      "timeSeconds": 9.04
+    },
+    {
+      "token": "开",
+      "timeSeconds": 10
+    },
+    {
+      "token": "车",
+      "timeSeconds": 10.16
+    },
+    {
+      "token": "飞",
+      "timeSeconds": 10.32
+    },
+    {
+      "token": "去",
+      "timeSeconds": 10.44
+    },
+    {
+      "token": "直",
+      "timeSeconds": 10.56
+    },
+    {
+      "token": "播",
+      "timeSeconds": 10.64
+    },
+    {
+      "token": "间",
+      "timeSeconds": 10.76
+    },
+    {
+      "token": "吗",
+      "timeSeconds": 10.92
+    },
+    {
+      "token": "点",
+      "timeSeconds": 11.16
+    },
+    {
+      "token": "开",
+      "timeSeconds": 11.32
+    },
+    {
+      "token": "头",
+      "timeSeconds": 11.44
+    },
+    {
+      "token": "像",
+      "timeSeconds": 11.56
+    },
+    {
+      "token": "进",
+      "timeSeconds": 11.72
+    },
+    {
+      "token": "入",
+      "timeSeconds": 11.84
+    },
+    {
+      "token": "直",
+      "timeSeconds": 11.96
+    },
+    {
+      "token": "播",
+      "timeSeconds": 12.08
+    },
+    {
+      "token": "间",
+      "timeSeconds": 12.16
+    },
+    {
+      "token": "赶",
+      "timeSeconds": 12.44
+    },
+    {
+      "token": "紧",
+      "timeSeconds": 12.6
+    },
+    {
+      "token": "的",
+      "timeSeconds": 12.72
+    },
+    {
+      "token": "现",
+      "timeSeconds": 12.92
+    },
+    {
+      "token": "在",
+      "timeSeconds": 13.04
+    },
+    {
+      "token": "还",
+      "timeSeconds": 13.16
+    },
+    {
+      "token": "送",
+      "timeSeconds": 13.24
+    },
+    {
+      "token": "包",
+      "timeSeconds": 13.4
+    },
+    {
+      "token": "包",
+      "timeSeconds": 13.52
+    }
+  ],
+  "sourceFile": "制作任务/008试跑_9_9655/原始素材/9.mp4",
+  "limitations": [
+    "机器转写不是人工听辨",
+    "未使用配套TXT补写识别缺口",
+    "词元时间近似；说话者仍需画面核对"
+  ]
+}

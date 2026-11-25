@@ -1,0 +1,52 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "759a6b4541f01be3c3a160523e4f14422a7e1e7b46b7e85d6a012fdf5e6dcdc5",
+  "spec_sha256": "5070c9ada9f6fc5ec6b8bf7cf3432fd17715c3d912c5cd7fe7628e86eb030c47",
+  "prompt_zh_bundle_sha256": "a56d234d48eefc9e9c5281d2bb35092391d87642423019a6484f339e0811b478",
+  "prompt_en_bundle_sha256": "ee218fd4616c46d98608779a2963b01b31f5d8b1bcc113e8fdbb692075bc5e06",
+  "prompt_zh_positive_sha256": "0b33a7d50067e13a023ad13b6c192fd9ce85a326dc0fea79a623d49b9355c6e6",
+  "prompt_zh_negative_sha256": "4ca1a67062bd3982e2807516b2d193ed15ceae7da2b597bfa666747891ea71e7",
+  "prompt_en_positive_sha256": "b85f7c96b4d039747428b1c0483e4a8a4e696e59d507b2db0c1771ff061feeda",
+  "prompt_en_negative_sha256": "f467bd73eb4734b2e3321c02ca525cbc6a5d825d1d26a51cd7ddde186e434a2e",
+  "prompt_zh_sha256": "0b33a7d50067e13a023ad13b6c192fd9ce85a326dc0fea79a623d49b9355c6e6",
+  "prompt_native_sha256": "fa4d9535a88a154186bda87b9e2367fb76a798b0e579dcce30937b772c168fcd",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S02",
+      "timestamp": 1.0,
+      "sha256": "bc328dd729a339bfb078f302bdd24e4ae28c0eca2ffbc10336359a90f2a9f7d2"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S03",
+      "timestamp": 4.0,
+      "sha256": "56aee83d6276a9e1ba85053693e605d98afb64d7da90d8c2527ac436dcf47c0f"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S04",
+      "timestamp": 7.0,
+      "sha256": "e508ae16b506a8f9cf9aa4927eea7d84c952347481efc6f97b09785edf2bcf61"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S08",
+      "timestamp": 16.0,
+      "sha256": "6032afe01ccb36582de46929458bc0122183929b9a2fd51352b3a40c14b67679"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S11",
+      "timestamp": 20.0,
+      "sha256": "9d6f3bff65f5d889f9d90e8036a2cc82c407ef82aa1ec7d2cff4f7a26dc88480"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "仅机器转写，未经人工听辨；原配套TXT与机器结果分开",
+    "10.6与15.4秒叠化中点为近似观察，不声称精确切点",
+    "目标底裆双层/15厘米等未确认不套用；1016正式腰高和品牌未定，9655底裆版本未定"
+  ]
+}

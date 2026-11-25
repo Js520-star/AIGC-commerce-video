@@ -1,0 +1,100 @@
+{
+  "status": "已完成动作试版，待用户验收",
+  "projectId": "2fa39a668c824e3688e058dbc4273d21",
+  "request": "制作任务/018_9-1_1016六色/视频提示词/1016六色_原片动作_Wan3_请求_v002.json",
+  "idempotencyKey": "task018-9-1-1016-motion-six-cuts-wan-v2",
+  "inputGuide": {
+    "status": "completed",
+    "projectId": "2fa39a668c824e3688e058dbc4273d21",
+    "nodeId": "v-0kKdQzw1yy",
+    "resourceId": "res_ead7bd2997a04b05bcc18dc3c59a3400",
+    "taskId": "cop_e1392dc31aaec7b689fd9634cd2fd75b"
+  },
+  "videoPlatformTaskId": "20261122115203183227450",
+  "generatedNodeId": "v-8t2Jz43HNT",
+  "generatedResourceId": "res_725bea70cdec44d89e415feed550b4f4",
+  "videoGenerationsThisRevision": 1,
+  "imageGenerationsThisRevision": 0,
+  "generatedVideo": {
+    "path": "制作任务/018_9-1_1016六色/生成视频/1016_9-1_六色原片动作_Wan3_5秒_v003.mp4",
+    "bytes": 2821429,
+    "sha256": "5235aa4c1bd61427dc42588f13ffaa98be3ba9af5564d11c2195d0599a71f84c"
+  },
+  "delivery": {
+    "path": "制作任务/018_9-1_1016六色/生成视频/1016_9-1_六色下放动作_5秒_清理版_v004.mp4",
+    "bytes": 1450303,
+    "sha256": "32ce48a4df328178780ef9398e3a57c4ab4068c7c8ebc5ac8683711befbbb6c0",
+    "duration_seconds": 5,
+    "fps": 30,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "fullDecode": {
+      "status": "passed",
+      "video_frames": 150,
+      "audio_streams": 1
+    },
+    "checksViewed": 34,
+    "aacPacketSha256": "3e9d1b8e3a25c6cbdd7bdd0d3555ba400afc8c37bcdbc87262f482d542dfbf2a",
+    "matchedV003AudioPacketHash": true
+  },
+  "motion": {
+    "firstFrameByColor": [
+      0,
+      25,
+      49,
+      73,
+      97,
+      121
+    ],
+    "pixelBasis": {
+      "width": 360,
+      "height": 640
+    },
+    "leftAndRightDownByColor": [
+      [
+        112,
+        97.8
+      ],
+      [
+        86.2,
+        83
+      ],
+      [
+        69.7,
+        64.8
+      ],
+      [
+        111.2,
+        98.7
+      ],
+      [
+        84.1,
+        84.1
+      ],
+      [
+        77.7,
+        73.4
+      ]
+    ],
+    "notes": "画面近似估算，六段都有手和外裤同步从高位降到低位。与 v002 相比下放明显；奶黄幅度最小。镜头始终是正面。"
+  },
+  "colorOrder": [
+    "浅粉",
+    "深灰",
+    "奶黄",
+    "中灰",
+    "奶绿",
+    "浅灰"
+  ],
+  "text": "v003继承原片字幕和边栏及角落图形，v004本地像素范围内清理，保留左上AI生成标识，补画小块在部分帧仍可辨。",
+  "speech": {
+    "machine": "今天穿明天穿后天穿接着穿换着穿六色轮着穿",
+    "humanListening": false
+  },
+  "acceptance": "待用户反馈"
+}

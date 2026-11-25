@@ -1,0 +1,134 @@
+{
+  "rawText": "一个月前买昂科P特一条就要好几十一个月前买昂科 PETER一条就要好几十",
+  "tokens": [
+    {
+      "tApprox": 0.0,
+      "token": "一"
+    },
+    {
+      "tApprox": 0.08,
+      "token": "个"
+    },
+    {
+      "tApprox": 0.16,
+      "token": "月"
+    },
+    {
+      "tApprox": 0.319,
+      "token": "前"
+    },
+    {
+      "tApprox": 0.479,
+      "token": "买"
+    },
+    {
+      "tApprox": 0.639,
+      "token": "昂"
+    },
+    {
+      "tApprox": 0.758,
+      "token": "科"
+    },
+    {
+      "tApprox": 0.918,
+      "token": "P"
+    },
+    {
+      "tApprox": 1.038,
+      "token": "特"
+    },
+    {
+      "tApprox": 1.237,
+      "token": "一"
+    },
+    {
+      "tApprox": 1.357,
+      "token": "条"
+    },
+    {
+      "tApprox": 1.556,
+      "token": "就"
+    },
+    {
+      "tApprox": 1.636,
+      "token": "要"
+    },
+    {
+      "tApprox": 1.756,
+      "token": "好"
+    },
+    {
+      "tApprox": 1.876,
+      "token": "几"
+    },
+    {
+      "tApprox": 1.995,
+      "token": "十"
+    },
+    {
+      "tApprox": 2.155,
+      "token": "一"
+    },
+    {
+      "tApprox": 2.275,
+      "token": "个"
+    },
+    {
+      "tApprox": 2.355,
+      "token": "月"
+    },
+    {
+      "tApprox": 2.514,
+      "token": "前"
+    },
+    {
+      "tApprox": 2.674,
+      "token": "买"
+    },
+    {
+      "tApprox": 2.834,
+      "token": "昂"
+    },
+    {
+      "tApprox": 2.953,
+      "token": "科"
+    },
+    {
+      "tApprox": 3.113,
+      "token": "▁P"
+    },
+    {
+      "tApprox": 3.233,
+      "token": "ETER"
+    },
+    {
+      "tApprox": 3.432,
+      "token": "一"
+    },
+    {
+      "tApprox": 3.552,
+      "token": "条"
+    },
+    {
+      "tApprox": 3.751,
+      "token": "就"
+    },
+    {
+      "tApprox": 3.831,
+      "token": "要"
+    },
+    {
+      "tApprox": 3.951,
+      "token": "好"
+    },
+    {
+      "tApprox": 4.071,
+      "token": "几"
+    },
+    {
+      "tApprox": 4.19,
+      "token": "十"
+    }
+  ],
+  "machineOnly": true
+}

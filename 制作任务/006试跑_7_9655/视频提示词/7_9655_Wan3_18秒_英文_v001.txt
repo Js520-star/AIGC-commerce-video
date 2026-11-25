@@ -1,0 +1,35 @@
+English Positive Prompt
+Create an 18-second vertical 9:16 photorealistic Chinese spoken product video, one continuous take beside an open dark-grey SUV in a new residential parking courtyard. Match the locally analysed source's action sequence and gradual tightening in the second half. References establish appearance and necessary states, not compulsory start/end frames. Do not turn reference sheets into shots.
+
+Reference roles: the opening image fixes the adult woman's identity, long dark-brown slightly wavy hair, pearl hair clip, ivory cropped long-sleeve wrap top, ivory calf-length tulle skirt, car-tail space, and initial five flat white pouches. Real front and three-view product images fix the actual 9655 warm-orange high-waist underwear, its continuous tone-on-tone irregular patterned waist area, softly brushed body, leg binding, true proportions and size. The Herbfree packaging image fixes only the thin near-square white soft pouch with original printing. Do not reproduce product-sheet labels or layouts. No source video or audio is supplied; do not introduce 1016 MU packaging, lace or polka-dot mesh.
+
+[0–3.3 seconds] Eye-level medium-wide view: woman on the left, open SUV luggage compartment on the right. Her left forearm supports the same stack of five flat white pouches from below, right hand steadies the top. Packaging faces the camera. She looks into camera, naturally animated eyebrows and face, and says in clear Mandarin:
+“哪个女人要说她冬天，不爱穿暖暖内裤啊，那指定是她老公不会买。”
+
+[3.3–5.5 seconds] While speaking she turns right to the trunk, places the whole stack down with both hands, ensures contact with the floor before release, then takes one pouch from the top of that same stack and turns back. Remaining pouches stay in the car. She says:
+“哎，你看我买的这个。”
+
+[5.5–8.5 seconds] Her left hand supports that single pouch. Right hand visibly opens its mouth, then continuously pulls one folded warm-orange 9655 underwear from inside it. No garment materialises from an empty hand. She says:
+“草本初色的暖暖内裤。”
+Right hand retains the folded product while left hand places the empty pouch back into the trunk, releases only after contact, and returns only when free.
+
+[8.5–10.2 seconds] Left hand grips the other end of the same waistband, both hands naturally unfold it front-facing, to its normal width. Fabric hangs with gravity without excessive stretch. She glances down to check the front, then looks up and says:
+“这个舒服又保暖。”
+
+[10.2–13.8 seconds] Holding the same product by both waist corners below her chest, she steadily displays its entire outline. Camera gently tightens while keeping her whole face, hands and complete underwear visible. Do not enlarge underwear into the size of the source vest. Preserve warm-orange colour, irregular matching waist pattern, brushed body and leg openings. She says:
+“穿里面真的一点不显臃肿。”
+
+[13.8–17.5 seconds] Keep displaying the same item, looking into camera with a lively friendly smile and small emphatic nods. She says all words, in order:
+“以前三位数，现在两位数。拍一发五，五条才两位数。你去看看。”
+Speech is brisk, clearly articulated and expressive. Time windows guide beats, with natural flexibility across adjacent windows so that neither words nor actions are omitted. Complete the last syllable.
+
+[17.5–18 seconds] Retain about half a second of natural smiling product display after the final sentence, without cutting off speech.
+
+Camera and performance: uninterrupted continuous shooting, no cuts or transitions. Her turn to the trunk is subject motion, not an orbiting camera. Gradual, soft tightening only in the later display. Keep the same face, hair, clip, top and long skirt throughout. She herself speaks with synchronised lips; no voice-over substitute. Natural light, subtle beauty treatment, visible fine skin and hair texture, no plastic skin, noise or flicker. Generate a clear adult Mandarin female voice with friendly enthusiasm, crisp brand and offer diction, natural emphasis and transitions. Quiet courtyard ambience, bag and fabric sounds remain under the voice. This sound design is a production choice, not a claim to have heard the silent source.
+
+English Negative Prompt
+Identity/wardrobe: identity drift, changing face, clothes or hair, long skirt becoming short, disappearing clip, distracting extra people, mechanical expression.
+Anatomy/continuity: extra fingers, malformed hands, intersections, one hand holding a bag and simultaneously holding both product ends, materialising products, extracting before opening, disappearing empty pouches, release before floor contact, growing bag counts.
+Product/packaging: wrong colour or cut, lace, polka-dot mesh, doubled waistband, invented belt, vest-sized underwear, flat cloth instead of underwear, pillow-like bags, 1016 MU packaging, labels from reference sheets.
+Camera/rendering: cuts, transitions, jump zooms, abrupt motion, plastic skin, obvious noise, temporal flicker.
+Text: subtitles, automatic captions, dialogue cards, prices, marketing overlays, stickers, player UI or watermarks. Only original physical packaging print is allowed; spoken lines must not appear as screen text.

@@ -1,0 +1,137 @@
+{
+  "recordedAt": "2026-11-20T12:11:01.873551+08:00",
+  "file": {
+    "path": "制作任务/012试跑_AI1120_9655/生成视频/AI1120_9655_车站轮换人物_Wan3_16秒_v001.mp4",
+    "bytes": 12177101,
+    "sha256": "f81e622af8dc90b9194eef971eec1162957e8e25a631e9a9c7c60c025c147c2a",
+    "duration_seconds": 16.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "downloadBytesAndSHA256Rechecked": true,
+  "decode": {
+    "status": "passed",
+    "video_frames": 480,
+    "audio_streams": 1
+  },
+  "sampling": {
+    "interval_seconds": 0.75,
+    "scene_threshold": 0.3,
+    "scene_candidates_seconds": [],
+    "dense_windows_seconds": [
+      [
+        2.5,
+        9.5
+      ],
+      [
+        11.0,
+        15.9
+      ]
+    ],
+    "dense_interval_seconds": 0.25
+  },
+  "extractedFrameCount": 57,
+  "visualReview": {
+    "independentReviewerActuallyViewed": 57,
+    "primaryAdditionalContactSheet": "AI1120_成片抽帧_v001/contact_06.jpg",
+    "primaryAdditionalContactFrameCount": 7,
+    "primaryPriorSelectedFrames": "9655的10.500、13.767s；1016的5.500、13.767、14.267、14.767s及14秒箱顶细节图，见独立复核记录。",
+    "all480FramesIndividuallyViewed": false
+  },
+  "model": "wanx3.0",
+  "execution": {
+    "projectId": "80143c8c69c8480bbad5cbf7f6e44489",
+    "nodeId": "v-9wbx4pK9AR",
+    "taskId": "20261120114303725567450",
+    "resourceId": "res_859c79f36f4f44a08df1a7873c97e492",
+    "status": "completed",
+    "filename": "AI1120_9655_车站轮换人物_Wan3_16秒_v001.mp4",
+    "idempotencyKey": "commerce-012-ai1120-9655-wan3-16s-v001",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 16,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": false
+    },
+    "images": [
+      "i-2SdxaQILJo",
+      "i-EZ2bQlVSHl",
+      "i-YioTO5oeeS",
+      "i-zEM4EPB1Zd",
+      "i-nsef7KcT34"
+    ],
+    "sourceVideoUploaded": false,
+    "deliveryStatus": "ready",
+    "downloadMethod": "prepared original",
+    "expectedBytes": 12177101
+  },
+  "findings": [
+    {
+      "type": "observation",
+      "item": "人物轮换",
+      "detail": "9655-1 v011：棕色长卷发、灰短背心、灰百褶裙；真实黑色9655与草本初色白包装。"
+    },
+    {
+      "type": "observation",
+      "item": "取物与展开",
+      "interval": "4.267–7.5s",
+      "detail": "已查看样本可见放下手机、开包装、取出并展开同一件实物的主要顺序。"
+    },
+    {
+      "type": "deviation",
+      "item": "身上腰边动作",
+      "interval": "9.767–10.5s",
+      "detail": "更像双手展示手持商品，未完整复现原片轻拉身上腰边，不能写成动作全部一致。"
+    },
+    {
+      "type": "observation",
+      "item": "字幕及标记",
+      "detail": "57张已查看样本未发现额外烧录字幕、营销浮字或水印；实物包装印刷与手机屏幕内容单独对待。未逐张查看全部480帧，不推定采样间隙无问题。"
+    },
+    {
+      "type": "observation",
+      "item": "取回手机",
+      "interval": "12.767–14.767s",
+      "detail": "13.767s可见右手从箱顶取手机，左手仍持商品，后续举屏。"
+    }
+  ],
+  "dialogue": {
+    "expectedHan": 102,
+    "rawHan": 101,
+    "rawText": "美女你可真有钱还穿草本出色呢哎呀草本出色现在又不贵这条不是三位数吗平时三位数现在活动正便宜现在多少钱现在两位数拍一发五磨毛软软的舒服又保暖还能微收腹哇那你给个链接我也要买一单可以啊直播间正有福利呢你去看",
+    "exactHanMatch": false,
+    "comparisonOnlyNormalization": "草本出色->草本初色",
+    "normalizedMatch": false,
+    "differencesAfterNormalization": [
+      {
+        "op": "delete",
+        "target": "看",
+        "recognized": ""
+      }
+    ],
+    "lastToken": {
+      "token": "看",
+      "time": 15.8
+    },
+    "manualListeningCompleted": false,
+    "limitations": [
+      "机器转写不是人工听辨",
+      "原始结果未用定稿补齐",
+      "时间戳近似，未验收口型同步"
+    ]
+  },
+  "dialogueAdjudication": "两款结尾“你去看看”的第二个“看”未被机器确认，可能是CTC重复字折叠或实际少读，尚未人工听辨，不能填补原识别或写成对白全通过。9655另有初/出同音识别替字。",
+  "manualListeningCompleted": false,
+  "lipSyncVerified": false,
+  "userVideoApproval": "pending",
+  "additionalGenerationAuthorizedOrRun": false,
+  "decision": "已完成实际下载与本地检查，作为待用户查看的成片交付；保留小动作偏差与音频待核。"
+}

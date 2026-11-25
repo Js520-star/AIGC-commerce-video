@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/049_1124_333333_2662/原始素材/333333.mp4",
+    "sha256": "ff3e05739b507801c61defdfe9c5dd76d5e0b67714a29abd6ae8efe87492a34e",
+    "duration_seconds": 9.915011,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "sampling_timestamps": [
+      0,
+      0.4,
+      1.2,
+      4.4,
+      5.2,
+      6.8,
+      8.8,
+      9.2,
+      9.867
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "两名成年女性在健身房，左侧报活动，右侧决定购买",
+    "identity_anchors": [
+      "左右站位一致",
+      "右侧表演前后同一人物"
+    ],
+    "wardrobe_material_anchors": [
+      "左侧灰调运动服",
+      "右侧替换对应款穿搭及真实布腰边"
+    ],
+    "environment": "落地大窗、运动器械、反光地板，白天室内",
+    "foreground_midground_background": "双人主体居中，器械远景",
+    "time_and_weather": "明亮日间，天气未确定",
+    "lighting": {
+      "type": "窗侧自然光",
+      "direction": "后侧窗",
+      "intensity": "中高",
+      "color_temperature": "自然偏暖中性",
+      "contrast": "中"
+    },
+    "palette_and_materials": "灰棕运动服、浅木地面、金属器械、冷窗光",
+    "visual_style": "单镜真人轻剧情",
+    "narrative_logic": "入场报讯→右侧转头复问→右侧取手机",
+    "pacing_logic": "前半连续报讯，后半逐句紧凑接话",
+    "continuity_invariants": [
+      "右侧手机只在最后由自己取出",
+      "无包装和手持裸品",
+      "两位左右不换位"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 9.9,
+      "shot_size": "中景至双人中近景，末尾稍偏右",
+      "camera_angle": "近眼平",
+      "focal_length": "焦段无法可靠判定",
+      "composition": "人物分处左右，窗和器械层次在后",
+      "depth_of_field": "器械略虚，人物清楚",
+      "opening_frame": "右侧人物原先在场、手放松，左侧从左入镜",
+      "subject_action": "左侧快步靠近说活动，右侧从面向前方转头。两人依次问价格、问数量，右侧最后从自己外装裤袋拿起手机进行下单。",
+      "motion_trajectory": "左侧身位靠近但不越位，右侧头部转向左，末尾手由腰侧向胸前举手机。",
+      "expression_change": "右侧从镇定到惊讶、确认、兴奋",
+      "camera_motion": "单镜轻微收紧，末尾略跟右侧",
+      "camera_speed": "慢速跟随，人物动作较快",
+      "lighting_change": "稳定窗光",
+      "ending_frame": "右侧低头看手机微笑，左侧留在左缘",
+      "transition_in": "直接开始",
+      "transition_out": "直接结束",
+      "speech_function": "报讯、对价格追问、数量追问、立即下单；具体竞品价格用项目福利口径替换",
+      "subtitle_function": "上下重叠的原片字幕和底部推广小字，仅供原片参考",
+      "sound_and_music": "原片有音轨，生成使用新普通话对白和轻健身房底噪",
+      "effects": "无新增效果",
+      "continuity_anchors": [
+        "同一健身房",
+        "固定人物和站位",
+        "右侧开始空手、末尾才持手机",
+        "腰部可见"
+      ],
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        0,
+        0.4,
+        1.2,
+        4.4,
+        5.2,
+        6.8,
+        8.8,
+        9.2,
+        9.867
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E1",
+      "shot_id": "S01",
+      "timestamp": 0,
+      "path": "制作任务/049_1124_333333_2662/拉片分析/原片证据_v001/frames/frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "右侧先在场左侧尚未入镜",
+      "caption_en": "Right actor present first"
+    },
+    {
+      "id": "E2",
+      "shot_id": "S01",
+      "timestamp": 0.4,
+      "path": "制作任务/049_1124_333333_2662/拉片分析/原片证据_v001/frames/frame_000012_000.400000s.jpg",
+      "role": "action",
+      "caption_zh": "左侧从左边入场",
+      "caption_en": "Left actor enters"
+    },
+    {
+      "id": "E3",
+      "shot_id": "S01",
+      "timestamp": 1.2,
+      "path": "制作任务/049_1124_333333_2662/拉片分析/原片证据_v001/frames/frame_000036_001.200000s.jpg",
+      "role": "action",
+      "caption_zh": "左侧贴近报讯右侧仍朝前",
+      "caption_en": "Left approaches with the announcement"
+    },
+    {
+      "id": "E4",
+      "shot_id": "S01",
+      "timestamp": 4.4,
+      "path": "制作任务/049_1124_333333_2662/拉片分析/原片证据_v001/frames/frame_000132_004.400000s.jpg",
+      "role": "action",
+      "caption_zh": "右侧惊讶抬眼准备转头",
+      "caption_en": "Right starts to react"
+    },
+    {
+      "id": "E5",
+      "shot_id": "S01",
+      "timestamp": 5.2,
+      "path": "制作任务/049_1124_333333_2662/拉片分析/原片证据_v001/frames/frame_000156_005.200000s.jpg",
+      "role": "action",
+      "caption_zh": "右侧转向左侧追问",
+      "caption_en": "Right turns and asks"
+    },
+    {
+      "id": "E6",
+      "shot_id": "S01",
+      "timestamp": 6.8,
+      "path": "制作任务/049_1124_333333_2662/拉片分析/原片证据_v001/frames/frame_000204_006.800000s.jpg",
+      "role": "action",
+      "caption_zh": "双人贴近交替接话",
+      "caption_en": "Alternating reactions"
+    },
+    {
+      "id": "E7",
+      "shot_id": "S01",
+      "timestamp": 8.8,
+      "path": "制作任务/049_1124_333333_2662/拉片分析/原片证据_v001/frames/frame_000264_008.800000s.jpg",
+      "role": "action",
+      "caption_zh": "右侧低头手到腰侧",
+      "caption_en": "Right reaches toward her own pocket"
+    },
+    {
+      "id": "E8",
+      "shot_id": "S01",
+      "timestamp": 9.2,
+      "path": "制作任务/049_1124_333333_2662/拉片分析/原片证据_v001/frames/frame_000276_009.200000s.jpg",
+      "role": "action",
+      "caption_zh": "右侧将手机举到胸前",
+      "caption_en": "Right raises phone"
+    },
+    {
+      "id": "E9",
+      "shot_id": "S01",
+      "timestamp": 9.867,
+      "path": "制作任务/049_1124_333333_2662/拉片分析/原片证据_v001/frames/frame_000296_009.866667s.jpg",
+      "role": "ending",
+      "caption_zh": "右侧低头看手机收尾",
+      "caption_en": "Right looks down at phone"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "演员不换位或换脸"
+    ],
+    "anatomy": [
+      "手指和手机接触真实"
+    ],
+    "wardrobe_props": [
+      "保留独立布腰边",
+      "手机只由右侧末段取出",
+      "无包装与裸品"
+    ],
+    "environment": [
+      "保持原健身房"
+    ],
+    "motion_physics": [
+      "手机不凭空出现"
+    ],
+    "camera_editing": [
+      "避免跳切和视线错位"
+    ],
+    "rendering": [
+      "无字幕、额外文字、界面文字、剪辑角标"
+    ]
+  },
+  "english_prompt": {
+    "positive": "In one daylight gym take, the left adult woman walks in and delivers the news. The right woman turns and confirms the price and quantity. End with her actually pulling a phone from her own pocket, raising it and tapping to buy. Keep wardrobe and the independent waistband clear, with quick Mandarin responses and a short ending hold.",
+    "negative": "No speaker swaps, extra props, duplicated phone, hidden waistband, abrupt cuts, subtitles, or promotion overlays."
+  },
+  "uncertainties": [
+    "全片抽帧实际查看，音轨全解码；原片口播按配套文稿和字幕定位，听辨另记",
+    "0.4秒作为双人关键帧，成片开头仍表现左侧靠入",
+    "焦段未能从画面精确确定"
+  ]
+}

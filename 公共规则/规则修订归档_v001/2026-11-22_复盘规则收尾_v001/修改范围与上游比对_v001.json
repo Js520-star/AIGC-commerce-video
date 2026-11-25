@@ -1,0 +1,18 @@
+{
+  "implementedDate": "2026-11-22",
+  "reflectionDate": "2026-11-20",
+  "newFiles": [
+    "公共规则/业务规则_v007.md",
+    "公共规则/制作流程_v007.md",
+    "公共规则/今日制作复盘与规则修改_v002.md"
+  ],
+  "updatedEntries": [
+    "AGENTS.md",
+    ".agents/skills/commerce-video-replica/SKILL.md",
+    ".agents/skills/commerce-replica-review/SKILL.md"
+  ],
+  "upstreamFilesCompared": 14,
+  "upstreamUnchanged": true,
+  "mediaGeneration": false,
+  "validation": "pending format and links"
+}

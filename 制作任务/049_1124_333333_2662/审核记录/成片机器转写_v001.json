@@ -1,0 +1,175 @@
+{
+  "method": "本地 GrowASR ONNX / NumPy Mel 滤波，近似词元时间",
+  "humanListening": false,
+  "text": "草本出色蕾丝款有活动以前三位数现在两位数等等多少钱两位数那发几条拍一发五啊我现在就买",
+  "tokens": [
+    {
+      "token": "草",
+      "timeApproxSeconds": 0.28
+    },
+    {
+      "token": "本",
+      "timeApproxSeconds": 0.44
+    },
+    {
+      "token": "出",
+      "timeApproxSeconds": 0.64
+    },
+    {
+      "token": "色",
+      "timeApproxSeconds": 0.76
+    },
+    {
+      "token": "蕾",
+      "timeApproxSeconds": 0.96
+    },
+    {
+      "token": "丝",
+      "timeApproxSeconds": 1.12
+    },
+    {
+      "token": "款",
+      "timeApproxSeconds": 1.24
+    },
+    {
+      "token": "有",
+      "timeApproxSeconds": 1.44
+    },
+    {
+      "token": "活",
+      "timeApproxSeconds": 1.56
+    },
+    {
+      "token": "动",
+      "timeApproxSeconds": 1.68
+    },
+    {
+      "token": "以",
+      "timeApproxSeconds": 1.96
+    },
+    {
+      "token": "前",
+      "timeApproxSeconds": 2.08
+    },
+    {
+      "token": "三",
+      "timeApproxSeconds": 2.28
+    },
+    {
+      "token": "位",
+      "timeApproxSeconds": 2.44
+    },
+    {
+      "token": "数",
+      "timeApproxSeconds": 2.6
+    },
+    {
+      "token": "现",
+      "timeApproxSeconds": 2.84
+    },
+    {
+      "token": "在",
+      "timeApproxSeconds": 2.96
+    },
+    {
+      "token": "两",
+      "timeApproxSeconds": 3.12
+    },
+    {
+      "token": "位",
+      "timeApproxSeconds": 3.28
+    },
+    {
+      "token": "数",
+      "timeApproxSeconds": 3.44
+    },
+    {
+      "token": "等",
+      "timeApproxSeconds": 3.84
+    },
+    {
+      "token": "等",
+      "timeApproxSeconds": 4.0
+    },
+    {
+      "token": "多",
+      "timeApproxSeconds": 4.28
+    },
+    {
+      "token": "少",
+      "timeApproxSeconds": 4.44
+    },
+    {
+      "token": "钱",
+      "timeApproxSeconds": 4.56
+    },
+    {
+      "token": "两",
+      "timeApproxSeconds": 4.96
+    },
+    {
+      "token": "位",
+      "timeApproxSeconds": 5.16
+    },
+    {
+      "token": "数",
+      "timeApproxSeconds": 5.36
+    },
+    {
+      "token": "那",
+      "timeApproxSeconds": 5.8
+    },
+    {
+      "token": "发",
+      "timeApproxSeconds": 5.96
+    },
+    {
+      "token": "几",
+      "timeApproxSeconds": 6.12
+    },
+    {
+      "token": "条",
+      "timeApproxSeconds": 6.24
+    },
+    {
+      "token": "拍",
+      "timeApproxSeconds": 6.64
+    },
+    {
+      "token": "一",
+      "timeApproxSeconds": 6.84
+    },
+    {
+      "token": "发",
+      "timeApproxSeconds": 7.0
+    },
+    {
+      "token": "五",
+      "timeApproxSeconds": 7.16
+    },
+    {
+      "token": "啊",
+      "timeApproxSeconds": 7.4
+    },
+    {
+      "token": "我",
+      "timeApproxSeconds": 8.44
+    },
+    {
+      "token": "现",
+      "timeApproxSeconds": 8.56
+    },
+    {
+      "token": "在",
+      "timeApproxSeconds": 8.68
+    },
+    {
+      "token": "就",
+      "timeApproxSeconds": 8.8
+    },
+    {
+      "token": "买",
+      "timeApproxSeconds": 8.92
+    }
+  ]
+}

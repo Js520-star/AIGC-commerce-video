@@ -1,0 +1,83 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "cef45074ad7ce1bf607065f7f2228f6cadd878532718f76675dfdc8c3f4be383",
+  "spec_sha256": "716b8cf3d8c5dd7961618781b5aa9b2111cffc5747f3b4e4f8d78f74378af5c4",
+  "prompt_zh_bundle_sha256": "551389b9136846ddbcfac888456c42917d84707148584bd1a55026eb4b643ef8",
+  "prompt_en_bundle_sha256": "85a705d4923d20337c450c7db335caa52173db52c18e431feff386fbeb41bca4",
+  "prompt_zh_positive_sha256": "c58c406d7f227e46287ae0675e7143b6398a70d3daf8c2bd85fa88cc69e62ac0",
+  "prompt_zh_negative_sha256": "41097bc6c58240fde8c2eb2433f0d29c0e78fbb60525f41014e1d275876dba6d",
+  "prompt_en_positive_sha256": "9b4aa393cf596523e9854bbb6200fb4094b2f2dc018493a81f22283dbf1e6504",
+  "prompt_en_negative_sha256": "aebd1e2450717e8c2a7eefbdd2f48801a7b0ea621c36701fc7487e7cd154f9cc",
+  "prompt_zh_sha256": "c58c406d7f227e46287ae0675e7143b6398a70d3daf8c2bd85fa88cc69e62ac0",
+  "prompt_native_sha256": "75529f215519792aecb5b738d996c9ae5bbc6eddd485da5fe4d83c5b0053e71d",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "23416e4227d6b55a20a9580db5b95de6de3959cbef88d3d6e07dadeddc509eea"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S02",
+      "timestamp": 0.8,
+      "sha256": "e4ea1242bb7de00332e7d9efe552594a5d4e5206f64855ba66ae86e3629e3a32"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S03",
+      "timestamp": 2.6,
+      "sha256": "22d72769bf0c6d84448decaff60b7635171e14d6eb6804a28b73fcef20000965"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S04",
+      "timestamp": 3.4,
+      "sha256": "2ce4f284e8f1116784f69df22dce25cbc7551154447bc47cec1a708942a923eb"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S05",
+      "timestamp": 4.4,
+      "sha256": "12851b823286fe14554cdc4f1a5e4026cdc70776d497ff82cd1f89af3c92baa1"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S06",
+      "timestamp": 5.4,
+      "sha256": "d9d659fe8319eeee1035eb7db0f87ecc424a760d3af14691305ea1a691e363af"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S07",
+      "timestamp": 6.8,
+      "sha256": "6a8f1a43da8ed05dd8cecba49aaf7cebf143f5b731d099e14b2f289abeb70f1f"
+    },
+    {
+      "id": "E08",
+      "shot_id": "S08",
+      "timestamp": 8.266667,
+      "sha256": "78f3cf99e961ff67e6c59c82ca2dd9002bf1ac6d0d596054aa6cfb978231bd06"
+    },
+    {
+      "id": "E09",
+      "shot_id": "S09",
+      "timestamp": 10.5,
+      "sha256": "2d996d6761afdd88b88ee95c95ef55a2b81fe45d35f04de13ceed56c09cb7855"
+    },
+    {
+      "id": "E10",
+      "shot_id": "S10",
+      "timestamp": 14.6,
+      "sha256": "d073e3794e3aaeb9e562819bdc6a470e952b86d3a931f3528bb21cb319ad97e3"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "4.6到4.8秒之间切到双人全景，分析以4.8秒采样上界近似分段，非帧精确定位",
+    "儿媳低位姿态受裁切，精确蹲/坐方式待核；手机此前位置受遮挡，未可靠观察来源",
+    "机器转写把多识别成好、品牌识别成每一点、收腹裤漏腹；未用TXT回填机器结果",
+    "未完成独立人工听辨、声线/音乐/环境声准确性验收"
+  ]
+}

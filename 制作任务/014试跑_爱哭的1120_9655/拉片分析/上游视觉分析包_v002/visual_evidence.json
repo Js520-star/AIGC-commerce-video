@@ -1,0 +1,52 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S02",
+    "timestamp": 1.0,
+    "role": "opening",
+    "caption_zh": "原片未编辑证据帧，S02",
+    "caption_en": "Unedited source evidence S02",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\014试跑_爱哭的1120_9655\\拉片分析\\上游视觉分析包_v002\\evidence_frames\\E01_000001.000s.jpg",
+    "sha256": "bc328dd729a339bfb078f302bdd24e4ae28c0eca2ffbc10336359a90f2a9f7d2"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S03",
+    "timestamp": 4.0,
+    "role": "action",
+    "caption_zh": "原片未编辑证据帧，S03",
+    "caption_en": "Unedited source evidence S03",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\014试跑_爱哭的1120_9655\\拉片分析\\上游视觉分析包_v002\\evidence_frames\\E02_000004.000s.jpg",
+    "sha256": "56aee83d6276a9e1ba85053693e605d98afb64d7da90d8c2527ac436dcf47c0f"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S04",
+    "timestamp": 7.0,
+    "role": "detail",
+    "caption_zh": "原片未编辑证据帧，S04",
+    "caption_en": "Unedited source evidence S04",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\014试跑_爱哭的1120_9655\\拉片分析\\上游视觉分析包_v002\\evidence_frames\\E03_000007.000s.jpg",
+    "sha256": "e508ae16b506a8f9cf9aa4927eea7d84c952347481efc6f97b09785edf2bcf61"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S08",
+    "timestamp": 16.0,
+    "role": "detail",
+    "caption_zh": "原片未编辑证据帧，S08",
+    "caption_en": "Unedited source evidence S08",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\014试跑_爱哭的1120_9655\\拉片分析\\上游视觉分析包_v002\\evidence_frames\\E04_000016.000s.jpg",
+    "sha256": "6032afe01ccb36582de46929458bc0122183929b9a2fd51352b3a40c14b67679"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S11",
+    "timestamp": 20.0,
+    "role": "ending",
+    "caption_zh": "原片未编辑证据帧，S11",
+    "caption_en": "Unedited source evidence S11",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\014试跑_爱哭的1120_9655\\拉片分析\\上游视觉分析包_v002\\evidence_frames\\E05_000020.000s.jpg",
+    "sha256": "9d6f3bff65f5d889f9d90e8036a2cc82c407ef82aa1ec7d2cff4f7a26dc88480"
+  }
+]

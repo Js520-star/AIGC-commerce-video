@@ -1,0 +1,175 @@
+{
+  "recordedAt": "2026-11-20T13:02:54.088677+08:00",
+  "file": {
+    "path": "制作任务/013试跑_AI1120_1016/生成视频/AI1120_1016_指定人物4_Wan3_16秒_v002.mp4",
+    "bytes": 11505304,
+    "sha256": "e6c7f9d443f206fed425ed71f17e2d0cef882ee40bce9918eaffed6176d05d3f",
+    "duration_seconds": 16.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "decode": {
+    "status": "passed",
+    "video_frames": 480,
+    "audio_streams": 1
+  },
+  "sampling": {
+    "interval_seconds": 0.75,
+    "scene_threshold": 0.3,
+    "scene_candidates_seconds": [],
+    "dense_windows_seconds": [
+      [
+        2.5,
+        9.5
+      ],
+      [
+        11.0,
+        15.9
+      ]
+    ],
+    "dense_interval_seconds": 0.25
+  },
+  "extractedFrameCount": 57,
+  "visualReview": {
+    "reviewer": "制作助手",
+    "actualViewedFrames": 57,
+    "contactSheets": [
+      "AI1120_人物4成片抽帧_v002/contact_01.jpg",
+      "AI1120_人物4成片抽帧_v002/contact_02.jpg",
+      "AI1120_人物4成片抽帧_v002/contact_03.jpg",
+      "AI1120_人物4成片抽帧_v002/contact_04.jpg",
+      "AI1120_人物4成片抽帧_v002/contact_05.jpg",
+      "AI1120_人物4成片抽帧_v002/contact_06.jpg"
+    ],
+    "additionalOriginalSizeFrames": [
+      "frame_000375_012.500000s.jpg",
+      "frame_000413_013.766667s.jpg"
+    ],
+    "entire480FramesIndividuallyViewed": false
+  },
+  "imageApproval": {
+    "userReply": "可以 能用",
+    "appliesTo": "两张已展示人物4关键帧opening/display v002，覆盖此前展示帧暂不使用的处理；不等同视频验收"
+  },
+  "findings": [
+    {
+      "kind": "observation",
+      "item": "人物服装",
+      "detail": "本版棕色长发、黑露肩长袖短上衣与灰黑牛仔长裤，按用户指定1016-4替换，样本中未回到旧灰短袖短裤人物。"
+    },
+    {
+      "kind": "observation",
+      "item": "开袋与实物",
+      "time": "4.267–7.767s",
+      "detail": "可见放下并松开手机，拿MU白包装、开封、抽出灰色实物、空包装回箱顶、双手展开。产品颜色及主要拼接结构与实际灰色1016对应。"
+    },
+    {
+      "kind": "deviation",
+      "item": "腰部动作与景别",
+      "time": "7.767–11.5s",
+      "detail": "持续正面手持展示，未明显推成源片腰部特写，未见轻捏身上腰边。不能写成原动作完整复现。"
+    },
+    {
+      "kind": "observation",
+      "item": "手机取回",
+      "time": "12.5–15.267s",
+      "detail": "单手持续拿展示品，另一手伸向箱顶并取回可见手机，末尾举屏，未发现第二部手机。左右手安排相较提示词有变化，但可见动作接续。"
+    },
+    {
+      "kind": "unverified",
+      "item": "空包装离场",
+      "time": "12.5–13.767s",
+      "detail": "12.5s原尺寸帧可见一手碰/抬白包装；后续箱顶不再见原位置包装，可能移至画外，具体去向未核实，未实现提示词所写空包装持续留箱顶。不能直接判凭空消失。"
+    },
+    {
+      "kind": "deviation",
+      "item": "手机屏幕",
+      "time": "15.267–15.967s",
+      "detail": "屏上可见灰色内裤图与页面UI，背景偏粉，不是要求的纯白背景单商品图；小字未验证，不把它当画外额外字幕。"
+    },
+    {
+      "kind": "observation",
+      "item": "额外字幕和水印",
+      "detail": "57张已查看样本未见额外烧录字幕、营销浮字、AI角标或水印；未逐张看完全部480帧，不把采样结论写成全帧保证。"
+    }
+  ],
+  "dialogue": {
+    "expectedHan": 100,
+    "recognizedHan": 95,
+    "rawText": "美女你可真有钱还穿高开叉款呢哎呀这款现在又不贵这条不是三位数吗平时三位数现在活动正便宜现在两位数拍一发五棉质软软的高开叉底裆还是纯棉的哇那你给个链接我也要买一单可以啊直播间正有福利呢你去看看",
+    "exactHanMatch": false,
+    "differences": [
+      {
+        "operation": "delete",
+        "target": "现在多少钱",
+        "recognized": ""
+      }
+    ],
+    "manualListeningCompleted": false,
+    "lastTokens": [
+      {
+        "token": "呢",
+        "time": 15.28
+      },
+      {
+        "token": "你",
+        "time": 15.48
+      },
+      {
+        "token": "去",
+        "time": 15.6
+      },
+      {
+        "token": "看",
+        "time": 15.72
+      },
+      {
+        "token": "看",
+        "time": 15.84
+      }
+    ]
+  },
+  "manualListeningCompleted": false,
+  "lipSyncVerified": false,
+  "dialogueAdjudication": "机器识别为95/100汉字，未确认画外问句现在多少钱。末句你去看看两个看均识别到，时间约15.72/15.84秒。机器识别缺句不等同人工确认实际漏说，未用定稿填补原始转写。",
+  "videoUserApproval": "pending",
+  "decision": "已完成生成、实际下载及本地检查，交付用户查看；保留对白缺口与动作/道具偏差，不自动追加生成。",
+  "execution": {
+    "projectId": "b8a5c943c57445d78c8f0f7aeaa4971b",
+    "nodeId": "v-sLjDCtVRg1",
+    "taskId": "20261120125303842407450",
+    "resourceId": "res_d74f4d3db460467b954d332c29ca71a9",
+    "status": "completed",
+    "model": "wanx3.0",
+    "idempotencyKey": "commerce-013-ai1120-1016-person4-wan3-16s-v002",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 16,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": false
+    },
+    "referenceImageNodes": [
+      "i-XY2XNPybWJ",
+      "i-BN9LXgfD6g",
+      "i-k2NwYrjeAU",
+      "i-ZiAvO6HYdV",
+      "i-NPr6XP0so0"
+    ],
+    "sourceVideoUploaded": false,
+    "deliveryManifest": {
+      "status": "blocked",
+      "errorCode": "DELIVERY_REQUEST_FAILED",
+      "automaticResendAllowed": false,
+      "resubmitted": false
+    },
+    "localDownload": "由read_node回读当前节点持久原件URL下载，实际文件已解码和哈希，不虚构prepare_project_delivery清单成功；无重复生成"
+  }
+}

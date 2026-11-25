@@ -1,0 +1,146 @@
+{
+  "version": "v003",
+  "date": "2026-11-18",
+  "service": "LibTV",
+  "model": "doubao-seedream-5-5",
+  "scope": [
+    "2662-3",
+    "9655-2"
+  ],
+  "selected": [
+    {
+      "id": "2662-3",
+      "file": "产品档案/蕾丝款/建模图/人物露腰边/2662-3_商品腰头重生_v006.png",
+      "originalArchive": "产品档案/蕾丝款/历史版本/人物参考_v002/2662-3_淡妆四视图_v002.png",
+      "bytes": 5647897,
+      "sha256": "68cfd9c315396d1cb1dfc7f46a4b5c9cc08f038fefb7f6a4fe29ebc3284bf420",
+      "projectId": "8955cfb61d9443a0836e175ef3888a86",
+      "width": 2496,
+      "height": 1664,
+      "model": "doubao-seedream-5-5",
+      "taskId": "20261118104503453837450",
+      "nodeId": "i-DY2mEJQ3su",
+      "resourceId": "res_0f5d9f8bbf06433d9da369661045e086",
+      "idempotencyKey": "commerce-waist-2662-3-rear-match-v006",
+      "prompt": "对已经生成的四视图做非常局部的修正，底图 {{Node i-ec3LCLy6Tm}} 保持3:2构图和左侧三栏完全原样。只修最右边一栏的人物背面腰部和上衣颜色。最右背面这一件短袖高领短款上衣的颜色，严格匹配同一张图正面和侧面上的浅薄荷绿（浅的、低饱和的、类似粉绿，亮度一致），背面保持无印花。背面短上衣下摆与正侧视图同样长度，修正最后一栏的外穿粉色短裤上沿和上衣下摆之间，露一窄圈燕麦肤蕾丝商品腰边，窄边与正、侧连续，花纹仅用真实商品特写 {{Node i-eDf1KnmTk5}}，低起伏细小波浪、同色细针织、浅燕麦色；不要改变正面侧面两栏的露边，也不要扩大背面裸露面积。最后一栏人物双辫、背部人体比例、裤款、衣服结构与短袖、脚和鞋保持原有构图。第一、二、三栏的脸、招财猫印花、姿势、颜色、光线保持不动。最终画面无文字、无水印，一张图。",
+      "sourceReferences": [
+        {
+          "projectPath": "产品档案/蕾丝款/历史版本/人物参考_v002/2662-3_淡妆四视图_v002.png",
+          "crop": [
+            0,
+            0,
+            635,
+            900
+          ],
+          "uploadNodeId": "i-GVjQrYqCQR",
+          "uploadResourceId": "res_7ed13af992e44681910348dfd13af223"
+        },
+        {
+          "projectPath": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (9).png",
+          "crop": [
+            69,
+            21,
+            612,
+            118
+          ],
+          "uploadNodeId": "i-eDf1KnmTk5",
+          "uploadResourceId": "res_352b07c7e2654fd886f1e99862097ffe"
+        },
+        {
+          "projectPath": "产品档案/蕾丝款/历史版本/人物参考_v001/蕾丝人物露腰边建模 (3).png",
+          "role": "原短袖与外搭，已去掉腰部",
+          "uploadNodeId": "i-wdAnBNVkZ8",
+          "uploadResourceId": "res_aab70b5444f4451b9c5b7f1c84cde574"
+        }
+      ],
+      "notes": "保留浅绿短袖印花，校正背面同色和浅燕麦色窄蕾丝。生成的细针织存在轻微纹样差异。",
+      "userApproval": {
+        "status": "approved",
+        "date": "2026-11-18",
+        "scope": "项目的人物参考",
+        "method": "用户在本对话明确确认替换",
+        "version": "v006",
+        "sha256": "68cfd9c315396d1cb1dfc7f46a4b5c9cc08f038fefb7f6a4fe29ebc3284bf420"
+      }
+    },
+    {
+      "id": "9655-2",
+      "file": "产品档案/暖暖裤/建模图/人物露腰边/9655-2_商品腰头重生_v004.png",
+      "originalArchive": "产品档案/暖暖裤/历史版本/人物参考_v002/9655-2_淡妆四视图_v002.png",
+      "bytes": 5306815,
+      "sha256": "186a2ad0b52dc7c569a948523d8711d8ec471e7fc51e82a22b04cabf67e196d9",
+      "projectId": "8955cfb61d9443a0836e175ef3888a86",
+      "width": 2496,
+      "height": 1664,
+      "model": "doubao-seedream-5-5",
+      "taskId": "20261118103903385217450",
+      "nodeId": "i-GvP8MdyXCn",
+      "resourceId": "res_8ff877cd7d3e4c7ebb0a858fc4091044",
+      "idempotencyKey": "commerce-waist-9655-2-isolated-product-v004",
+      "prompt": "重新生成一张干净写实的横版3:2成年人物参考图，左为柔和浅笑的近脸照，右边是同一女性正面、侧面、背面全身。身份参考 {{Node i-2ttMMdgOht}} 只确认面容、长黑发、白色短背心与自然淡妆。三个全身视图穿同一条低腰蓝色牛仔短裤，旧款复古走线，短裤前面只有一个纽扣且严格在蓝色牛仔布上，脚为原参考的赤足站姿。商品材质参考 {{Node i-3a0tSdqCpc}} 是9655粉底肤平口宽腰头，请把这一圈布料的真实同色暗纹和哑光细织质感用于短裤上方露出的一窄圈边缘。在表现中商品腰头下部藏在牛仔裤里面，正侧背可见的是同一圈统一高度的上边缘，绝大部分带体被蓝色短裤盖住，三视露出部分厚度大致相同，窄而清楚。暖暖裤腰头是一整圈连续的平滑织物，无开襟、无纽扣、无皮带、无需褶皱、无蕾丝。露边处为粉底肤米咖色；两种面料边界清楚。保留白底棚拍、一致身份和自然淡妆，画面只呈现人物参考，无拼贴商品图、标题或水印。",
+      "sourceReferences": [
+        {
+          "projectPath": "产品档案/暖暖裤/历史版本/人物参考_v002/9655-2_淡妆四视图_v002.png",
+          "crop": [
+            0,
+            0,
+            634,
+            860
+          ],
+          "uploadNodeId": "i-2ttMMdgOht",
+          "uploadResourceId": "res_3838a97e439b4150934c8aa034ddb4c7"
+        },
+        {
+          "projectPath": "产品档案/暖暖裤/产品图/三视图/暖暖裤六个颜色三视图 (3).png",
+          "crop": [
+            20,
+            163,
+            681,
+            358
+          ],
+          "uploadNodeId": "i-3a0tSdqCpc",
+          "uploadResourceId": "res_7172e10ec98c4921aa3e86ae0044fb43"
+        }
+      ],
+      "notes": "使用粉底肤平口腰头。单颗纽扣留在蓝色牛仔布上。三视可见宽度相近，背心肩带较原版略窄。",
+      "userApproval": {
+        "status": "approved",
+        "date": "2026-11-18",
+        "scope": "项目的人物参考",
+        "method": "用户在本对话明确确认替换",
+        "version": "v004",
+        "sha256": "186a2ad0b52dc7c569a948523d8711d8ec471e7fc51e82a22b04cabf67e196d9"
+      }
+    }
+  ],
+  "earlierOutputs": [
+    {
+      "id": "2662-3",
+      "reason": "全图人物参考受旧腰部影响，仍偏粗",
+      "taskId": "20261118103503850447450",
+      "nodeId": "i-MT8rL9nwgQ",
+      "resourceId": "res_a53e6c84d27d4695817eba9f471f97c1"
+    },
+    {
+      "id": "9655-2",
+      "reason": "多余腰带扣",
+      "taskId": "20261118103503293827450",
+      "nodeId": "i-gJvwQIFU1B",
+      "resourceId": "res_13fbf74f09f241b7b2469e9d58a4e5ef"
+    },
+    {
+      "id": "2662-3",
+      "reason": "花边变细，外搭改成长袖",
+      "taskId": "20261118103903503447450",
+      "nodeId": "i-dOPNxiZvo6",
+      "resourceId": "res_905f0df0687b43538aae0fbaac931b7a"
+    },
+    {
+      "id": "2662-3",
+      "reason": "锁定短袖，背面颜色与露边待修",
+      "taskId": "20261118104303338217450",
+      "nodeId": "i-ec3LCLy6Tm",
+      "resourceId": "res_f9f83af8fac140d08b6bd1deca632ffa"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "request": {
+    "projectId": "d67b42de4e4b496c8842a2e8eac75f27",
+    "model": "wanx3.0",
+    "name": "8.mp4 2662 两场景六色卡点 5秒 v001",
+    "intent": "reference",
+    "params": {
+      "duration": 5,
+      "ratio": "9:16",
+      "resolution": "480P",
+      "enableSound": "off",
+      "extendPrompt": 0,
+      "count": 1
+    },
+    "referenceImageNodes": [
+      "i-OlYqueaZOd",
+      "i-3JsBPe7R0e",
+      "i-AC2ordPv7E",
+      "i-8IKHOOKlpc",
+      "i-2SWiPbH2HZ",
+      "i-xXYXa8b340",
+      "i-0fLmtvPJ3W",
+      "i-3UK9e8hY4O",
+      "i-D7kQUd4fii"
+    ],
+    "prompt": "5 秒，9:16 竖屏，固定正面拍摄的服装电商六色卡点。同一名成年女模特，黑色长直发，锁骨下到膝上取景，脸全程在画外。双手分别扶住已在大腿低位的深色牛仔裤腰口，内搭完整穿着。双手握点随轻微重心变化自然移动，牛仔裤始终在低位，完整露出内搭腰头、前片和两侧腿口。保留实际扶住布料的小动作和正常遮盖。\n\n前三色固定在米墙白色开衫场景；约 2.50 秒随第四色一同切到暖色木架、奶白短袖盘扣上衣场景，直到结束。六色依次各出现一次，分段约为 0–0.90、0.90–1.70、1.70–2.50、2.50–3.33、3.33–4.17、4.17–5.00 秒。五处均为干净硬切。每段只保留一个颜色；切前切后姿态和机位接近。商品各段保持同一实物版型。全片无字幕、时间字、账号、色名字卡、底部说明、价格、额外营销叠字和包装。禁止渐变、闪白、叠化、推拉和新增场景。输出静音画面，供本地接回原音。\n\n场景 A 参考 {{Node i-OlYqueaZOd}}，场景 B 参考 {{Node i-3JsBPe7R0e}}，锁机位、穿搭、手位及背景。{{Node i-D7kQUd4fii}} 只锁正面穿着比例。六段按顺序为燕麦肤 {{Node i-AC2ordPv7E}}、豆沙紫 {{Node i-8IKHOOKlpc}}、墨韵黑 {{Node i-2SWiPbH2HZ}}、奶霜白 {{Node i-xXYXa8b340}}、安克拉红 {{Node i-0fLmtvPJ3W}}、雾屿灰 {{Node i-3UK9e8hY4O}}。保留实物波点柔纱、花边蕾丝腰边、正面细竖拼接和弧形前片拼接、腿口包边，展示正常遮盖，原片侧边交叉绑带全部替换。整体换为这一款实物的款式，原片交叉绑带和侧面镂空均不保留。",
+    "run": true,
+    "idempotencyKey": "aigc-1123-8-2662-six-beat-wan3-v001",
+    "x": 1650,
+    "y": 500
+  },
+  "rules": {
+    "readAt": "2026-11-23T15:00:58.1337969+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "a206c3a5b6ef0229759374373b4b4b8764d32369d74f0861c77efd8f9e4684a2"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/制作经验速查_v006.md",
+        "sha256": "6a74f71138027f066d96d395799b6aeff9904d18721a379b93cd1116bfb6909a"
+      },
+      {
+        "file": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      },
+      {
+        "file": "产品档案/蕾丝款/产品说明_v004.md",
+        "sha256": "95897e2ba6c8d825ec34c92576a695551391b4a8cc75a74fd0fed07cd832b20f"
+      }
+    ]
+  },
+  "source": {
+    "path": "C:\\yjm\\已调整的开头\\11.23\\8.mp4",
+    "sha256": "bd3f37eef1a19145a0571c25b25190df089200a7e33e3a252a1b03cbc89e726f",
+    "cuts": [
+      0,
+      0.9,
+      1.7,
+      2.5
+    ],
+    "videoConnected": false,
+    "audioConnected": false,
+    "localAudio": "成片后本地接回原声；机器转写与人工听辨分开"
+  },
+  "colors": [
+    {
+      "color": "燕麦肤",
+      "node": "i-AC2ordPv7E"
+    },
+    {
+      "color": "豆沙紫",
+      "node": "i-8IKHOOKlpc"
+    },
+    {
+      "color": "墨韵黑",
+      "node": "i-2SWiPbH2HZ"
+    },
+    {
+      "color": "奶霜白",
+      "node": "i-xXYXa8b340"
+    },
+    {
+      "color": "安克拉红",
+      "node": "i-0fLmtvPJ3W"
+    },
+    {
+      "color": "雾屿灰",
+      "node": "i-3UK9e8hY4O"
+    }
+  ],
+  "referenceAssets": [
+    {
+      "key": "shotA",
+      "label": "原片 A 米墙白开衫 0.0秒",
+      "src": "制作任务/028_1123_8_1016六色卡点/拉片分析/原片证据_v001/frames/frame_000000_000.000000s.jpg",
+      "sku": "2662",
+      "out": "制作任务/030_1123_8_2662六色卡点/拉片分析/参考素材/shotA.jpg",
+      "x": 200,
+      "y": 220,
+      "sourceSha256": "2e79b16b198d87fd4ec089c58c2be658b483081b6812e1247f2680e1c2ae4588",
+      "bytes": 143901,
+      "sha256": "2e79b16b198d87fd4ec089c58c2be658b483081b6812e1247f2680e1c2ae4588",
+      "node": "i-7IslTtUA2j",
+      "resource": "res_32a53c86b7b043fea92f9eb0c4d466e7",
+      "used": false
+    },
+    {
+      "key": "shotB",
+      "label": "原片 B 木架盘扣上衣 2.5秒",
+      "src": "制作任务/028_1123_8_1016六色卡点/拉片分析/原片证据_v001/frames/frame_000075_002.500000s.jpg",
+      "sku": "2662",
+      "out": "制作任务/030_1123_8_2662六色卡点/拉片分析/参考素材/shotB.jpg",
+      "x": 465,
+      "y": 220,
+      "sourceSha256": "847441b415ca462c84e9bdb54d46a38b318b0a9b6031485144564e650ecade97",
+      "bytes": 211860,
+      "sha256": "847441b415ca462c84e9bdb54d46a38b318b0a9b6031485144564e650ecade97",
+      "node": "i-tmKHcsxJYx",
+      "resource": "res_4c8637460059453db2995808de508f36",
+      "used": false
+    },
+    {
+      "key": "color1",
+      "label": "2662 实物 燕麦肤",
+      "src": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (9).png",
+      "sku": "2662",
+      "out": "制作任务/030_1123_8_2662六色卡点/拉片分析/参考素材/color1.jpg",
+      "x": 730,
+      "y": 220,
+      "sourceSha256": "6e827301b40cd8d3d699e6627a0733549a7969d2da36336e5e7aca1f5ada36c4",
+      "bytes": 165179,
+      "sha256": "ba54c00149b33aef4737ecf6bed036548daa621bd8107b7560e71bc48fb4ad19",
+      "node": "i-AC2ordPv7E",
+      "resource": "res_71eabee012774b78b4319b094772744f",
+      "used": true
+    },
+    {
+      "key": "color2",
+      "label": "2662 实物 豆沙紫",
+      "src": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (7).png",
+      "sku": "2662",
+      "out": "制作任务/030_1123_8_2662六色卡点/拉片分析/参考素材/color2.jpg",
+      "x": 200,
+      "y": 685,
+      "sourceSha256": "dc3f9796b40ecea47936c3333cdba3fe792cabac3f2f58e6dafb97c589b0b47c",
+      "bytes": 122755,
+      "sha256": "5f0c18857ebee57f068beaa2513735079a4b8c056d63ebf99b59769fba358264",
+      "node": "i-8IKHOOKlpc",
+      "resource": "res_2d9bd9c75f9d4350a8d6e35793d65920",
+      "used": true
+    },
+    {
+      "key": "color3",
+      "label": "2662 实物 墨韵黑",
+      "src": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (10).png",
+      "sku": "2662",
+      "out": "制作任务/030_1123_8_2662六色卡点/拉片分析/参考素材/color3.jpg",
+      "x": 465,
+      "y": 685,
+      "sourceSha256": "9089de722cf6b93af600c8b399f211e7866ff88958ef6c5af45ef51854e4f759",
+      "bytes": 118847,
+      "sha256": "d69d2e7a53e8eda5370b17cd5fe9757eb489551cd43f6e3f6c37d7930f317137",
+      "node": "i-2SWiPbH2HZ",
+      "resource": "res_fa27c9845aef4854924cb37e8cd083aa",
+      "used": true
+    },
+    {
+      "key": "color4",
+      "label": "2662 实物 奶霜白",
+      "src": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (8).png",
+      "sku": "2662",
+      "out": "制作任务/030_1123_8_2662六色卡点/拉片分析/参考素材/color4.jpg",
+      "x": 730,
+      "y": 685,
+      "sourceSha256": "f13700c359dac57935e19914f9937532484ce8097dcbb2a01e568535fd66cb8d",
+      "bytes": 69647,
+      "sha256": "217005e31ec792fcfb7dfc31006d98c91bd8f4434e666af2062c87c14daebcc7",
+      "node": "i-xXYXa8b340",
+      "resource": "res_eac90df8c7034a918162495d01e31035",
+      "used": true
+    },
+    {
+      "key": "color5",
+      "label": "2662 实物 安克拉红",
+      "src": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (11).png",
+      "sku": "2662",
+      "out": "制作任务/030_1123_8_2662六色卡点/拉片分析/参考素材/color5.jpg",
+      "x": 200,
+      "y": 1150,
+      "sourceSha256": "02a78fd11e72360611249eca427c6a53c5e3938799a36953cc5680a7aa9c99db",
+      "bytes": 172792,
+      "sha256": "385f7d08f3179b01f11aa6c519f67435968cf47f54578d037aed3d4af8c79dd2",
+      "node": "i-0fLmtvPJ3W",
+      "resource": "res_334fb5b216e3438688bdc7b0b702bdb4",
+      "used": true
+    },
+    {
+      "key": "color6",
+      "label": "2662 实物 雾屿灰",
+      "src": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (12).png",
+      "sku": "2662",
+      "out": "制作任务/030_1123_8_2662六色卡点/拉片分析/参考素材/color6.jpg",
+      "x": 465,
+      "y": 1150,
+      "sourceSha256": "bbb388cdb99ae1b918d22b01f61468456f340240c39267c17ed4cdf557805e13",
+      "bytes": 168846,
+      "sha256": "c18ce85ee3a83bc889d725bbe1318b6365fbf447938389727a425a621c50b4cb",
+      "node": "i-3UK9e8hY4O",
+      "resource": "res_9f35ed6176f2438f88063beb7fe0dba6",
+      "used": true
+    },
+    {
+      "key": "shape",
+      "label": "2662 真实正面穿着结构",
+      "src": "产品档案/蕾丝款/建模图/假模上身/蕾丝上身假模图.png",
+      "sku": "2662",
+      "out": "制作任务/030_1123_8_2662六色卡点/拉片分析/参考素材/shape.jpg",
+      "x": 730,
+      "y": 1150,
+      "sourceSha256": "1462118e59f5376411dbebf71260bb4d1d5bef6071734b3018db64c1a3ea6d52",
+      "bytes": 206319,
+      "sha256": "5441bbdb620a248bf792d5fb8f2e614d6644d8e61b757dc586ad6a6afd652e6e",
+      "node": "i-D7kQUd4fii",
+      "resource": "res_10c42fee8d6745119447249515ce009f",
+      "used": true
+    }
+  ],
+  "keyframes": [
+    {
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\030_1123_8_2662六色卡点\\关键帧\\2662_A_关键帧_v001.png",
+      "name": "2662_A_关键帧_v001.png",
+      "node": "i-OlYqueaZOd",
+      "sha256": "99c396885bd13e738f4fa42bb29ea1fdbe24a1313cd46567b211c3f724803b11"
+    },
+    {
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\030_1123_8_2662六色卡点\\关键帧\\2662_B_关键帧_v001.png",
+      "name": "2662_B_关键帧_v001.png",
+      "node": "i-3JsBPe7R0e",
+      "sha256": "e12260ce41f814a88b5e3231da91ab83e9f711baf0436a01ae7f4acdf35515b6"
+    }
+  ],
+  "decision": "两场景关键帧已实查，六色锁同一版型，实拍同源原音本地合成。",
+  "shownToUser": true
+}

@@ -1,0 +1,82 @@
+{
+  "status": "已完成动作试版，按用户要求等待试看",
+  "product": "9655",
+  "builds": {
+    "first": {
+      "id": "9655",
+      "ok": true,
+      "status": "saved",
+      "taskId": "20261122142103508687450",
+      "nodeId": "v-MOR9z5dPJC",
+      "resourceId": "res_188035ab4dc6453199ca0fb3a8ded088",
+      "deliverySource": "resource-permanent-original",
+      "path": "制作任务/020_333_9655卡点/生成视频/333_9655_三色卡点_3秒_v001.mp4",
+      "bytes": 1203832,
+      "sha256": "0935e688dcc2e7abbaedee35a5b341aa65701f516619529d0d8c978d30eaaf37"
+    },
+    "motionRaw": {
+      "status": "completed",
+      "taskId": "20261122142903302277450",
+      "nodeId": "v-Eix5cEnvMx",
+      "err": false,
+      "resourceId": "res_2dfe9cdfbc644ffdb1eba012d40cbe6f",
+      "path": "制作任务/020_333_9655卡点/生成视频/333_9655_原片动作_无字幕试版_v002.mp4",
+      "bytes": 928812,
+      "sha256": "af3fb8cb88b2df1e9503642d1215f236448d49060af163f661294ef1cbd8a49f"
+    },
+    "localFinal": {
+      "path": "制作任务/020_333_9655卡点/生成视频/333_9655_原片动作_无字幕试版_v004.mp4",
+      "bytes": 489014,
+      "sha256": "b4f7c187168ce1135c6a188e11c6a89fc36bfcc56bf54017c0a697cf8ec82ecf",
+      "duration_seconds": 2,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ],
+      "fullDecode": {
+        "status": "passed",
+        "video_frames": 60,
+        "audio_streams": 1
+      },
+      "aacPacketSha256": "8aa3c6a92f5c884264aed4fbcf40ac34c66569e6bac8ade6e86b2f45ca88892e",
+      "aacUnchangedFromMotionRaw": true
+    }
+  },
+  "input": {
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "sourceVideoNode": "v-Ib0Xbe0Rd1",
+    "sourceVideoResource": "res_255a59cca0d544ecaaefc58c5a8d0f23",
+    "motionGuide": {
+      "path": "制作任务/020_333_9655卡点/拉片分析/333_三段原片动作_2秒无字幕静音参考_v001.mp4",
+      "bytes": 484477,
+      "sha256": "34ffde587b375f940032cc70978505ea03d0b1dc922f9152bcc459c3821dd8b4",
+      "duration_seconds": 2,
+      "fps": 30,
+      "width": 540,
+      "height": 960,
+      "video_codec": "h264",
+      "has_audio": false,
+      "audio_codecs": []
+    },
+    "referenceAudioConnected": false,
+    "request": "制作任务/020_333_9655卡点/视频提示词/333_9655_动作版请求_v002.json",
+    "idempotencyKey": "task333-9655-motion-reference-no-captions-wan-v2"
+  },
+  "motion": "v004实际切色起帧0、19、39，段内均有连续摆臂和重心微移，前两段更明显，第三段主要轻微摆动；固定正面。",
+  "review": {
+    "fullFrameCount": 60,
+    "captionPatchAllFramesChecked": true,
+    "remainingSubtitlesObserved": false,
+    "inVideoGarbledNumber": "Wan3原始动作版在膝间生成数字。窄区域按周围纹理修复，原始动作和付费生成版本归档。",
+    "finalPatch": "局部纹理略平滑。",
+    "product": "三个色段均保留宽腰头及低腿口轮廓。",
+    "asrRaw": "粉底肤摩卡灰枫叶城",
+    "asrNote": "末字城是目标橙的同音写法，未人工听辨。"
+  },
+  "paidScope": "首批三款各一条；本轮用户明确先做一版，只追加9655一条。",
+  "userAcceptance": "待看片"
+}

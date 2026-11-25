@@ -1,0 +1,7 @@
+English Positive Prompt
+
+A 5-second 9:16 apparel try-on with a fixed front camera, cropped from the collarbones to the upper thighs. An adult model holds both sides of the same dark distressed jeans; the light top, dark hair and warm indoor wall stay unchanged. Show the same 1016 cut in exactly six short sections: pale pink, darkest charcoal, milky yellow, medium gray, milky green, light gray. Use hard match cuts. Each shot starts with hands holding the waistband, then a subtle controlled movement and a readable front-facing pose. Preserve the flat wide waistband, diagonal front seams and bound high-cut leg openings of the physical references. Any existing small product sticker stays at the front reference location only. Use quiet fabric and room sound.
+
+English Negative Prompt
+
+No camera moves, dissolves, blended colors, color repeats, split screens or dramatic pulling. No original lace, bow, mesh, altered cut, back sticker, false fingers, packaging, captions, overlays, watermarks, or newly invented spoken advertising.

@@ -1,0 +1,34 @@
+{
+  "status": "等待用户批准补跑开场关键帧",
+  "projectId": "e5edebbad4804241952f124e793339e0",
+  "keyframes": [
+    {
+      "sku": "9655",
+      "key": "open",
+      "projectId": "e5edebbad4804241952f124e793339e0",
+      "taskId": "20261123093303813677450",
+      "nodeId": "i-HuXPtDo4hK",
+      "outcome": "FAILED",
+      "error": {
+        "code": "UNKNOWN",
+        "summary": "provider invoke: API_CALL_ERROR: The service is currently unable to handle additional requests due to server overload. Please retry later. Request id: 021795397581604617a2a3f929de3abfb3ca28d84dcfd6ecc3d54, 图片保存失败,error"
+      }
+    },
+    {
+      "sku": "9655",
+      "key": "show",
+      "projectId": "e5edebbad4804241952f124e793339e0",
+      "taskId": "20261123093303692117450",
+      "nodeId": "i-T2d6RTW7hf",
+      "outcome": "FAILED",
+      "error": {
+        "code": "UNKNOWN",
+        "summary": "provider invoke: API_CALL_ERROR: The service is currently unable to handle additional requests due to server overload. Please retry later. Request id: 021795397629051f836aa75e744066f138d0c171bcc7779e385da, 图片保存失败,error"
+      }
+    }
+  ],
+  "plannedColor": "安可拉红",
+  "reason": "开场关键帧和双手展示关键帧均为供应端过载的终态失败，不存在成片任务。保留实际包装、人物和安可拉红单品节点。本轮已询问是否补试一张开场；已有手持单品在合格开场配合下可做手持结构参考。",
+  "knownCharge": "未由服务核实",
+  "sourceAnalysis": "024/025 共用原片解码与分析"
+}

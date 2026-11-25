@@ -1,0 +1,232 @@
+{
+  "status": "v004 本地导出，待用户观看",
+  "sourceMotion": {
+    "sha256": "b212990fb01ea6d4d9fbff5ee8e192039edde45f17dcfe18190973e0366541c",
+    "source": "C:\\AIGC带货视频复刻\\制作任务\\018_9-1_1016六色\\拉片分析\\动作追踪_v001\\原片动作_六段5秒_静音参考_v001.mp4",
+    "silent": true,
+    "duration": 5,
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "nodeId": "v-510Qqqmmh7",
+    "resourceId": "res_a910c2652e9644499b849f47300faf85",
+    "canvasOp": "cop_01b3e4898310637708af57d9f5c36323"
+  },
+  "request": "视频执行请求_v002.json",
+  "idempotencyKey": "aigc-019-9655-six-color-motion-wan3-v002",
+  "generated": {
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "nodeId": "v-tK3tSZjkPK",
+    "taskId": "20261122141903119047450",
+    "resourceId": "res_466996f7861f42128004b4feb18cc734",
+    "artifactId": "libtv-task-artifact:277059340",
+    "actualFile": {
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\019_9-1_9655六色\\生成视频\\9655_六色下放动作_Wan3_6秒_v002.mp4",
+      "bytes": 723589,
+      "sha256": "4ba4d00634789cfeacae530f392e1867b37c49474bb02474120daa564583cce2"
+    },
+    "recognized": "今天穿明天穿后天穿大后天穿大后天穿再换一色每天换着穿"
+  },
+  "delivery": {
+    "source": {
+      "path": "制作任务/019_9-1_9655六色/生成视频/9655_六色下放动作_6秒_v004.mp4",
+      "bytes": 1232237,
+      "sha256": "b5f19f57c97b2faa69a4323995e5add2740b5bc1ecdcb3dd30689c30af9fa5d5",
+      "duration_seconds": 6,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 180,
+      "audio_streams": 1
+    },
+    "sheets": [
+      "制作任务/019_9-1_9655六色/审核记录/成片证据帧_v004/contact_01.jpg",
+      "制作任务/019_9-1_9655六色/审核记录/成片证据帧_v004/contact_02.jpg",
+      "制作任务/019_9-1_9655六色/审核记录/成片证据帧_v004/contact_03.jpg",
+      "制作任务/019_9-1_9655六色/审核记录/成片证据帧_v004/contact_04.jpg"
+    ],
+    "audioHash": "SHA256=f039160114a27750ccf145b9e9f6bb08efd3d1d330f42ee6d53f0f6ef1f08824"
+  },
+  "edits": {
+    "used_source_sections_end_exclusive": [
+      [
+        0,
+        25
+      ],
+      [
+        25,
+        49
+      ],
+      [
+        49,
+        74
+      ],
+      [
+        99,
+        123
+      ],
+      [
+        124,
+        148
+      ],
+      [
+        148,
+        180
+      ]
+    ],
+    "removed_sections_end_exclusive": [
+      [
+        74,
+        99
+      ],
+      [
+        123,
+        124
+      ]
+    ],
+    "delivered_boundary_frames": [
+      0,
+      31,
+      57,
+      83,
+      114,
+      142,
+      180
+    ],
+    "target_duration": 6,
+    "subtitle_mask_window_xyxy": [
+      183,
+      644,
+      306,
+      690
+    ],
+    "subtitleCleanup": "v004 使用加宽字形罩、局部方向修复与羽化；保留左上角AI生成标识和两侧握点。少数帧牛仔裤开口附近补画可见。",
+    "audioSource": "v001 原 AAC 音轨包校验相同，既有机器转写六句完整",
+    "audioPayloadMatchV001": true
+  },
+  "action": {
+    "observedEachSegment": true,
+    "verifiedStill": "六段动作起止_v004.jpg",
+    "trackBasis": "v003 同画面、同分段，双手附近光流估计；v004仅清理中间字区，重看最终版两侧握点和V形裤腰变化",
+    "pixelBasis": [
+      360,
+      640
+    ],
+    "netDropTracks": [
+      {
+        "frames": [
+          0,
+          30
+        ],
+        "left": {
+          "support": 24,
+          "end_y": 95.4,
+          "height_percentage": 14.9
+        },
+        "right": {
+          "support": 18,
+          "end_y": 90.2,
+          "height_percentage": 14.1
+        }
+      },
+      {
+        "frames": [
+          31,
+          56
+        ],
+        "left": {
+          "support": 20,
+          "end_y": 73.9,
+          "height_percentage": 11.5
+        },
+        "right": {
+          "support": 21,
+          "end_y": 71.4,
+          "height_percentage": 11.2
+        }
+      },
+      {
+        "frames": [
+          57,
+          82
+        ],
+        "left": {
+          "support": 32,
+          "end_y": 66.8,
+          "height_percentage": 10.4
+        },
+        "right": {
+          "support": 29,
+          "end_y": 68.7,
+          "height_percentage": 10.7
+        }
+      },
+      {
+        "frames": [
+          83,
+          113
+        ],
+        "left": {
+          "support": 34,
+          "end_y": 68.3,
+          "height_percentage": 10.7
+        },
+        "right": {
+          "support": 13,
+          "end_y": 75.4,
+          "height_percentage": 11.8
+        }
+      },
+      {
+        "frames": [
+          114,
+          141
+        ],
+        "left": {
+          "support": 36,
+          "end_y": 64.6,
+          "height_percentage": 10.1
+        },
+        "right": {
+          "support": 38,
+          "end_y": 72.3,
+          "height_percentage": 11.3
+        }
+      },
+      {
+        "frames": [
+          142,
+          179
+        ],
+        "left": {
+          "support": 46,
+          "end_y": 69.3,
+          "height_percentage": 10.8
+        },
+        "right": {
+          "support": 34,
+          "end_y": 74.2,
+          "height_percentage": 11.6
+        }
+      }
+    ]
+  },
+  "colors": [
+    "粉底肤",
+    "优雅黑",
+    "浅灰粉",
+    "枫叶橙",
+    "安可拉红",
+    "摩卡灰"
+  ],
+  "humanAudioListening": false,
+  "userAcceptance": "待观看v004",
+  "newVideoGenerations": 1,
+  "newImageGenerations": 0
+}

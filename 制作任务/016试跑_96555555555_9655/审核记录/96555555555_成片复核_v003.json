@@ -1,0 +1,213 @@
+{
+  "videoVersion": "v003",
+  "projectId": "da79c3cc7cb8432994ede1b3d297e504",
+  "nodeId": "v-Mmn0Zg14UZ",
+  "taskId": "20261120165503729187450",
+  "resourceId": "res_919260ddde1846e3b97523577798e613",
+  "idempotencyKey": "commerce-016-96555555555-9655-wan3-13s-v003",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 13,
+    "enableSound": "on",
+    "extendPrompt": false,
+    "count": 1
+  },
+  "source": {
+    "path": "制作任务/016试跑_96555555555_9655/生成视频/96555555555_9655_正反面与品牌读音_Wan3_13秒_v003.mp4",
+    "bytes": 7177127,
+    "sha256": "55b0d77c62d4a32359a05d32dfdca7db6e6ab95d999ff60863b46768a6570d46",
+    "duration_seconds": 13.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "containerDurationSeconds": 13.026009,
+  "fullDecode": {
+    "status": "passed",
+    "video_frames": 390,
+    "audio_streams": 1
+  },
+  "extracted": 61,
+  "actualViewed": 61,
+  "viewedIndices": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    72,
+    81,
+    87,
+    90,
+    93,
+    99,
+    105,
+    108,
+    111,
+    117,
+    123,
+    126,
+    129,
+    135,
+    141,
+    144,
+    147,
+    153,
+    159,
+    162,
+    165,
+    180,
+    188,
+    198,
+    216,
+    231,
+    234,
+    237,
+    243,
+    249,
+    252,
+    255,
+    261,
+    267,
+    270,
+    273,
+    288,
+    306,
+    324,
+    342,
+    345,
+    351,
+    357,
+    360,
+    363,
+    369,
+    375,
+    378,
+    381,
+    387,
+    389
+  ],
+  "viewedContactSheets": [
+    "制作任务/016试跑_96555555555_9655/审核记录/96555555555_成片抽帧_v003/contact_01.jpg",
+    "制作任务/016试跑_96555555555_9655/审核记录/96555555555_成片抽帧_v003/contact_02.jpg",
+    "制作任务/016试跑_96555555555_9655/审核记录/96555555555_成片抽帧_v003/contact_03.jpg",
+    "制作任务/016试跑_96555555555_9655/审核记录/96555555555_成片抽帧_v003/contact_04.jpg",
+    "制作任务/016试跑_96555555555_9655/审核记录/96555555555_成片抽帧_v003/contact_05.jpg",
+    "制作任务/016试跑_96555555555_9655/审核记录/96555555555_成片抽帧_v003/contact_06.jpg",
+    "制作任务/016试跑_96555555555_9655/审核记录/96555555555_成片抽帧_v003/contact_07.jpg"
+  ],
+  "reviewLimit": "390帧完整解码，61张实际抽帧查看；未逐帧人工审阅，也未人工听辨。",
+  "generationBeforeDisplay": {
+    "fullPrompt": "已在对话展示完整1526字执行提示词及文件链接",
+    "images": "已展示7图及节点ID/用途",
+    "originalVideoReference": false,
+    "audioReference": false,
+    "promptPath": "视频提示词/96555555555_9655_Wan3_13秒_v003.txt"
+  },
+  "actualReferences": [
+    "i-Rq0PVHRXVv",
+    "i-i6USMKehrS",
+    "i-eN8mdBGU8w",
+    "i-0drpXJRKp2",
+    "i-aDsHzGMIkP",
+    "i-8Lom4bxbyk",
+    "i-ItORi0dS0w"
+  ],
+  "visual": [
+    {
+      "range": "0–1.8秒",
+      "finding": "商品完全在袋内开场，打开上方袋口后约1.4–1.8秒从袋口抽出；未再从摊平袋面拿起。",
+      "classification": "观察"
+    },
+    {
+      "range": "约2.4–3秒",
+      "finding": "同一条商品展开到正面，未像上版在1.9秒直接切到完全展开。",
+      "classification": "观察"
+    },
+    {
+      "range": "3–4秒",
+      "finding": "正面可见前幅弧线、裆部及两个腿口。",
+      "classification": "观察"
+    },
+    {
+      "range": "约4.1–4.7秒",
+      "finding": "双手带商品收拢/转动，最后确实变成宽大完整背片；与翻面前正面不同，不再出现上一版再次提起却仍回到同一背面的整段重复。过程带折叠而非严格的平面半圈旋转，时点晚于提示词。",
+      "classification": "观察到改进，仍有动作差异"
+    },
+    {
+      "range": "4.8–6.2秒",
+      "finding": "背片放平后指示一次，后片与手持正面有区别。",
+      "classification": "观察"
+    },
+    {
+      "range": "6.267–8.9秒",
+      "finding": "切近景后突出裆/腿口正向结构，方向变化未交代；不能用这个近景证明背片结构始终一致，前后面衔接保留待核。没有足够证据单独断定商品几何混合错误。",
+      "classification": "衔接疑点/证据不足"
+    },
+    {
+      "range": "8.9–13秒",
+      "finding": "五条错位铺排数量保持，约11秒手退出，结束画面稳定。",
+      "classification": "观察"
+    }
+  ],
+  "captions": "已查看61张画面未见额外对白字幕、价格浮字或水印；包装原有印刷可见。",
+  "productLimits": "腰头暗纹沿用用户对v001对应图的接受；色差不作为缺陷。结尾腿口小浅蓝标记仍来源于既有图片，实物对应未核实，不写商品全项通过。",
+  "audio": {
+    "expectedHanCount": 75,
+    "recognizedHanCount": 75,
+    "rawMachineText": "生完宝宝这小肚子真的难搞层本出色这款暖暖裤穿着真舒服微收腹舒服又保暖水溶磨毛面料软软的暖绒贴着也舒服独立包装日常替换也方便以前三位数现在两位数拍一发五",
+    "differences": [
+      {
+        "operation": "replace",
+        "expected": "草",
+        "recognized": "层"
+      },
+      {
+        "operation": "replace",
+        "expected": "初",
+        "recognized": "出"
+      }
+    ],
+    "brandRecognized": "层本出色",
+    "brandApproximateTimeSeconds": [
+      2.04,
+      2.52
+    ],
+    "expectedBrand": "草本初色",
+    "expectedPronunciation": "cǎo běn chū sè",
+    "manualListening": false,
+    "brandStatus": "机器首字仍未对应，不能证明拼音约束已解决读音；本版品牌读音暂不判通过，待用户实际听辨。不能伪称本助手听见层/冲。",
+    "restOfText": "除品牌替字外机器文本对应定稿，未识别到整句遗漏或额外重复。",
+    "finalToken": {
+      "token": "五",
+      "time": 12.76
+    },
+    "humanFeel": "自然人声只做了提示词约束，实际有人味程度未人工听辨。"
+  },
+  "delivery": {
+    "status": "ready",
+    "downloadedBytes": 7177127,
+    "sha256": "55b0d77c62d4a32359a05d32dfdca7db6e6ab95d999ff60863b46768a6570d46",
+    "byteCountMatched": true,
+    "source": "resource-permanent-original",
+    "smallMarks": "不以无水印回执替代实际画面查看"
+  },
+  "runsThisVersion": {
+    "image": 0,
+    "video": 1
+  },
+  "noAutomaticRetry": true,
+  "userAcceptance": "待用户评价",
+  "overall": "已完成生成、实际下载、解码、抽帧查看与原始转写；开场和翻面前后区别有改进；近景方向衔接待核，品牌发音仍不能判通过，未追加生成。"
+}

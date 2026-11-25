@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-22",
+  "userReply": "我看了一下 没毛病 还一遍出 牛逼",
+  "status": "用户验收通过",
+  "appliesTo": {
+    "videoVersion": "v001",
+    "path": "制作任务/017分析_1122_3_1016卡点/生成视频/1016_六色卡点素材_Wan3_8秒_v001.mp4",
+    "sha256": "0b38f1876bf6ae29b6e81b03050a90bc829f9e5d09dd9c49752572d204a70c48",
+    "bytes": 4461211,
+    "projectId": "2fa39a668c824e3688e058dbc4273d21",
+    "nodeId": "v-r9FRWqYYJ5",
+    "taskId": "20261122103903275457450",
+    "resourceId": "res_1406d283156a41739761eb18fca673c4"
+  },
+  "actualVideoGenerations": 1,
+  "extraImageGenerations": 0,
+  "knownDetailsAccepted": "交付已说明正面圆形贴标仍在、换色时姿态略跳；用户观看后整体验收通过，技术观察原文保留，不改写为无标或逐帧无瑕疵。",
+  "reusableCase": "本条原片轻摆动+六张独立色商品图+正面假模，Wan3全能参考8秒一条，六色依次各一次，留稳定短段给用户后期卡点。",
+  "limit": "仅证明本次具体素材与参数成功，不保证其他素材一次成功，不扩大生成数量或自动返工权限。",
+  "nextAction": "保留现版，不重抽。"
+}

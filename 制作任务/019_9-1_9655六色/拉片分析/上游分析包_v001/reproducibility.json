@@ -1,0 +1,64 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "8a1b35a513062c9420c1524431e1ee60b213edf64689ab955130f03181201bd9",
+  "spec_sha256": "7d0048a9ea8996993696d7769998c68a39d2385808066097015766e71a73f7cb",
+  "prompt_zh_bundle_sha256": "889b8d503bdfcd0f11a12db2e304c0e6e31051c0dc0d4228fc08a1540b65d15f",
+  "prompt_en_bundle_sha256": "89fdbc744576c0455dcdf7de72a82d40dc3039c1132e6dac07ef4851c9083607",
+  "prompt_zh_positive_sha256": "192b639f976f72b2101a4b04bac775953368b7665a89d45766258fab94fc1241",
+  "prompt_zh_negative_sha256": "d6a5a522a9d65e3f09d78427e7998ae2fcb78d55a1fc1646d4113a84dcb63737",
+  "prompt_en_positive_sha256": "12c0d90d7e04c782f698894825e2ebd3a49da8611caf1bcb3c4301124788fa3f",
+  "prompt_en_negative_sha256": "75a83068faa9d864547b98a15687a0465daee00750e9872eb07f43716eaaa04f",
+  "prompt_zh_sha256": "192b639f976f72b2101a4b04bac775953368b7665a89d45766258fab94fc1241",
+  "prompt_native_sha256": "ebf3c52117c5af95eea1601449640c4db1581feb6f2c8e5cdd5edcd643734156",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "04e5b883a5110219cbbb5802ee787c402a8e44b6ae176918808e43d6d9ac54a2"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 0.3,
+      "sha256": "43dc094d64bef469a769b66689da30614020784a98cdaa2fd46eef616645ca28"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S01",
+      "timestamp": 0.6,
+      "sha256": "2305d55b82f330e9eaf683e36a2a810781efc87d4ce95b4f8d3728368b615c97"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S02",
+      "timestamp": 0.9,
+      "sha256": "2b1d23997cad06ba5e6d0141e69a41b23377a2f60ee4b0cc8f7046bd4d7bd6fa"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S02",
+      "timestamp": 1.5,
+      "sha256": "898c6ba8272514dcd1d4b9c2c1ab058ca8f79e4d3370be8403e9c3c998055cae"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S03",
+      "timestamp": 1.6,
+      "sha256": "a4b65d4eaca6d1832eeddd0a2759c1de5b1541513246c0cb13861e09e38b5e71"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S03",
+      "timestamp": 2.2,
+      "sha256": "7c186771480032d2737a6f053aa24eb8222dc054183517c27a5b6fb2af7fbec6"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "器材与焦段无法可靠判断",
+    "仅确认原片音轨存在和机器识别，无人工听辨",
+    "产品第六参考的正式色名在三视图与介绍间不一致；提示词使用对图描述"
+  ]
+}

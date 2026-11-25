@@ -1,0 +1,85 @@
+{
+  "status": "已完成六色版交付，待用户验收",
+  "product": "2662",
+  "generation": {
+    "id": "2662",
+    "status": "saved",
+    "taskId": "20261122144303646977450",
+    "nodeId": "v-zkvZDSsxjv",
+    "err": false,
+    "resourceId": "res_e78d0ef95ef042a3abbfbeff0ee08994",
+    "deliverySource": "resource-permanent-original",
+    "path": "制作任务/022_333_2662卡点/生成视频/333_2662_六色原片动作_Wan3原始_v002.mp4",
+    "bytes": 1862074,
+    "sha256": "33950d264b6df11bbd8f166baf6353b41c13e7be54bae1e25c94a2c14d0ee549"
+  },
+  "delivery": {
+    "source": {
+      "path": "制作任务/022_333_2662卡点/生成视频/333_2662_六色原片动作_Wan3原始_v002.mp4",
+      "bytes": 1862074,
+      "sha256": "33950d264b6df11bbd8f166baf6353b41c13e7be54bae1e25c94a2c14d0ee549",
+      "duration_seconds": 4,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "full_decode": {
+      "status": "passed",
+      "video_frames": 120,
+      "audio_streams": 1
+    },
+    "container_duration_seconds": 4.04
+  },
+  "guide": {
+    "key": "motion2662",
+    "projectId": "e80862cebe3d4be699c12f1f8489d953",
+    "status": "completed",
+    "nodeId": "v-zlQbHEuUFM",
+    "resourceId": "res_3e43ab299e5d45a3973ade03ad7cf365",
+    "path": "制作任务/021_333_1016卡点/拉片分析/333_六段原片动作_4秒去字静音参考_v001.mp4",
+    "sha256": "be223ec9ec69f5f7cb0d1f89e6119450d74fd3617fd80f447bbf11b31ed85371",
+    "errorCode": null
+  },
+  "requestFile": "制作任务/022_333_2662卡点/视频提示词/333_2662_六色动作请求_v002.json",
+  "idempotencyKey": "task333-2662-six-motion-no-captions-wan-v2",
+  "expectedColors": [
+    "安克拉红",
+    "豆沙紫",
+    "奶霜白",
+    "墨韵黑",
+    "燕麦肤",
+    "雾屿灰"
+  ],
+  "observedColors": [
+    "安克拉红",
+    "豆沙紫",
+    "奶霜白",
+    "墨韵黑",
+    "燕麦肤",
+    "雾屿灰"
+  ],
+  "firstFrameOfColors": [
+    0,
+    20,
+    39,
+    59,
+    79,
+    98
+  ],
+  "visualReview": {
+    "framesViewed": 120,
+    "captionObserved": false,
+    "numberOverlayObserved": false,
+    "sourceBodyMotion": "复刻两轮三段的摆臂回落与轻微重心变化，第三和第六段对应原动作更轻。固定正面，两手空着。",
+    "product": "六段均清楚区分，波点柔纱、腰边蕾丝和前片拼接可见。腰头小印字为实物参考上的商品标记。"
+  },
+  "machineSpeech": "安克拉红豆沙紫奶霜白墨韵黑燕爱肤雾余灰",
+  "speechReview": "机器转写后两色为燕爱肤、雾余灰，目标为燕麦肤、雾屿灰。未人工听辨，保留未经修饰的ASR结果。",
+  "newVideoGenerations": 1,
+  "newImageGenerations": 0
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/005试跑_7_2662/原始素材/7.mp4",
+    "bytes": 22197530,
+    "sha256": "f922450bac554cb2e346527598230406a52be46d468f0e994bf6484c2c08cb30",
+    "duration_seconds": 18.033333,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "sampling_timestamps": [
+      0.0,
+      5.5,
+      7.7,
+      9.9,
+      18.0
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "女性服装带货者",
+    "identity_anchors": [
+      "深色齐肩发",
+      "灰棕无袖上衣",
+      "米白宽松长裤"
+    ],
+    "wardrobe_material_anchors": [
+      "蓝色软包装",
+      "黑色保暖背心"
+    ],
+    "environment": "住宅区停车位、打开的深色SUV后备箱",
+    "foreground_midground_background": "人物与商品前景，车尾右侧中景，围栏绿植和楼体背景",
+    "time_and_weather": "日间；柔和阴天感为推断",
+    "lighting": {
+      "type": "外景柔和光",
+      "direction": "无法从视频可靠判断",
+      "intensity": "画面曝光均匀",
+      "color_temperature": "无法从视频可靠判断",
+      "contrast": "较柔和"
+    },
+    "palette_and_materials": "灰棕上衣、米白裤、鲜蓝包装、黑商品",
+    "visual_style": "竖屏带货实拍",
+    "narrative_logic": "抱多袋引入，实物开袋验证，展开展示，福利结尾",
+    "pacing_logic": "持续口播动作，前段取放，中后段展示，末尾画面收紧",
+    "continuity_invariants": [
+      "人物身份与服装",
+      "后备箱画面右侧",
+      "袋与背心的来源、持握及放回顺序"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0.0,
+      "end": 18.033333,
+      "shot_size": "较宽中景逐步收紧到中近景",
+      "camera_angle": "近似平视",
+      "composition": "女主左侧，开着的后备箱右侧；背景围栏、楼体及绿植",
+      "opening_frame": "女主双手抱多袋蓝色包装看镜头，车内已有其他同款包装",
+      "subject_action": "按时间轴连续完成抱袋、转身放下、取一袋、处理袋口、抽出黑色折叠背心、放空袋、接另一端展开、举起正面展示。嘴部持续呈说话动作。",
+      "motion_trajectory": "朝画面右侧车尾小幅转身和伸手，拿取后回到镜头方向；展品保持在身前",
+      "expression_change": "抬眉、说话口型、短暂低头看手中物，末尾闭口微笑；实际音频语气待核",
+      "camera_motion": "前段构图基本稳定，后段逐渐收紧；无法可靠区分实拍推进与数字裁切",
+      "camera_speed": "视觉收紧较缓；无可靠物理移动速度依据",
+      "ending_frame": "更近的脸与完整黑色背心展示，末尾微笑，后备箱仍在右侧",
+      "transition_in": "直接开始",
+      "transition_out": "直接结束，未见明确切镜",
+      "sound_and_music": "源AAC解码全0，无可听原声，音乐与环境声均无法核实",
+      "confidence": 0.93,
+      "evidence_timestamps": [
+        0.0,
+        5.5,
+        7.7,
+        9.9,
+        18.0
+      ],
+      "focal_length": "无法从视频可靠判断",
+      "depth_of_field": "背景仍能辨认；真实光学参数无法可靠判断",
+      "lighting_change": "外景日间柔和光，未见明显变灯",
+      "speech_function": "字幕与TXT为开场泛指夫妻购买、品牌产品、穿着体验、双十一活动和查看引导；源音静音，非听辨证据",
+      "subtitle_function": "画面下方白字黑边中文字幕随文稿变化",
+      "effects": "未见额外视觉特效",
+      "continuity_anchors": [
+        "同一女性",
+        "车尾右侧空间",
+        "同一蓝袋与黑色背心的取放链"
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\原片证据帧_v002\\frames\\frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "多袋开场",
+      "caption_en": "Opening stack"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 5.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\原片证据帧_v002\\frames\\frame_000165_005.500000s.jpg",
+      "role": "state_change",
+      "caption_zh": "双手处理袋口",
+      "caption_en": "Opening the pouch"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S01",
+      "timestamp": 7.7,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\原片证据帧_v002\\frames\\frame_000231_007.700000s.jpg",
+      "role": "action",
+      "caption_zh": "抽出折叠商品",
+      "caption_en": "Extracting the folded item"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S01",
+      "timestamp": 9.9,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\原片证据帧_v002\\frames\\frame_000297_009.900000s.jpg",
+      "role": "action",
+      "caption_zh": "展开正面展示",
+      "caption_en": "Unfolded front display"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S01",
+      "timestamp": 18.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\原片证据帧_v002\\frames\\frame_000540_018.000000s.jpg",
+      "role": "ending",
+      "caption_zh": "近景结束",
+      "caption_en": "Ending close framing"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "不要把商品展示者改成多人"
+    ],
+    "anatomy": [
+      "不要凭空补不可见的手势"
+    ],
+    "wardrobe_props": [
+      "不要把蓝袋错记为包装新素材"
+    ],
+    "environment": [
+      "不要颠倒原片车尾左右关系"
+    ],
+    "motion_physics": [
+      "不要把抽出商品写成凭空出现"
+    ],
+    "camera_editing": [
+      "不要凭自动无切点就宣称物理一镜到底机制已证实"
+    ],
+    "rendering": [
+      "不要把源字幕误记为目标允许字幕"
+    ]
+  },
+  "english_prompt": {
+    "positive": "A vertical reference-analysis reconstruction: one adult woman with shoulder-length dark hair, a taupe sleeveless top and loose ivory trousers stands on the left of an open dark SUV trunk. In one apparent continuous take she holds a stack of blue pouches, turns toward the trunk and sets them down, picks up one pouch, opens its mouth, removes a folded black vest, places the empty pouch back, unfolds that same vest and presents its front to the camera. The framing tightens toward the ending smile. Keep prop ownership and the right-side trunk layout continuous. This is a visual reconstruction specification; the actual source audio decodes to digital silence.",
+    "negative": "No invented audible speech, emotion in the voice, background music or sound effects attributed to the source. No assumed focal length, invisible hand actions, teleporting products or fabricated hard cuts. Do not confuse the source blue packaging with the target commercial pouches."
+  },
+  "uncertainties": [
+    "原声静音，无法实际听辨对白、声线、情绪或环境声",
+    "袋口局部遮挡，封口类型待核",
+    "画面收紧是否实拍推进或数字裁切待核",
+    "原片多袋数量局部重叠，未作精确清点"
+  ],
+  "business_adaptation": "2662复刻与中文对白及目标提示词另存同任务目录，不由原片视觉包推断未知产品属性。"
+}

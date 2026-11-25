@@ -1,0 +1,206 @@
+{
+  "method": "GrowASR v2 CTC, local CPU, approximate timestamps, machine evidence only",
+  "text": "宝我内裤快穿完了你给我买有活动那款呗啥活动以前三位数现在两位数拍一发五啊还有这好事我现在就去拍两单嗯",
+  "tokens": [
+    {
+      "approx_s": 0.36,
+      "text": "宝"
+    },
+    {
+      "approx_s": 0.84,
+      "text": "我"
+    },
+    {
+      "approx_s": 0.96,
+      "text": "内"
+    },
+    {
+      "approx_s": 1.12,
+      "text": "裤"
+    },
+    {
+      "approx_s": 1.28,
+      "text": "快"
+    },
+    {
+      "approx_s": 1.44,
+      "text": "穿"
+    },
+    {
+      "approx_s": 1.6,
+      "text": "完"
+    },
+    {
+      "approx_s": 1.76,
+      "text": "了"
+    },
+    {
+      "approx_s": 2.08,
+      "text": "你"
+    },
+    {
+      "approx_s": 2.2,
+      "text": "给"
+    },
+    {
+      "approx_s": 2.32,
+      "text": "我"
+    },
+    {
+      "approx_s": 2.4,
+      "text": "买"
+    },
+    {
+      "approx_s": 2.56,
+      "text": "有"
+    },
+    {
+      "approx_s": 2.68,
+      "text": "活"
+    },
+    {
+      "approx_s": 2.8,
+      "text": "动"
+    },
+    {
+      "approx_s": 2.92,
+      "text": "那"
+    },
+    {
+      "approx_s": 3.08,
+      "text": "款"
+    },
+    {
+      "approx_s": 3.24,
+      "text": "呗"
+    },
+    {
+      "approx_s": 3.72,
+      "text": "啥"
+    },
+    {
+      "approx_s": 3.92,
+      "text": "活"
+    },
+    {
+      "approx_s": 4.04,
+      "text": "动"
+    },
+    {
+      "approx_s": 4.72,
+      "text": "以"
+    },
+    {
+      "approx_s": 4.88,
+      "text": "前"
+    },
+    {
+      "approx_s": 5.08,
+      "text": "三"
+    },
+    {
+      "approx_s": 5.24,
+      "text": "位"
+    },
+    {
+      "approx_s": 5.44,
+      "text": "数"
+    },
+    {
+      "approx_s": 5.76,
+      "text": "现"
+    },
+    {
+      "approx_s": 5.88,
+      "text": "在"
+    },
+    {
+      "approx_s": 6.04,
+      "text": "两"
+    },
+    {
+      "approx_s": 6.2,
+      "text": "位"
+    },
+    {
+      "approx_s": 6.4,
+      "text": "数"
+    },
+    {
+      "approx_s": 6.8,
+      "text": "拍"
+    },
+    {
+      "approx_s": 6.96,
+      "text": "一"
+    },
+    {
+      "approx_s": 7.12,
+      "text": "发"
+    },
+    {
+      "approx_s": 7.28,
+      "text": "五"
+    },
+    {
+      "approx_s": 7.48,
+      "text": "啊"
+    },
+    {
+      "approx_s": 8.4,
+      "text": "还"
+    },
+    {
+      "approx_s": 8.52,
+      "text": "有"
+    },
+    {
+      "approx_s": 8.64,
+      "text": "这"
+    },
+    {
+      "approx_s": 8.88,
+      "text": "好"
+    },
+    {
+      "approx_s": 9.04,
+      "text": "事"
+    },
+    {
+      "approx_s": 9.68,
+      "text": "我"
+    },
+    {
+      "approx_s": 9.84,
+      "text": "现"
+    },
+    {
+      "approx_s": 9.92,
+      "text": "在"
+    },
+    {
+      "approx_s": 10.04,
+      "text": "就"
+    },
+    {
+      "approx_s": 10.16,
+      "text": "去"
+    },
+    {
+      "approx_s": 10.28,
+      "text": "拍"
+    },
+    {
+      "approx_s": 10.4,
+      "text": "两"
+    },
+    {
+      "approx_s": 10.56,
+      "text": "单"
+    },
+    {
+      "approx_s": 10.84,
+      "text": "嗯"
+    }
+  ]
+}

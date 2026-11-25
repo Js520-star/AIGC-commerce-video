@@ -1,0 +1,311 @@
+{
+  "engine": "Local GrowASR ONNX CPU / approximate NumPy features / greedy CTC",
+  "text": "生完宝宝这小肚子真的难搞层本出色这款暖暖裤穿着真舒服微收腹舒服又保暖水溶磨毛面料软软的暖绒贴着也舒服独立包装日常替换也方便以前三位数现在两位数拍一发五",
+  "tokens": [
+    {
+      "token": "生",
+      "time": 0
+    },
+    {
+      "token": "完",
+      "time": 0.12
+    },
+    {
+      "token": "宝",
+      "time": 0.28
+    },
+    {
+      "token": "宝",
+      "time": 0.4
+    },
+    {
+      "token": "这",
+      "time": 0.52
+    },
+    {
+      "token": "小",
+      "time": 0.64
+    },
+    {
+      "token": "肚",
+      "time": 0.8
+    },
+    {
+      "token": "子",
+      "time": 0.92
+    },
+    {
+      "token": "真",
+      "time": 1.16
+    },
+    {
+      "token": "的",
+      "time": 1.28
+    },
+    {
+      "token": "难",
+      "time": 1.44
+    },
+    {
+      "token": "搞",
+      "time": 1.6
+    },
+    {
+      "token": "层",
+      "time": 2.04
+    },
+    {
+      "token": "本",
+      "time": 2.2
+    },
+    {
+      "token": "出",
+      "time": 2.36
+    },
+    {
+      "token": "色",
+      "time": 2.52
+    },
+    {
+      "token": "这",
+      "time": 2.68
+    },
+    {
+      "token": "款",
+      "time": 2.8
+    },
+    {
+      "token": "暖",
+      "time": 2.92
+    },
+    {
+      "token": "暖",
+      "time": 3.04
+    },
+    {
+      "token": "裤",
+      "time": 3.2
+    },
+    {
+      "token": "穿",
+      "time": 3.48
+    },
+    {
+      "token": "着",
+      "time": 3.64
+    },
+    {
+      "token": "真",
+      "time": 3.76
+    },
+    {
+      "token": "舒",
+      "time": 3.96
+    },
+    {
+      "token": "服",
+      "time": 4.12
+    },
+    {
+      "token": "微",
+      "time": 4.52
+    },
+    {
+      "token": "收",
+      "time": 4.72
+    },
+    {
+      "token": "腹",
+      "time": 4.92
+    },
+    {
+      "token": "舒",
+      "time": 5.24
+    },
+    {
+      "token": "服",
+      "time": 5.36
+    },
+    {
+      "token": "又",
+      "time": 5.52
+    },
+    {
+      "token": "保",
+      "time": 5.68
+    },
+    {
+      "token": "暖",
+      "time": 5.8
+    },
+    {
+      "token": "水",
+      "time": 6.24
+    },
+    {
+      "token": "溶",
+      "time": 6.4
+    },
+    {
+      "token": "磨",
+      "time": 6.56
+    },
+    {
+      "token": "毛",
+      "time": 6.72
+    },
+    {
+      "token": "面",
+      "time": 6.88
+    },
+    {
+      "token": "料",
+      "time": 7
+    },
+    {
+      "token": "软",
+      "time": 7.24
+    },
+    {
+      "token": "软",
+      "time": 7.4
+    },
+    {
+      "token": "的",
+      "time": 7.6
+    },
+    {
+      "token": "暖",
+      "time": 7.76
+    },
+    {
+      "token": "绒",
+      "time": 7.92
+    },
+    {
+      "token": "贴",
+      "time": 8.08
+    },
+    {
+      "token": "着",
+      "time": 8.24
+    },
+    {
+      "token": "也",
+      "time": 8.36
+    },
+    {
+      "token": "舒",
+      "time": 8.48
+    },
+    {
+      "token": "服",
+      "time": 8.64
+    },
+    {
+      "token": "独",
+      "time": 8.88
+    },
+    {
+      "token": "立",
+      "time": 9
+    },
+    {
+      "token": "包",
+      "time": 9.16
+    },
+    {
+      "token": "装",
+      "time": 9.28
+    },
+    {
+      "token": "日",
+      "time": 9.56
+    },
+    {
+      "token": "常",
+      "time": 9.72
+    },
+    {
+      "token": "替",
+      "time": 9.88
+    },
+    {
+      "token": "换",
+      "time": 10
+    },
+    {
+      "token": "也",
+      "time": 10.16
+    },
+    {
+      "token": "方",
+      "time": 10.28
+    },
+    {
+      "token": "便",
+      "time": 10.44
+    },
+    {
+      "token": "以",
+      "time": 10.72
+    },
+    {
+      "token": "前",
+      "time": 10.84
+    },
+    {
+      "token": "三",
+      "time": 11
+    },
+    {
+      "token": "位",
+      "time": 11.16
+    },
+    {
+      "token": "数",
+      "time": 11.32
+    },
+    {
+      "token": "现",
+      "time": 11.52
+    },
+    {
+      "token": "在",
+      "time": 11.64
+    },
+    {
+      "token": "两",
+      "time": 11.8
+    },
+    {
+      "token": "位",
+      "time": 11.92
+    },
+    {
+      "token": "数",
+      "time": 12.08
+    },
+    {
+      "token": "拍",
+      "time": 12.28
+    },
+    {
+      "token": "一",
+      "time": 12.48
+    },
+    {
+      "token": "发",
+      "time": 12.6
+    },
+    {
+      "token": "五",
+      "time": 12.76
+    }
+  ],
+  "limitations": [
+    "机器转写不是人工听辨",
+    "原始结果未用定稿补齐",
+    "时间戳近似，未验收口型同步"
+  ]
+}

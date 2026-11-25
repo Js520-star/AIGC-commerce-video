@@ -1,0 +1,47 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "6eb6ef13c883a8d2dbf80d2a8a28c71442e8e8c75d4f40091479f0fe7f29fb96",
+  "spec_sha256": "05e005fb9fc8bd9bf17a704f27d80e778de9870d82e03973f15efa3bd9e62996",
+  "prompt_zh_bundle_sha256": "8b1624eeba7e55f00a79d0192148a500f2012f412e7a96857e60faaba40842e9",
+  "prompt_en_bundle_sha256": "d5f7af8807d0f9177c5ffcccdc7fd519df0574c3cce1af9c7e40ce74c82e5166",
+  "prompt_zh_positive_sha256": "ce25e197d456900247b7f54f2edd12c9f86fb6ed2ee4f89e6ccf155ed445cf09",
+  "prompt_zh_negative_sha256": "9d31ce87ec20fc328e66ce47d649c48fa46abf7e4ca1dd3be00129971b690089",
+  "prompt_en_positive_sha256": "f75f185abc701d5212a8dcc65f1370c732d27b2e691933bdc1da8b458edcf8f1",
+  "prompt_en_negative_sha256": "706300782594229845e7c606d56a39c1ee53cad92f04038384559dbc700a3321",
+  "prompt_zh_sha256": "ce25e197d456900247b7f54f2edd12c9f86fb6ed2ee4f89e6ccf155ed445cf09",
+  "prompt_native_sha256": "60736e5f20673c873a47aa7a1b715b261219234ef7035952b1087484f88ba9d5",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "04def9830956f35518eaf078aae2ee98fc83517983257fc9821fe3cde3e5d871"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 2.266667,
+      "sha256": "3cba4a770219e554a8c7d2a9a22c870b541abf95ea1f643f93c91acc0a674b53"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S02",
+      "timestamp": 9.0,
+      "sha256": "5712782aa21f01751c0cd95af7cefe7758634a5212b60e5320a8fa367375a090"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S04",
+      "timestamp": 13.5,
+      "sha256": "11604e0553ec4f4c6ef4ebb4f4212336d107388c20449cf6035e4e898cc8f0f5"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "原始ASR不是人工听辨；不声称原声情绪已听验",
+    "原片特殊螺纹提拉带、加长棉裆和防塌陷无9655对应资料，不套用；翻折特写用已知外侧面料和包边呈现",
+    "声音更自然为本次创作目标，不能凭ASR或文字提示宣称实际听感已验收",
+    "色差按用户要求不作缺陷"
+  ]
+}

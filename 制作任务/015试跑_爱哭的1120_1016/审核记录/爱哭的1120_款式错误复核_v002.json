@@ -1,0 +1,43 @@
+{
+  "recordedAt": "2026-11-20T14:59:58.771510+08:00",
+  "userRequest": "这个1016的视频内裤是我们的吗；可以上传假模参考，先说明为什么后面错",
+  "target": {
+    "path": "生成视频/爱哭的1120_1016_商品展示_Wan3_22秒_v001.mp4",
+    "sha256": "8ed59fcc689df0f8bbf217cde2125a6302db68d69c8ff880d252930adc2fadf9",
+    "time": "约15秒侧前身段"
+  },
+  "actualInputs": [
+    "i-5kmi7mDQ5v",
+    "i-Shwu4MZizp",
+    "i-JJtsb87t1X",
+    "i-PBRAWgZtqJ",
+    "i-3BBI15gBqZ"
+  ],
+  "inputRoles": [
+    "生成叠放图",
+    "生成手持展示图",
+    "浅绿色实物平铺正面",
+    "浅绿色立体正面",
+    "1016白色MU包装"
+  ],
+  "existingMannequin": {
+    "path": "产品档案\\高腰高开叉纯棉款\\建模图\\假模参考\\高开叉建模上身图.png",
+    "sha256": "898932be362c425516ce2c3da9c3b61cd7c994ca4802e781edb127786b34714b",
+    "actualViewed": true,
+    "uploadedForThisTask": false,
+    "boundForThisVideo": false,
+    "scope": "仅正面结构，示例浅黄色；本次浅绿色由实物图锁定"
+  },
+  "observations": [
+    "穿着片段不再显示实物明确的两条斜向前幅拼接，腿口轮廓也变化，颜色接近白色",
+    "已排除的错误穿着帧没有替换成正确上身帧，最终五图中缺少正确穿着状态参考",
+    "此前报告强调色差与后腰无圆标，没有把可见改型明确判为商品错误"
+  ],
+  "inferences": [
+    "缺少适用上身约束可能使视频模型在穿着段补为普通版型；不能证明模型内部具体原因"
+  ],
+  "revisedDecision": "该段商品一致性不通过，属于款式错误；整条不标全部通过，等待用户后续处理",
+  "supersedes": "爱哭的1120_成片本地复核_v001.json对穿着段仅色差/细节限制的宽泛表述，不改动原始证据",
+  "noMediaRegenerationThisTurn": true,
+  "authorization": "用户明确允许按需上传假模；本次规则与记录修改不执行上传生成"
+}

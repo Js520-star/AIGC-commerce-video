@@ -1,0 +1,95 @@
+{
+  "request": {
+    "projectId": "d67b42de4e4b496c8842a2e8eac75f27",
+    "model": "doubao-seedream-5-5",
+    "nodeType": "image",
+    "name": "11.24 三个 2662 落臂终点清洁关键帧",
+    "prompt": "编辑真实原片截图 {{Node i-o7Hr39VWEM}} 为干净的9:16单幅实拍风格电商试穿画面。保留窗前全身构图、白色短袖运动上衣、长波浪发的同一位成年模特、落地窗白纱帘、暖光、水岸天际线和右下床边。这是收势：双臂已自然放到髋部及大腿外侧，双掌放松，头回到近乎平视并微笑。 只将下装替换为 2662 雾屿灰 实物 {{Node i-3UK9e8hY4O}}，上身穿着形态以 {{Node i-D7kQUd4fii}} 的正面上身结构为准。实物花边蕾丝腰边、正常遮盖的波点前片、纵细拼缝和弧形前片拼接、腿口细包边。 商品自然遮盖，腰头、前片和腿口可清楚验看，手不碰商品。去掉原图左上、右上和底边全部叠字，无账号、品牌浮字、底部说明、字幕、贴纸和水印样字。保持场景和人物的光影连贯，清晰写实，单张非拼版。",
+    "left": [
+      "i-o7Hr39VWEM",
+      "i-3UK9e8hY4O",
+      "i-D7kQUd4fii"
+    ],
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "run": true,
+    "idempotencyKey": "1124-three-2662-seed-end-v001",
+    "x": 1260,
+    "y": 2500
+  },
+  "ruleRead": {
+    "readAt": "2026-11-24T10:49:20.3619947+08:00",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "path": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "path": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "path": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "path": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "path": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "path": "公共规则/直接投视频接单_v001.md",
+        "sha256": "43c94866482f79356c1a7a05cbb65a1838fb5ca6b733e29cb169a7d7fc373ed5"
+      },
+      {
+        "path": "公共规则/多聊天协作_v003.md",
+        "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+      },
+      {
+        "path": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "path": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "path": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "path": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "path": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      },
+      {
+        "path": "产品档案/蕾丝款/产品说明_v004.md",
+        "sha256": "95897e2ba6c8d825ec34c92576a695551391b4a8cc75a74fd0fed07cd832b20f"
+      }
+    ]
+  },
+  "source": {
+    "id": "2662",
+    "role": "end",
+    "path": "制作任务/040_1124_三个_1016六色/拉片分析/原片证据帧_v001/frames/frame_000069_002.300000s.jpg",
+    "sha1": "b56a4429523dbd5cf8b91850b059b16f3a803347",
+    "node": "i-o7Hr39VWEM",
+    "resource": "res_97628cdca78444ffbb656300077fc450"
+  },
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false
+}

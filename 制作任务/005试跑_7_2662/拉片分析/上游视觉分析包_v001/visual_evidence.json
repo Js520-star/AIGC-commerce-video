@@ -1,0 +1,52 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "多袋开场",
+    "caption_en": "Opening stack",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E01_000000.000s.jpg",
+    "sha256": "5148765a6c83907ec3ed7415a991b2f46ecbf20bdd2f1de5d3f93891ea56e1a5"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S01",
+    "timestamp": 5.5,
+    "role": "state_change",
+    "caption_zh": "双手处理袋口",
+    "caption_en": "Opening the pouch",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E02_000005.500s.jpg",
+    "sha256": "c213d2c817eca28044e2013a36f338cc3c0f3ef538a2f71daf2c3cb8e9792f60"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S01",
+    "timestamp": 7.7,
+    "role": "action",
+    "caption_zh": "抽出折叠商品",
+    "caption_en": "Extracting the folded item",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E03_000007.700s.jpg",
+    "sha256": "ed22fa8cbf5b653c82de1f1414d7260a30d7fb6069f533bcd614e31b87fd3121"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S01",
+    "timestamp": 9.9,
+    "role": "action",
+    "caption_zh": "展开正面展示",
+    "caption_en": "Unfolded front display",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E04_000009.900s.jpg",
+    "sha256": "b14b71a1c4dfbe069557783dc4482da47421c0515da927b0c42d5b472f4fcdf8"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S01",
+    "timestamp": 18.0,
+    "role": "ending",
+    "caption_zh": "近景结束",
+    "caption_en": "Ending close framing",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E05_000018.000s.jpg",
+    "sha256": "f73bd6b691cf031c0844c41edadfadcaf63ecf11ffca4486bf68d8df3a9cad29"
+  }
+]

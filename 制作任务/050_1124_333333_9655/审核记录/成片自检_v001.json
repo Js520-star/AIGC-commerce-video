@@ -1,0 +1,51 @@
+{
+  "status": "generated_pending_user_review",
+  "style": "粉底肤",
+  "source": {
+    "path": "制作任务/049_1124_333333_2662/原始素材/333333.mp4",
+    "sha256": "ff3e05739b507801c61defdfe9c5dd76d5e0b67714a29abd6ae8efe87492a34e"
+  },
+  "resultSource": "LibTV真实画布持久视频节点，保存原始生成MP4用于交付与核查",
+  "platform": {
+    "projectId": "fafc182f37764b2e9398950733591809",
+    "taskId": "20261124141003522497450",
+    "nodeId": "v-B2ccyYCoSM",
+    "resourceId": "res_040a7ed634f0456a90777a24e94bbea8",
+    "idempotencyKey": "1124-333333-9655-wan-v001"
+  },
+  "keyframe": {
+    "taskId": "20261124140803089907450",
+    "nodeId": "i-QCXl1Qlekw",
+    "resourceId": "res_2f09dd3dc84744c58d14ea64dd7ab305"
+  },
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "review": {
+    "action": "左侧入场报讯，右侧约1.2秒转头。手机从开场就在右侧外裤袋口露出一截，约7.6–8.4秒由同一人从裤袋提到胸前并看手机，收尾动作有出处。",
+    "product": "粉底肤独立布腰边大部分时间清楚可见，腰口与蓝色牛仔裤分离。本条无包装或裸品，仅检查穿搭可见的腰头。",
+    "text": "抽帧未见字幕、额外叠字或平台标识。",
+    "continuity": "同一健身房和两位演员，无可见跳切；末段轻靠近，右侧保持主位。",
+    "visualScope": "0.4秒全片间隔抽帧与首尾，实际查看26帧",
+    "audio": "机器转写覆盖完整问答和末句，品牌识别为“草本出色”，实际读音待听辨。",
+    "asrFile": "成片机器转写_v001.json",
+    "humanListening": false
+  },
+  "userAcceptance": "pending",
+  "technical": {
+    "file": "制作任务/050_1124_333333_9655/生成视频/9655_粉底肤_健身房双人问答_v001.mp4",
+    "sha256": "a2afc7467843662c114a1fbe11e31e7d601b66e93c2ea261845936a1801006f4",
+    "bytes": 5133205,
+    "durationSeconds": 10.0,
+    "width": 480,
+    "height": 854,
+    "videoCodec": "h264",
+    "audioCodecs": [
+      "aac"
+    ],
+    "decode": {
+      "status": "passed",
+      "video_frames": 300,
+      "audio_streams": 1
+    }
+  }
+}

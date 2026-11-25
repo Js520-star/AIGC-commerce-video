@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-20",
+  "source": "用户指出：人物内裤后面是没有那个标签的",
+  "product": "1016",
+  "confirmedRule": "背面腰边及后片无本轮误生的圆形10A标签；正面标识按实拍，不能移到背面",
+  "affected": [
+    {
+      "path": "关键帧/AI1120_1016_人物4_opening_v002.png",
+      "sha256": "ce0c04dfb631b5a519e116eba903d9a16d6f88ecb7a02ac95cb8d6fd2b62a65a",
+      "finding": "背面腰边错误圆标，用户本次纠正覆盖此前这一细节的可用判断"
+    },
+    {
+      "path": "生成视频/AI1120_1016_指定人物4_Wan3_16秒_v002.mp4",
+      "sha256": "e6c7f9d443f206fed425ed71f17e2d0cef882ee40bce9918eaffed6176d05d3f",
+      "finding": "开头背侧沿用错误圆标，记录为已知产品细节错误"
+    }
+  ],
+  "action": "更新产品档案、公共规则与接续入口；未修改原图原视频、未上传或重新生成",
+  "otherProductApplicability": "未推定9655/2662背面标识"
+}

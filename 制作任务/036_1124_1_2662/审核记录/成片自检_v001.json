@@ -1,0 +1,69 @@
+{
+  "sku": "2662",
+  "color": "豆沙紫",
+  "source": {
+    "file": "C:\\yjm\\已调整的开头\\11.24\\1.mp4",
+    "sha256": "729e31c9350dee28be2e40bcf9f37dadd4881ad4724d1c97e557cb098b42dd50",
+    "frames": 132,
+    "originalCutSeconds": 2.2
+  },
+  "request": "视频执行请求_v001.json",
+  "platform": {
+    "taskId": "20261124101603560877450",
+    "projectId": "6f335b72ce094518ae0b1259ee13f46e",
+    "node": "v-3bNAQqdmwg",
+    "resources": [
+      "res_c5d1fd82caa7467b96afc1414dcca78a"
+    ],
+    "usedStableRecovery": true
+  },
+  "disposition": "交付一条，待用户验收。",
+  "delivery": {
+    "delivery": "C:\\AIGC带货视频复刻\\制作任务\\036_1124_1_2662\\生成视频\\2662_豆沙紫_拉腿口提腰头_v001.mp4",
+    "source": {
+      "path": "制作任务/036_1124_1_2662/生成视频/2662_豆沙紫_拉腿口提腰头_v001.mp4",
+      "bytes": 529263,
+      "sha256": "f6a3ac4fd51e04eab56e11cedb8f29b31615d7b532d299949b39ebb0be54b5a5",
+      "duration_seconds": 4,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 120,
+      "audio_streams": 1
+    },
+    "sampling": {
+      "interval_seconds": 0.2,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [],
+      "dense_windows_seconds": [],
+      "dense_interval_seconds": 0.25
+    },
+    "contact": [
+      "制作任务/036_1124_1_2662/审核记录/成片证据_v001/contact_01.jpg",
+      "制作任务/036_1124_1_2662/审核记录/成片证据_v001/contact_02.jpg",
+      "制作任务/036_1124_1_2662/审核记录/成片证据_v001/contact_03.jpg"
+    ]
+  },
+  "visual": {
+    "observed": "开头从双手拉住腿口到约0.8秒松手回弹，转正，约2.4秒后抓住蕾丝腰头并做幅度很小的上提/外拉，末尾维持。",
+    "notes": "可见波点区域、蕾丝腰头和前幅拼接，提腰幅度较小；未见旧款字样。",
+    "captions": "0.2秒间隔样本和终帧未见字幕或竞品叠字，左上保留AI生成标识"
+  },
+  "audio": {
+    "raw": "先看腿口拉一下松手再看腰头两边一起提一下",
+    "lastToken": {
+      "tApprox": 3.702,
+      "token": "下"
+    },
+    "humanAudition": false
+  },
+  "confirmation": null
+}

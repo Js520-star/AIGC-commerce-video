@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-11-23T17:51:04.7423275+08:00",
+  "projectId": "9edb027ebb404f81a7be3873081d51f8",
+  "nodeId": "v-TO7OG9s8bB",
+  "taskId": null,
+  "code": "VIDEO_MEDIA_AGREEMENT_REQUIRED",
+  "status": "generation_acceptance_unknown",
+  "idempotencyKey": "aigc-1123-10-1016-only-underwear-edit-v002",
+  "rules": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+    },
+    {
+      "file": "项目接续入口_v005.md",
+      "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+    },
+    {
+      "file": "公共规则/每次制作读取最新规则_v001.md",
+      "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+    },
+    {
+      "file": "公共规则/业务规则_v007.md",
+      "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+    },
+    {
+      "file": "公共规则/制作流程_v007.md",
+      "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+    },
+    {
+      "file": "公共规则/制作经验速查_v007.md",
+      "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+    },
+    {
+      "file": "公共规则/1016标签位置与背面检查_v001.md",
+      "sha256": "7c135d2f38af5c87c844bce25fcc4b3d8856dd7a3ab0f5f4d63e9488bcd4eb8e"
+    },
+    {
+      "file": "公共规则/生成字幕交付处理_v001.md",
+      "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+    },
+    {
+      "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+      "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+    }
+  ],
+  "sourceResubmitted": false,
+  "newGenerationConfirmed": false
+}

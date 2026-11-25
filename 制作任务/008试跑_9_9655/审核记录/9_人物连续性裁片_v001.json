@@ -1,0 +1,38 @@
+[
+  {
+    "role": "womananchor",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\关键帧\\参考裁片_v001\\womananchor_v001.png",
+    "bytes": 717477,
+    "sha1": "ec85373b6e7b14a3c73165022e898e8366d072d0",
+    "sha256": "3e93a756a04488a5b172c5f6c75529d6c9a143656dcb9b5415cc33b333754314",
+    "derivedFrom": "9_原片0.6秒_阳台替换_v001.png",
+    "cropBox": [
+      1030,
+      1577,
+      1584,
+      2619
+    ],
+    "sourceSize": [
+      1584,
+      2816
+    ]
+  },
+  {
+    "role": "mananchor",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\关键帧\\参考裁片_v001\\mananchor_v001.png",
+    "bytes": 870903,
+    "sha1": "17e80ee538a923f0ced7ed4f5d4cea4229b59359",
+    "sha256": "aade105ab7791298d9d342900b85a91e4e34a29b20b1994d2a2622133b10daeb",
+    "derivedFrom": "9_原片3.766秒_车窗替换_v001.png",
+    "cropBox": [
+      174,
+      817,
+      1109,
+      1661
+    ],
+    "sourceSize": [
+      1584,
+      2816
+    ]
+  }
+]

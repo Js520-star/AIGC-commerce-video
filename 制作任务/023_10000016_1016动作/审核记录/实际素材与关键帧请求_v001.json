@@ -1,0 +1,94 @@
+{
+  "projectId": "30f3d42e8182441297ee1a2a6766b4a5",
+  "sourceSha256": "b8954decd409c6e18fd1c0e400161c03791320e1d998df7cb064e284db3c7a56",
+  "assets": {
+    "source": {
+      "status": "completed",
+      "nodeId": "v-k7DeKpnzjL",
+      "resourceId": "res_ec904ba1cdcc40f2b6e4ab1d153a6065",
+      "errorCode": null
+    },
+    "frame_a": {
+      "key": "frame_a",
+      "status": "completed",
+      "nodeId": "i-XV71edq3mR",
+      "resourceId": "res_75106d45009f4ae3b27395e84f87741c",
+      "errorCode": null,
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering."
+    },
+    "frame_b": {
+      "key": "frame_b",
+      "status": "completed",
+      "nodeId": "i-ZopGRuhONV",
+      "resourceId": "res_5de851f6f0374c429ae17104b604297d",
+      "errorCode": null,
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering."
+    },
+    "pink": {
+      "key": "pink",
+      "status": "completed",
+      "nodeId": "i-Q2ml7PVLMx",
+      "resourceId": "res_4c7095867b524d54b75591a74a4394d2",
+      "errorCode": null,
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering."
+    },
+    "fit": {
+      "key": "fit",
+      "status": "completed",
+      "nodeId": "i-QYswWtCcLk",
+      "resourceId": "res_dff57364fba74ab2943ada1cee53faa4",
+      "errorCode": null,
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering."
+    }
+  },
+  "keyframeRequests": [
+    {
+      "key": "a",
+      "args": {
+        "projectId": "30f3d42e8182441297ee1a2a6766b4a5",
+        "nodeType": "image",
+        "name": "023｜镜头一浅粉1016｜双手握白裤",
+        "model": "doubao-seedream-5-5",
+        "left": [
+          "i-XV71edq3mR",
+          "i-Q2ml7PVLMx",
+          "i-QYswWtCcLk"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "quality": "1.5K",
+          "count": 1
+        },
+        "prompt": "复刻编辑底图={{Node i-XV71edq3mR}}的这一真实时点。木质背景，成年模特由画左进入后接近正面，保留原粉色上衣和蝴蝶形肚脐饰品，白色外裤门襟已解开，两手分别抓着两边白色裤腰并向外轻撑，保持0.67秒的抓握位置与外裤高度，手指在外裤布料前方。内裤腰头及露出的前幅在外裤里面，不能盖在白裤上。\n只替换原图人物身上穿的内裤，换成浅粉色1016。商品图={{Node i-Q2ml7PVLMx}}用于浅粉颜色与真实款式，正面假模={{Node i-QYswWtCcLk}}仅用于贴身版型和比例。实物是素面不透明，连续宽腰头、下缘横缝、两侧向下的斜向前幅拼接、高开叉与细包边；斜线是前幅上真实拼缝，不能画成暴露皮肤的细带。完全抹掉原内裤的交叉细带、蕾丝、镂空、蝴蝶结等旧款元素，1016服帖地沿真实体积穿着，保留外装实际遮挡，所见正面小圆标只在穿着者左前腰实际所在位置，背面无标。保持原人物、首饰、手指、上衣、其他可见外装、物体遮挡、视角、景别、光线、背景和画幅。清理原视频画面上的漂浮英文水印，留下自然衣料，不渲染新文字、水印、包装、额外道具或拼贴。",
+        "run": true,
+        "idempotencyKey": "aigc-023-b8954dec-1016-pink-frame-a-v001",
+        "x": -390,
+        "y": 650
+      }
+    },
+    {
+      "key": "b",
+      "args": {
+        "projectId": "30f3d42e8182441297ee1a2a6766b4a5",
+        "nodeType": "image",
+        "name": "023｜镜头二浅粉1016｜回正未拉",
+        "model": "doubao-seedream-5-5",
+        "left": [
+          "i-ZopGRuhONV",
+          "i-Q2ml7PVLMx",
+          "i-QYswWtCcLk"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "quality": "1.5K",
+          "count": 1
+        },
+        "prompt": "复刻编辑底图={{Node i-ZopGRuhONV}}的这一真实时点。成年模特在灰帘与白沙发前轻转朝向正面，穿灰米扭结上衣及深咖色外装，保留项链、肚脐饰品及画面两侧向下的手臂。此刻右画边的手尚未捏拉内裤，宽腰头平展贴腰；深色外装仍遮住其下缘的实际部分，手指保持在原来的外装边缘位置。\n只替换原图人物身上穿的内裤，换成浅粉色1016。商品图={{Node i-Q2ml7PVLMx}}用于浅粉颜色与真实款式，正面假模={{Node i-QYswWtCcLk}}仅用于贴身版型和比例。实物是素面不透明，连续宽腰头、下缘横缝、两侧向下的斜向前幅拼接、高开叉与细包边；斜线是前幅上真实拼缝，不能画成暴露皮肤的细带。完全抹掉原内裤的交叉细带、蕾丝、镂空、蝴蝶结等旧款元素，1016服帖地沿真实体积穿着，保留外装实际遮挡，所见正面小圆标只在穿着者左前腰实际所在位置，背面无标。保持原人物、首饰、手指、上衣、其他可见外装、物体遮挡、视角、景别、光线、背景和画幅。清理原视频画面上的漂浮英文水印，留下自然衣料，不渲染新文字、水印、包装、额外道具或拼贴。",
+        "run": true,
+        "idempotencyKey": "aigc-023-b8954dec-1016-pink-frame-b-v001",
+        "x": -390,
+        "y": 1180
+      }
+    }
+  ]
+}

@@ -1,0 +1,851 @@
+{
+  "version": "v001",
+  "intakeBatch": "002",
+  "date": "2026-11-18",
+  "sourceFolderAtIntake": "C:\\yjm\\信息",
+  "count": 64,
+  "bytes": 243834583,
+  "countsByProductFolder": {
+    "跨款待核": 1,
+    "蕾丝款": 17,
+    "暖暖裤": 26,
+    "高腰高开叉纯棉款": 20
+  },
+  "duplicatesBySha256": [
+    [
+      "秒提 (2).png",
+      "秒提 (4).png"
+    ]
+  ],
+  "additionalEntriesObserved": [],
+  "files": [
+    {
+      "sourceName": "三个产品产品白底图.png",
+      "projectPath": "产品档案/跨款待核/包装图/第002批_v001/三个产品产品白底图.png",
+      "product": "跨款待核",
+      "category": "包装图",
+      "subgroup": "",
+      "bytes": 114542,
+      "sha256": "126903bcb13a3f8d7500d27c417f707c63908d86ba09e9ce44529b6fc55c7817",
+      "displayPixels": [
+        393,
+        414
+      ]
+    },
+    {
+      "sourceName": "新品手卡2662V3.pdf1.pdf",
+      "projectPath": "产品档案/蕾丝款/资料原件/第002批_v001/新品手卡2662V3.pdf1.pdf",
+      "product": "蕾丝款",
+      "category": "资料原件",
+      "subgroup": "",
+      "bytes": 13288866,
+      "sha256": "df6f146f31774e76cd504ad8102ce9e5677dd369ce5b6daa3e7c135119e55019"
+    },
+    {
+      "sourceName": "暖暖库六个颜色 (1).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/六色单图/暖暖库六个颜色 (1).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "六色单图",
+      "bytes": 2254042,
+      "sha256": "6b4eb1d84bcd71451244b6084576b2d2af6c1cb2c9bea4f8af5f934dc9a7e631",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "暖暖库六个颜色 (2).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/六色单图/暖暖库六个颜色 (2).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "六色单图",
+      "bytes": 2373243,
+      "sha256": "6f44afcf03df1011ba16e0dd356bca64dd2b3d7c10c3843bdefce7c82bbcd10b",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "暖暖库六个颜色 (3).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/六色单图/暖暖库六个颜色 (3).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "六色单图",
+      "bytes": 2469110,
+      "sha256": "efca1ec1cfae1c7aa8e61cc87af375d3fda45b259a8761cf4cfe86193e4640e9",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "暖暖库六个颜色 (4).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/六色单图/暖暖库六个颜色 (4).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "六色单图",
+      "bytes": 2433889,
+      "sha256": "d5db59e2b994dacf7d4c7c6936479e749acdd4d0c4e6a0c08fd9c2544b153e30",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "暖暖库六个颜色 (5).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/六色单图/暖暖库六个颜色 (5).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "六色单图",
+      "bytes": 2559168,
+      "sha256": "9834511764cd3a2acb0bd2ef169ad84dc1324f16c6c29a80832e8d3e8cba1c47",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "暖暖库六个颜色 (6).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/六色单图/暖暖库六个颜色 (6).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "六色单图",
+      "bytes": 2384132,
+      "sha256": "afa4e50ce916a8d4ee6effa07a93dc93645c221bca78633cd022e486491944da",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "暖暖裤 实拍 (1).jpg",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/实拍平铺/暖暖裤 实拍 (1).jpg",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 12132767,
+      "sha256": "63b4ae17650587aab1be33dee0a36b24b78733f32ed13edb0bb007b94a75b987",
+      "displayPixels": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "sourceName": "暖暖裤 实拍 (2).jpg",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/实拍平铺/暖暖裤 实拍 (2).jpg",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 11991805,
+      "sha256": "e70e0b188901253668be4494378d2bafcb42c66c3a6a196161623eac8a0a0188",
+      "displayPixels": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "sourceName": "暖暖裤 实拍 (3).jpg",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/实拍平铺/暖暖裤 实拍 (3).jpg",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 11814504,
+      "sha256": "23998b59ae44a11aabe3eaa0b8a87eeccd4b5c18ceb5553cfef0b9f70bc82a51",
+      "displayPixels": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "sourceName": "暖暖裤 实拍 (4).jpg",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/实拍平铺/暖暖裤 实拍 (4).jpg",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 12167765,
+      "sha256": "47bbe697574eae837f928c66d074eb87f5ae8c1e94a8d07bb2ad2f44107e29ac",
+      "displayPixels": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "sourceName": "暖暖裤 实拍 (5).jpg",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/实拍平铺/暖暖裤 实拍 (5).jpg",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 11876890,
+      "sha256": "725f60ff12f727174d145003018b0f92b52e542416498ed3ec639696334c666b",
+      "displayPixels": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "sourceName": "暖暖裤 实拍 (6).jpg",
+      "projectPath": "产品档案/暖暖裤/建模图/第002批_v001/假模实拍/暖暖裤 实拍 (6).jpg",
+      "product": "暖暖裤",
+      "category": "建模图",
+      "subgroup": "假模实拍",
+      "bytes": 8139576,
+      "sha256": "94366a8ac1c04a6bcb3ac89520c210e0df50f6c773b2b67d974eedf44f5d943f",
+      "displayPixels": [
+        5712,
+        4284
+      ]
+    },
+    {
+      "sourceName": "暖暖裤 实拍 (7).jpg",
+      "projectPath": "产品档案/暖暖裤/建模图/第002批_v001/假模实拍/暖暖裤 实拍 (7).jpg",
+      "product": "暖暖裤",
+      "category": "建模图",
+      "subgroup": "假模实拍",
+      "bytes": 6940017,
+      "sha256": "d1d361f7b8794da2187d9fced9dcbb8c36fa95795436b76a55c39da20951649e",
+      "displayPixels": [
+        5712,
+        4284
+      ]
+    },
+    {
+      "sourceName": "暖暖裤.png",
+      "projectPath": "产品档案/暖暖裤/细节图/第002批_v001/结构示意/暖暖裤.png",
+      "product": "暖暖裤",
+      "category": "细节图",
+      "subgroup": "结构示意",
+      "bytes": 358811,
+      "sha256": "217fdce3e921704e75c6a3e34ddc8d6df7a8f922e00b0e93607f914f3ae2b833",
+      "displayPixels": [
+        626,
+        595
+      ]
+    },
+    {
+      "sourceName": "暖暖裤上身假模图.png",
+      "projectPath": "产品档案/暖暖裤/建模图/第002批_v001/假模参考/暖暖裤上身假模图.png",
+      "product": "暖暖裤",
+      "category": "建模图",
+      "subgroup": "假模参考",
+      "bytes": 4629580,
+      "sha256": "50685d6589fc7a867366b7a1793469461593c6c9f255db965410dc00964f6d7f",
+      "displayPixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "sourceName": "暖暖裤人物露腰边建模 (1).png",
+      "projectPath": "产品档案/暖暖裤/建模图/第002批_v001/人物露腰边/暖暖裤人物露腰边建模 (1).png",
+      "product": "暖暖裤",
+      "category": "建模图",
+      "subgroup": "人物露腰边",
+      "bytes": 4527458,
+      "sha256": "4a677a11ba6f8159c99c1d1ebfa3d129bb0156a0d9345d87dd0ca310476b0059",
+      "displayPixels": [
+        2816,
+        1584
+      ]
+    },
+    {
+      "sourceName": "暖暖裤人物露腰边建模 (2).png",
+      "projectPath": "产品档案/暖暖裤/建模图/第002批_v001/人物露腰边/暖暖裤人物露腰边建模 (2).png",
+      "product": "暖暖裤",
+      "category": "建模图",
+      "subgroup": "人物露腰边",
+      "bytes": 5513546,
+      "sha256": "1c57c2654c603cd8e3243bb054e8a60ee6d28b7c8ad4d64720c08352a3265284",
+      "displayPixels": [
+        2720,
+        1536
+      ]
+    },
+    {
+      "sourceName": "暖暖裤人物露腰边建模 (3).png",
+      "projectPath": "产品档案/暖暖裤/建模图/第002批_v001/人物露腰边/暖暖裤人物露腰边建模 (3).png",
+      "product": "暖暖裤",
+      "category": "建模图",
+      "subgroup": "人物露腰边",
+      "bytes": 5151011,
+      "sha256": "dec52d55993b8f753e79604951760dd592a3d735ecb9fd48be917d463384af21",
+      "displayPixels": [
+        2816,
+        1584
+      ]
+    },
+    {
+      "sourceName": "暖暖裤人物露腰边建模 (4).png",
+      "projectPath": "产品档案/暖暖裤/建模图/第002批_v001/人物露腰边/暖暖裤人物露腰边建模 (4).png",
+      "product": "暖暖裤",
+      "category": "建模图",
+      "subgroup": "人物露腰边",
+      "bytes": 5845564,
+      "sha256": "98ee520e2d1884a174d0c859379a2320dad346c36153d6f270d8a4cb0a49e226",
+      "displayPixels": [
+        2720,
+        1536
+      ]
+    },
+    {
+      "sourceName": "暖暖裤介绍.png",
+      "projectPath": "产品档案/暖暖裤/资料原件/第002批_v001/暖暖裤介绍.png",
+      "product": "暖暖裤",
+      "category": "资料原件",
+      "subgroup": "",
+      "bytes": 66910,
+      "sha256": "1d8582fc5fc76b106716537e8cb39b8441dcb627e7eaadad5cd22fb30e8655d2",
+      "displayPixels": [
+        903,
+        520
+      ]
+    },
+    {
+      "sourceName": "暖暖裤六个颜色三视图 (1).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/三视图/暖暖裤六个颜色三视图 (1).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "三视图",
+      "bytes": 2523437,
+      "sha256": "0438d960ea6001a50076e8ae99589c200eca3984eb06a2bc19a97c14cefeb648",
+      "displayPixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "sourceName": "暖暖裤六个颜色三视图 (2).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/三视图/暖暖裤六个颜色三视图 (2).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "三视图",
+      "bytes": 2651417,
+      "sha256": "544f8776dcca2351627878b446a3f00e1ab988f795b572dae4910f4e1a9c5763",
+      "displayPixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "sourceName": "暖暖裤六个颜色三视图 (3).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/三视图/暖暖裤六个颜色三视图 (3).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "三视图",
+      "bytes": 2499032,
+      "sha256": "4e554910416fa04f411e36ef8800cc87fe147583d21e17747cf25458903b1eb4",
+      "displayPixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "sourceName": "暖暖裤六个颜色三视图 (4).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/三视图/暖暖裤六个颜色三视图 (4).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "三视图",
+      "bytes": 2353156,
+      "sha256": "a7173ab562f4f448bfdf3f49827822ab20b1decc836023c28a420d0600063129",
+      "displayPixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "sourceName": "暖暖裤六个颜色三视图 (5).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/三视图/暖暖裤六个颜色三视图 (5).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "三视图",
+      "bytes": 2575773,
+      "sha256": "d1462fd8e346639808bf18a9694debaf3b6dff6c2fb2d695d287594a86926538",
+      "displayPixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "sourceName": "暖暖裤六个颜色三视图 (6).png",
+      "projectPath": "产品档案/暖暖裤/产品图/第002批_v001/三视图/暖暖裤六个颜色三视图 (6).png",
+      "product": "暖暖裤",
+      "category": "产品图",
+      "subgroup": "三视图",
+      "bytes": 2480637,
+      "sha256": "8fe559424d7c6d81ed0388d7bd2b7ffdc013bd27398f70ae571acfaaf4ef4466",
+      "displayPixels": [
+        1774,
+        887
+      ]
+    },
+    {
+      "sourceName": "秒提 (1).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/白底正面/秒提 (1).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "白底正面",
+      "bytes": 3163749,
+      "sha256": "df0f0a94b8ec36f1e6a8ea1c2afae59431627c42b1cf286f07454af6ad4b9e91",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "秒提 (2).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/白底正面/秒提 (2).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "白底正面",
+      "bytes": 2793538,
+      "sha256": "9193831d3a4bccf63acd752e4d27ca2441ce46b41ef4afc573389d9b74a15ea9",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "秒提 (3).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/白底正面/秒提 (3).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "白底正面",
+      "bytes": 2900035,
+      "sha256": "584519e0e5b3f15d201190bcc7cc48c40513e07979b56aea1b1d37476e34ac67",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "秒提 (4).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/白底正面/秒提 (4).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "白底正面",
+      "bytes": 2793538,
+      "sha256": "9193831d3a4bccf63acd752e4d27ca2441ce46b41ef4afc573389d9b74a15ea9",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "秒提 (5).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/白底正面/秒提 (5).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "白底正面",
+      "bytes": 3228351,
+      "sha256": "b92abbf0457727f0941e9bad2c15e317487d33960f25a23997632f88f5e1ce87",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "秒提 (6).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/白底正面/秒提 (6).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "白底正面",
+      "bytes": 3598154,
+      "sha256": "7daacc13bd0e05b1da1563a246fcaf5ea1d30a664928728439a971c5f2368936",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "秒提立体感 (1).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/立体商品图/秒提立体感 (1).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "立体商品图",
+      "bytes": 3526710,
+      "sha256": "80927d2f48288b2dae362f28c3c3eec03dccd70a36e77706c14a3bfa418b36e7",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "秒提立体感 (2).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/立体商品图/秒提立体感 (2).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "立体商品图",
+      "bytes": 3330164,
+      "sha256": "afcd037ddc2a420c80c7aaf772a118d0dce14549c6ea6e22dd7013a897620c33",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "秒提立体感 (3).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/立体商品图/秒提立体感 (3).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "立体商品图",
+      "bytes": 3011996,
+      "sha256": "07ab0503407820365e378dc89a301f295d0cf6a62b321041f2415736a03a499f",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "秒提立体感 (4).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/立体商品图/秒提立体感 (4).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "立体商品图",
+      "bytes": 2988399,
+      "sha256": "237bfeea493709b4a52983f8b907c6377af6e790bb91ea00907d1d839086ca3f",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "秒提立体感 (5).png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/立体商品图/秒提立体感 (5).png",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "立体商品图",
+      "bytes": 2738221,
+      "sha256": "b57c334a79efe89022defba4958c64ef1f0fdc6affd7b25ca47c255d3146de8f",
+      "displayPixels": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "sourceName": "蕾丝上身假模图.png",
+      "projectPath": "产品档案/蕾丝款/建模图/第002批_v001/假模上身/蕾丝上身假模图.png",
+      "product": "蕾丝款",
+      "category": "建模图",
+      "subgroup": "假模上身",
+      "bytes": 4571678,
+      "sha256": "1462118e59f5376411dbebf71260bb4d1d5bef6071734b3018db64c1a3ea6d52",
+      "displayPixels": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "sourceName": "蕾丝人物露腰边建模 (1).png",
+      "projectPath": "产品档案/蕾丝款/建模图/第002批_v001/人物露腰边/蕾丝人物露腰边建模 (1).png",
+      "product": "蕾丝款",
+      "category": "建模图",
+      "subgroup": "人物露腰边",
+      "bytes": 5948186,
+      "sha256": "5648d1160daaa0d6ba9c7dc451b3180416384039741a7ebbb29d07d0746dbad4",
+      "displayPixels": [
+        1536,
+        2720
+      ]
+    },
+    {
+      "sourceName": "蕾丝人物露腰边建模 (2).png",
+      "projectPath": "产品档案/蕾丝款/建模图/第002批_v001/人物露腰边/蕾丝人物露腰边建模 (2).png",
+      "product": "蕾丝款",
+      "category": "建模图",
+      "subgroup": "人物露腰边",
+      "bytes": 7347764,
+      "sha256": "59a8d32e6b00cb8f1c14000ce6a4669ef27c641a05a6e0fff045d0343704fb6c",
+      "displayPixels": [
+        1536,
+        2720
+      ]
+    },
+    {
+      "sourceName": "蕾丝人物露腰边建模 (3).png",
+      "projectPath": "产品档案/蕾丝款/建模图/第002批_v001/人物露腰边/蕾丝人物露腰边建模 (3).png",
+      "product": "蕾丝款",
+      "category": "建模图",
+      "subgroup": "人物露腰边",
+      "bytes": 2210512,
+      "sha256": "87a12eee3c55e7b28be8cb1692cb073fe8c1a48b810decd0ebe1b072052a80f6",
+      "displayPixels": [
+        800,
+        1424
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (1).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正背拼图/蕾丝款 (1).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正背拼图",
+      "bytes": 993546,
+      "sha256": "9dbbe83433a7e2806fbe66488daea7b1002e8338d2d1aa773b8979ab605d21aa",
+      "displayPixels": [
+        800,
+        1424
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (10).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正面单图/蕾丝款 (10).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正面单图",
+      "bytes": 285357,
+      "sha256": "9089de722cf6b93af600c8b399f211e7866ff88958ef6c5af45ef51854e4f759",
+      "displayPixels": [
+        660,
+        577
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (11).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正面单图/蕾丝款 (11).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正面单图",
+      "bytes": 583051,
+      "sha256": "02a78fd11e72360611249eca427c6a53c5e3938799a36953cc5680a7aa9c99db",
+      "displayPixels": [
+        715,
+        542
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (12).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正面单图/蕾丝款 (12).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正面单图",
+      "bytes": 630643,
+      "sha256": "bbb388cdb99ae1b918d22b01f61468456f340240c39267c17ed4cdf557805e13",
+      "displayPixels": [
+        722,
+        589
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (2).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正背拼图/蕾丝款 (2).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正背拼图",
+      "bytes": 769253,
+      "sha256": "74e431e3e9b16dfdf70536ac75844a16a1f64fb6a75a549d6a9e7d333dfa89fc",
+      "displayPixels": [
+        800,
+        1424
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (3).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正背拼图/蕾丝款 (3).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正背拼图",
+      "bytes": 970757,
+      "sha256": "19f058afb7f45f506969dcffb47a367ca7e73c98768e2890bce7cdb5dc82a771",
+      "displayPixels": [
+        800,
+        1424
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (4).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正背拼图/蕾丝款 (4).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正背拼图",
+      "bytes": 999282,
+      "sha256": "f1f71930b079d015e5e85fe354ac0ac683c5182bfaf1ee0014aae7106717509b",
+      "displayPixels": [
+        800,
+        1424
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (5).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正背拼图/蕾丝款 (5).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正背拼图",
+      "bytes": 883868,
+      "sha256": "9abb0257b95008e5592bf90d7e74d44b699675e0fcc4a36982a00ef7ba187059",
+      "displayPixels": [
+        800,
+        1424
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (6).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正背拼图/蕾丝款 (6).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正背拼图",
+      "bytes": 1171495,
+      "sha256": "4ca3fa78c15c6ab5ebe161bc10c7813ce57923e9ec288fb2504cb132a40a1102",
+      "displayPixels": [
+        800,
+        1424
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (7).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正面单图/蕾丝款 (7).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正面单图",
+      "bytes": 472570,
+      "sha256": "dc3f9796b40ecea47936c3333cdba3fe792cabac3f2f58e6dafb97c589b0b47c",
+      "displayPixels": [
+        660,
+        591
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (8).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正面单图/蕾丝款 (8).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正面单图",
+      "bytes": 313024,
+      "sha256": "f13700c359dac57935e19914f9937532484ce8097dcbb2a01e568535fd66cb8d",
+      "displayPixels": [
+        633,
+        553
+      ]
+    },
+    {
+      "sourceName": "蕾丝款 (9).png",
+      "projectPath": "产品档案/蕾丝款/产品图/第002批_v001/正面单图/蕾丝款 (9).png",
+      "product": "蕾丝款",
+      "category": "产品图",
+      "subgroup": "正面单图",
+      "bytes": 519440,
+      "sha256": "6e827301b40cd8d3d699e6627a0733549a7969d2da36336e5e7aca1f5ada36c4",
+      "displayPixels": [
+        750,
+        582
+      ]
+    },
+    {
+      "sourceName": "高开叉 实拍图 (1).jpg",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/实拍平铺/高开叉 实拍图 (1).jpg",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 5655924,
+      "sha256": "8b1f4d7b472b8d5fd4ae0e2e22465b6c06dd47b81a376b8899edd538d610e487",
+      "displayPixels": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "sourceName": "高开叉 实拍图 (2).jpg",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/实拍平铺/高开叉 实拍图 (2).jpg",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 513431,
+      "sha256": "aaa79401b01be06b0d70623d50f4ddd70af1a8053f8e8b4146919d25798b72c3",
+      "displayPixels": [
+        1280,
+        1707
+      ]
+    },
+    {
+      "sourceName": "高开叉 实拍图 (3).jpg",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/实拍平铺/高开叉 实拍图 (3).jpg",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 264987,
+      "sha256": "df21e848449061f1b238b482d0cc9e0c5f7568b9431021d610e62b5ed89f4944",
+      "displayPixels": [
+        1280,
+        1707
+      ]
+    },
+    {
+      "sourceName": "高开叉 实拍图 (4).jpg",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/实拍平铺/高开叉 实拍图 (4).jpg",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 8319560,
+      "sha256": "0419d5da43b01838279a122b2ee77e639b57fd6460b8c9918cce6c61b3843444",
+      "displayPixels": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "sourceName": "高开叉 实拍图 (5).jpg",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/实拍平铺/高开叉 实拍图 (5).jpg",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 8553982,
+      "sha256": "eaeda646b2c64bcb1b70ebe9bcd4330eb785babd355487ed069c2bad988f9594",
+      "displayPixels": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "sourceName": "高开叉 实拍图 (6).jpg",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/实拍平铺/高开叉 实拍图 (6).jpg",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 9130983,
+      "sha256": "14fa0b14fb4c3d5c10efa71ff0760d3b1227c098ccb498d541f565102b5b7d6c",
+      "displayPixels": [
+        4284,
+        5712
+      ]
+    },
+    {
+      "sourceName": "高开叉 实拍图 (7).jpg",
+      "projectPath": "产品档案/高腰高开叉纯棉款/产品图/第002批_v001/实拍平铺/高开叉 实拍图 (7).jpg",
+      "product": "高腰高开叉纯棉款",
+      "category": "产品图",
+      "subgroup": "实拍平铺",
+      "bytes": 312388,
+      "sha256": "4a305ed98466aa342e8d969dbd6b48040b29f0bf2bfef5c4f3175b52741c9a29",
+      "displayPixels": [
+        1280,
+        1707
+      ]
+    },
+    {
+      "sourceName": "高开叉介绍.png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/资料原件/第002批_v001/高开叉介绍.png",
+      "product": "高腰高开叉纯棉款",
+      "category": "资料原件",
+      "subgroup": "",
+      "bytes": 20116,
+      "sha256": "72e40f39fefae271529d4f9940e108b879fad0b3dd630a88b64c844de3fa0db7",
+      "displayPixels": [
+        567,
+        313
+      ]
+    },
+    {
+      "sourceName": "高开叉建模上身图.png",
+      "projectPath": "产品档案/高腰高开叉纯棉款/建模图/第002批_v001/假模参考/高开叉建模上身图.png",
+      "product": "高腰高开叉纯棉款",
+      "category": "建模图",
+      "subgroup": "假模参考",
+      "bytes": 4203283,
+      "sha256": "898932be362c425516ce2c3da9c3b61cd7c994ca4802e781edb127786b34714b",
+      "displayPixels": [
+        2048,
+        2048
+      ]
+    }
+  ]
+}

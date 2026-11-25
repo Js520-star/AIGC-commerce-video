@@ -1,0 +1,65 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "aef0b482029517ca6b7b09c23b7f7266cc1b70babc208c52a6684671c6c83ed1",
+  "spec_sha256": "d5a8cd4d679df7b210a51df572c79c8882cb89e2aae8b64af860402ff48bd313",
+  "prompt_zh_bundle_sha256": "8a75eca225a103a2f71f11573977ddde4bed249d8e161ff0907a35ce5f005202",
+  "prompt_en_bundle_sha256": "8f790b3f80b3ad0fd982053c3cc2ccff848327e47cb7be89b0854383d9fda679",
+  "prompt_zh_positive_sha256": "3c8ae7299c6ff23d6822b179e4fba53f6d78edb7bde9bcf3e62a1caadfba1abd",
+  "prompt_zh_negative_sha256": "abf07f4f45c5fe924f5aba64e0a2f8844caa58b1dff37a8d04b59cbe464e7b37",
+  "prompt_en_positive_sha256": "ffc2c3a907a34175faa8a62db31da08bde86ed0586aeeb1f2221be555bf159f8",
+  "prompt_en_negative_sha256": "7698c931b08e8d6dd7fc26559eb0e68e30d21f3bd5a5d6fd2d2527f114c1c0b4",
+  "prompt_zh_sha256": "3c8ae7299c6ff23d6822b179e4fba53f6d78edb7bde9bcf3e62a1caadfba1abd",
+  "prompt_native_sha256": "6c5c6ff663eaad37d6632644d821ef2c4ffb3aa57e7deb80508f8410a2449ccb",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "d4c0811704bfbc1e4032c762c7edb7914934a0a8d4b9170745fad37bdb7e8218"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 0.6,
+      "sha256": "7fee68ebd84dca0c6d830041e1994277f09c79d0bf0275c1e946bf40c59358ca"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S02",
+      "timestamp": 3.766667,
+      "sha256": "3340558b32a8dbf51d5aefcb20f3e895968c90c469a727b242eea96c1cf11bca"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S03",
+      "timestamp": 6.4,
+      "sha256": "f0ba3781c395dfb2ae496e8d5ebe0f22a2edc707e55fdc4c9946b7983c796b02"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S04",
+      "timestamp": 8.266667,
+      "sha256": "81c4456eb0056f4fb51129387ee6dcecc2ff95d3351f2f4f3de93dc073b76102"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S05",
+      "timestamp": 10.5,
+      "sha256": "eb4a3cc52d9fb245cb5476afcf24bbee155bf0e50192df76cb62134d4cb67d10"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S05",
+      "timestamp": 14.033333,
+      "sha256": "163c79aeba97924f6e60282dfdb9f0c817879c6ec3f1933b15b16f2d5b5c6dc9"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "原片手机在女主起身后去向不可清晰核实，后续双手捂嘴时手机未明显可见",
+    "从阳台到车内的过程被横甩运动模糊省略，不推断真实攀爬方式",
+    "女主特写拉开景别是否物理退镜或数字缩放未知",
+    "本地机器转写未经过独立人工听辨或声线/背景音乐验证"
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "method": "本地 GrowASR ONNX / NumPy Mel 滤波，近似词元时间",
+  "humanListening": false,
+  "text": "我从来不穿杂牌子的内裤但我一点都不心疼因为我都趁品牌做活动专门去狠狠薅一波羊毛你就看我手上这条高腰高开叉内裤现在到手才多少钱",
+  "tokens": [
+    {
+      "token": "我",
+      "timeApproxSeconds": 0.16
+    },
+    {
+      "token": "从",
+      "timeApproxSeconds": 0.32
+    },
+    {
+      "token": "来",
+      "timeApproxSeconds": 0.52
+    },
+    {
+      "token": "不",
+      "timeApproxSeconds": 0.72
+    },
+    {
+      "token": "穿",
+      "timeApproxSeconds": 0.88
+    },
+    {
+      "token": "杂",
+      "timeApproxSeconds": 1.12
+    },
+    {
+      "token": "牌",
+      "timeApproxSeconds": 1.32
+    },
+    {
+      "token": "子",
+      "timeApproxSeconds": 1.52
+    },
+    {
+      "token": "的",
+      "timeApproxSeconds": 1.64
+    },
+    {
+      "token": "内",
+      "timeApproxSeconds": 1.76
+    },
+    {
+      "token": "裤",
+      "timeApproxSeconds": 1.96
+    },
+    {
+      "token": "但",
+      "timeApproxSeconds": 2.28
+    },
+    {
+      "token": "我",
+      "timeApproxSeconds": 2.44
+    },
+    {
+      "token": "一",
+      "timeApproxSeconds": 2.6
+    },
+    {
+      "token": "点",
+      "timeApproxSeconds": 2.8
+    },
+    {
+      "token": "都",
+      "timeApproxSeconds": 3.0
+    },
+    {
+      "token": "不",
+      "timeApproxSeconds": 3.16
+    },
+    {
+      "token": "心",
+      "timeApproxSeconds": 3.32
+    },
+    {
+      "token": "疼",
+      "timeApproxSeconds": 3.48
+    },
+    {
+      "token": "因",
+      "timeApproxSeconds": 3.92
+    },
+    {
+      "token": "为",
+      "timeApproxSeconds": 4.08
+    },
+    {
+      "token": "我",
+      "timeApproxSeconds": 4.24
+    },
+    {
+      "token": "都",
+      "timeApproxSeconds": 4.4
+    },
+    {
+      "token": "趁",
+      "timeApproxSeconds": 4.56
+    },
+    {
+      "token": "品",
+      "timeApproxSeconds": 4.8
+    },
+    {
+      "token": "牌",
+      "timeApproxSeconds": 5.0
+    },
+    {
+      "token": "做",
+      "timeApproxSeconds": 5.2
+    },
+    {
+      "token": "活",
+      "timeApproxSeconds": 5.4
+    },
+    {
+      "token": "动",
+      "timeApproxSeconds": 5.56
+    },
+    {
+      "token": "专",
+      "timeApproxSeconds": 6.04
+    },
+    {
+      "token": "门",
+      "timeApproxSeconds": 6.2
+    },
+    {
+      "token": "去",
+      "timeApproxSeconds": 6.4
+    },
+    {
+      "token": "狠",
+      "timeApproxSeconds": 6.68
+    },
+    {
+      "token": "狠",
+      "timeApproxSeconds": 6.88
+    },
+    {
+      "token": "薅",
+      "timeApproxSeconds": 7.12
+    },
+    {
+      "token": "一",
+      "timeApproxSeconds": 7.32
+    },
+    {
+      "token": "波",
+      "timeApproxSeconds": 7.44
+    },
+    {
+      "token": "羊",
+      "timeApproxSeconds": 7.64
+    },
+    {
+      "token": "毛",
+      "timeApproxSeconds": 7.84
+    },
+    {
+      "token": "你",
+      "timeApproxSeconds": 8.24
+    },
+    {
+      "token": "就",
+      "timeApproxSeconds": 8.32
+    },
+    {
+      "token": "看",
+      "timeApproxSeconds": 8.52
+    },
+    {
+      "token": "我",
+      "timeApproxSeconds": 8.68
+    },
+    {
+      "token": "手",
+      "timeApproxSeconds": 8.84
+    },
+    {
+      "token": "上",
+      "timeApproxSeconds": 9.0
+    },
+    {
+      "token": "这",
+      "timeApproxSeconds": 9.2
+    },
+    {
+      "token": "条",
+      "timeApproxSeconds": 9.32
+    },
+    {
+      "token": "高",
+      "timeApproxSeconds": 9.6
+    },
+    {
+      "token": "腰",
+      "timeApproxSeconds": 9.8
+    },
+    {
+      "token": "高",
+      "timeApproxSeconds": 10.08
+    },
+    {
+      "token": "开",
+      "timeApproxSeconds": 10.24
+    },
+    {
+      "token": "叉",
+      "timeApproxSeconds": 10.44
+    },
+    {
+      "token": "内",
+      "timeApproxSeconds": 10.68
+    },
+    {
+      "token": "裤",
+      "timeApproxSeconds": 10.84
+    },
+    {
+      "token": "现",
+      "timeApproxSeconds": 11.32
+    },
+    {
+      "token": "在",
+      "timeApproxSeconds": 11.48
+    },
+    {
+      "token": "到",
+      "timeApproxSeconds": 11.68
+    },
+    {
+      "token": "手",
+      "timeApproxSeconds": 11.84
+    },
+    {
+      "token": "才",
+      "timeApproxSeconds": 12.08
+    },
+    {
+      "token": "多",
+      "timeApproxSeconds": 12.28
+    },
+    {
+      "token": "少",
+      "timeApproxSeconds": 12.44
+    },
+    {
+      "token": "钱",
+      "timeApproxSeconds": 12.6
+    }
+  ]
+}

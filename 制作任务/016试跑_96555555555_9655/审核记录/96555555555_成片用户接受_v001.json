@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-20",
+  "userFeedback": "哈哈哈还是不出来 就这样吧 凑合",
+  "videoVersion": "v003",
+  "file": "制作任务/016试跑_96555555555_9655/生成视频/96555555555_9655_正反面与品牌读音_Wan3_13秒_v003.mp4",
+  "sha256": "55b0d77c62d4a32359a05d32dfdca7db6e6ab95d999ff60863b46768a6570d46",
+  "projectId": "da79c3cc7cb8432994ede1b3d297e504",
+  "nodeId": "v-Mmn0Zg14UZ",
+  "taskId": "20261120165503729187450",
+  "resourceId": "res_919260ddde1846e3b97523577798e613",
+  "acceptance": "用户接受现有版本使用，保留已知问题，不再重生",
+  "knownIssues": [
+    "品牌读音未解决；助手未人工听辨，用户指出仍不正确。",
+    "近景切镜的前后方向衔接仍有疑点。"
+  ],
+  "notClaimed": "不改写为品牌准确、动作全通过或全项无缺陷。",
+  "noMoreGeneration": true
+}

@@ -1,0 +1,155 @@
+{
+  "recordedAt": "2026-11-20T12:11:01.873551+08:00",
+  "file": {
+    "path": "制作任务/013试跑_AI1120_1016/生成视频/AI1120_1016_车站轮换人物_Wan3_16秒_v001.mp4",
+    "bytes": 14219661,
+    "sha256": "df30ff847339a168459b8532745aa7e13959849aa8350447e942240fe61f862e",
+    "duration_seconds": 16.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "downloadBytesAndSHA256Rechecked": true,
+  "decode": {
+    "status": "passed",
+    "video_frames": 480,
+    "audio_streams": 1
+  },
+  "sampling": {
+    "interval_seconds": 0.75,
+    "scene_threshold": 0.3,
+    "scene_candidates_seconds": [],
+    "dense_windows_seconds": [
+      [
+        2.5,
+        9.5
+      ],
+      [
+        11.0,
+        15.9
+      ]
+    ],
+    "dense_interval_seconds": 0.25
+  },
+  "extractedFrameCount": 57,
+  "visualReview": {
+    "independentReviewerActuallyViewed": 57,
+    "primaryAdditionalContactSheet": "AI1120_成片抽帧_v001/contact_06.jpg",
+    "primaryAdditionalContactFrameCount": 7,
+    "primaryPriorSelectedFrames": "9655的10.500、13.767s；1016的5.500、13.767、14.267、14.767s及14秒箱顶细节图，见独立复核记录。",
+    "all480FramesIndividuallyViewed": false
+  },
+  "model": "wanx3.0",
+  "execution": {
+    "projectId": "b8a5c943c57445d78c8f0f7aeaa4971b",
+    "nodeId": "v-jA0LpHhi44",
+    "taskId": "20261120114603248707450",
+    "resourceId": "res_f227f35009354997a198c0dd82fb85de",
+    "status": "completed",
+    "filename": "AI1120_1016_车站轮换人物_Wan3_16秒_v001.mp4",
+    "idempotencyKey": "commerce-013-ai1120-1016-wan3-16s-v001",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 16,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": false
+    },
+    "images": [
+      "i-8eiqvZKhOA",
+      "i-3TuHPu9G8c",
+      "i-k2NwYrjeAU",
+      "i-ZiAvO6HYdV",
+      "i-NPr6XP0so0"
+    ],
+    "sourceVideoUploaded": false,
+    "deliveryStatus": "ready",
+    "downloadMethod": "prepared original",
+    "expectedBytes": 14219661
+  },
+  "findings": [
+    {
+      "type": "observation",
+      "item": "人物轮换",
+      "detail": "1016-2 v002：黑长发轻刘海、灰短袖、牛仔短裤白腰带；真实灰色1016与MU白包装。"
+    },
+    {
+      "type": "observation",
+      "item": "取物与展开",
+      "interval": "5–7.5s",
+      "detail": "已查看样本可见放下手机、开包装、取出并展开同一件实物的主要顺序。"
+    },
+    {
+      "type": "deviation",
+      "item": "身上腰边动作",
+      "interval": "9.5–9.767s",
+      "detail": "更像双手展示手持商品，未完整复现原片轻拉身上腰边，不能写成动作全部一致。"
+    },
+    {
+      "type": "observation",
+      "item": "字幕及标记",
+      "detail": "57张已查看样本未发现额外烧录字幕、营销浮字或水印；实物包装印刷与手机屏幕内容单独对待。未逐张查看全部480帧，不推定采样间隙无问题。"
+    },
+    {
+      "type": "withdrawn_finding",
+      "item": "重复手机误判撤回",
+      "interval": "14–15.967s",
+      "originalClaim": "独立复核初次将箱体部件判成第二部手机。",
+      "correction": "复查5.500、13.767、14.267s原帧与14秒箱顶放大图，四角螺钉的银灰矩形是箱体金属护角，袋下黑色弧形可解释为提手；无独立第二部手机证据。主助手核对后撤回确定错误，复核助手确认撤回。",
+      "evidence": [
+        "AI1120_成片抽帧_v001/frames/frame_000165_005.500000s.jpg",
+        "AI1120_成片抽帧_v001/frames/frame_000413_013.766667s.jpg",
+        "AI1120_成片抽帧_v001/frames/frame_000428_014.266667s.jpg",
+        "AI1120_14秒箱顶细节核对_v001.png"
+      ]
+    },
+    {
+      "type": "unverified",
+      "item": "取回手机的过程",
+      "interval": "13.767–14.267s",
+      "detail": "前一样本双手持商品，后一样本已单手拿手机；样本未直接呈现从箱顶取回的全过程，不能据此判为复制或凭空出现。"
+    },
+    {
+      "type": "observation",
+      "item": "错误腰部参考处理",
+      "detail": "i-pvUn9zitVh露出过多前幅，已排除；用户对舍弃错误参考继续的建议回复“没事 继续”，仅按这一范围执行，不视为当前成片验收。"
+    }
+  ],
+  "dialogue": {
+    "expectedHan": 100,
+    "rawHan": 99,
+    "rawText": "美女你可真有钱还穿高开叉款呢哎呀这款现在又不贵这条不是三位数吗平时三位数现在活动正便宜现在多少钱现在两位数拍一发五棉质软软的高开叉底裆还是纯棉的哇那你给个链接我也要买一单可以啊直播间正有福利呢你去看",
+    "exactHanMatch": false,
+    "comparisonOnlyNormalization": "草本出色->草本初色",
+    "normalizedMatch": false,
+    "differencesAfterNormalization": [
+      {
+        "op": "delete",
+        "target": "看",
+        "recognized": ""
+      }
+    ],
+    "lastToken": {
+      "token": "看",
+      "time": 15.8
+    },
+    "manualListeningCompleted": false,
+    "limitations": [
+      "机器转写不是人工听辨",
+      "原始结果未用定稿补齐",
+      "时间戳近似，未验收口型同步"
+    ]
+  },
+  "dialogueAdjudication": "两款结尾“你去看看”的第二个“看”未被机器确认，可能是CTC重复字折叠或实际少读，尚未人工听辨，不能填补原识别或写成对白全通过。9655另有初/出同音识别替字。",
+  "manualListeningCompleted": false,
+  "lipSyncVerified": false,
+  "userVideoApproval": "pending",
+  "additionalGenerationAuthorizedOrRun": false,
+  "decision": "已完成实际下载与本地检查，作为待用户查看的成片交付；保留小动作偏差与音频待核。"
+}

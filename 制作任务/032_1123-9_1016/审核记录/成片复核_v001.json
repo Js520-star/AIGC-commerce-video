@@ -1,0 +1,198 @@
+{
+  "state": "按用户要求已保存平台播放版，已完整解码，待用户验收",
+  "sourceSha256": "410f0d0e493e7482c88074316b017fa675f2754228e5834c5ca6c34f8b21847f",
+  "sourceUploadedAsVideo": false,
+  "sourceAudioUploaded": false,
+  "product": "1016",
+  "color": "浅灰",
+  "projectId": "2fa39a668c824e3688e058dbc4273d21",
+  "generation": {
+    "taskId": "20261123152003573637450",
+    "nodeId": "v-CJ3K29CJel",
+    "resourceId": "res_bfe9e6ff5b2b4a038582c2fe64bd01fc",
+    "idempotencyKey": "1123-9-1016-wan-v001",
+    "recoveredByExactCanvasNode": false
+  },
+  "media": {
+    "nodeId": "v-CJ3K29CJel",
+    "resourceId": "res_bfe9e6ff5b2b4a038582c2fe64bd01fc",
+    "taskId": "20261123152003573637450"
+  },
+  "technical": {
+    "durationSeconds": 12.029,
+    "width": 480,
+    "height": 854,
+    "decodedPreviewVideoFrames": 360,
+    "audioTrack": true,
+    "previewVisualSamples": 24,
+    "localFinalFile": false
+  },
+  "visualAndDialogueReview": {
+    "waist": "开头双人景及约9.5–11.5秒收尾，浅灰布边和深灰牛仔裤腰可分辨，书在腿侧。",
+    "motion": "约4.5–5.0秒拇指接触时袋底仍贴桌，约5.5秒整袋悬停。9秒将杯放桌，之后松手，10.5秒手持黑手机。",
+    "package": "对应白色半透MU袋。结束时白袋回桌，侧背面未展示，不推定未见结构。",
+    "dialogue": "审阅流机器识别覆盖全部目标句，末尾另识为一声“嗯”；未作人工听辨。",
+    "captions": "0.5秒抽帧及在线回看关键状态未见新增字幕、底部数字或营销叠字。"
+  },
+  "referenceUploads": [
+    {
+      "id": "1016",
+      "role": "opening",
+      "status": "completed",
+      "nodeId": "i-ii09JHlZjo",
+      "resourceId": "res_633b2bbb799a46f189d4dfefd7a6e113",
+      "errorCode": null,
+      "sha1": "f340a65299dd4ed2e61f1d402e0cdb811c1e6fa7",
+      "name": "11.23/9 1016 双人开场原片截图仅供机位"
+    },
+    {
+      "id": "1016",
+      "role": "lift",
+      "status": "completed",
+      "nodeId": "i-dY7RoqTPxD",
+      "resourceId": "res_16ac8a9d65644c3ebe94405d4614d04d",
+      "errorCode": null,
+      "sha1": "c12e9389daf203c2971b2832f12e352900ce5261",
+      "name": "11.23/9 1016 提袋终点原片截图仅供手势"
+    },
+    {
+      "id": "1016",
+      "role": "person",
+      "status": "completed",
+      "nodeId": "i-onMUG0xbKw",
+      "resourceId": "res_691fe265c2ac491799a7259c2fc3bfc4",
+      "errorCode": null,
+      "sha1": "fc1518590c3c28e99044b43ecb645e8d44007252",
+      "name": "11.23/9 1016 完整人物七视图及腰边"
+    },
+    {
+      "id": "1016",
+      "role": "pack",
+      "status": "completed",
+      "nodeId": "i-EcsYKf9r3Q",
+      "resourceId": "res_2d4b432da6b94f50b6e50a4ab20bdb89",
+      "errorCode": null,
+      "sha1": "32bac73635f8c235c350bc2c65b5956db28020e9",
+      "name": "11.23/9 1016 对应款原包装"
+    }
+  ],
+  "generatedKeyframes": [
+    {
+      "path": "制作任务/032_1123-9_1016/关键帧/开场_v001.png",
+      "bytes": 4322056,
+      "sha256": "dcb8cc38aab53dd2df83caf1f378cd29a5c923f1a0e2176972ee2fdd63f07803",
+      "nodeId": "i-i4joIgkhA2",
+      "resourceId": "res_33df86d47c864c41ab06480c6609acfa",
+      "remoteBytes": 2872433,
+      "remoteHash": null
+    },
+    {
+      "path": "制作任务/032_1123-9_1016/关键帧/提袋_v001.png",
+      "bytes": 3901922,
+      "sha256": "388b3057ccc34bf5993b81d93719128387475c845df65afe0a612282696e3643",
+      "nodeId": "i-AwCuG26kvv",
+      "resourceId": "res_3dae7ec11391424ebd083bee49dd209b",
+      "remoteBytes": 2759848,
+      "remoteHash": null
+    }
+  ],
+  "request": "视频执行请求_v001.json",
+  "reviewSources": [
+    "平台审阅帧_v001/review_1.jpg",
+    "平台审阅帧_v001/review_2.jpg",
+    "平台审阅流机器转写_v001.json"
+  ],
+  "userAccepted": false,
+  "delivery": {
+    "status": "unknown",
+    "errorCode": "DELIVERY_RESULT_INVALID",
+    "operationId": "wop_11369691e915cce4b8943baacd0282fed59ad79ffe53b34c5008ef7368ff02b7",
+    "requestId": "772e0321-1cd1-45fb-8949-bfef6968c2fa"
+  },
+  "deliveryRecovery": {
+    "readRules": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "a206c3a5b6ef0229759374373b4b4b8764d32369d74f0861c77efd8f9e4684a2"
+      },
+      {
+        "path": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "path": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "path": "公共规则/制作经验速查_v006.md",
+        "sha256": "6a74f71138027f066d96d395799b6aeff9904d18721a379b93cd1116bfb6909a"
+      },
+      {
+        "path": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "path": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      }
+    ],
+    "onlinePreviewAvailable": true,
+    "originalDeliveryStatus": "unknown",
+    "generationRepeated": false,
+    "checkedAt": "2026-11-23T15:48:06.0542675+08:00"
+  },
+  "downloadedPlaybackFile": {
+    "file": {
+      "path": "制作任务/032_1123-9_1016/生成视频/1016_浅灰_床边对话_播放版_v001.mp4",
+      "bytes": 4925365,
+      "sha256": "b4487ae7c2ee2236ae2f21884af496e013c706fd99dfbf3604f762bd4ec2c7de",
+      "duration_seconds": 12,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "fullDecode": {
+      "status": "passed",
+      "video_frames": 360,
+      "audio_streams": 1
+    },
+    "reviewDirectory": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001",
+    "verification": "下载文件的SHA-256与已审阅播放源的文件名一致",
+    "source": "用户明确要求下载之前展示的在线原播放版并放在本对话框",
+    "relatedDeliveryOperationStatus": "unknown",
+    "originalDeliveryOperationCompleted": false,
+    "ruleReadAt": "2026-11-23T17:07:50.1224133+08:00",
+    "rules": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "path": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "path": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "path": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "path": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "path": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      }
+    ],
+    "generationRepeated": false
+  }
+}

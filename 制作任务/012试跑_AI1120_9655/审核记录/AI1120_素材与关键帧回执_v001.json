@@ -1,0 +1,139 @@
+{
+  "projectId": "80143c8c69c8480bbad5cbf7f6e44489",
+  "uploads": [
+    {
+      "role": "opening",
+      "status": "completed",
+      "nodeId": "i-mp4yli346K",
+      "resourceId": "res_3128e686767849959dbd1e5dc2d1cd45"
+    },
+    {
+      "role": "display",
+      "status": "completed",
+      "nodeId": "i-vZlNA6cBWr",
+      "resourceId": "res_d880f5e2885145aa82fbf8d3767d5f0a"
+    },
+    {
+      "role": "waist",
+      "status": "completed",
+      "nodeId": "i-9qUb3EdgZb",
+      "resourceId": "res_76b73d0d5bba41fab4fc180f7181c93c"
+    },
+    {
+      "role": "woman9655",
+      "status": "completed",
+      "nodeId": "i-iDUYLpdsvm",
+      "resourceId": "res_32a7ca2c3963405aa560772578fc78ab"
+    },
+    {
+      "role": "product9655",
+      "status": "completed",
+      "nodeId": "i-zEM4EPB1Zd",
+      "resourceId": "res_f6f12be63a534d28a1d12394ce4dfe61"
+    },
+    {
+      "role": "pack9655",
+      "status": "completed",
+      "nodeId": "i-nsef7KcT34",
+      "resourceId": "res_d0377cb2a3c24c089661d8432ec8aeb0"
+    },
+    {
+      "role": "waist9655",
+      "status": "completed",
+      "nodeId": "i-IsuTIDbw8p",
+      "resourceId": "res_d907107b8e814485a5d9a7d2d47648d2"
+    }
+  ],
+  "images": [
+    {
+      "args": {
+        "projectId": "80143c8c69c8480bbad5cbf7f6e44489",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "AI1120_9655_opening_v001",
+        "prompt": "编辑实际原片截图，输出单张9:16写实照片。原片底图严格决定机位、景别、裁切、人物大小位置与姿态、手势、视线、道具接触、车站空间。不得拉远镜头或为拍全衣服而重设机位。人物身份服装只取{{Node i-iDUYLpdsvm}}的成年女人的脸、深棕长微卷发、灰色短背心、灰色百褶短裙。脸与发型完整替换原片丸子头，保留自然淡妆和皮肤发丝质感，不取参考白底拼版、站姿或旧商品纹理。原灰背心/丸子头与白裤已由上述本款人物替换。穿在外衣内的内裤腰边仅露出原片相近高度，参考{{Node i-IsuTIDbw8p}}真实商品腰口的同款黑色9655暖暖裤：平直连续宽腰口、低对比几何暗纹、柔软哑光面料和窄腿口包边，不是蕾丝花边。只一圈连续腰边，无额外第二条松紧带、无原LEMON SECRET品牌大字、无自行加入的蝴蝶结或花边。外裙/牛仔裤的腰头或皮带属于外衣，在商品腰边下方分清结构。车站保留原列车、站台、行李箱、黄线、立柱、雨棚和路人的空间位置，表面色调可略改但不换地点。删除原字幕、角标水印、AI生成标签、原品牌文字，画面无额外营销浮字。\n底图={{Node i-mp4yli346K}}，保留原片0.767秒背侧站位和回头前状态，右手持同一银灰手机靠近拉杆箱把手，行李箱在画面右前侧，脚和手不改位。原片箱顶粉色硬礼盒替换成{{Node i-nsef7KcT34}}的薄白色独立包装袋，近方形柔软哑光袋身，按参考真实印刷，仅外观原印刷允许可见；袋子平放箱顶、正面向上，保持合理掌到双掌大小。不能保留粉盒或变成巨大购物袋。商品此时封在包装里，不额外画独立内裤在手中、身后或箱顶。真实包装参考的手和摄影背景不要复制进来。人物照片内的腰边只是穿着状态，不是手持商品。",
+        "left": [
+          "i-mp4yli346K",
+          "i-iDUYLpdsvm",
+          "i-nsef7KcT34",
+          "i-IsuTIDbw8p"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-012-ai1120-9655-keyframe-opening-v001",
+        "x": 0,
+        "y": 700
+      },
+      "taskId": "20261120113003728627450",
+      "artifact": {
+        "artifact_id": "libtv-task-artifact:273639648",
+        "kind": "image",
+        "node_key": "i-2SdxaQILJo",
+        "resource_id": "res_f5ac1b890ac64b989ce2588da7869f87"
+      }
+    },
+    {
+      "args": {
+        "projectId": "80143c8c69c8480bbad5cbf7f6e44489",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "AI1120_9655_display_v001",
+        "prompt": "编辑实际原片截图，输出单张9:16写实照片。原片底图严格决定机位、景别、裁切、人物大小位置与姿态、手势、视线、道具接触、车站空间。不得拉远镜头或为拍全衣服而重设机位。人物身份服装只取{{Node i-iDUYLpdsvm}}的成年女人的脸、深棕长微卷发、灰色短背心、灰色百褶短裙。脸与发型完整替换原片丸子头，保留自然淡妆和皮肤发丝质感，不取参考白底拼版、站姿或旧商品纹理。原灰背心/丸子头与白裤已由上述本款人物替换。穿在外衣内的内裤腰边仅露出原片相近高度，参考{{Node i-IsuTIDbw8p}}真实商品腰口的同款黑色9655暖暖裤：平直连续宽腰口、低对比几何暗纹、柔软哑光面料和窄腿口包边，不是蕾丝花边。只一圈连续腰边，无额外第二条松紧带、无原LEMON SECRET品牌大字、无自行加入的蝴蝶结或花边。外裙/牛仔裤的腰头或皮带属于外衣，在商品腰边下方分清结构。车站保留原列车、站台、行李箱、黄线、立柱、雨棚和路人的空间位置，表面色调可略改但不换地点。删除原字幕、角标水印、AI生成标签、原品牌文字，画面无额外营销浮字。\n底图={{Node i-vZlNA6cBWr}}，保持原片6秒正面展示状态和相同取景边界、头部大小：双手捏同一条{{Node i-zEM4EPB1Zd}}真实产品的腰头两端，上腹/胸下展示正面，手与布料自然接触，正常尺寸，正面版型和腿口严格对应商品图。不换色不无限拉宽。手持与身上穿着的腰边均为同款黑色9655暖暖裤：平直连续宽腰口、低对比几何暗纹、柔软哑光面料和窄腿口包边，不是蕾丝花边。箱顶原粉色空盒改为{{Node i-nsef7KcT34}}同款已打开的空独立包装袋，平摊箱顶。一个银灰手机平放/靠在同一箱顶靠前处，不在手中；双手都持产品，禁止新增第三只手持手机。只生成此时已拆出展示的状态，不拍开袋过程、不额外加包。",
+        "left": [
+          "i-vZlNA6cBWr",
+          "i-iDUYLpdsvm",
+          "i-zEM4EPB1Zd",
+          "i-nsef7KcT34",
+          "i-IsuTIDbw8p"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-012-ai1120-9655-keyframe-display-v001",
+        "x": 500,
+        "y": 700
+      },
+      "taskId": "20261120113003181497450",
+      "artifact": {
+        "artifact_id": "libtv-task-artifact:273639693",
+        "kind": "image",
+        "node_key": "i-EZ2bQlVSHl",
+        "resource_id": "res_f2f99e4582ad49689104aed2ce9830db"
+      }
+    },
+    {
+      "args": {
+        "projectId": "80143c8c69c8480bbad5cbf7f6e44489",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "AI1120_9655_waist_v001",
+        "prompt": "编辑实际原片截图，输出单张9:16写实照片。原片底图严格决定机位、景别、裁切、人物大小位置与姿态、手势、视线、道具接触、车站空间。不得拉远镜头或为拍全衣服而重设机位。人物身份服装只取{{Node i-iDUYLpdsvm}}的成年女人的脸、深棕长微卷发、灰色短背心、灰色百褶短裙。脸与发型完整替换原片丸子头，保留自然淡妆和皮肤发丝质感，不取参考白底拼版、站姿或旧商品纹理。原灰背心/丸子头与白裤已由上述本款人物替换。穿在外衣内的内裤腰边仅露出原片相近高度，参考{{Node i-IsuTIDbw8p}}真实商品腰口的同款黑色9655暖暖裤：平直连续宽腰口、低对比几何暗纹、柔软哑光面料和窄腿口包边，不是蕾丝花边。只一圈连续腰边，无额外第二条松紧带、无原LEMON SECRET品牌大字、无自行加入的蝴蝶结或花边。外裙/牛仔裤的腰头或皮带属于外衣，在商品腰边下方分清结构。车站保留原列车、站台、行李箱、黄线、立柱、雨棚和路人的空间位置，表面色调可略改但不换地点。删除原字幕、角标水印、AI生成标签、原品牌文字，画面无额外营销浮字。\n底图={{Node i-9qUb3EdgZb}}，这是原片8秒腰部特写，严格保留从上衣下缘到外衣胯部的原裁切、手指捏腰边位置、轻拉松量和裸露腰腹高度；不要扩图露出整个人或拍成商品白底照。仅一只手在原位置轻捏穿着的内裤上边，不拉出整条、不脱衣。腰边面料照真实腰口裁片，仅露正常一圈同款黑色9655暖暖裤：平直连续宽腰口、低对比几何暗纹、柔软哑光面料和窄腿口包边，不是蕾丝花边，不要复制原片粉色、花边或LEMON SECRET文字。外裙为灰色百褶裙，黑色商品腰口在灰色裙腰上方，两个衣物的分界清楚；黑色商品自己没有第二层横条。另一手及已取出的同款产品在原片画外侧，不能为露产品而新增手或悬浮衣物。",
+        "left": [
+          "i-9qUb3EdgZb",
+          "i-iDUYLpdsvm",
+          "i-IsuTIDbw8p"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-012-ai1120-9655-keyframe-waist-v001",
+        "x": 1000,
+        "y": 700
+      },
+      "taskId": "20261120113003693387450",
+      "artifact": {
+        "artifact_id": "libtv-task-artifact:273639729",
+        "kind": "image",
+        "node_key": "i-YioTO5oeeS",
+        "resource_id": "res_3e54096c4d6d4991af44226c8e817b36"
+      }
+    }
+  ]
+}

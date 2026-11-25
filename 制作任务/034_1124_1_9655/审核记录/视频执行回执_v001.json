@@ -1,0 +1,12 @@
+{
+  "sku": "9655",
+  "project": "2b017c3fabf54536a61092415c360743",
+  "key": "aigc-1124-1-9655-two-actions-wan3-v001",
+  "status": "completed",
+  "task": "20261124101303990927450",
+  "node": "v-vupdh8FT0t",
+  "resources": [
+    "res_0f2018d987f64ab9a558f30333691f56"
+  ],
+  "outcome": "SUCCEEDED"
+}

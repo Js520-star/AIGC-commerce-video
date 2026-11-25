@@ -1,0 +1,56 @@
+{
+  "sourceVideoUploaded": false,
+  "openingSourceFrame": {
+    "nodeId": "i-IypFxVBHxy",
+    "resourceId": "res_9d292b4157a84fc690caa7f28585bf9d"
+  },
+  "keyframe": {
+    "taskId": "20261122111703869617450",
+    "nodeId": "i-2QnuyqWKhv",
+    "resourceId": "res_3f693cf1595c4f728078f798ba017437",
+    "sha256": "9516f751c61cf55e11c9bba000b2fe34ce98edf98c6876948fa870af9bb143c7",
+    "dimensions": [
+      1152,
+      2048
+    ],
+    "review": "实际查看。宽腰头、斜向前幅、腿口包边、前腰贴标及双手握裤腰可见，未见原片广告字幕。预览左上AI生成是平台交付水印，模型连接原始节点。"
+  },
+  "reusedReferences": [
+    {
+      "label": "浅粉",
+      "node": "i-TfSKUvTAGL",
+      "resource": "res_683f19edef284b4e837eb8df72c86865"
+    },
+    {
+      "label": "深灰",
+      "node": "i-RHRMdQwfAw",
+      "resource": "res_582e081989dd4656a7d796ddc6fe4edf"
+    },
+    {
+      "label": "奶黄",
+      "node": "i-46fzWPUz3y",
+      "resource": "res_8f264a450e79419daca673c390736a07"
+    },
+    {
+      "label": "中灰",
+      "node": "i-mrtWgNK9k9",
+      "resource": "res_fe9a93dc7eb34f79a441053b7bcf31a9"
+    },
+    {
+      "label": "奶绿",
+      "node": "i-PcDBl48K0R",
+      "resource": "res_27f80aa211cb44b2b31afd5aceb2ac10"
+    },
+    {
+      "label": "浅灰",
+      "node": "i-3uHJOeClDZ",
+      "resource": "res_9f405defc33247b7962abc486235b641"
+    },
+    {
+      "label": "正面假模",
+      "node": "i-hgVTEjIkTN",
+      "resource": "res_dfdb553135f1448c8e238c2a6b676437",
+      "purpose": "正面穿着结构"
+    }
+  ]
+}

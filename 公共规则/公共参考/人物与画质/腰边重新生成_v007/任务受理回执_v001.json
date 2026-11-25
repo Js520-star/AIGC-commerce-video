@@ -1,0 +1,48 @@
+{
+  "receipts": [
+    {
+      "id": "1016-1",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "status": "accepted",
+      "taskId": "20261119095703213047450",
+      "nodeId": "i-p9VxKIAsuW",
+      "idempotencyKey": "commerce-waist-fresh-1016-1-20261119-v001"
+    },
+    {
+      "id": "9655-1",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "status": "accepted",
+      "taskId": "20261119095803303297450",
+      "nodeId": "i-JQGbrTeY56",
+      "idempotencyKey": "commerce-waist-fresh-9655-1-20261119-v001"
+    },
+    {
+      "id": "9655-3",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "status": "accepted",
+      "taskId": "20261119095803738767450",
+      "nodeId": "i-ZHBgWk3l4c",
+      "idempotencyKey": "commerce-waist-fresh-9655-3-20261119-v001"
+    },
+    {
+      "id": "9655-4",
+      "projectId": "c1d190ffcd4c4b14af4c91f6b7f60d18",
+      "status": "accepted",
+      "taskId": "20261119095803884557450",
+      "nodeId": "i-UrQvma0me4",
+      "idempotencyKey": "commerce-waist-fresh-9655-4-20261119-v001"
+    }
+  ],
+  "builtInRejected": [
+    {
+      "prompt": "Use case: precise-object-edit. Edit input image 1 in place as a highly localized product-textile correction. It is a seven-view adult fashion model reference sheet, and the woman, her exact face, hair, makeup, body proportions, expression, stance, all outer garments, accessories, shoes, studio lighting, white background, scale and panel arrangement must remain visually unchanged. Input image 2 is the original real product evidence and is the sole authority for waistband surface texture and color. Correct EVERY visible inner waistband region consistently: the three small full-body views, the three enlarged waist views, and also the left portrait if its lower edge includes the waistband. The narrow exposed band must be the SAME textile, color, motif scale, exposure height and construction in every view, wrapping naturally around the waist with perspective. Keep its existing modest exposed width, most of the product stays underneath the outer skirt or jeans. Do not add any product panels or graphic samples to the output. Do not transfer the 10A sticker, labels, product captions, seams outside the visible upper band, or the entire underwear silhouette to the person. Retain the existing landscape 3:2 seven-view layout. No captions or watermark. Only replace the incorrect ornate floral black band surface with the actual dark charcoal cotton-knit surface in product input 2. Carefully sample the product upper wide band: dense small irregular interlocked yarn loops, subtle charcoal marl flecks and fine mainly horizontal knitted grain, continuous opaque fine cotton textile, straight clean top edge. It is NOT decorative floral jacquard, not lace, not broad swirls, not embossed flowers, not a blank smooth elastic strip. Reproduce the visibly textured fine knit, not just the black color. Keep the leopard skirt at the SAME knee length as this edit target, ivory camisole, white sneakers and all coverage unchanged. No new folds or dark outlines. The lower left portrait also includes the black inner band and must receive this same textile correction.",
+      "path": "C:\\Users\\剪辑2\\.codex\\generated_images\\01a1eca9-7f7b-7eb0-8754-9a23111fe8f7\\exec-690a783c-a244-484d-b477-8abb7da15427.png",
+      "reason": "仍残留旧花纹，未替换使用"
+    },
+    {
+      "prompt": "Edit IMAGE 2, the adult woman seven-view sheet. IMAGE 1 is the correct fabric, NOT the edit target. Mandatory visible change: erase ALL the decorative floral/scroll pattern from every black waistband region in image 2 and replace it with the FINE SMALL-SCALE COTTON KNIT GRAIN of the upper waistband in image 1. The existing floral swirls in image 2 are a product error; do NOT preserve or trace them. Image 1 has dark charcoal mottled cotton, dense tiny interlocked loops and small horizontal yarn flecks. Copy that specific small irregular yarn texture across the black band; zero recognizable leaves, flowers, vines or ornate motifs. There are seven visible black waistband regions to correct including the bottom of the large left portrait, all three full figures and all three bottom waist close-ups. Keep each band position and height identical, and keep all other pixels as close to image 2 as possible: same adult face and hairstyle, camisole, knee length leopard skirt and white sneakers, same 3:2 seven-view layout. No new exposed area, no labels, no product stickers or 10A, no watermarks. 腰边原有的大花、卷草暗纹必须全部去掉！只替换成图1商品腰头那种细小棉织杂色纹理；人物、上衣、豹纹裙、版式不变。",
+      "path": "C:\\Users\\剪辑2\\.codex\\generated_images\\01a1eca9-7f7b-7eb0-8754-9a23111fe8f7\\exec-bb268fee-b465-457e-8542-cd9d86cb2d68.png",
+      "reason": "仍残留旧花纹，未替换使用"
+    }
+  ]
+}

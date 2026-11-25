@@ -1,0 +1,94 @@
+{
+  "request": {
+    "projectId": "1ffb5b50cef84132bc89b3b7eab4a7fe",
+    "model": "wanx3.0",
+    "name": "1016 卧室镜前 两镜双色 4秒 以9655成片参考 v004",
+    "intent": "reference",
+    "params": {
+      "duration": 4,
+      "ratio": "9:16",
+      "resolution": "480P",
+      "enableSound": "off",
+      "extendPrompt": 0,
+      "count": 1
+    },
+    "referenceVideoNodes": [
+      "v-tq8tzWa6Zz"
+    ],
+    "referenceImageNodes": [
+      "i-TxEVa4dI97",
+      "i-mzzqh8kvJH",
+      "i-ZootArqrK1",
+      "i-J8lwA76VNq"
+    ],
+    "prompt": "4 秒竖屏，静音。全片不出现字幕、字卡、时间数字、竖排小字、底部说明或营销浮字。真实商品正面标识按实物位置保留。\n\n{{Node v-tq8tzWa6Zz}} 仅提供手和衣摆的下放轨迹、镜前换重心与侧转、机位和切镜节奏。{{Node i-TxEVa4dI97}} 锁定两镜为同一位成年女模特，长直发、灰色短袖、牛仔短裤、白色外裤皮带。两个镜头及镜像均穿这套衣服，不出现参考视频里的背心、百褶裙或卷发。\n\n0–1.6 秒，卧室。双手捏住灰短袖两侧衣摆，带着布料向下理平，松手后自然垂下。{{Node i-mzzqh8kvJH}} 锁定深灰 1016。衣摆放下后，单层深灰商品腰边仍独立露在牛仔裤腰上方。白皮带只穿在牛仔裤裤袢上，腰边和外裤之间不加白布边。\n\n1.6 秒只硬切一次。按 {{Node i-ZootArqrK1}} 进入镜前，右侧真人侧背对镜，左侧是同一人的正面镜像。手机留在同一只手，同步完成一次自然换重心和侧转。{{Node i-J8lwA76VNq}} 锁定浅灰 1016。真人与镜像都穿同一色，浅灰商品腰边与白皮带分开可见，背侧和后片无圆形 10A 标识。两镜各一色，只在切镜时换色。全片无字幕和字卡。",
+    "run": true,
+    "idempotencyKey": "aigc-1123-5-1016-from-9655-finished-wan3-v004",
+    "x": 1850,
+    "y": 410
+  },
+  "rules": {
+    "readAt": "2026-11-23T14:10:48.4356181+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "6efd9c7992b9c8b9e913126469c93b0e2bf365f9eb8bfdf61a947a3b66822ea1"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/制作经验速查_v004.md",
+        "sha256": "37c99c6d3c8669ae86243abcaf47924e7c537bd52e5d0d03f912dbaf109a5d50"
+      },
+      {
+        "file": "公共规则/1016标签位置与背面检查_v001.md",
+        "sha256": "7c135d2f38af5c87c844bce25fcc4b3d8856dd7a3ab0f5f4d63e9488bcd4eb8e"
+      },
+      {
+        "file": "公共规则/多聊天协作_v003.md",
+        "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+      },
+      {
+        "file": "公共规则/制作复盘机制_v001.md",
+        "sha256": "af261fe1604e5214dd9d8a63b8314447772988d65132880c953502417fc0e3ec"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      }
+    ],
+    "application": "用现成无字幕动作成片锁两次主动作，1016全身档案和镜前图锁外搭和独立腰边，两张实物图锁产品颜色及标识。禁叠字。"
+  },
+  "motion": {
+    "sourceFile": "C:\\AIGC带货视频复刻\\制作任务\\026_1123_5_9655双色\\生成视频\\9655_卧室镜前双色_4秒静音_Wan3_v001.mp4",
+    "sha256": "adfe368056e0be346c08d685a03b735244b608d2f851158265a10077f0c5f7d5",
+    "bytes": 434828,
+    "sourceCanvas": "45e4796c1c05419eaec827b439a8d6b3",
+    "sourceNode": "v-XiADAS3CCg",
+    "sourceResource": "res_0b30c02a342d47ac9a844764297ef275",
+    "referenceNode": "v-tq8tzWa6Zz",
+    "referenceResource": "res_8e31b2a1cc094c35985f24064460b56b",
+    "sourceCutSeconds": 1.6,
+    "connectedOriginalVideo": false,
+    "connectedAudio": false
+  },
+  "shownToUser": true
+}

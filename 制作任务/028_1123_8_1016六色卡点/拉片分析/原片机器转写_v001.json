@@ -1,0 +1,101 @@
+{
+  "engine": "剪映既有GrowASR v2 ONNX CPU，近似Log-Mel CTC",
+  "text": "今天穿明天穿后天穿大腿越粗穿它效果越好看",
+  "tokens": [
+    {
+      "secondsApprox": 0.04,
+      "token": "今"
+    },
+    {
+      "secondsApprox": 0.159,
+      "token": "天"
+    },
+    {
+      "secondsApprox": 0.318,
+      "token": "穿"
+    },
+    {
+      "secondsApprox": 0.835,
+      "token": "明"
+    },
+    {
+      "secondsApprox": 0.954,
+      "token": "天"
+    },
+    {
+      "secondsApprox": 1.113,
+      "token": "穿"
+    },
+    {
+      "secondsApprox": 1.55,
+      "token": "后"
+    },
+    {
+      "secondsApprox": 1.749,
+      "token": "天"
+    },
+    {
+      "secondsApprox": 1.948,
+      "token": "穿"
+    },
+    {
+      "secondsApprox": 2.345,
+      "token": "大"
+    },
+    {
+      "secondsApprox": 2.544,
+      "token": "腿"
+    },
+    {
+      "secondsApprox": 2.742,
+      "token": "越"
+    },
+    {
+      "secondsApprox": 2.941,
+      "token": "粗"
+    },
+    {
+      "secondsApprox": 3.378,
+      "token": "穿"
+    },
+    {
+      "secondsApprox": 3.577,
+      "token": "它"
+    },
+    {
+      "secondsApprox": 3.736,
+      "token": "效"
+    },
+    {
+      "secondsApprox": 3.855,
+      "token": "果"
+    },
+    {
+      "secondsApprox": 4.054,
+      "token": "越"
+    },
+    {
+      "secondsApprox": 4.253,
+      "token": "好"
+    },
+    {
+      "secondsApprox": 4.412,
+      "token": "看"
+    }
+  ],
+  "bassOnsetsTop": [
+    0.026,
+    0.486,
+    0.876,
+    1.636,
+    1.866,
+    2.366,
+    2.626,
+    3.116,
+    3.366,
+    3.566,
+    4.246,
+    4.536
+  ],
+  "limit": "仅原片文件机器转写，未人工听辨；低频变化点仅作节奏辅助，不能作为听辨。"
+}

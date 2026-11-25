@@ -1,0 +1,57 @@
+{
+  "product": "9655",
+  "version": "v001",
+  "reviewType": "助手实际查看并对照实物，用户接受具体腰头暗纹偏差",
+  "frames": [
+    {
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\关键帧\\96555555555_9655_opening_v001.png",
+      "bytes": 4984313,
+      "nodeId": "i-9UQfJmdDcO",
+      "resourceId": "res_f264c228e50c47f4b95fe62253a3f858",
+      "taskId": "20261120152603587677450",
+      "hashOutput": "\r\nHash\r\n----\r\nDC1154AC05E200127F8FF315ED2EBC92C97EC867B49E33B4C3A7F004125A9C8A\r\n\r\n"
+    },
+    {
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\关键帧\\96555555555_9655_front_v001.png",
+      "bytes": 5334559,
+      "nodeId": "i-i6USMKehrS",
+      "resourceId": "res_0a992d5741bc40cbad7f9329984c0068",
+      "taskId": "20261120152603665237450",
+      "hashOutput": "\r\nHash\r\n----\r\nA7358D08A73069C2E428B420CD01B542A0FD1112B3B059CFD3847B49D85469CF\r\n\r\n"
+    },
+    {
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\关键帧\\96555555555_9655_back_v001.png",
+      "bytes": 5160268,
+      "nodeId": "i-eN8mdBGU8w",
+      "resourceId": "res_6f3e57c5d3c248ee90f3ca9c0034df0f",
+      "taskId": "20261120152603267807450",
+      "hashOutput": "\r\nHash\r\n----\r\nC9E3EF7791E1D022A59A991382D9C3365C3824676F02D579F7C7CADA703C33A0\r\n\r\n"
+    },
+    {
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\关键帧\\96555555555_9655_five_v001.png",
+      "bytes": 5438061,
+      "nodeId": "i-0drpXJRKp2",
+      "resourceId": "res_0b092f30706940188de8e5656d780b17",
+      "taskId": "20261120152603265617450",
+      "hashOutput": "\r\nHash\r\n----\r\nC5302F34169370DA8F52B02D9815ACC9B0171A340AFCBCF64E681BAA83413939\r\n\r\n"
+    }
+  ],
+  "allFourActuallyViewed": true,
+  "fiveFramePreview": "审核记录/关键帧对照预览_v001.jpg",
+  "fiveFrameFinding": "五条数量正确，前后错位铺排；腰头暗纹未全部保留",
+  "knownDeviation": "正面、背面及五条铺排的实物腰头暗纹未完整保住",
+  "userDecision": "这个吗 没问题的 我能接受 不用生成新的",
+  "decision": "沿用具体v001图片，不补生成图片，继续授权的一条视频；视频本身尚未验收",
+  "colorPolicy": "不作为缺陷",
+  "references": [
+    "i-9UQfJmdDcO",
+    "i-i6USMKehrS",
+    "i-eN8mdBGU8w",
+    "i-0drpXJRKp2",
+    "i-aDsHzGMIkP",
+    "i-8Lom4bxbyk",
+    "i-ItORi0dS0w"
+  ],
+  "originalVideoUploaded": false,
+  "videoIdempotencyKey": "commerce-016-96555555555-9655-wan3-18s-v001"
+}

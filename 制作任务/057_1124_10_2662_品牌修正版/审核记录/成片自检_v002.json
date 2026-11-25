@@ -1,0 +1,41 @@
+{
+  "status": "generated_pending_user_review",
+  "before": "045_1124_10_2662",
+  "source": {
+    "sha256": "438430e02a9468401754539f80e68e362ca128d3423aea158d7565083064d7f6",
+    "textSha256": "efd08fa1863bbda1ad372f1106fad32973a91010bbb3902084ac66dc00ce2aa7",
+    "videoConnected": false,
+    "audioConnected": false
+  },
+  "selection": {
+    "sku": "2662",
+    "color": "豆沙紫",
+    "brand": "草本初色"
+  },
+  "actualOutput": {
+    "projectId": "c06af1eea1994019a651b9d0dff9808d",
+    "taskId": "20261124170003346637450",
+    "nodeId": "v-dAOgbeAEvC",
+    "resourceId": "res_a3b3e50e33724c60834330aa5cd0b21f",
+    "idempotencyKey": "aigc-1124-10-2662-fast-couple-brand-fix-wan3-v002"
+  },
+  "review": {
+    "action": "五镜依次是夫妻双人、丈夫点击手机、妻子反问、丈夫举屏、妻子接手机。约6.2–6.7秒看见妻子抓取和丈夫放手。",
+    "product": "手机中是一张豆沙紫蕾丝商品卡，腰边、前片和腿口可辨。",
+    "text": "开场0–约1.7秒画面下方有字幕，部分为乱码；后段所查画面未见外加字幕。",
+    "audio": "本地机器转写识别为同音字“草本出色”，五条、拍一发五和最后一句均有识别。品牌实际发音未作人工听辨。",
+    "humanListening": false,
+    "visualScope": "全片30帧，含首尾及自动转场候选"
+  },
+  "media": {
+    "path": "制作任务/057_1124_10_2662_品牌修正版/生成视频/2662_豆沙紫_夫妻快节奏_品牌修正_v002.mp4",
+    "sha256": "65ab46ad4088e175864c9e1563e759602839f248e5051859755ae649d4088b9d",
+    "seconds": 7.0,
+    "width": 480,
+    "height": 854,
+    "audioCodecs": [
+      "aac"
+    ],
+    "framesDecoded": 210
+  }
+}

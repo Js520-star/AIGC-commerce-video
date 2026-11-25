@@ -1,0 +1,53 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "f922450bac554cb2e346527598230406a52be46d468f0e994bf6484c2c08cb30",
+  "spec_sha256": "976bebedf52528b98d92a27d5b39ede70eac6bd11728f4a0d62ecc70a838e0ae",
+  "prompt_zh_bundle_sha256": "667e43d9ae26aec3200ff4719cdbe6015af2bf9964f2506135298664b6e03a98",
+  "prompt_en_bundle_sha256": "836780e7c55787966823ac579bcb0e637d02edabb5274ed9fc51477dde87552b",
+  "prompt_zh_positive_sha256": "bbf3f668ef19d1b660f5d4f08d27ac63b549a6cdbc9cde4f17ad92938acb6bf3",
+  "prompt_zh_negative_sha256": "3c4ddc04b42c13de453126f977d84910708798f887fc73d41ec723f365ec957f",
+  "prompt_en_positive_sha256": "aca0fb11cb6c1572c14c8bc6327504bcf7b9d1e2245d6919d378a7cd8c4e0742",
+  "prompt_en_negative_sha256": "5663da288068fc788e2c21c7fb7d62f7273d6b7dc94173e29eed929846343ceb",
+  "prompt_zh_sha256": "bbf3f668ef19d1b660f5d4f08d27ac63b549a6cdbc9cde4f17ad92938acb6bf3",
+  "prompt_native_sha256": "b37f8af2f84e1870926824f234227192c6965b81b46f261ba12c5f2062730612",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "5148765a6c83907ec3ed7415a991b2f46ecbf20bdd2f1de5d3f93891ea56e1a5"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 5.5,
+      "sha256": "c213d2c817eca28044e2013a36f338cc3c0f3ef538a2f71daf2c3cb8e9792f60"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S01",
+      "timestamp": 7.7,
+      "sha256": "ed22fa8cbf5b653c82de1f1414d7260a30d7fb6069f533bcd614e31b87fd3121"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S01",
+      "timestamp": 9.9,
+      "sha256": "b14b71a1c4dfbe069557783dc4482da47421c0515da927b0c42d5b472f4fcdf8"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S01",
+      "timestamp": 18.0,
+      "sha256": "f73bd6b691cf031c0844c41edadfadcaf63ecf11ffca4486bf68d8df3a9cad29"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "原声静音，无法实际听辨对白、声线、情绪或环境声",
+    "袋口局部遮挡，封口类型待核",
+    "画面收紧是否实拍推进或数字裁切待核",
+    "原片多袋数量局部重叠，未作精确清点"
+  ]
+}

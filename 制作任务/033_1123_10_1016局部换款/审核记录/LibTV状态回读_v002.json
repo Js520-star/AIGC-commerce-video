@@ -1,0 +1,10 @@
+{
+  "status": "waiting_for_platform_media_agreement",
+  "projectId": "9edb027ebb404f81a7be3873081d51f8",
+  "nodeId": "v-TO7OG9s8bB",
+  "taskId": null,
+  "idempotencyKey": "aigc-1123-10-1016-only-underwear-edit-v002",
+  "code": "VIDEO_MEDIA_AGREEMENT_REQUIRED",
+  "attempt": "已按相同请求及幂等键回读一次，返回仍需平台同意视频素材协议；无已确认生成任务。等待用户完成平台签署后原键恢复。",
+  "sourceAudioUploaded": false
+}

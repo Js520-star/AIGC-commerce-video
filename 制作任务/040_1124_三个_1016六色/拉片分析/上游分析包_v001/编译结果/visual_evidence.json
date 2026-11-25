@@ -1,0 +1,112 @@
+[
+  {
+    "id": "E11",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "开场双臂高位V字伸展，抬下巴迎光；双臂向外下降到接近肩高。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E11_000000.000s.jpg",
+    "sha256": "cb6b05d3499f85649f9da70a8ff0ec3d7a967d420f8e1f337b64f5d9cd6ebce1"
+  },
+  {
+    "id": "E12",
+    "shot_id": "S01",
+    "timestamp": 0.266667,
+    "role": "action",
+    "caption_zh": "开场双臂高位V字伸展，抬下巴迎光；双臂向外下降到接近肩高。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E12_000000.267s.jpg",
+    "sha256": "b694bf04125235b8499f6d97185de9b3ee7825b5f8ae5cc048dbcda5129d4bc2"
+  },
+  {
+    "id": "E13",
+    "shot_id": "S01",
+    "timestamp": 0.5,
+    "role": "ending",
+    "caption_zh": "开场双臂高位V字伸展，抬下巴迎光；双臂向外下降到接近肩高。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E13_000000.500s.jpg",
+    "sha256": "bfdbb8db32af867db4db71afcdf761158d81e441d977ae26366e94e51161b4a3"
+  },
+  {
+    "id": "E21",
+    "shot_id": "S02",
+    "timestamp": 0.766667,
+    "role": "opening",
+    "caption_zh": "切换第二个颜色但动作和摄影连续。双臂继续下落，经过肩高水平线。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E21_000000.767s.jpg",
+    "sha256": "4867cf6127ad8af45eb71aa927da8177542dda21f10dd995a296a467fbaade58"
+  },
+  {
+    "id": "E22",
+    "shot_id": "S02",
+    "timestamp": 1.0,
+    "role": "ending",
+    "caption_zh": "切换第二个颜色但动作和摄影连续。双臂继续下落，经过肩高水平线。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E22_000001.000s.jpg",
+    "sha256": "56a95e591da22543fa41ea98e73f4c5a4404b8ff66385a7e6256d79dfafa2c13"
+  },
+  {
+    "id": "E31",
+    "shot_id": "S03",
+    "timestamp": 1.266667,
+    "role": "opening",
+    "caption_zh": "切换第三个颜色。双臂从肩侧逐渐下降到腰高方向，头仍微仰。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E31_000001.267s.jpg",
+    "sha256": "8391fdc0d94b985ad49071fea2be91f1b71a4792003f0e0b85462297e6aefde7"
+  },
+  {
+    "id": "E32",
+    "shot_id": "S03",
+    "timestamp": 1.5,
+    "role": "ending",
+    "caption_zh": "切换第三个颜色。双臂从肩侧逐渐下降到腰高方向，头仍微仰。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E32_000001.500s.jpg",
+    "sha256": "3472a664f394b2d2da35610548d8b745e4e8a4fa923785fe544bb2d2b374a408"
+  },
+  {
+    "id": "E41",
+    "shot_id": "S04",
+    "timestamp": 1.766667,
+    "role": "opening",
+    "caption_zh": "切第四个深色；双臂继续缓放到髋部两侧，头回到平视，微笑，自然收稳。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E41_000001.767s.jpg",
+    "sha256": "52ef2fbb9bb20457b6101f6d9cbe914f908a244cf4c5db95a230d2b2a379a4c6"
+  },
+  {
+    "id": "E42",
+    "shot_id": "S04",
+    "timestamp": 2.0,
+    "role": "action",
+    "caption_zh": "切第四个深色；双臂继续缓放到髋部两侧，头回到平视，微笑，自然收稳。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E42_000002.000s.jpg",
+    "sha256": "24d59d4a7554bc948f725f84a95c9fb7d5b86c159a982f3af5d260003a16f8c4"
+  },
+  {
+    "id": "E43",
+    "shot_id": "S04",
+    "timestamp": 2.266667,
+    "role": "action",
+    "caption_zh": "切第四个深色；双臂继续缓放到髋部两侧，头回到平视，微笑，自然收稳。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E43_000002.267s.jpg",
+    "sha256": "55b739b356f8a692d3e753793cb5880c648f2dfa827d1c8bf65e25cda663f187"
+  },
+  {
+    "id": "E44",
+    "shot_id": "S04",
+    "timestamp": 2.3,
+    "role": "ending",
+    "caption_zh": "切第四个深色；双臂继续缓放到髋部两侧，头回到平视，微笑，自然收稳。",
+    "caption_en": "Continuous downward sweep with product-color match cuts",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E44_000002.300s.jpg",
+    "sha256": "8900a7efd39bbab5f46e60829b4f586f1dcd350c220d5523a8c3fe2ff783cb75"
+  }
+]

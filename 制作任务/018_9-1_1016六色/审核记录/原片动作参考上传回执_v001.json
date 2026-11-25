@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "projectId": "2fa39a668c824e3688e058dbc4273d21",
+  "nodeId": "v-0kKdQzw1yy",
+  "resourceId": "res_ead7bd2997a04b05bcc18dc3c59a3400",
+  "taskId": "cop_e1392dc31aaec7b689fd9634cd2fd75b",
+  "path": "制作任务/018_9-1_1016六色/拉片分析/动作追踪_v001/原片动作_六段5秒_静音参考_v001.mp4",
+  "sha256": "b212990fb01ea6d4d9fbff5ee8e192039edde45f17dfcfe18190973e0366541c",
+  "bytes": 1517437,
+  "videoFrames": 150,
+  "audioStreams": 0,
+  "originalFileUploaded": false
+}

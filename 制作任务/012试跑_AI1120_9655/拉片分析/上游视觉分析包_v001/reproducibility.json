@@ -1,0 +1,53 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "6dd4a1c14f33483d63caff0ecce0f70cb502f989cd769198d8d7228d1a6c0a83",
+  "spec_sha256": "87740dc99be4fda87cdd5d0367684b75f365707d78ce51e71c11cf79d1b9f0be",
+  "prompt_zh_bundle_sha256": "63e783d3f580caaf532ea98f07be7a772274f0a756b402906a9043195db511a0",
+  "prompt_en_bundle_sha256": "ffa792953ebdcebbc58e8f3148c16d7e2fcfa9754946ee88ef4258eaf4bc2d64",
+  "prompt_zh_positive_sha256": "0232ff536c4ddfb17c7b4a147c897b03ab3ae1adf2bdf9b452c909376b0b153b",
+  "prompt_zh_negative_sha256": "3e93495369d341d4e36ac8dd152f2399852f84994badd01396a7e2fd621df76f",
+  "prompt_en_positive_sha256": "f1ebceb15fa2723c1a21c1acad5b70dc03078fefd1b657b028ef85629b6b78cf",
+  "prompt_en_negative_sha256": "08ff7bb715272e5d7fac019d9c531622d80231c11c7473d49c326025660ef039",
+  "prompt_zh_sha256": "0232ff536c4ddfb17c7b4a147c897b03ab3ae1adf2bdf9b452c909376b0b153b",
+  "prompt_native_sha256": "304a171d65510c81c232628a5b893dbaca902ebb885a7fcc9c77e50dc6c8121d",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.766667,
+      "sha256": "29ea74fdbfa4ac55fec76b40010f7b78ad939ed9283669cde389f56202978563"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S02",
+      "timestamp": 3.3333333333333335,
+      "sha256": "9ead75df3345f36ec640b05a898499951a75ae27f82f5944c3da617ce5b6867f"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S03",
+      "timestamp": 6.0,
+      "sha256": "55940a81c6998941b4cdc4b943b051abadc996098e1f01a6fca53c90fc18cc49"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S04",
+      "timestamp": 8.0,
+      "sha256": "057dcce8232c446a4d57b908742dce09cf8b1cdd02c8593aee642849d142c1c6"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S05",
+      "timestamp": 12.0,
+      "sha256": "3d647afaf2e03ff6d43d53f491e452778c6d6326303ef90086fecbcfaeac5c6b"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "机器识别YOU FEEL/U FEEL有分词，词序与少数字同TXT有差别，未人工听辨",
+    "画面推近与裁切方式未知，没有明显硬切检测候选但不保证无切点",
+    "具体包装内部固定方式和遮挡手指待核",
+    "本轮将粉硬盒改为款号真实薄白包装，开盖改为开封为制作适配，非原片观察"
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "manifest_version": "commerce-v001",
+  "source": {
+    "path": "制作任务/032_1123-9_1016/生成视频/1016_浅灰_床边对话_播放版_v001.mp4",
+    "bytes": 4925365,
+    "sha256": "b4487ae7c2ee2236ae2f21884af496e013c706fd99dfbf3604f762bd4ec2c7de",
+    "duration_seconds": 12.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 480,
+      "height": 854,
+      "coded_width": 480,
+      "coded_height": 854,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 31,
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/15360",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 184320,
+      "duration": "12.000000",
+      "bit_rate": "3138434",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "360",
+      "extradata_size": 46,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]",
+        "encoder": "Lavc60.31.102 libx264"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "sample_fmt": "fltp",
+      "sample_rate": "44100",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 0,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/44100",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 530435,
+      "duration": "12.028005",
+      "bit_rate": "134207",
+      "nb_frames": "519",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "SoundHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    }
+  ],
+  "container_duration_seconds": 12.028005,
+  "full_decode": {
+    "status": "passed",
+    "video_frames": 360,
+    "audio_streams": 1
+  },
+  "sampling": {
+    "interval_seconds": 0.5,
+    "scene_threshold": 0.3,
+    "scene_candidates_seconds": [
+      3.6,
+      4.6,
+      7.966667
+    ],
+    "dense_windows_seconds": [],
+    "dense_interval_seconds": 0.25
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "elapsed_seconds": 0.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000000_000.000000s.jpg",
+      "sha256": "c416ef9f8bf18115fc781fe68e8415a13904c4e31ee52a509bfb52a7114b3447"
+    },
+    {
+      "index": 15,
+      "timestamp": 0.5,
+      "elapsed_seconds": 0.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000015_000.500000s.jpg",
+      "sha256": "1fcb344ba5d1a57d048dcd6c4d2fc6eb1cf4aadb5b1dfd57907dbd65aa41d7a8"
+    },
+    {
+      "index": 30,
+      "timestamp": 1.0,
+      "elapsed_seconds": 1.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000030_001.000000s.jpg",
+      "sha256": "49bd8907445648d3619c839125ea2e86e696078adbb643ccc71c7d161bfd947c"
+    },
+    {
+      "index": 45,
+      "timestamp": 1.5,
+      "elapsed_seconds": 1.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000045_001.500000s.jpg",
+      "sha256": "0e9c20ef0fe471cacc55af57e342d6185bd971c0a0454ed850353a8b3f1f7265"
+    },
+    {
+      "index": 60,
+      "timestamp": 2.0,
+      "elapsed_seconds": 2.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000060_002.000000s.jpg",
+      "sha256": "70cc08bfd3feeeca0a7b7fee0b24a2b3b8560af05d4f7c94e1c77d1c8264e05e"
+    },
+    {
+      "index": 75,
+      "timestamp": 2.5,
+      "elapsed_seconds": 2.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000075_002.500000s.jpg",
+      "sha256": "c59c961193622991b26489643285c43927c845baaf5cc0a53263df4291f4b850"
+    },
+    {
+      "index": 90,
+      "timestamp": 3.0,
+      "elapsed_seconds": 3.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000090_003.000000s.jpg",
+      "sha256": "fa2dd04f44f52ab252a2ed24954dc992890c684611020622d50b73170d6c6b67"
+    },
+    {
+      "index": 105,
+      "timestamp": 3.5,
+      "elapsed_seconds": 3.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000105_003.500000s.jpg",
+      "sha256": "e78e7a5a8acc553e188b31dd2eab57501c039510e0b899626c2b463d0ce5ccd7"
+    },
+    {
+      "index": 108,
+      "timestamp": 3.6,
+      "elapsed_seconds": 3.6,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000108_003.600000s.jpg",
+      "sha256": "894f67b0a1fc8d5208d3cad0c05e4891476a10d3b19585abb078a43cf8275431"
+    },
+    {
+      "index": 120,
+      "timestamp": 4.0,
+      "elapsed_seconds": 4.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000120_004.000000s.jpg",
+      "sha256": "a2740589209c01a28b88504a42403ee9c3d0ad985ce46029e452c94e1dbd669a"
+    },
+    {
+      "index": 135,
+      "timestamp": 4.5,
+      "elapsed_seconds": 4.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000135_004.500000s.jpg",
+      "sha256": "68b85f3d195dbf1b391364f23bd7b81045ee25bef4de73beae134db3862738ea"
+    },
+    {
+      "index": 138,
+      "timestamp": 4.6,
+      "elapsed_seconds": 4.6,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000138_004.600000s.jpg",
+      "sha256": "d10bdf6c40b23f2fc5430ddddd26cf952c8f9a93f1752efac0d3b31271170e32"
+    },
+    {
+      "index": 150,
+      "timestamp": 5.0,
+      "elapsed_seconds": 5.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000150_005.000000s.jpg",
+      "sha256": "083f028e60afe7dc46f85fe13a1b3599cfafeaf21700116180058242b61b607b"
+    },
+    {
+      "index": 165,
+      "timestamp": 5.5,
+      "elapsed_seconds": 5.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000165_005.500000s.jpg",
+      "sha256": "3ace2e4aa8543e0d846acf76a32d498a4059cfa038c38e599a9f64690c12b391"
+    },
+    {
+      "index": 180,
+      "timestamp": 6.0,
+      "elapsed_seconds": 6.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000180_006.000000s.jpg",
+      "sha256": "7b37dd30dabd54bf639bd1718500d704ae5af1f1f8d6a485ae120847bf058ae4"
+    },
+    {
+      "index": 195,
+      "timestamp": 6.5,
+      "elapsed_seconds": 6.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000195_006.500000s.jpg",
+      "sha256": "2dbf173376adb66e93b3ee67843cd07b06661eae01d6638fb8a270bd7b61de28"
+    },
+    {
+      "index": 210,
+      "timestamp": 7.0,
+      "elapsed_seconds": 7.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000210_007.000000s.jpg",
+      "sha256": "ec2be0a393d3b5318515931cd517a2c9c15a4b1bdd3f65c87bbe3cca82587cad"
+    },
+    {
+      "index": 225,
+      "timestamp": 7.5,
+      "elapsed_seconds": 7.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000225_007.500000s.jpg",
+      "sha256": "ee488f89e32d22ba19381d8613d6269d37a5194219ef416b95c1401ada85b275"
+    },
+    {
+      "index": 239,
+      "timestamp": 7.966667,
+      "elapsed_seconds": 7.966667,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000239_007.966667s.jpg",
+      "sha256": "9ff96378188c35eda69afe090a4d2e5b51b8677c3abb55727bc268a516bf0cdb"
+    },
+    {
+      "index": 240,
+      "timestamp": 8.0,
+      "elapsed_seconds": 8.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000240_008.000000s.jpg",
+      "sha256": "d540a8d4774f3e0d801b17d3b14fa47bd96f5b95ce71108bb2592f13e5086d85"
+    },
+    {
+      "index": 255,
+      "timestamp": 8.5,
+      "elapsed_seconds": 8.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000255_008.500000s.jpg",
+      "sha256": "9ece64c7dac8f3dec614d55ad65903ad524185ef88184bf10b89f48b9fc65faa"
+    },
+    {
+      "index": 270,
+      "timestamp": 9.0,
+      "elapsed_seconds": 9.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000270_009.000000s.jpg",
+      "sha256": "5294a399c01558347ea1515ab3b4ca29c564c0cd7338c5a07966680fee772d3c"
+    },
+    {
+      "index": 285,
+      "timestamp": 9.5,
+      "elapsed_seconds": 9.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000285_009.500000s.jpg",
+      "sha256": "517c705ff4b5595a2c116c72e1ed913c847d8c3ea53a8d4a589c4ca1d2074587"
+    },
+    {
+      "index": 300,
+      "timestamp": 10.0,
+      "elapsed_seconds": 10.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000300_010.000000s.jpg",
+      "sha256": "72cff6eb652c8ca7db780fae4be8096a7626242b63b6b235d4f3abcaf660ac11"
+    },
+    {
+      "index": 315,
+      "timestamp": 10.5,
+      "elapsed_seconds": 10.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000315_010.500000s.jpg",
+      "sha256": "a961a43aad7a340e65af32fd66a0cb1207895c334b806abd95927e8578d7f40f"
+    },
+    {
+      "index": 330,
+      "timestamp": 11.0,
+      "elapsed_seconds": 11.0,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000330_011.000000s.jpg",
+      "sha256": "dd42b9b67af07226dd8b8279f995b33bc942690865fb65f2a09e6ba3ecadf38e"
+    },
+    {
+      "index": 345,
+      "timestamp": 11.5,
+      "elapsed_seconds": 11.5,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000345_011.500000s.jpg",
+      "sha256": "cc43ae78f77a8c2dc4d105ceb3b5c3551bc6d00fa51c7cff21bdfaf74bee2bf9"
+    },
+    {
+      "index": 359,
+      "timestamp": 11.966667,
+      "elapsed_seconds": 11.966667,
+      "path": "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/frames/frame_000359_011.966667s.jpg",
+      "sha256": "0724df8a7953c66ce2b851466be328ec8702acd59a5a41bfd28949e648f6b1f5"
+    }
+  ],
+  "contact_sheets": [
+    "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/contact_01.jpg",
+    "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/contact_02.jpg",
+    "制作任务/032_1123-9_1016/审核记录/下载播放版核验_v001/contact_03.jpg"
+  ],
+  "visual_review": "recorded separately after viewing"
+}

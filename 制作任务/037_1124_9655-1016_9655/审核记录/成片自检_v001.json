@@ -1,0 +1,101 @@
+{
+  "state": "7秒成片已下载、全片解码及抽帧自检，待用户验收",
+  "sourceSha256": "5a3d8793ca134c4e860123ab9af59abe4453217eac1456ff22272d4082d0dc75",
+  "sourceTask": "制作任务/037_1124_9655-1016_9655",
+  "color": "优雅黑",
+  "platform": {
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "nodeId": "v-gdHuMBFGMO",
+    "taskId": "20261124102803050227450",
+    "outcome": "SUCCEEDED",
+    "readiness": "TERMINAL_READY",
+    "resourceId": "res_bc3550ce46f94a0ebeb386d563513ba5",
+    "path": "制作任务/037_1124_9655-1016_9655/生成视频/9655_优雅黑_沙发双人对话_v001.mp4",
+    "frames": "制作任务/037_1124_9655-1016_9655/审核记录/成片证据帧_v001",
+    "source": {
+      "path": "制作任务/037_1124_9655-1016_9655/生成视频/9655_优雅黑_沙发双人对话_v001.mp4",
+      "bytes": 724323,
+      "sha256": "7cc30f63bc461e71ad1c28958172cc4ed4fe37890f26c85c8dfe7868ddde1bcd",
+      "duration_seconds": 7,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "technical": {
+      "status": "passed",
+      "video_frames": 210,
+      "audio_streams": 1
+    },
+    "sampling": {
+      "interval_seconds": 0.5,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [],
+      "dense_windows_seconds": [
+        [
+          2.5,
+          6.75
+        ]
+      ],
+      "dense_interval_seconds": 0.25
+    },
+    "delivery": {
+      "source": "watermark-service-result",
+      "derivation": {
+        "kind": "watermark",
+        "operationId": "wop_3e5a7248660d672b8eaf41325535414b9ddf2b32614dacd0a92f663a66c871c7",
+        "watermark": true,
+        "communityWatermark": false
+      }
+    },
+    "asr": "我内裤该换了你买了吗买了跟之前一样退了以前三位数现在两位数拍一发五",
+    "idempotencyKey": "1124-sofa-9655-wan-v001"
+  },
+  "references": {
+    "videoRequest": "视频执行请求_v001.json",
+    "imageUploads": {
+      "opening": {
+        "sku": "9655",
+        "role": "shot",
+        "node": "i-TZWH09uF5K",
+        "resource": "res_cdc26e87e3b149f0b360f246ca029093",
+        "sha1": "6d35d457b7c33abad2e6dbc88af41559a7d1b1b6",
+        "local": "制作任务/037_1124_9655-1016_9655/拉片分析/原片证据帧_v001/frames/frame_000000_000.000000s.jpg"
+      },
+      "end": {
+        "sku": "9655",
+        "role": "end",
+        "node": "i-nwxOzRapUh",
+        "resource": "res_005a9864a462485f893cb3abc34ea2af",
+        "sha1": "fe5b6686b7cd978e4f83edd256aedd6d2ef927b2",
+        "local": "制作任务/037_1124_9655-1016_9655/拉片分析/原片证据帧_v001/frames/frame_000150_005.000000s.jpg"
+      },
+      "person": {
+        "sku": "9655",
+        "role": "person",
+        "node": "i-crJXLeMMf5",
+        "resource": "res_e30dba9ead34463baa60ce095818cb4e",
+        "sha1": "ed520bb17b239f70f8083a32b63fb4ac697c9dbb",
+        "local": "产品档案/暖暖裤/建模图/人物露腰边/9655-1_实物腰头重新生成_v011.png"
+      }
+    },
+    "originalVideoConnected": false,
+    "originalAudioConnected": false
+  },
+  "review": {
+    "state": "7秒成片已下载、全片解码及抽帧自检，待用户验收",
+    "claim": "complete",
+    "effective": "两张干净图锁住手机起点和展示终点，完整人物档与对比明显的黑色暗纹腰边一同约束穿搭。",
+    "waist": "抽查开头与约4.5、6.5秒，黑色布带和下方灰裙是独立两层。",
+    "motion": "约3.27–3.77秒浅色机从较低处抬到两人间，约4.27秒左女食指点屏、右女转看，右女黑机持续在手。约1秒右女也曾短暂看左女说话。",
+    "words": "机器转写覆盖所有目标句，末字约6.36秒识别；未人工听辨。",
+    "text": "抽查无新增字幕或底字；左上有平台AI生成标记。",
+    "cause": "成片动作、服饰和对白证据均可复核。黑边比上一片粉底肤更容易区分，无法隔离确定对比与双关键帧各自的贡献。",
+    "next": "坐姿双人仍按抬举前后检查腰边和手机所有权，同时把右女回应时的短暂视线与末段被手机吸引分开看。"
+  },
+  "userAcceptance": "未反馈"
+}

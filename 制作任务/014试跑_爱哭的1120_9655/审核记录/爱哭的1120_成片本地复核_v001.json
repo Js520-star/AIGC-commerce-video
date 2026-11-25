@@ -1,0 +1,155 @@
+{
+  "recordedAt": "2026-11-20T14:36:51.327502+08:00",
+  "file": {
+    "path": "制作任务/014试跑_爱哭的1120_9655/生成视频/爱哭的1120_9655_商品展示_Wan3_22秒_v001.mp4",
+    "bytes": 11438240,
+    "sha256": "48f167ce97b0986538c9be59a04c35ba8b3aa7ca184881f5472dcaffe64fdc25",
+    "duration_seconds": 22.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "downloadBytesAndSHA256Verified": true,
+  "fullDecode": {
+    "status": "passed",
+    "video_frames": 660,
+    "audio_streams": 1
+  },
+  "extractedFrames": 74,
+  "actuallyViewedFrames": 74,
+  "actuallyViewedContactSheets": [
+    "制作任务/014试跑_爱哭的1120_9655/审核记录/爱哭的1120_成片抽帧_v001/contact_01.jpg",
+    "制作任务/014试跑_爱哭的1120_9655/审核记录/爱哭的1120_成片抽帧_v001/contact_02.jpg",
+    "制作任务/014试跑_爱哭的1120_9655/审核记录/爱哭的1120_成片抽帧_v001/contact_03.jpg",
+    "制作任务/014试跑_爱哭的1120_9655/审核记录/爱哭的1120_成片抽帧_v001/contact_04.jpg",
+    "制作任务/014试跑_爱哭的1120_9655/审核记录/爱哭的1120_成片抽帧_v001/contact_05.jpg",
+    "制作任务/014试跑_爱哭的1120_9655/审核记录/爱哭的1120_成片抽帧_v001/contact_06.jpg",
+    "制作任务/014试跑_爱哭的1120_9655/审核记录/爱哭的1120_成片抽帧_v001/contact_07.jpg",
+    "制作任务/014试跑_爱哭的1120_9655/审核记录/爱哭的1120_成片抽帧_v001/contact_08.jpg"
+  ],
+  "all660FramesIndividuallyViewed": false,
+  "sampledRange": [
+    0.0,
+    21.966667
+  ],
+  "findings": [
+    {
+      "kind": "observation",
+      "item": "主要镜头顺序",
+      "detail": "叠放轻压/提角→双手展示→走线/面料微距→再次手持展示→穿着局部→椅面收放→单品→真实包装。主要段落可见，具体切点较原片有偏移；未标为逐帧一致。"
+    },
+    {
+      "kind": "observation",
+      "item": "字幕和标记",
+      "detail": "已实际查看74张样本（含首尾/切点加密），未见额外字幕、营销浮字、播放器或AI角标；包装/产品原印刷单独核对。不等同全部660帧逐帧检查。"
+    },
+    {
+      "kind": "deviation",
+      "item": "展示状态及包装结尾",
+      "detail": "包装段从源白底平面图变为实际手持包装定格，结构/品牌归属对应本款；包装小字未逐字验收。原黑底字幕尾已按无字幕目标改成包装保持，音画完整到结尾。"
+    },
+    {
+      "kind": "limitation",
+      "item": "产品细节",
+      "detail": "款式、选色和主要拼接按实物对照检查，细纹及内部未给实拍的结构不能视为精确复原；微距已用真实外侧走线替代未确认15厘米双层底裆。"
+    },
+    {
+      "kind": "deviation",
+      "item": "开头预览时长",
+      "time": "0–约1.9s",
+      "detail": "源预览仅约0.1秒，本版延长到约1.9秒后切叠放，后续镜头节拍整体有偏移。"
+    },
+    {
+      "kind": "deviation",
+      "item": "穿着部位动作",
+      "time": "约14.2–18.0s",
+      "detail": "可见侧后手掌轻抚，并轻拉腿口后放回；未按提示词/源片先轻挑腰口。"
+    },
+    {
+      "kind": "observation",
+      "item": "错误印字排除",
+      "detail": "被自检拒绝的i-Yd96T9LdLf未接入；已看样本未出现该图虚构的9655暖暖裤大字。"
+    },
+    {
+      "kind": "machine_check",
+      "item": "旁白",
+      "detail": "90/90汉字，草本出色为初/出同音识别替字，仅对照规范化后完全匹配；原始ASR保持原样，末字五约21.36秒。未经人工听辨，不宣称发音全部验收。"
+    }
+  ],
+  "dialogue": {
+    "targetHan": 90,
+    "rawHan": 90,
+    "targetText": "这才是懂品质的女士该穿的草本初色暖暖裤。水溶磨毛面料，亲肤柔软，舒服又保暖。暖绒细腻，独立包装，日常替换更方便。柔和包裹腰腹，微收腹，穿着舒服。日常做家务，出门遛弯都轻松自在。以前三位数，现在两位数，拍一发五。",
+    "rawText": "这才是懂品质的女士该穿的草本出色暖暖裤水溶磨毛面料亲肤柔软舒服又保暖暖绒细腻独立包装日常替换更方便柔和包裹腰腹微收腹穿着舒服日常做家务出门遛弯都轻松自在以前三位数现在两位数拍一发五",
+    "exactMatch": false,
+    "comparisonOnlyNormalization": "草本出色->草本初色",
+    "normalizedExactMatch": true,
+    "differences": [],
+    "lastTokens": [
+      {
+        "token": "数",
+        "time": 20.32
+      },
+      {
+        "token": "拍",
+        "time": 20.76
+      },
+      {
+        "token": "一",
+        "time": 20.96
+      },
+      {
+        "token": "发",
+        "time": 21.16
+      },
+      {
+        "token": "五",
+        "time": 21.36
+      }
+    ],
+    "manualListeningCompleted": false,
+    "rawASRNotFilledFromTarget": true
+  },
+  "manualListeningCompleted": false,
+  "lipSync": "本条为画外旁白，无露脸口播；未作人工听辨",
+  "userVideoApproval": "pending",
+  "decision": "完成生成及本地检查，作为待用户评价的候选交付；保留明确镜头动作偏差及声音待核，不自动追加生成。",
+  "execution": {
+    "sku": "9655",
+    "projectId": "a676145365ab42f5b8edb8fb0baae138",
+    "nodeId": "v-bW3XT6253H",
+    "taskId": "20261120140903262807450",
+    "resourceId": "res_cdba371b5d5943ada58ae841cfe228e8",
+    "status": "completed",
+    "model": "wanx3.0",
+    "idempotencyKey": "commerce-014-cry1120-9655-wan3-22s-v001",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 22,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": false
+    },
+    "referenceImageNodes": [
+      "i-aeJfiLri0m",
+      "i-M95u9RHUqZ",
+      "i-p32C42SUJR",
+      "i-OOoaRmwffH",
+      "i-FrN3ObxQxj"
+    ],
+    "sourceVideoUploaded": false,
+    "delivery": {
+      "status": "ready",
+      "filename": "爱哭的1120_9655_商品展示_Wan3_22秒_v001.mp4",
+      "expectedBytes": 11438240,
+      "source": "resource-permanent-original"
+    },
+    "userVideoApproval": "pending"
+  }
+}

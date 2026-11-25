@@ -1,0 +1,172 @@
+[
+  {
+    "id": "E11",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "女生低头翻书，男生捧杯望右，袋底贴桌",
+    "caption_en": "Bedroom two shot",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E11_000000.000s.jpg",
+    "sha256": "d7ed971b85f2a3ba4067edfbba7e62b1d78edb0155a97e5374ef5e1c5c4ce95f"
+  },
+  {
+    "id": "E12",
+    "shot_id": "S01",
+    "timestamp": 0.5,
+    "role": "action",
+    "caption_zh": "女生抬眼倾身说两句，男生回头看她，杯一直在手",
+    "caption_en": "Bedroom two shot",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E12_000000.500s.jpg",
+    "sha256": "2abca293345321d8317d324e0cbfcf6a99218f61146a6f08132071f207a52bac"
+  },
+  {
+    "id": "E13",
+    "shot_id": "S01",
+    "timestamp": 2.5,
+    "role": "action",
+    "caption_zh": "女生抬眼倾身说两句，男生回头看她，杯一直在手",
+    "caption_en": "Bedroom two shot",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E13_000002.500s.jpg",
+    "sha256": "2a09b7ca85e89d3829c0b48713297c18475f0b0d53e0205bb38c5f0d8a41357a"
+  },
+  {
+    "id": "E14",
+    "shot_id": "S01",
+    "timestamp": 3.5,
+    "role": "ending",
+    "caption_zh": "男看女生，袋与书在原处",
+    "caption_en": "Bedroom two shot",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E14_000003.500s.jpg",
+    "sha256": "ed5ad928a173271cb4f4c8584ffeddc82cd267d5f1e98b940e2dbee2c30cc1d7"
+  },
+  {
+    "id": "E21",
+    "shot_id": "S02",
+    "timestamp": 3.733333,
+    "role": "opening",
+    "caption_zh": "同一个男演员抬眼看左上",
+    "caption_en": "Male reaction",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E21_000003.733s.jpg",
+    "sha256": "fa0f3d6b4c9cb26af2f5b229f0d418e1c409e5bf507c3bb66f96ae46c2ea49cf"
+  },
+  {
+    "id": "E22",
+    "shot_id": "S02",
+    "timestamp": 4.0,
+    "role": "action",
+    "caption_zh": "男稍侧头蹙眉反问",
+    "caption_en": "Male reaction",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E22_000004.000s.jpg",
+    "sha256": "78fb126a100d31415da52499049fed9181f5a123303855a5fb8b3a0af1228f00"
+  },
+  {
+    "id": "E23",
+    "shot_id": "S02",
+    "timestamp": 4.5,
+    "role": "ending",
+    "caption_zh": "刚问完，保持视线",
+    "caption_en": "Male reaction",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E23_000004.500s.jpg",
+    "sha256": "e036dc8e0cda4ec9c4ca294d3de133c9817fdc26adefea8410258f134a60fbe5"
+  },
+  {
+    "id": "E31",
+    "shot_id": "S03",
+    "timestamp": 4.633333,
+    "role": "opening",
+    "caption_zh": "袋底贴桌，右上女生手到袋上边",
+    "caption_en": "Pouch lift",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E31_000004.633s.jpg",
+    "sha256": "0cea758baed3138d13e8515b7e7c2887836b3e38d5f1cacca03a639001efc010"
+  },
+  {
+    "id": "E32",
+    "shot_id": "S03",
+    "timestamp": 5.0,
+    "role": "action",
+    "caption_zh": "拇指食指捏同一袋的上封边，将它提离桌面并稳住",
+    "caption_en": "Pouch lift",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E32_000005.000s.jpg",
+    "sha256": "26937caf464a90e42704b31a128fa592cdf9e9bdefebd60e5fcff0d57d12fd23"
+  },
+  {
+    "id": "E33",
+    "shot_id": "S03",
+    "timestamp": 5.5,
+    "role": "action",
+    "caption_zh": "拇指食指捏同一袋的上封边，将它提离桌面并稳住",
+    "caption_en": "Pouch lift",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E33_000005.500s.jpg",
+    "sha256": "5e178c593a2c42ecfcd2fb64716b4c7f94f50b4a8c270f4f5aa49364e1d3c591"
+  },
+  {
+    "id": "E34",
+    "shot_id": "S03",
+    "timestamp": 7.0,
+    "role": "ending",
+    "caption_zh": "袋底明确悬空，女生画外说完",
+    "caption_en": "Pouch lift",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E34_000007.000s.jpg",
+    "sha256": "e7a886bd9bf7d4919172067c1c32610eac7adb57943fbf9c063387ff9d210e7b"
+  },
+  {
+    "id": "E41",
+    "shot_id": "S04",
+    "timestamp": 7.333333,
+    "role": "opening",
+    "caption_zh": "袋已回桌，男仍捧杯",
+    "caption_en": "Mug down, phone up",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E41_000007.333s.jpg",
+    "sha256": "fbd104054eee686f063b1ddb536fa71f4aeb17bff350df58fad1cc30f7e07e99"
+  },
+  {
+    "id": "E42",
+    "shot_id": "S04",
+    "timestamp": 7.5,
+    "role": "action",
+    "caption_zh": "男惊喜，放稳杯子松手，再从身侧拿黑手机至胸前，用拇指点按；女微笑低眼看",
+    "caption_en": "Mug down, phone up",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E42_000007.500s.jpg",
+    "sha256": "c0f7b8b9eebdd2eefaff63548338020762678e1b77205191cdee5a50f316c5ba"
+  },
+  {
+    "id": "E43",
+    "shot_id": "S04",
+    "timestamp": 8.0,
+    "role": "action",
+    "caption_zh": "男惊喜，放稳杯子松手，再从身侧拿黑手机至胸前，用拇指点按；女微笑低眼看",
+    "caption_en": "Mug down, phone up",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E43_000008.000s.jpg",
+    "sha256": "a051598123fd1758f5b897bd7f2adfeeba3d7a248c2e09eaf562215b78e7e949"
+  },
+  {
+    "id": "E44",
+    "shot_id": "S04",
+    "timestamp": 8.5,
+    "role": "action",
+    "caption_zh": "男惊喜，放稳杯子松手，再从身侧拿黑手机至胸前，用拇指点按；女微笑低眼看",
+    "caption_en": "Mug down, phone up",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E44_000008.500s.jpg",
+    "sha256": "b365698b17870e28f25b35076e24bf982b181ba2b6bc823a6520c49b0f1fa0cb"
+  },
+  {
+    "id": "E45",
+    "shot_id": "S04",
+    "timestamp": 9.0,
+    "role": "action",
+    "caption_zh": "男惊喜，放稳杯子松手，再从身侧拿黑手机至胸前，用拇指点按；女微笑低眼看",
+    "caption_en": "Mug down, phone up",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E45_000009.000s.jpg",
+    "sha256": "3a04a85c135b5d1dcee41182a50a28d9b9d547cc8317b699e2de819409d52f72"
+  },
+  {
+    "id": "E46",
+    "shot_id": "S04",
+    "timestamp": 10.0,
+    "role": "ending",
+    "caption_zh": "黑手机在男手，白杯和白袋在桌",
+    "caption_en": "Mug down, phone up",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E46_000010.000s.jpg",
+    "sha256": "92b6b4f7bd99b51761b3a069f4116bc15e54b6c3bd27d1032879a484730d8da8"
+  }
+]

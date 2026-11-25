@@ -1,0 +1,49 @@
+{
+  "Date": "2026-11-19 17:46:41",
+  "Desktop": "C:\\Users\\剪辑2\\Desktop",
+  "Count": 6,
+  "Files": [
+    {
+      "Source": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\生成视频\\7_2662墨韵黑_Wan3_18秒_v001.mp4",
+      "Destination": "C:\\Users\\剪辑2\\Desktop\\11月19日_01_7号_2662蕾丝款_18秒.mp4",
+      "Bytes": 13068919,
+      "SHA256": "5489075429131E6FEC295395AE252FC3C3B96C7A468BA6A52758B780A1A334E7",
+      "Action": "copied"
+    },
+    {
+      "Source": "C:\\AIGC带货视频复刻\\制作任务\\006试跑_7_9655\\生成视频\\7_9655枫叶橙_Wan3_18秒_v001.mp4",
+      "Destination": "C:\\Users\\剪辑2\\Desktop\\11月19日_02_7号_9655暖暖裤_18秒.mp4",
+      "Bytes": 10605461,
+      "SHA256": "9C839D454441BBCFDD62C473C2B95DBABF3D1FD832D95B6B1439513718EEDC04",
+      "Action": "copied"
+    },
+    {
+      "Source": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\生成视频\\8_9655_旧方案勿用_Wan3_16秒_v001.mp4",
+      "Destination": "C:\\Users\\剪辑2\\Desktop\\11月19日_03_8号_9655暖暖裤_16秒_旧版勿用.mp4",
+      "Bytes": 8322127,
+      "SHA256": "DFA80603EB00745F590A457E3413C7869F5CFDB853632C7811E6B1CB23634BB0",
+      "Action": "copied"
+    },
+    {
+      "Source": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\生成视频\\8_9655_原片截图替换_Wan3_16秒_v002.mp4",
+      "Destination": "C:\\Users\\剪辑2\\Desktop\\11月19日_04_8号_9655暖暖裤_16秒_修正版.mp4",
+      "Bytes": 7664434,
+      "SHA256": "D8B05E7D46717002ACA27C8DEC42D3037222BDCD40E688319723706B09149410",
+      "Action": "copied"
+    },
+    {
+      "Source": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\生成视频\\9_9655_飞车阳台_Wan3_17秒_v001.mp4",
+      "Destination": "C:\\Users\\剪辑2\\Desktop\\11月19日_05_9号_9655暖暖裤_17秒.mp4",
+      "Bytes": 8035607,
+      "SHA256": "8C344EDBF925991B2A6A159E5CD71178CB082A546DE3223D7174847AF6162E27",
+      "Action": "copied"
+    },
+    {
+      "Source": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\生成视频\\12_9655_衣柜囤货_Wan3_17秒_v001.mp4",
+      "Destination": "C:\\Users\\剪辑2\\Desktop\\11月19日_06_12号_9655暖暖裤_17秒.mp4",
+      "Bytes": 10687242,
+      "SHA256": "E01ECD5650219E552BB5DF1B0C7787975C333C1E0EF7D5430E03094C7A20B867",
+      "Action": "copied"
+    }
+  ]
+}

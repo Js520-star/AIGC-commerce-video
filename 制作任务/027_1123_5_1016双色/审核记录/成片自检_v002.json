@@ -1,0 +1,62 @@
+{
+  "sku": "1016",
+  "figure": "1016-2",
+  "sourceFile": "C:\\yjm\\已调整的开头\\11.23\\5.mp4",
+  "guide": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\026_1123_5_9655双色\\拉片分析\\卧室与镜前_两段静音动作参考_v002.mp4",
+    "length": 699768,
+    "sha": "a9b926d9322c112c5d0d0bf93fe465e9f8ccbccecdac9a04edb0241db369bfb7",
+    "uploadNode": "v-E5OSe1OZOV",
+    "fullSourceUploaded": false
+  },
+  "submission": {
+    "canvas": "1ffb5b50cef84132bc89b3b7eab4a7fe",
+    "taskId": "20261123111403019197450",
+    "outputNode": "v-hvebE4nR5K",
+    "resource": "res_aef5df37d8f849b7a10a79e18d3063d1",
+    "wan3Executions": 1,
+    "videoExecutionRecord": "视频执行请求_v001.json"
+  },
+  "delivery": {
+    "path": "制作任务/027_1123_5_1016双色/生成视频/1016_卧室镜前双色_4秒静音_清理版_v002.mp4",
+    "bytes": 873533,
+    "sha256": "1e17872877ae52ae7867f8f0deafc9470590c1834a2a92cb1355cd538f7d18d4",
+    "duration_seconds": 4,
+    "fps": 30,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": false,
+    "audio_codecs": [],
+    "decode": {
+      "status": "passed",
+      "video_frames": 120,
+      "audio_streams": 0
+    },
+    "detectedCutSeconds": 1.6,
+    "sheets": [
+      "制作任务/027_1123_5_1016双色/审核记录/成片证据帧_v002/contact_01.jpg",
+      "制作任务/027_1123_5_1016双色/审核记录/成片证据帧_v002/contact_02.jpg"
+    ],
+    "bedroomColor": "深灰",
+    "mirrorColor": "浅灰"
+  },
+  "rawOutput": {
+    "path": "制作任务/027_1123_5_1016双色/生成视频/1016_卧室镜前双色_4秒静音_Wan3_v001.mp4",
+    "bytes": 561135,
+    "sha256": "ce2262a5556fd1e842295b8752db37802678850385736a1d6a7ffc0f02a3a870",
+    "duration_seconds": 4,
+    "fps": 30,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": false,
+    "audio_codecs": []
+  },
+  "visualChecks": {
+    "bedroom": "短袖衣摆下落后，深灰商品腰边仍在，白色腰带保留在牛仔外裤上。",
+    "mirror": "浅灰腰边出现在真人和镜像上，可见轻微侧转及重心变化。",
+    "weakness": "直出带入原片字卡及字幕。逐帧局部清理后，膝侧和鞋边仍可看出轻微修补痕迹。"
+  },
+  "userAcceptance": "待用户验收"
+}

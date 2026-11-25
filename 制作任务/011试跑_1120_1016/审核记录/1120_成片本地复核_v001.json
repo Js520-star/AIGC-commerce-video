@@ -1,0 +1,116 @@
+{
+  "version": "v001",
+  "status": "助手抽样复核未发现确定新阻塞，待用户验收",
+  "file": {
+    "path": "制作任务/011试跑_1120_1016/生成视频/1120_1016_电梯持续持物_Wan3_22秒_v001.mp4",
+    "bytes": 10104015,
+    "sha256": "68a51a99e674957922c78f107704a4b24b904169aaabd6f9d2626b73e143e0a7",
+    "duration_seconds": 22.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "containerDurationSeconds": 22.035011,
+  "fullDecode": {
+    "status": "passed",
+    "video_frames": 660,
+    "audio_streams": 1
+  },
+  "extractedFrames": 62,
+  "visualReview": {
+    "reviewer": "/root/commerce_qc",
+    "role": "commerce-replica-review",
+    "scope": "本条一次独立只读复核，未读取主助手成片结论，未重复抽帧转写或调用生成。",
+    "sourceFramesActuallyViewed": 26,
+    "sourceSheets": 3,
+    "sourceRange": [
+      0,
+      19.066667
+    ],
+    "generatedFramesActuallyViewed": 62,
+    "generatedSheets": 7,
+    "generatedRange": [
+      0,
+      21.966667
+    ],
+    "additionalFullSizeTimestamps": [
+      6.5,
+      6.6,
+      10.266667,
+      21.966667
+    ],
+    "note": "原尺寸复看属于62个样本，不增加独立帧数；未逐帧查看所有660帧。",
+    "holdFindings": [
+      "开场空手，约4.267秒开始回身。6.500秒低位灰色布料在女主手下部分可见，早于ASR女主大首字约6.56秒，6.600秒完整双手展示。",
+      "后续正面持同一灰品至片尾，18.767秒后收拢布料但仍拿着。10.267至11.267秒和16.233至17.267秒反打遮挡产品，不能由此判为空手，也不能证明遮挡期间每一帧都持物。"
+    ],
+    "concerns": [
+      "未发现确定的新阻塞问题。拿入过程部分受前景遮挡，不能宣称所有抓握和商品进入的每一帧均可验证。"
+    ],
+    "otherObservations": [
+      "主要三人议论、转身接话、反问、解释、惊讶反应与催进直播间的顺序保留。",
+      "人物与服装身份基本连续。真实红色9655/灰色1016结构基本对应，480像素细纹和小圆标不能逐字逐针验收。",
+      "已看样本未见对白字幕、营销浮字、原CAMEL、水印、包装包、台面或递物者。"
+    ],
+    "manualListeningCompleted": false
+  },
+  "parentFullSizeViewedTimestamps": [
+    6.5
+  ],
+  "audio": {
+    "codec": "aac",
+    "duration": "22.035011",
+    "channels": 2,
+    "sampleRate": "44100",
+    "comparison": {
+      "expectedHan": 134,
+      "rawHan": 134,
+      "exactMatch": true,
+      "brandHomophoneNormalizedMatch": true,
+      "lastToken": {
+        "token": "吧",
+        "time": 21.68
+      },
+      "rawText": "哎你看那女的买那么贵的高开叉内裤一百多呢真的假的肯定啊她那款我买过底裆是纯棉的大姐没见识就少说话直播间福利以前三位数现在两位数你叫谁大姐啊本来就是啊大姐不信你去直播间看以前三位数现在两位数而且拍一发五啊这么划算对啊现在就这个价棉质软软的高开叉穿着也舒服快进直播间看看吧"
+    },
+    "rawASRFile": "1120_成片机器转写_v001.json",
+    "limitations": [
+      "机器转写不是人工听辨",
+      "原始结果未用定稿补齐",
+      "时间戳近似，未验收口型同步"
+    ]
+  },
+  "generation": {
+    "projectId": "2780d3a6520a4ab28ca6774277da0f79",
+    "nodeId": "v-IcdHoKki0j",
+    "taskId": "20261120103603229407450",
+    "resourceId": "res_b855dfd3d0e0421bb86741fb015e090d",
+    "idempotencyKey": "commerce-011-1120-1016-wan3-22s-v001",
+    "status": "completed",
+    "file": "生成视频/1120_1016_电梯持续持物_Wan3_22秒_v001.mp4",
+    "bytes": 10104015,
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 22,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": false
+    },
+    "references": [
+      "i-XCQW2COEtB",
+      "i-NUPXhYxxeH",
+      "i-uvTZdrSF0b",
+      "i-D5dEc9Kpdm"
+    ],
+    "sourceVideoUploaded": false
+  },
+  "noAutomaticRetry": true,
+  "userApproved": false,
+  "next": "交付现有文件，保留具体疑点，不自动追加付费试错。"
+}

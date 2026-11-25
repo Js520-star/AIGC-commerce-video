@@ -1,0 +1,81 @@
+{
+  "version": "v001",
+  "recordedDate": "2026-11-20",
+  "reviewer": "/root/commerce_qc",
+  "role": "commerce-replica-review",
+  "mode": "独立只读复核试跑",
+  "conclusion": "无新阻塞问题，保持原成片待用户验收状态",
+  "inputIsolation": "以新上下文派工，仅提供角色规则、原片证据、真实参考、目标对白及原始ASR；未提供制作助手原复核结论。",
+  "target": {
+    "file": "生成视频/12_9655_衣柜囤货_Wan3_17秒_v001.mp4",
+    "sha256FromManifest": "e01ecd5650219e552bb5df1b0c7787975c333c1e0ef7d5430e03094c7a20b867",
+    "durationSeconds": 17,
+    "hashRecomputedByReviewer": false
+  },
+  "viewedReportedByReviewer": {
+    "sourceSheets": 3,
+    "sourceFrames": 24,
+    "sourceTimeRange": [
+      0,
+      14.266667
+    ],
+    "outputSheets": 6,
+    "outputFrames": 59,
+    "outputTimeRange": [
+      0,
+      16.966667
+    ],
+    "additionalFullSizeTimestamps": [
+      7.5,
+      9,
+      9.766667,
+      16,
+      16.2
+    ],
+    "note": "5张原尺寸帧是59张样本中的放大复看，不另算独立帧数；未重复解码、抽帧或转写。"
+  },
+  "findings": [
+    {
+      "kind": "主要动作",
+      "evidence": "成片contact_01至06，3.2至5.933、6.767至7.5、7.933、12.8、13.733、16至16.967秒",
+      "observation": "挡柜门、开柜掉货、捂头蹲下、拾货、解释、惊讶特写、双人确认及拿手机的主顺序得到保留。"
+    },
+    {
+      "kind": "道具来源",
+      "evidence": "3.6至4.8、6.767至7.5、15.6至16.2秒",
+      "observation": "可见包装从柜内落下、男从地面拾包、手移向外套侧边并取出手机，未见必须判定为凭空出现的证据。"
+    },
+    {
+      "kind": "小瑕疵",
+      "evidence": "7.5秒原尺寸帧、9秒原尺寸帧",
+      "observation": "斜持包装品牌字形受折皱和透视压缩，9秒正面更清楚；不能据此判为包装归属错误，不单独建议返工。"
+    },
+    {
+      "kind": "未核实",
+      "evidence": "9至9.766667秒原尺寸帧",
+      "observation": "持包从前景退出，放下动作在取景外或采样间隔内，不判定为消失穿帮。"
+    },
+    {
+      "kind": "查看范围",
+      "observation": "所看59帧未见字幕、营销字卡或原片水印；包装与人物服装基本符合指定参考。未核实所有逐帧连续性、细小英文或采样间隔内短暂文字。"
+    }
+  ],
+  "dialogue": {
+    "expectedHanCount": 93,
+    "rawASRHanCount": 93,
+    "difference": "约7.12秒品牌初字被机器识别为同音出字，除此去标点后的文字一致。",
+    "rawASRPreserved": true,
+    "finalRecognizedToken": "点",
+    "finalTokenApproxSeconds": 16.32,
+    "manualListening": false,
+    "limitations": "不能验收实际声调、说话人、语气和嘴型同步。"
+  },
+  "parentAssessment": {
+    "roleBehaviorValidated": true,
+    "newBlockingIssuesFound": false,
+    "independentValue": "能在不读已有结论的情况下复核动作链与证据边界，遵守只读派工。",
+    "speedBenefitProven": false,
+    "decision": "保留为按需复核，复杂道具或切镜时使用；简单口播直接自检。此试跑没有证明更快或发现新增重大缺陷。"
+  },
+  "sideEffects": "本次试跑未上传素材、未修改媒体、未发起生图或视频任务。由主助手保存本记录；不将助手复核改为用户通过。"
+}

@@ -1,0 +1,65 @@
+{
+  "sourceTask": "制作任务/020_333_9655卡点",
+  "sourceSHA256": "c85b675a4723c0dcdf4d922bdaf1494b0ab378d88276b4b5d1346f660007d855",
+  "sourceCutSeconds": [
+    0.633333,
+    1.266667
+  ],
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "requiredNoCaptions": true,
+  "inputs": [
+    {
+      "key": "crop9655",
+      "status": "completed",
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "i-TEoxwr89Fm",
+      "resourceId": "res_4fc11b8008584730a34c4a78fbde82c4",
+      "path": "制作任务/020_333_9655卡点/拉片分析/333_开场构图底图_v001.png",
+      "sha256": "bc422706e74f5f49b2df9a7bf8d9b293d3d5208c17881fd4f7532917a2636b5a",
+      "errorCode": null
+    }
+  ],
+  "startFrame": {
+    "id": "9655",
+    "outcome": "SUCCEEDED",
+    "status": "saved",
+    "taskId": "20261122141503246147450",
+    "artifact": {
+      "nodeId": "i-qC7X8N0GwD",
+      "resourceId": "res_3aa4042831b04beaa15995ae4651ff2e"
+    },
+    "marker": "watermark-service-result",
+    "path": "制作任务/020_333_9655卡点/关键帧/333_9655_开场关键帧_v001.png",
+    "bytes": 4327891,
+    "sha256": "39aa086902e7d0493b3b3ee3e8bdb47f9ec41737f4114bfdf8302f9971bf5cab",
+    "review": "实际看过。固定视角与短袖、双臂向斜下方打开及木门背景成立，宽腰头、腰下弧形接缝、正面与低腿口包边清楚。",
+    "previewMarkerIsDeliveryDerivation": true
+  },
+  "request": {
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "model": "wanx3.0",
+    "name": "20_333_9655_三色无字幕卡点_3秒_v001",
+    "intent": "reference",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 3,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": 0
+    },
+    "referenceImageNodes": [
+      "i-qC7X8N0GwD",
+      "i-7u21m64RzY",
+      "i-2X1I3pagcr",
+      "i-CuyJcJryUq",
+      "i-eICsWW25uk"
+    ],
+    "prompt": "3秒，9:16竖屏，固定正面机位的成人服装试穿卡点。以 {{Node i-qC7X8N0GwD}} 锁人物、开场姿态和构图。保持白色圆领短袖、棕色竖纹木门、颈下到膝下的构图，脸始终在画外。双手空着。每段从两臂略向斜下方打开起步，手在身体两侧自然往内落一点，身体随拍轻移重心，始终正面站在原处。两次换色用同机位硬切，下一色接回相近的开臂姿态。\n\n0–1秒 粉底肤 {{Node i-7u21m64RzY}}，1–2秒 摩卡灰 {{Node i-2X1I3pagcr}}，2–3秒 枫叶橙 {{Node i-CuyJcJryUq}}。只展示三色，各一次。{{Node i-eICsWW25uk}} 只锁 9655 正面穿着轮廓。保持一体宽腰头、腰头下微弧形接缝、平整素面与连续低开叉弧形腿口包边。\n\n成年女声画外音，按三拍各念一个色名：“粉底肤，摩卡灰，枫叶橙。” 背景用轻节拍托住两个换色点，口播清楚收完。语音只存在于音轨。全片绝对无字幕、无色名卡、无自动转写、无角标小字、无广告浮字、无包装。画面不保留原款叶纹，不做色彩渐变、混色、叠化、闪白或运镜。",
+    "run": true,
+    "idempotencyKey": "task333-9655-three-color-no-captions-wan-v1",
+    "x": 2450,
+    "y": 2110
+  }
+}

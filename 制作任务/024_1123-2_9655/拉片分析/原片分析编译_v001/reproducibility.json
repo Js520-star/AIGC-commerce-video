@@ -1,0 +1,70 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "88f9ceec201fe012bfd6d9d882196811f5a85c108c72c695ea934da4ce4edf29",
+  "spec_sha256": "6fab86a29fd89e1d28043e1631f89184bdc8a016f28237040761aba2801adaa8",
+  "prompt_zh_bundle_sha256": "9d0ab372ef90635da27209de71def21864f54e2ccbc4e4d43c5a0b47b911d26b",
+  "prompt_en_bundle_sha256": "fe583bc9e4e5b08ae2a307e872f128c002b8a74c3939df16f4198ba0af29b147",
+  "prompt_zh_positive_sha256": "0f3784c2b85796ab4915491923a360c7214c5d532eaf7992e3b430bac6706f87",
+  "prompt_zh_negative_sha256": "417c03ae36d8322c3695bcb4f71fe398f2cfd3602c40c93f4f14b93b2a8e39c1",
+  "prompt_en_positive_sha256": "381e729f13903ca37c4782e87dfdb1af52c562963b642cb977cb9494d4bec762",
+  "prompt_en_negative_sha256": "1bc4508bd9528ee58f0c59e7c86acba0f3dca96dca2384c9254dada7c623fc47",
+  "prompt_zh_sha256": "0f3784c2b85796ab4915491923a360c7214c5d532eaf7992e3b430bac6706f87",
+  "prompt_native_sha256": "fc8bbd5e7924fc776aecc9fa5b2c4758eae89ac265637ff1740ee0f8cbdee00e",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "0bf2b73c4a57dd689d9cba367e2e040aff52488f99a7cba16e0af30c42a0831b"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 2.5,
+      "sha256": "aa9416ff2764d9ba16d2791822218cda46b82522696dfef7bb4a7988bf12c893"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S01",
+      "timestamp": 3.7,
+      "sha256": "5df6d2ca51db45230e741a5ad32ca9607f2624b4fd434021cc6a0d6650ba98b9"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S01",
+      "timestamp": 9.7,
+      "sha256": "cfb530e9474ded20d44d35771027076fe6a5b69635d7f6f1c4f6f77a48bdbef0"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S02",
+      "timestamp": 9.9,
+      "sha256": "89348c87bb3dd92ffd343589b51edf00ec09735a559c34ef9c3f125dc69b27da"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S02",
+      "timestamp": 14.3,
+      "sha256": "4612a15e70b9e37c0748e2c997c3cca8725bc28ffbb418e9ae3124ed7045ab69"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S02",
+      "timestamp": 14.9,
+      "sha256": "c4ae95c1a7f009cc436ad84e9e4bdf18682991a4f16299c5048ad04a2e65c650"
+    },
+    {
+      "id": "E08",
+      "shot_id": "S02",
+      "timestamp": 17.633333,
+      "sha256": "bc916c9deceda50683074506a329318b4c288e82c9e6b47fe7885d1671815f17"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "源片问句说话人由起势、语气和口型观察辅助判断，未作专业听辨或分离。",
+    "切镜店内镜头的货源不在画框中，制作时让同件商品从双手所在低位进入画面；不将不可见台面写作原片事实。",
+    "原片前段渐近是相机与人物的相对变化，具体现场运动不能完全分辨。"
+  ]
+}

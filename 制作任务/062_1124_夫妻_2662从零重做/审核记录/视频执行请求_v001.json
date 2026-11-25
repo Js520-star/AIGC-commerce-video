@@ -1,0 +1,131 @@
+{
+  "spec": {
+    "index": 4,
+    "kind": "夫妻",
+    "keys": [
+      "bedOpen",
+      "purplePhone",
+      "purpleLace"
+    ],
+    "brand": "草本初色",
+    "skuKey": "purpleLace"
+  },
+  "folder": "062_1124_夫妻_2662从零重做",
+  "requestedName": "2662 豆沙紫",
+  "ruleCheck": {
+    "checkedAt": "2026-11-24T17:24:43.3012988+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "5d75458ff72e187ae380299a6248a2af64d6f0ba21aa6fff69a53a110f70125f"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/制作经验速查_v009.md",
+        "sha256": "9dfc1fd31a5105c395cd2062534ba2ff4031b2a9c88d8b08b450771056d4693c"
+      },
+      {
+        "file": "公共规则/生成字幕交付处理_v002.md",
+        "sha256": "d3a60cf73f2f5f279ed853df8d5ab3e4ea8cef4e10aba7439afb4d70d93bac89"
+      },
+      {
+        "file": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "file": "公共规则/活动口径_v001.md",
+        "sha256": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      },
+      {
+        "file": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "file": "产品档案/蕾丝款/产品说明_v004.md",
+        "sha256": "95897e2ba6c8d825ec34c92576a695551391b4a8cc75a74fd0fed07cd832b20f"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "file": "公共规则/公共参考/包装归属备注_v002.md",
+        "sha256": "08da8c95adf0fb54867e6044944436bfaebf9b553f9e69f334e90401ab7f303c"
+      },
+      {
+        "file": "公共规则/视频生成前展示与品牌发音_v002.md",
+        "sha256": "931434420aa545a0b389180bf2dafd4e60c0c3c85a10fcbd309f016933a37337"
+      }
+    ]
+  },
+  "actualReferences": [
+    {
+      "key": "bedOpen",
+      "path": "制作任务/060_1124_夫妻_9655从零重做/关键帧/bedOpen_v001.png",
+      "sha256": "228c35c8c8003e867b74c73078cc6d06b6963c0f26f0cb85cb3733228492db0f",
+      "bytes": 3078075,
+      "nodeId": "i-Lxe7y6YohG",
+      "resourceId": "res_a088227094c6412282da87a4cdf691e8",
+      "taskId": "20261124172303714847450"
+    },
+    {
+      "key": "purplePhone",
+      "path": "制作任务/062_1124_夫妻_2662从零重做/关键帧/purplePhone_v001.png",
+      "sha256": "be278ea3db7b6578f2a75bd1f87a7c99eaa1f17cce8958650a67398ffe361001",
+      "bytes": 2698429,
+      "nodeId": "i-bmp0AfGJ75",
+      "resourceId": "res_583e0746483c4f979930421fa07a589f",
+      "taskId": "20261124172303382987450"
+    },
+    {
+      "key": "purpleLace",
+      "nodeId": "i-UxCCNl4Bqw",
+      "resourceId": "res_01e4da69e00943f58698b75965dc5b1e",
+      "status": "completed",
+      "errorCode": null
+    }
+  ],
+  "request": {
+    "projectId": "4e8cc84fe329447899cea82dbc42a7e2",
+    "model": "wanx3.0",
+    "intent": "reference",
+    "name": "2662 豆沙紫 · 夫妻从头重制",
+    "referenceImageNodes": [
+      "i-Lxe7y6YohG",
+      "i-bmp0AfGJ75",
+      "i-UxCCNl4Bqw"
+    ],
+    "params": {
+      "duration": 7,
+      "resolution": "480P",
+      "ratio": "9:16",
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": 0
+    },
+    "prompt": "7秒，9:16，快节奏写实短剧。两位成年夫妻穿同款浅米长袖小动物睡衣，半躺靠在同一张床的枕头上。首帧开口，切镜与台词紧接，一部手机连续交接。干净满幅画面，无字幕、自动转写字卡、营销浮字或画内价格。手机是无字的单品图片页，用一张同色商品图，指尖点图下空白按钮。\n0–1.5秒，双人中景。妻子闭眼靠在丈夫肩上，丈夫低头看手机说：“老婆，以后别省着穿了。”\n1.5–2.35秒，切手机特写。丈夫一手拿着手机，另一手点下面的按钮：“给你买了五条。”\n2.35–3.3秒，切妻子近景。她闭眼快速回一句：“买这么多，多浪费啊。”\n3.3–5.75秒，切丈夫近景，他把同一部手机举给妻子：“草本初色，以前三位数，现在两位数，拍一发五。”\n5.75–7秒，切妻子近景。她睁眼伸手并接到手机，丈夫放手，妻子拿稳：“真的？那得多买点！”末句说清。\n开场与人物参考 {{Node i-Lxe7y6YohG}}；手机点击构图参考 {{Node i-bmp0AfGJ75}}；手机里的唯一商品参考 {{Node i-UxCCNl4Bqw}}。豆沙紫蕾丝正面，波浪蕾丝腰缘、点纹和拼接、自然双腿口。手机展示保持好读的单张商品轮廓。品牌发音说明。草本初色读 cǎo běn chū sè，第一个字是草地的「草」，三声。四字连贯但各字清楚，品牌处放慢半拍，其他对白紧凑。说明不读出。",
+    "run": true,
+    "idempotencyKey": "aigc-1124-redo-062-wan3-v1",
+    "x": 2210,
+    "y": 1240
+  }
+}

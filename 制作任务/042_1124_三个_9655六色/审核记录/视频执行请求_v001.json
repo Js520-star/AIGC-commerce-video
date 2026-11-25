@@ -1,0 +1,240 @@
+{
+  "request": {
+    "projectId": "fafc182f37764b2e9398950733591809",
+    "model": "wanx3.0",
+    "name": "11.24 三个 9655 六色｜窗前放臂卡点",
+    "prompt": "5秒，9:16，固定窗边全身构图的真人服装电商六色短片。同一位成年模特、白短袖短上衣、长波浪发、白纱帘、落地窗、右后暖光与右下床边从头到尾一致。只有一次连续动作：开头双臂在头顶两侧成高V，随后双臂向外下降，经肩高横展、肩下斜展、髋外低位，最后双手自然停在大腿外侧，头从微仰回到平视，轻微微笑，双手空手、不碰裤腰、不复位、不再次举臂。身体站位稳定，腰头、前片和腿口清楚。五次硬切只换商品颜色，动作相位沿切点自然接续；每段完整保持一种同款实物颜色。段落依次约0–0.83、0.83–1.67、1.67–2.50、2.50–3.33、3.33–4.17、4.17–5.00秒。无渐变、跳镜、闪白、数字、字幕、品牌角字、底部说明或包装。输出静音画面，后期逐色对英文六拍。\n{{Node i-ajoSFO6Kje}} 定高举开场、人物、衣服与机位。{{Node i-SgYqxNrs1P}} 定同一窗前双臂落下的终点。{{Node i-KeBNyNHe6M}} 定9655实物的上身比例与结构。实物连续宽腰头、腰下微弧接缝、不透明素面及原样低位弧形腿口。 依次六色：粉底肤 {{Node i-oKkT7zr2sA}}、暖绒粉 {{Node i-GCDbPMlXBS}}、优雅黑 {{Node i-rvCp0VOqZo}}、摩卡灰 {{Node i-7lJ27JJLMe}}、枫叶橙 {{Node i-MteMM68Rpx}}、安可拉红 {{Node i-O8ykG0sj7c}}。",
+    "intent": "reference",
+    "referenceImageNodes": [
+      "i-ajoSFO6Kje",
+      "i-SgYqxNrs1P",
+      "i-KeBNyNHe6M",
+      "i-oKkT7zr2sA",
+      "i-GCDbPMlXBS",
+      "i-rvCp0VOqZo",
+      "i-7lJ27JJLMe",
+      "i-MteMM68Rpx",
+      "i-O8ykG0sj7c"
+    ],
+    "params": {
+      "duration": 5,
+      "ratio": "9:16",
+      "resolution": "480P",
+      "enableSound": "off",
+      "extendPrompt": 0,
+      "count": 1
+    },
+    "run": true,
+    "idempotencyKey": "1124-three-9655-wan-v001",
+    "x": 1570,
+    "y": 2500
+  },
+  "ruleRead": {
+    "readAt": "2026-11-24T10:51:48.9817147+08:00",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "path": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "path": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "path": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "path": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "path": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "path": "公共规则/直接投视频接单_v001.md",
+        "sha256": "43c94866482f79356c1a7a05cbb65a1838fb5ca6b733e29cb169a7d7fc373ed5"
+      },
+      {
+        "path": "公共规则/多聊天协作_v003.md",
+        "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+      },
+      {
+        "path": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "path": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "path": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "path": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "path": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      },
+      {
+        "path": "产品档案/蕾丝款/产品说明_v004.md",
+        "sha256": "95897e2ba6c8d825ec34c92576a695551391b4a8cc75a74fd0fed07cd832b20f"
+      }
+    ]
+  },
+  "sourceSha256": "e790afa872826f897523f22b0f934baf1b5907c2c988ad43f3a9153e05923e59",
+  "keyframes": {
+    "id": "9655",
+    "arts": [
+      {
+        "role": "start",
+        "node": "i-ajoSFO6Kje",
+        "resource": "res_31ecaaa0017047bb8b33da3fb8cf730d",
+        "outcome": "SUCCEEDED",
+        "taskId": "20261124104903358067450"
+      },
+      {
+        "role": "end",
+        "node": "i-SgYqxNrs1P",
+        "resource": "res_08c592ecbfcd441799be911961141de8",
+        "outcome": "SUCCEEDED",
+        "taskId": "20261124104903608577450"
+      }
+    ],
+    "saved": [
+      {
+        "path": "制作任务/042_1124_三个_9655六色/关键帧/高举起点_v001.png",
+        "node": "i-ajoSFO6Kje",
+        "resource": "res_31ecaaa0017047bb8b33da3fb8cf730d",
+        "size": 4952834,
+        "sha256": "a1819a4e137d3478c9f7743561c538797df167453f8d465596384ebb001fbafe"
+      },
+      {
+        "path": "制作任务/042_1124_三个_9655六色/关键帧/落臂终点_v001.png",
+        "node": "i-SgYqxNrs1P",
+        "resource": "res_08c592ecbfcd441799be911961141de8",
+        "size": 4982056,
+        "sha256": "6230914a0d07a84f93a72cd33c3181e9d4a3ee2c4fabe8b3844f416a6ffd7817"
+      }
+    ],
+    "delivery": "ready"
+  },
+  "references": [
+    {
+      "key": "color1",
+      "label": "9655 实物 粉底肤",
+      "src": "产品档案/暖暖裤/产品图/六色单图/暖暖库六个颜色 (3).png",
+      "sku": "9655",
+      "out": "制作任务/029_1123_8_9655六色卡点/拉片分析/参考素材/color1.jpg",
+      "x": 730,
+      "y": 220,
+      "sourceSha256": "efca1ec1cfae1c7aa8e61cc87af375d3fda45b259a8761cf4cfe86193e4640e9",
+      "bytes": 284548,
+      "sha256": "f1377d686360950326ebb19f4b255a94fbed7e46dc31dbb1cb116dae1fcbac7f",
+      "node": "i-oKkT7zr2sA",
+      "resource": "res_1a7c8dc12562447682e3eced3b302f43",
+      "used": true
+    },
+    {
+      "key": "color2",
+      "label": "9655 实物 暖绒粉",
+      "src": "产品档案/暖暖裤/产品图/六色单图/暖暖库六个颜色 (6).png",
+      "sku": "9655",
+      "out": "制作任务/029_1123_8_9655六色卡点/拉片分析/参考素材/color2.jpg",
+      "x": 200,
+      "y": 685,
+      "sourceSha256": "afa4e50ce916a8d4ee6effa07a93dc93645c221bca78633cd022e486491944da",
+      "bytes": 267561,
+      "sha256": "afa110dc8665f51dcd31e18d6708db365c5ce3d1ce3845542efda2445963bf57",
+      "node": "i-GCDbPMlXBS",
+      "resource": "res_61a83a10f393463ca4b078f8c0fbce69",
+      "used": true
+    },
+    {
+      "key": "color3",
+      "label": "9655 实物 优雅黑",
+      "src": "产品档案/暖暖裤/产品图/六色单图/暖暖库六个颜色 (1).png",
+      "sku": "9655",
+      "out": "制作任务/029_1123_8_9655六色卡点/拉片分析/参考素材/color3.jpg",
+      "x": 465,
+      "y": 685,
+      "sourceSha256": "6b4eb1d84bcd71451244b6084576b2d2af6c1cb2c9bea4f8af5f934dc9a7e631",
+      "bytes": 185554,
+      "sha256": "ac5681c73dc9cfb8ff315c1af337bde4c9ac5e51e8f3b5e67c6ffcfa320bead2",
+      "node": "i-rvCp0VOqZo",
+      "resource": "res_7e8ad2616ff94347a3cb262dbcb3b873",
+      "used": true
+    },
+    {
+      "key": "color4",
+      "label": "9655 实物 摩卡灰",
+      "src": "产品档案/暖暖裤/产品图/六色单图/暖暖库六个颜色 (4).png",
+      "sku": "9655",
+      "out": "制作任务/029_1123_8_9655六色卡点/拉片分析/参考素材/color4.jpg",
+      "x": 730,
+      "y": 685,
+      "sourceSha256": "d5db59e2b994dacf7d4c7c6936479e749acdd4d0c4e6a0c08fd9c2544b153e30",
+      "bytes": 282984,
+      "sha256": "679a5e1ebfe6ae784d44922e5c645c27a4fef70d1ecf2b8df89a1aa3ad55e3b8",
+      "node": "i-7lJ27JJLMe",
+      "resource": "res_bab5ce5dcf6746fcbe004976ed26213a",
+      "used": true
+    },
+    {
+      "key": "color5",
+      "label": "9655 实物 枫叶橙",
+      "src": "产品档案/暖暖裤/产品图/六色单图/暖暖库六个颜色 (5).png",
+      "sku": "9655",
+      "out": "制作任务/029_1123_8_9655六色卡点/拉片分析/参考素材/color5.jpg",
+      "x": 200,
+      "y": 1150,
+      "sourceSha256": "9834511764cd3a2acb0bd2ef169ad84dc1324f16c6c29a80832e8d3e8cba1c47",
+      "bytes": 294253,
+      "sha256": "13882cc5b3fee026b941e8c66bd94844dba7455445d375974c1cbf2c075ca7c8",
+      "node": "i-MteMM68Rpx",
+      "resource": "res_b7f548d0348e49db87e02e19e0ff91d1",
+      "used": true
+    },
+    {
+      "key": "color6",
+      "label": "9655 实物 安可拉红",
+      "src": "产品档案/暖暖裤/产品图/六色单图/暖暖库六个颜色 (2).png",
+      "sku": "9655",
+      "out": "制作任务/029_1123_8_9655六色卡点/拉片分析/参考素材/color6.jpg",
+      "x": 465,
+      "y": 1150,
+      "sourceSha256": "6f44afcf03df1011ba16e0dd356bca64dd2b3d7c10c3843bdefce7c82bbcd10b",
+      "bytes": 269108,
+      "sha256": "d1d2e3a34af1119c4560458bfcf75c1e6a224fa9ddf68f631b3cf611b10f7464",
+      "node": "i-O8ykG0sj7c",
+      "resource": "res_02519271801c4b61a9e5177ef0f7b1b4",
+      "used": true
+    },
+    {
+      "key": "shape",
+      "label": "9655 真实正面穿着结构",
+      "src": "产品档案/暖暖裤/建模图/假模实拍/暖暖裤 实拍 (6).jpg",
+      "sku": "9655",
+      "out": "制作任务/029_1123_8_9655六色卡点/拉片分析/参考素材/shape.jpg",
+      "x": 730,
+      "y": 1150,
+      "sourceSha256": "94366a8ac1c04a6bcb3ac89520c210e0df50f6c773b2b67d974eedf44f5d943f",
+      "bytes": 262808,
+      "sha256": "2a3b1cfab43ab71b69a609cb270e62cee239de2cb56d81078383f68b7c11a1ea",
+      "node": "i-KeBNyNHe6M",
+      "resource": "res_6228bd2e0496416ab5ffc1426d57dad1",
+      "used": true
+    }
+  ],
+  "rawVideoUploaded": false,
+  "sourceAudioUploaded": false,
+  "postPlan": "臂位连贯、六色独立后按0.60秒一卡调整，另将本地英文一至六的短数与五个切点对齐。"
+}

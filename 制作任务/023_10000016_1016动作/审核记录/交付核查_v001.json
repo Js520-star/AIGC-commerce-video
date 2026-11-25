@@ -1,0 +1,51 @@
+{
+  "path": "制作任务/023_10000016_1016动作/成片/10000016_1016浅粉_保留原声_v001.mp4",
+  "source": {
+    "path": "制作任务/023_10000016_1016动作/成片/10000016_1016浅粉_保留原声_v001.mp4",
+    "bytes": 3726956,
+    "sha256": "545c58f2da7f81c767e37a286ebbdebd8234a80df584f1525d834661ad07f38f",
+    "duration_seconds": 6,
+    "fps": 30,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "containerDuration": 6.013991,
+  "videoFrameHash": "SHA256=53ee101832e2b80dbfa3a740dfe04730079ef001488922347e99d501ad25cb85",
+  "sourceVideoFrameHash": "SHA256=53ee101832e2b80dbfa3a740dfe04730079ef001488922347e99d501ad25cb85",
+  "audioPcmHashFirst6s": "SHA256=fd8cb570fb00d8a0840ed48b13921ff70aa97339504cd1ad26f95448f2c9653e",
+  "sourceAudioPcmHashFirst6s": "SHA256=fd8cb570fb00d8a0840ed48b13921ff70aa97339504cd1ad26f95448f2c9653e",
+  "fullDecode": {
+    "status": "passed",
+    "video_frames": 180,
+    "audio_streams": 1
+  },
+  "raw": {
+    "path": "制作任务/023_10000016_1016动作/成片/10000016_1016浅粉_Wan3原出_v001.mp4",
+    "sha256": "7f4e9b4078708550aacae2995902718e41cd861d2c69daf133018beed9f80bfd",
+    "bytes": 3678354
+  },
+  "visual": {
+    "reviewedSourceSheets": 8,
+    "reviewedGeneratedFrames": 50,
+    "cut": 2.6,
+    "shot1": "白裤两侧实际随手移动；镜头右侧手松开白裤扫腰，镜头左侧手一直抓外裤",
+    "shot2": "侧身回正后，镜头右侧手捏住浅粉腰头，拉出可见位移并回弹，外装未被误拉；成片约5.47–5.57秒之间回弹，较原片约5.60–5.67秒略早",
+    "wardrobe": "两段为同一浅粉1016；可见宽腰头、斜拼、高开叉包边和正面圆标；背面未完整展示",
+    "overlays": "抽查帧未见原浮字、新字幕或角标"
+  },
+  "sourceAudioAsr": "想看谁穿就艾特谁来穿他",
+  "listening": "未独立人工听辨；用解码音频哈希核对前6秒原声，音频未重新生成或改词。",
+  "platform": {
+    "projectId": "30f3d42e8182441297ee1a2a6766b4a5",
+    "taskId": "20261122142603452707450",
+    "nodeId": "v-XZxZuBUe0d",
+    "resourceIds": [
+      "res_d4e2e6fe66c742d2946a4ef262f3eaa8"
+    ]
+  }
+}

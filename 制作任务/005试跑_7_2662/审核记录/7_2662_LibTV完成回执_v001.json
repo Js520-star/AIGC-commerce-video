@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-19",
+  "projectId": "e80862cebe3d4be699c12f1f8489d953",
+  "taskId": "20261119124003892737450",
+  "nodeId": "v-NoWnbWfSVC",
+  "resourceId": "res_fe7a0470fff5420ca4c30e756b021f66",
+  "idempotencyKey": "commerce-005-7-2662-wan3-18s-v001",
+  "status": "completed",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 18,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  },
+  "result": {
+    "nodeId": "v-NoWnbWfSVC",
+    "name": "005_7_2662墨韵黑_Wan3_18秒_480P_v001",
+    "kind": "video",
+    "resourceIds": [
+      "res_fe7a0470fff5420ca4c30e756b021f66"
+    ],
+    "accessStatus": "available",
+    "audioTrackStatus": "unknown",
+    "durationSeconds": 18.019
+  },
+  "delivery": {
+    "status": "ready",
+    "filename": "7_2662墨韵黑_Wan3_18秒_v001.mp4",
+    "bytes": 13068919,
+    "resourceId": "res_fe7a0470fff5420ca4c30e756b021f66",
+    "sourceIdentity": "sha256-11e02b2cf16af6f57b3b5c4543e549ec5ba3fb665a1d50482706a088b1ea8b53",
+    "hashEvidence": "media-bytes-not-read"
+  },
+  "downloadedTo": "C:/AIGC带货视频复刻/制作任务/005试跑_7_2662/生成视频/7_2662墨韵黑_Wan3_18秒_v001.mp4",
+  "sourceVideoUploaded": false
+}

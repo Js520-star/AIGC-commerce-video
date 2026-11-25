@@ -1,0 +1,87 @@
+{
+  "request": {
+    "projectId": "e80862cebe3d4be699c12f1f8489d953",
+    "name": "22_333_2662_原片动作_六色无字幕_4秒_v002",
+    "model": "wanx3.0",
+    "intent": "reference",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 4,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": 0
+    },
+    "prompt": "4秒，9:16竖屏，固定正面机位，2662六色卡点。动作以 {{Node v-zlQbHEuUFM}} 的对应六段为准，跟随原片每段双臂斜向外摆、自然回落，跟随躯干重心和膝部细小变化。双手始终空着。各段复刻自己的起势、摆幅、速度和动作终点，切到下一段时按参考硬切复位。固定木门和机位，人物和手臂在段内连续运动。\n\n{{Node i-u8IyqYpuBt}} 只负责成年模特外观、白色圆领短袖、棕色竖纹木门以及颈下到膝下的画幅。脸始终画外。原片视频负责动作和剪辑节奏，画面中的商品整体换为所给实物。0–0.67秒安克拉红 {{Node i-jO9IOH6FH1}}，0.67–1.33秒豆沙紫 {{Node i-XtVm3PkIT6}}，1.33–2.00秒奶霜白 {{Node i-EMZ1mPejIu}}，2.00–2.67秒墨韵黑 {{Node i-FyIe7bwMbT}}，2.67–3.33秒燕麦肤 {{Node i-If4lNv6ZXv}}，3.33–4.00秒雾屿灰 {{Node i-hRPGiAchak}}。六色各出现一次，五处清楚硬切。穿着参考 {{Node i-kRIMmcQ8Vz}} 仅约束版型。六色同一条2662版型，保留波点柔纱、蕾丝腰边、前片拼接和腿口花边，按各色实物的面料层次与腰头印花，保持正常遮盖。\n\n成年女声画外音随六拍各说一个色名：“安克拉红，豆沙紫，奶霜白，墨韵黑，燕麦肤，雾屿灰。” 轻快连贯，末字完整，伴随低音量轻拍。色名只出现在音轨。画面从头到尾都保持纯净，膝盖和画面下缘绝对无字幕、无色名字卡、无数字串、无时间码、无其他文字角标或浮字。画面无原款压花叶纹、色彩渐变、假模、包装、运镜和叠化。",
+    "referenceImageNodes": [
+      "i-u8IyqYpuBt",
+      "i-jO9IOH6FH1",
+      "i-XtVm3PkIT6",
+      "i-EMZ1mPejIu",
+      "i-FyIe7bwMbT",
+      "i-If4lNv6ZXv",
+      "i-hRPGiAchak",
+      "i-kRIMmcQ8Vz"
+    ],
+    "referenceVideoNodes": [
+      "v-zlQbHEuUFM"
+    ],
+    "run": true,
+    "idempotencyKey": "task333-2662-six-motion-no-captions-wan-v2",
+    "x": 2920,
+    "y": 2480
+  },
+  "authorization": "用户已认可9655动作并明确保留9655，要求接着给1016和2662各做六色。前序已经明确授权上传动作参考及按款制作。",
+  "assets": [
+    {
+      "key": "motion2662",
+      "projectId": "e80862cebe3d4be699c12f1f8489d953",
+      "status": "completed",
+      "nodeId": "v-zlQbHEuUFM",
+      "resourceId": "res_3e43ab299e5d45a3973ade03ad7cf365",
+      "path": "制作任务/021_333_1016卡点/拉片分析/333_六段原片动作_4秒去字静音参考_v001.mp4",
+      "sha256": "be223ec9ec69f5f7cb0d1f89e6119450d74fd3617fd80f447bbf11b31ed85371",
+      "errorCode": null
+    },
+    {
+      "key": "2662_9",
+      "projectId": "e80862cebe3d4be699c12f1f8489d953",
+      "status": "completed",
+      "nodeId": "i-If4lNv6ZXv",
+      "resourceId": "res_3d1e3ccd80964ed8aa626d3deb03b68e",
+      "path": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (9).png",
+      "sha256": "6e827301b40cd8d3d699e6627a0733549a7969d2da36336e5e7aca1f5ada36c4",
+      "errorCode": null
+    },
+    {
+      "key": "2662_12",
+      "projectId": "e80862cebe3d4be699c12f1f8489d953",
+      "status": "completed",
+      "nodeId": "i-hRPGiAchak",
+      "resourceId": "res_5baab770b0a543a69d52d09d4b848443",
+      "path": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (12).png",
+      "sha256": "bbb388cdb99ae1b918d22b01f61468456f340240c39267c17ed4cdf557805e13",
+      "errorCode": null
+    }
+  ],
+  "referenceAudioConnected": false,
+  "guide": {
+    "path": "制作任务/021_333_1016卡点/拉片分析/333_六段原片动作_4秒去字静音参考_v001.mp4",
+    "bytes": 968100,
+    "sha1": "d6e092c5a9c50146229c7e4eac1a8f46d4bce2e6",
+    "sha256": "be223ec9ec69f5f7cb0d1f89e6119450d74fd3617fd80f447bbf11b31ed85371",
+    "duration": 4,
+    "frames": 120,
+    "layers": 1,
+    "audio": false,
+    "verifiedRepeatFrames": true
+  },
+  "expectedColors": [
+    "安克拉红",
+    "豆沙紫",
+    "奶霜白",
+    "墨韵黑",
+    "燕麦肤",
+    "雾屿灰"
+  ]
+}

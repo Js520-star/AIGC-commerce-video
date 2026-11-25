@@ -1,0 +1,39 @@
+{
+  "engine": "Local GrowASR v2 ONNX CPU / existing 80 log-Mel approximation / greedy CTC",
+  "text": "想看谁穿就艾特谁来穿他",
+  "tokens": [
+    "想",
+    "看",
+    "谁",
+    "穿",
+    "就",
+    "艾",
+    "特",
+    "谁",
+    "来",
+    "穿",
+    "他"
+  ],
+  "tokenIds": [
+    2945,
+    4876,
+    6464,
+    5145,
+    2497,
+    5769,
+    4466,
+    6464,
+    3542,
+    5145,
+    1125
+  ],
+  "sourceFeatures": {
+    "frames": 602,
+    "bins": 80,
+    "sample_rate": 16000,
+    "audio_seconds": 6.0371875,
+    "implementation": "NumPy Kaldi-style, unverified approximation",
+    "rms_dbfs": -8.215086164514533
+  },
+  "limitations": "机器转写，仅识别可能的语音；输出空或不可靠不能证明无语音，未完成人工听辨。"
+}

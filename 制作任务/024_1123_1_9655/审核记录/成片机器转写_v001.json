@@ -1,0 +1,227 @@
+{
+  "engine": "Local GrowASR ONNX / CTC",
+  "text": "哪个女人不想内裤穿着舒服那指定得选对款哎你看我买的这条草本出色暖暖裤宽腰头腿口还包了边现在啊你去看看到手多少钱",
+  "tokens": [
+    {
+      "token": "哪",
+      "time": 0.16
+    },
+    {
+      "token": "个",
+      "time": 0.32
+    },
+    {
+      "token": "女",
+      "time": 0.48
+    },
+    {
+      "token": "人",
+      "time": 0.64
+    },
+    {
+      "token": "不",
+      "time": 0.8
+    },
+    {
+      "token": "想",
+      "time": 0.96
+    },
+    {
+      "token": "内",
+      "time": 1.12
+    },
+    {
+      "token": "裤",
+      "time": 1.28
+    },
+    {
+      "token": "穿",
+      "time": 1.44
+    },
+    {
+      "token": "着",
+      "time": 1.6
+    },
+    {
+      "token": "舒",
+      "time": 1.8
+    },
+    {
+      "token": "服",
+      "time": 1.96
+    },
+    {
+      "token": "那",
+      "time": 2.28
+    },
+    {
+      "token": "指",
+      "time": 2.48
+    },
+    {
+      "token": "定",
+      "time": 2.64
+    },
+    {
+      "token": "得",
+      "time": 2.8
+    },
+    {
+      "token": "选",
+      "time": 3.0
+    },
+    {
+      "token": "对",
+      "time": 3.2
+    },
+    {
+      "token": "款",
+      "time": 3.4
+    },
+    {
+      "token": "哎",
+      "time": 3.88
+    },
+    {
+      "token": "你",
+      "time": 4.32
+    },
+    {
+      "token": "看",
+      "time": 4.48
+    },
+    {
+      "token": "我",
+      "time": 4.6
+    },
+    {
+      "token": "买",
+      "time": 4.76
+    },
+    {
+      "token": "的",
+      "time": 4.92
+    },
+    {
+      "token": "这",
+      "time": 5.04
+    },
+    {
+      "token": "条",
+      "time": 5.2
+    },
+    {
+      "token": "草",
+      "time": 5.56
+    },
+    {
+      "token": "本",
+      "time": 5.8
+    },
+    {
+      "token": "出",
+      "time": 6.04
+    },
+    {
+      "token": "色",
+      "time": 6.2
+    },
+    {
+      "token": "暖",
+      "time": 6.44
+    },
+    {
+      "token": "暖",
+      "time": 6.64
+    },
+    {
+      "token": "裤",
+      "time": 6.88
+    },
+    {
+      "token": "宽",
+      "time": 7.44
+    },
+    {
+      "token": "腰",
+      "time": 7.68
+    },
+    {
+      "token": "头",
+      "time": 7.88
+    },
+    {
+      "token": "腿",
+      "time": 8.28
+    },
+    {
+      "token": "口",
+      "time": 8.48
+    },
+    {
+      "token": "还",
+      "time": 8.68
+    },
+    {
+      "token": "包",
+      "time": 8.84
+    },
+    {
+      "token": "了",
+      "time": 9.0
+    },
+    {
+      "token": "边",
+      "time": 9.16
+    },
+    {
+      "token": "现",
+      "time": 9.64
+    },
+    {
+      "token": "在",
+      "time": 9.84
+    },
+    {
+      "token": "啊",
+      "time": 10.0
+    },
+    {
+      "token": "你",
+      "time": 10.2
+    },
+    {
+      "token": "去",
+      "time": 10.32
+    },
+    {
+      "token": "看",
+      "time": 10.48
+    },
+    {
+      "token": "看",
+      "time": 10.68
+    },
+    {
+      "token": "到",
+      "time": 11.04
+    },
+    {
+      "token": "手",
+      "time": 11.2
+    },
+    {
+      "token": "多",
+      "time": 11.4
+    },
+    {
+      "token": "少",
+      "time": 11.52
+    },
+    {
+      "token": "钱",
+      "time": 11.68
+    }
+  ],
+  "humanListening": false
+}

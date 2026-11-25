@@ -1,0 +1,73 @@
+{
+  "status": "v001已生成下载、已自检，待用户观看",
+  "sourceSha256": "0625c5afca2dfad48248c3703c6a196fb8e26bf331c3f58d8281a027603a7217",
+  "authorization": "用户确认1016没毛病，明确授权9655补跑开场并要求节奏稍快。",
+  "newOpening": {
+    "taskId": "20261123094703887957450",
+    "sku": "9655",
+    "key": "open",
+    "node": "i-tGKKDvCccP",
+    "resource": "res_ceb7fd806c4b4775b4352feacd35fc1e",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123_1_9655\\关键帧\\9655_开场_关键帧_v002.png",
+    "bytes": 4987469,
+    "sha256": "169061628c1488159eb5f2000e244d85b6a866f164a63da9b505af25945df29f"
+  },
+  "generation": {
+    "projectId": "e5edebbad4804241952f124e793339e0",
+    "nodeId": "v-eqVbo6G7Za",
+    "taskId": "20261123095203172737450",
+    "resourceId": "res_ae1d38dc391c4db58f12925440da0521",
+    "idempotencyKey": "aigc-1123-9655-trunk-wan3-12s-v001"
+  },
+  "video": {
+    "source": {
+      "path": "制作任务/024_1123_1_9655/生成视频/9655_安可拉红_快节奏口播_Wan3_12秒_v001.mp4",
+      "bytes": 2119957,
+      "sha256": "f2de14afa94fd90b43acafdb0fbe119ea5800daad104bb45097ecd46e2cf76f0",
+      "duration_seconds": 12,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 360,
+      "audio_streams": 1
+    },
+    "scene": [],
+    "sheets": [
+      "制作任务/024_1123_1_9655/审核记录/成片证据帧_v001/contact_01.jpg",
+      "制作任务/024_1123_1_9655/审核记录/成片证据帧_v001/contact_02.jpg",
+      "制作任务/024_1123_1_9655/审核记录/成片证据帧_v001/contact_03.jpg",
+      "制作任务/024_1123_1_9655/审核记录/成片证据帧_v001/contact_04.jpg"
+    ]
+  },
+  "visual": {
+    "framesViewed": 33,
+    "action": "开始双手持两封袋，停在掀开的尾箱边，约4.2–4.9秒右手放下一袋；约6.1–6.5秒开袋探入，6.8–7.2秒看到安可拉红商品从袋里取出，约7.6秒空袋入尾箱，8.0–8.8秒两手展开并正面展示至尾。",
+    "product": "开场与拆包可见草本初色白袋。手持单件安可拉红、宽腰头和两腿口包边可见，展示结构与参考一致。",
+    "overlays": "未发现旧品牌广告叠字和新增口播字幕。"
+  },
+  "pace": {
+    "duration": 12,
+    "comparisonTo1016": "短1秒，累计时长收紧。取物和展开步骤在生成中完整，开袋的实际落点比提示词偏后。"
+  },
+  "asr": {
+    "actual": "哪个女人不想内裤穿着舒服那指定得选对款哎你看我买的这条草本出色暖暖裤宽腰头腿口还包了边现在啊你去看看到手多少钱",
+    "lastToken": {
+      "token": "钱",
+      "time": 11.68
+    },
+    "brand": "机器识别为草本出色；出和初为同音字，未做人工听辨。",
+    "humanListening": false
+  },
+  "userAcceptance": "待观看",
+  "newVideoGenerations": 1,
+  "referenceVideoConnected": false,
+  "referenceAudioConnected": false
+}

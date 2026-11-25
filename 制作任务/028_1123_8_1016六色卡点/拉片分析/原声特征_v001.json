@@ -1,0 +1,8 @@
+{
+  "frames": 469,
+  "bins": 80,
+  "sample_rate": 16000,
+  "audio_seconds": 4.7136875,
+  "implementation": "NumPy Kaldi-style, unverified approximation",
+  "rms_dbfs": -7.9724889035552335
+}

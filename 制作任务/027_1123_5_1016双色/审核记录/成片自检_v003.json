@@ -1,0 +1,33 @@
+{
+  "sku": "1016",
+  "version": "v003",
+  "trigger": "用户要求无字幕，再抽一次",
+  "platform": {
+    "projectId": "1ffb5b50cef84132bc89b3b7eab4a7fe",
+    "taskId": "20261123113403625147450",
+    "nodeId": "v-AstJxvPBLD",
+    "resourceId": "res_9f63a940f76c44e794bb3cb72e0a5f2b",
+    "idempotencyKey": "aigc-1123-5-1016-two-scenes-no-captions-wan3-v003",
+    "additionalWanRuns": 1,
+    "deliveryOperation": "wop_5b8e7f0421b7a4bfa9fea42fa2423af75fae69b30858c26688a947e6123bc586"
+  },
+  "file": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\027_1123_5_1016双色\\生成视频\\1016_卧室镜前双色_4秒静音_无字幕重抽_v003.mp4",
+    "bytes": 509766,
+    "sha256": "c72507ef878a45844a2396716a062b0907cc79d90366854412f2fa5e95e8e6d3",
+    "width": 480,
+    "height": 854,
+    "fps": 30,
+    "seconds": 4,
+    "decodedFrames": 120,
+    "audioStreams": 0
+  },
+  "checks": {
+    "scope": "120帧连续联系表全部查看，另以480×854复核首帧、衣摆松手后、镜前转动和尾帧。",
+    "captions": "无可见原片字幕、字卡、时间字、竖排说明及底部字幕。左上角保留平台AI生成标识。",
+    "action": "卧室两手持衣摆下放松手，第48帧（1.6秒）硬切到镜前；镜前由侧对镜换重心并回到正对镜。",
+    "product": "卧室独立深灰腰边在松手后仍可见；镜前浅灰腰边和白外裤皮带分开，背面未见圆标，镜中正面有正面标识。",
+    "limit": "镜前画面底部袜鞋附近有轻微拉伸，部分镜台附近可见竖向纹理；原因未单独验证。"
+  },
+  "acceptance": "待用户验收"
+}

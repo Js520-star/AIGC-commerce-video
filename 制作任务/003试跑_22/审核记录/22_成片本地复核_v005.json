@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-18",
+  "projectId": "6788b83a7c1a4da89ec8a8442e92103c",
+  "spaceId": 16333122,
+  "nodeId": "v-WcNHZdukgt",
+  "taskId": "20261118153903858697450",
+  "resourceId": "res_3454974bcfd54af59c52aa22b9b7f6b6",
+  "idempotencyKey": "commerce-003-22-wan3-13s-v005-c47619436c5ef1e0",
+  "status": "completed_downloaded_awaiting_user_review",
+  "settings": {
+    "duration": 13,
+    "resolution": "480P",
+    "ratio": "9:16",
+    "enableSound": "on",
+    "count": 1
+  },
+  "referenceImageNodes": [
+    "i-1XyT1WHnv0"
+  ],
+  "referenceVideoNodes": [],
+  "newUploads": 0,
+  "delivery": {
+    "path": "制作任务/003试跑_22/生成视频/22_蕾丝款_Wan3_13秒_v005.mp4",
+    "source": "resource-permanent-original",
+    "bytes": 6734655,
+    "sha256": "097269e81b91081a80534b2a1078395c6e4152346fb7a8934d6aae42ca3df078",
+    "serviceClaimsWatermark": false
+  },
+  "localChecks": {
+    "source": {
+      "path": "制作任务/003试跑_22/生成视频/22_蕾丝款_Wan3_13秒_v005.mp4",
+      "bytes": 6734655,
+      "sha256": "097269e81b91081a80534b2a1078395c6e4152346fb7a8934d6aae42ca3df078",
+      "duration_seconds": 13.0,
+      "fps": 30.0,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "containerSeconds": 13.026009,
+    "decode": {
+      "status": "passed",
+      "video_frames": 390,
+      "audio_streams": 1
+    },
+    "extractedFrames": 53,
+    "actuallyViewedFrames": 53,
+    "actuallyViewedSheets": 6,
+    "sceneCandidates": [
+      2.933333,
+      4.3,
+      5.966667,
+      7.266667,
+      10.933333
+    ],
+    "subtitlesAndWatermark": "已查看53帧未见字幕、营销浮字或明显水印；非全390帧OCR",
+    "motion": "保留六镜头顺序、男主从靠肩到坐起；男主深色手机开场可见，末段从下方画外抬入，完整抓取点未全部展示"
+  },
+  "audioReview": {
+    "engine": "Local GrowASR v2 ONNX CPU / NumPy Kaldi-style / greedy CTC",
+    "machineRawFile": "审核记录/22_机器转写_v005.json",
+    "machineRawText": "我草本出色的蕾丝内裤要换新的了你给我买了吗这次换季不够穿了买了跟之前一样一百多赶紧退了草本出色直播间以前三位数现在两位数拍一发五啊这么划算我现在就下单",
+    "modelScore": [
+      0.9536371827125549
+    ],
+    "sameWordRecognized": true,
+    "oldPriceLineRaw": "买了跟之前一样一百多",
+    "original12SecondUserConfirmedOmission": "一样",
+    "remainingConcern": "女方“啊，赶紧退了”的句首“啊”机器未识别，待听辨；男方“啊，这么划算”本次有识别",
+    "brandHomophone": "原始机器写草本出色，不能据文字判定同音发音错误",
+    "lastToken": {
+      "token": "单",
+      "timeSeconds": 12.81
+    },
+    "independentListening": false,
+    "allDialogueAccepted": false
+  },
+  "furtherGenerationAuthorized": false
+}

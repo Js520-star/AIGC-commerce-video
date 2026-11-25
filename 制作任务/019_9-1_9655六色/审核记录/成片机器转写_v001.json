@@ -1,0 +1,96 @@
+{
+  "engine": "Local GrowASR ONNX CPU / approximate NumPy features / greedy CTC",
+  "text": "今天穿明天穿后天穿大后天穿再换一色每天换着穿",
+  "tokens": [
+    {
+      "token": "今",
+      "time": 0.12
+    },
+    {
+      "token": "天",
+      "time": 0.28
+    },
+    {
+      "token": "穿",
+      "time": 0.52
+    },
+    {
+      "token": "明",
+      "time": 1.04
+    },
+    {
+      "token": "天",
+      "time": 1.2
+    },
+    {
+      "token": "穿",
+      "time": 1.4
+    },
+    {
+      "token": "后",
+      "time": 1.92
+    },
+    {
+      "token": "天",
+      "time": 2.12
+    },
+    {
+      "token": "穿",
+      "time": 2.32
+    },
+    {
+      "token": "大",
+      "time": 2.76
+    },
+    {
+      "token": "后",
+      "time": 2.96
+    },
+    {
+      "token": "天",
+      "time": 3.16
+    },
+    {
+      "token": "穿",
+      "time": 3.36
+    },
+    {
+      "token": "再",
+      "time": 3.8
+    },
+    {
+      "token": "换",
+      "time": 4
+    },
+    {
+      "token": "一",
+      "time": 4.16
+    },
+    {
+      "token": "色",
+      "time": 4.32
+    },
+    {
+      "token": "每",
+      "time": 4.72
+    },
+    {
+      "token": "天",
+      "time": 4.88
+    },
+    {
+      "token": "换",
+      "time": 5.08
+    },
+    {
+      "token": "着",
+      "time": 5.24
+    },
+    {
+      "token": "穿",
+      "time": 5.44
+    }
+  ],
+  "outputFrames": 151,
+  "humanListening": false
+}

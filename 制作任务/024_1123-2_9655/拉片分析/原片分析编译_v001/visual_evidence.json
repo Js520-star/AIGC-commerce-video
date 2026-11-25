@@ -1,0 +1,82 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "门口左手提袋，右手触柱，手里没有商品。",
+    "caption_en": "At the shop entrance her left hand carries the bag, her right touches the pillar, and neither hand holds a product.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123-2_9655\\拉片分析\\原片分析编译_v001\\evidence_frames\\E01_000000.000s.jpg",
+    "sha256": "0bf2b73c4a57dd689d9cba367e2e040aff52488f99a7cba16e0af30c42a0831b"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S01",
+    "timestamp": 2.5,
+    "role": "action",
+    "caption_zh": "左手控袋，右手伸到袋口内。",
+    "caption_en": "The left hand controls the bag as the right reaches inside.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123-2_9655\\拉片分析\\原片分析编译_v001\\evidence_frames\\E02_000002.500s.jpg",
+    "sha256": "aa9416ff2764d9ba16d2791822218cda46b82522696dfef7bb4a7988bf12c893"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S01",
+    "timestamp": 3.7,
+    "role": "reveal",
+    "caption_zh": "右手已举起商品，左手靠近承托。",
+    "caption_en": "The right hand holds the retrieved item up while the left moves in to support it.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123-2_9655\\拉片分析\\原片分析编译_v001\\evidence_frames\\E03_000003.700s.jpg",
+    "sha256": "5df6d2ca51db45230e741a5ad32ca9607f2624b4fd434021cc6a0d6650ba98b9"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S01",
+    "timestamp": 9.7,
+    "role": "detail",
+    "caption_zh": "商品近景持续面向镜头。",
+    "caption_en": "The displayed product faces the camera in close-up.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123-2_9655\\拉片分析\\原片分析编译_v001\\evidence_frames\\E04_000009.700s.jpg",
+    "sha256": "cfb530e9474ded20d44d35771027076fe6a5b69635d7f6f1c4f6f77a48bdbef0"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S02",
+    "timestamp": 9.9,
+    "role": "opening",
+    "caption_zh": "切到店内正对镜头，手低位，商品不在胸前。",
+    "caption_en": "The shop-interior shot starts with her front-facing, hands low, and the product absent from chest height.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123-2_9655\\拉片分析\\原片分析编译_v001\\evidence_frames\\E05_000009.900s.jpg",
+    "sha256": "89348c87bb3dd92ffd343589b51edf00ec09735a559c34ef9c3f125dc69b27da"
+  },
+  {
+    "id": "E06",
+    "shot_id": "S02",
+    "timestamp": 14.3,
+    "role": "action",
+    "caption_zh": "双手从画框下方开始举货。",
+    "caption_en": "Both hands begin lifting the item into view from below.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123-2_9655\\拉片分析\\原片分析编译_v001\\evidence_frames\\E06_000014.300s.jpg",
+    "sha256": "4612a15e70b9e37c0748e2c997c3cca8725bc28ffbb418e9ae3124ed7045ab69"
+  },
+  {
+    "id": "E07",
+    "shot_id": "S02",
+    "timestamp": 14.9,
+    "role": "reveal",
+    "caption_zh": "商品正面展开到胸前。",
+    "caption_en": "The item is fully displayed front-facing at chest height.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123-2_9655\\拉片分析\\原片分析编译_v001\\evidence_frames\\E07_000014.900s.jpg",
+    "sha256": "c4ae95c1a7f009cc436ad84e9e4bdf18682991a4f16299c5048ad04a2e65c650"
+  },
+  {
+    "id": "E08",
+    "shot_id": "S02",
+    "timestamp": 17.633333,
+    "role": "ending",
+    "caption_zh": "正面完整双手展示，末句结束。",
+    "caption_en": "The shot ends with the complete front held in both hands.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123-2_9655\\拉片分析\\原片分析编译_v001\\evidence_frames\\E08_000017.633s.jpg",
+    "sha256": "bc916c9deceda50683074506a329318b4c288e82c9e6b47fe7885d1671815f17"
+  }
+]

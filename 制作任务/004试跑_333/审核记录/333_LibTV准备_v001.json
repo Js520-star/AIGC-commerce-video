@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-18",
+  "authorization": "用户先确认开场图“这个没问题”，再确认对白与视频提示词“没问题”",
+  "status": "preparing",
+  "createProject": {
+    "name": "AIGC带货视频复刻｜004试跑333·蕾丝款后备厢",
+    "description": "已审核开场v002与9句82字口播。16秒 Wan3.0 480P 9:16有声，1条。引用新版开场、燕麦肤商品、共用包装3张图片；不上传原视频。",
+    "idempotencyKey": "commerce-004-333-project-v001-f686bafcddd5d623",
+    "openInBrowser": false,
+    "teamId": 0
+  },
+  "referenceVideoPlanned": false,
+  "refs": [
+    {
+      "role": "人物场景",
+      "file": "制作任务/004试跑_333/关键帧/333_四袋开场_v002.png",
+      "bytes": 2596147,
+      "sha256": "f686bafcddd5d623438fb5f5e714383c60d050dba437f67e2d796155dcb5a393"
+    },
+    {
+      "role": "真实商品",
+      "file": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (9).png",
+      "bytes": 519440,
+      "sha256": "6e827301b40cd8d3d699e6627a0733549a7969d2da36336e5e7aca1f5ada36c4"
+    },
+    {
+      "role": "真实包装",
+      "file": "公共规则/公共参考/包装图/三个产品产品白底图.png",
+      "bytes": 114542,
+      "sha256": "126903bcb13a3f8d7500d27c417f707c63908d86ba09e9ce44529b6fc55c7817"
+    }
+  ]
+}

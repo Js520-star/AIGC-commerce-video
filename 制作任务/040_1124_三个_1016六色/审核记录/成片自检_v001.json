@@ -1,0 +1,203 @@
+{
+  "product": "1016",
+  "source": {
+    "path": "制作任务/040_1124_三个_1016六色/原始素材/三个.mp4",
+    "bytes": 2819115,
+    "sha256": "e790afa872826f897523f22b0f934baf1b5907c2c988ad43f3a9153e05923e59",
+    "duration_seconds": 2.333333,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "rawVideoUploaded": false,
+  "sourceAudioUploaded": false,
+  "execution": {
+    "request": "视频执行请求_v001.json",
+    "projectId": "76bc99fddf274bf6ac45effb0783c052",
+    "raw": {
+      "id": "1016",
+      "nodeId": "v-Ixx5YdICeg",
+      "taskId": "20261124105403051077450",
+      "resourceId": "res_a87db012cf3b48ea9f4f0fe70aebc3ae",
+      "outcome": "SUCCEEDED",
+      "readiness": "TERMINAL_READY",
+      "path": "制作任务/040_1124_三个_1016六色/生成视频/1016_窗前六色_Wan3直出_v001.mp4",
+      "frames": "制作任务/040_1124_三个_1016六色/审核记录/直出证据帧_v001",
+      "source": {
+        "path": "制作任务/040_1124_三个_1016六色/生成视频/1016_窗前六色_Wan3直出_v001.mp4",
+        "bytes": 518591,
+        "sha256": "bcce028780fbdbeafceee61ca3913c50340373b4220e91575db4526ea2b97b1c",
+        "duration_seconds": 5,
+        "fps": 30,
+        "width": 480,
+        "height": 854,
+        "video_codec": "h264",
+        "has_audio": false,
+        "audio_codecs": []
+      },
+      "decode": {
+        "status": "passed",
+        "video_frames": 150,
+        "audio_streams": 0
+      },
+      "sampling": {
+        "interval_seconds": 0.2,
+        "scene_threshold": 0.3,
+        "scene_candidates_seconds": [
+          3.3,
+          4.1
+        ],
+        "dense_windows_seconds": [],
+        "dense_interval_seconds": 0.25
+      },
+      "deliverySource": "watermark-service-result",
+      "derivation": {
+        "kind": "watermark",
+        "operationId": "wop_28ddd7f236fe369d98aeccef0922ee6292cc69054786d0fbe46b948783164cc6",
+        "watermark": true,
+        "communityWatermark": false
+      }
+    },
+    "keyframes": {
+      "id": "1016",
+      "arts": [
+        {
+          "role": "start",
+          "node": "i-2QDAHITrD7",
+          "resource": "res_ee6723e6cc324c9a90077a0c9176973e",
+          "outcome": "SUCCEEDED",
+          "taskId": "20261124104903493457450"
+        },
+        {
+          "role": "end",
+          "node": "i-CzJUGbLu4B",
+          "resource": "res_f2fbdc26864d485098dc9dd2674032bb",
+          "outcome": "SUCCEEDED",
+          "taskId": "20261124104903068607450"
+        }
+      ],
+      "saved": [
+        {
+          "path": "制作任务/040_1124_三个_1016六色/关键帧/高举起点_v001.png",
+          "node": "i-2QDAHITrD7",
+          "resource": "res_ee6723e6cc324c9a90077a0c9176973e",
+          "size": 5031817,
+          "sha256": "e85e209c38b5df221a1e24b617f9978fb6def9b1499a15dc4355bc925a3a2de9"
+        },
+        {
+          "path": "制作任务/040_1124_三个_1016六色/关键帧/落臂终点_v001.png",
+          "node": "i-CzJUGbLu4B",
+          "resource": "res_f2fbdc26864d485098dc9dd2674032bb",
+          "size": 4978324,
+          "sha256": "4dd95378387918047599cee428d22e19d813f014e1c4cd36d124649d48d66e9b"
+        }
+      ],
+      "delivery": "ready"
+    }
+  },
+  "final": {
+    "id": "1016",
+    "path": "制作任务/040_1124_三个_1016六色/生成视频/1016_窗前六色卡点_v001.mp4",
+    "frames": "制作任务/040_1124_三个_1016六色/审核记录/卡点证据帧_v001",
+    "ranges": [
+      [
+        0,
+        25
+      ],
+      [
+        31,
+        38
+      ],
+      [
+        58,
+        65
+      ],
+      [
+        83,
+        88
+      ],
+      [
+        108,
+        115
+      ],
+      [
+        133,
+        150
+      ]
+    ],
+    "plan": [
+      0,
+      0.6,
+      1.2,
+      1.8,
+      2.4,
+      3,
+      3.6
+    ],
+    "source": {
+      "path": "制作任务/040_1124_三个_1016六色/生成视频/1016_窗前六色卡点_v001.mp4",
+      "bytes": 729140,
+      "sha256": "eac16c73d6fac3add2ca87d1b279163e3aee60d9dd15a8cba7785fdbadf72a8d",
+      "duration_seconds": 3.6,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "full_decode": {
+      "status": "passed",
+      "video_frames": 108,
+      "audio_streams": 1
+    },
+    "sampling": {
+      "interval_seconds": 0.2,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [
+        1.8,
+        2.4,
+        3
+      ],
+      "dense_windows_seconds": [],
+      "dense_interval_seconds": 0.25
+    },
+    "audit": "{'sampled_frame_spans': [[0, 24, 18], [31, 37, 7], [58, 64, 7], [83, 87, 5], [108, 114, 7], [133, 149, 17]], 'output_color_boundaries_frames': [0, 18, 36, 54, 72, 90, 108]}"
+  },
+  "colorOrder": [
+    "浅灰",
+    "浅粉",
+    "深灰",
+    "奶黄",
+    "中灰",
+    "奶绿"
+  ],
+  "localAudio": {
+    "file": "制作任务/040_1124_三个_1016六色/拉片分析/六拍音频_v001/英文一到六_每拍0.60秒_v002.wav",
+    "decodedPcmSha256": "SHA256=c616e7d7ba177a6332aebebfc9cb48fbb02ebd66eb4bdd7e5630b91c8f5c226b",
+    "timing": [
+      0,
+      0.6,
+      1.2,
+      1.8,
+      2.4,
+      3
+    ],
+    "source": "单独用本机英文语音及短节拍，从一至六",
+    "verification": "初始原声识别为ONE TWO THREE FOUR。本地音频逐词文件和六拍采样点已核对，机器转写第二词为TW，未作人工听辨。"
+  },
+  "review": {
+    "waist": "六段均能辨认宽腰头、高开叉与前片；圆标仅检查了可见正面。",
+    "motion": "开场高V，经肩平展，之后向下并在奶绿段完全落到身侧。相位重选消除了显著复位，个别切点有脚位小跳。",
+    "subtitles": "抽看每色段以及切点，未见原片角字、底字和字幕。各文件左上可见或隐约可见平台AI生成标记。",
+    "colors": "每色18帧、0.6秒，共6段。切点为0、0.6、1.2、1.8、2.4、3.0秒；无新增付费重抽。"
+  },
+  "awaitingUserAcceptance": true
+}

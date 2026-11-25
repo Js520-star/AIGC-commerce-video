@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-18",
+  "userInstruction": "用户提供8句定稿，并说：改为这个 关键帧没问题",
+  "keyframe": {
+    "path": "制作任务/003试跑_22/关键帧/22_情侣沙发开场_v001.png",
+    "sha256": "ce0afbc52bf0735cf29462b4f4ae244dc4d8f426b8e5dcf270e14829e997939b",
+    "bytes": 2354629,
+    "dimensions": [
+      941,
+      1672
+    ],
+    "status": "approved",
+    "checks": [
+      "两位成年人，女左男右",
+      "女主银色手机双手持有",
+      "男主深色壳手机开场可见于外侧坐垫",
+      "未提前坐起或开始购物",
+      "外搭和发型与选定人物参考一致",
+      "未加入商品包装或实物展示",
+      "无可见字幕水印"
+    ],
+    "approvalScope": "22_情侣沙发开场_v001.png这一具体图片"
+  },
+  "dialogue": {
+    "file": "口播改写/22_蕾丝款口播_v002.md",
+    "lines": 8,
+    "han": 76,
+    "status": "user_supplied_final",
+    "text": [
+      "女：我草本初色的蕾丝内裤要换新的了。",
+      "女：你给我买了吗？",
+      "女：这次换季不够穿了。",
+      "男：买了，跟之前一样，一百多。",
+      "女：啊，赶紧退了！",
+      "女：草本初色直播间，以前三位数，现在两位数，拍一发五。",
+      "男：啊，这么划算？",
+      "男：我现在就下单。"
+    ]
+  },
+  "prompt": {
+    "file": "视频提示词/22_蕾丝款_Wan3_单图参考_v002.txt",
+    "sha256": "34ad7c0f322232f5f02797220774c9458b73e05974db5ec7a1f735a27f8a221b",
+    "changes": [
+      "首句逐字替换为用户定稿",
+      "开场延至3.5秒，后续分配至11.6秒；六镜头顺序与末尾0.6秒余量保留"
+    ],
+    "status": "updated_to_user_dialogue"
+  },
+  "generation": "not_submitted_in_this_edit_turn",
+  "uploads": 0,
+  "referenceVideoPlanned": false,
+  "previousFiles": "preserved"
+}

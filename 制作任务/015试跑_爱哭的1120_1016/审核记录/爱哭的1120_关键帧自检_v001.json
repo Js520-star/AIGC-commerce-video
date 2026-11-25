@@ -1,0 +1,59 @@
+{
+  "images": [
+    {
+      "sku": "1016",
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\015试跑_爱哭的1120_1016\\关键帧\\爱哭的1120_1016_stack_v001.png",
+      "bytes": 5347940,
+      "nodeId": "i-5kmi7mDQ5v",
+      "resourceId": "res_2e434c4b3f98434290f5f82956963e9f",
+      "taskId": "20261120133003777027450",
+      "sha256": "2f0212ff0bfcbd3d74dc687d50e06d612df2ee5c9cd59584a77de34698362299"
+    },
+    {
+      "sku": "1016",
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\015试跑_爱哭的1120_1016\\关键帧\\爱哭的1120_1016_display_v001.png",
+      "bytes": 5284984,
+      "nodeId": "i-Shwu4MZizp",
+      "resourceId": "res_549a6bc8053e47d78def6075cf511709",
+      "taskId": "20261120133003797257450",
+      "sha256": "b150fc446b0eaadff4812704d28eef38773b75c13832542a295fea296fb7fede"
+    },
+    {
+      "sku": "1016",
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\015试跑_爱哭的1120_1016\\关键帧\\爱哭的1120_1016_wear_v001.png",
+      "bytes": 5327831,
+      "nodeId": "i-4k6qKxwjBu",
+      "resourceId": "res_96e4dcc4438342e58ad65bda8e4225df",
+      "taskId": "20261120133003768187450",
+      "sha256": "a994af2fa6ea5c3d3d101ca39fa5b23465e81ab798b4150a728e54fba118b1b9"
+    }
+  ],
+  "review": {
+    "allSixActuallyViewed": true,
+    "passedNodes": [
+      "i-aeJfiLri0m",
+      "i-M95u9RHUqZ",
+      "i-5kmi7mDQ5v",
+      "i-Shwu4MZizp"
+    ],
+    "excluded": [
+      {
+        "nodeId": "i-Yd96T9LdLf",
+        "reason": "9655展示图虚构9655暖暖裤文字及小字，不接视频"
+      },
+      {
+        "nodeId": "i-4k6qKxwjBu",
+        "reason": "1016侧后状态添加圆标且把前片拼接投射侧后，不接视频"
+      }
+    ],
+    "decision": "已向用户说明排除错误参考，沿用用户开始与助手自检授权，用正常参考和真实商品直接继续；不追加生图或视频数量；通过的是助手自检，非用户逐图验收"
+  },
+  "inputNodes": [
+    "i-5kmi7mDQ5v",
+    "i-Shwu4MZizp",
+    "i-JJtsb87t1X",
+    "i-PBRAWgZtqJ",
+    "i-3BBI15gBqZ"
+  ],
+  "userVideoApproval": "pending"
+}

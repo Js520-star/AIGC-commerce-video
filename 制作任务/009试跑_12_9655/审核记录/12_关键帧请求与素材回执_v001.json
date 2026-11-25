@@ -1,0 +1,668 @@
+{
+  "projectId": "7ae8b1d0675540bebc215a8f84f74ce7",
+  "modelContracts": {
+    "image": {
+      "model": "doubao-seedream-5-5",
+      "modality": "image",
+      "promptSchema": {
+        "description": "",
+        "type": "string"
+      },
+      "parameterSchemas": {
+        "generate": {
+          "type": "object",
+          "properties": {
+            "quality": {
+              "enum": [
+                "1.5K",
+                "2K"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "2K"
+            },
+            "ratio": {
+              "enum": [
+                "1:1",
+                "9:16",
+                "16:9",
+                "3:4",
+                "4:3",
+                "3:2",
+                "2:3",
+                "21:9"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "16:9"
+            },
+            "background": {
+              "enum": [
+                "auto",
+                "opaque",
+                "transparent"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "auto"
+            },
+            "count": {
+              "enum": [
+                1,
+                2,
+                4
+              ],
+              "type": "integer",
+              "minimum": 1,
+              "description": "Use the user's exact image quantity. A new image run defaults to one, even on an existing node; a larger model UI default is not used.",
+              "default": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "description": "Supply model, prompt and creative params separately. Parameter alternatives depend on the real references; internal planning resolves the applicable contract. Defaults come from the active Web model settings and execution count policy. Explicit user choices take priority, then task-based host decisions; otherwise omit controls to use defaults. Existing nodes retain omitted settings. Do not select the highest option without a task reason. Recover accepted tasks with the original key and arguments, not new defaults. Do not copy raw schema/config/remoteExecution."
+    },
+    "video": {
+      "model": "wanx3.0",
+      "modality": "video",
+      "promptSchema": {
+        "maxLength": 20000,
+        "type": "string"
+      },
+      "parameterSchemas": {
+        "generate": {
+          "type": "object",
+          "properties": {
+            "ratio": {
+              "description": "",
+              "enum": [
+                "adaptive",
+                "16:9",
+                "4:3",
+                "1:1",
+                "3:4",
+                "9:16"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "adaptive"
+            },
+            "resolution": {
+              "description": "",
+              "enum": [
+                "480P",
+                "720P",
+                "1080P"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "720P"
+            },
+            "duration": {
+              "description": "",
+              "minimum": 2,
+              "maximum": 30,
+              "type": "number",
+              "default": 5
+            },
+            "enableSound": {
+              "description": "",
+              "enum": [
+                "on",
+                "off"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "on"
+            },
+            "extendPrompt": {
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": 1
+            },
+            "count": {
+              "enum": [
+                1,
+                2,
+                4
+              ],
+              "type": "integer",
+              "minimum": 1,
+              "default": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "interpolate": {
+          "type": "object",
+          "properties": {
+            "ratio": {
+              "description": "",
+              "enum": [
+                "adaptive",
+                "16:9",
+                "4:3",
+                "1:1",
+                "3:4",
+                "9:16"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "adaptive"
+            },
+            "resolution": {
+              "description": "",
+              "enum": [
+                "480P",
+                "720P",
+                "1080P"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "720P"
+            },
+            "duration": {
+              "description": "",
+              "minimum": 2,
+              "maximum": 30,
+              "type": "number",
+              "default": 5
+            },
+            "enableSound": {
+              "description": "",
+              "enum": [
+                "on",
+                "off"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "on"
+            },
+            "extendPrompt": {
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": 1
+            },
+            "count": {
+              "enum": [
+                1,
+                2,
+                4
+              ],
+              "type": "integer",
+              "minimum": 1,
+              "default": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "reference": {
+          "type": "object",
+          "properties": {
+            "ratio": {
+              "description": "",
+              "enum": [
+                "adaptive",
+                "16:9",
+                "4:3",
+                "1:1",
+                "3:4",
+                "9:16"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "adaptive"
+            },
+            "resolution": {
+              "description": "",
+              "enum": [
+                "480P",
+                "720P",
+                "1080P"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "720P"
+            },
+            "duration": {
+              "description": "",
+              "minimum": 2,
+              "maximum": 30,
+              "type": "number",
+              "default": 5
+            },
+            "enableSound": {
+              "description": "",
+              "enum": [
+                "on",
+                "off"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "on"
+            },
+            "extendPrompt": {
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": 1
+            },
+            "count": {
+              "enum": [
+                1,
+                2,
+                4
+              ],
+              "type": "integer",
+              "minimum": 1,
+              "default": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        "extend": {
+          "type": "object",
+          "properties": {
+            "ratio": {
+              "description": "",
+              "enum": [
+                "adaptive",
+                "16:9",
+                "4:3",
+                "1:1",
+                "3:4",
+                "9:16"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "adaptive"
+            },
+            "resolution": {
+              "description": "",
+              "enum": [
+                "480P",
+                "720P",
+                "1080P"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "720P"
+            },
+            "duration": {
+              "description": "",
+              "minimum": 2,
+              "maximum": 30,
+              "type": "number",
+              "default": 5
+            },
+            "enableSound": {
+              "description": "",
+              "enum": [
+                "on",
+                "off"
+              ],
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": "on"
+            },
+            "extendPrompt": {
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ],
+              "default": 1
+            },
+            "count": {
+              "enum": [
+                1,
+                2,
+                4
+              ],
+              "type": "integer",
+              "minimum": 1,
+              "default": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "frameInputSchemas": {
+        "generate": {
+          "type": "object",
+          "required": [
+            "intent",
+            "startFrameNode"
+          ],
+          "properties": {
+            "intent": {
+              "const": "generate"
+            },
+            "startFrameNode": {
+              "type": "string",
+              "minLength": 1
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "ratio": {
+                  "description": "",
+                  "enum": [
+                    "adaptive",
+                    "16:9",
+                    "4:3",
+                    "1:1",
+                    "3:4",
+                    "9:16"
+                  ],
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean"
+                  ],
+                  "default": "adaptive"
+                },
+                "resolution": {
+                  "description": "",
+                  "enum": [
+                    "480P",
+                    "720P",
+                    "1080P"
+                  ],
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean"
+                  ],
+                  "default": "720P"
+                },
+                "duration": {
+                  "description": "",
+                  "minimum": 2,
+                  "maximum": 30,
+                  "type": "number",
+                  "default": 5
+                },
+                "enableSound": {
+                  "description": "",
+                  "enum": [
+                    "on",
+                    "off"
+                  ],
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean"
+                  ],
+                  "default": "on"
+                },
+                "extendPrompt": {
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean"
+                  ],
+                  "default": 1
+                },
+                "count": {
+                  "enum": [
+                    1,
+                    2,
+                    4
+                  ],
+                  "type": "integer",
+                  "minimum": 1,
+                  "default": 1
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "description": "Frame-role input fragment; other arguments follow the tool schema. generate uses one first frame on generate_video/create_node/update_node; interpolate uses two distinct frames on generate_video. Do not combine frame roles with reference lists or incoming edge changes."
+        },
+        "interpolate": {
+          "type": "object",
+          "required": [
+            "intent",
+            "startFrameNode",
+            "endFrameNode"
+          ],
+          "properties": {
+            "intent": {
+              "const": "interpolate"
+            },
+            "startFrameNode": {
+              "type": "string",
+              "minLength": 1
+            },
+            "endFrameNode": {
+              "type": "string",
+              "minLength": 1
+            },
+            "params": {
+              "type": "object",
+              "properties": {
+                "ratio": {
+                  "description": "",
+                  "enum": [
+                    "adaptive",
+                    "16:9",
+                    "4:3",
+                    "1:1",
+                    "3:4",
+                    "9:16"
+                  ],
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean"
+                  ],
+                  "default": "adaptive"
+                },
+                "resolution": {
+                  "description": "",
+                  "enum": [
+                    "480P",
+                    "720P",
+                    "1080P"
+                  ],
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean"
+                  ],
+                  "default": "720P"
+                },
+                "duration": {
+                  "description": "",
+                  "minimum": 2,
+                  "maximum": 30,
+                  "type": "number",
+                  "default": 5
+                },
+                "enableSound": {
+                  "description": "",
+                  "enum": [
+                    "on",
+                    "off"
+                  ],
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean"
+                  ],
+                  "default": "on"
+                },
+                "extendPrompt": {
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean"
+                  ],
+                  "default": 1
+                },
+                "count": {
+                  "enum": [
+                    1,
+                    2,
+                    4
+                  ],
+                  "type": "integer",
+                  "minimum": 1,
+                  "default": 1
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false,
+          "description": "Frame-role input fragment; other arguments follow the tool schema. generate uses one first frame on generate_video/create_node/update_node; interpolate uses two distinct frames on generate_video. Do not combine frame roles with reference lists or incoming edge changes."
+        }
+      },
+      "description": "Supply model, prompt and creative params separately. Parameter alternatives depend on the real references; internal planning resolves the applicable contract. Defaults come from the active Web model settings and execution count policy. Explicit user choices take priority, then task-based host decisions; otherwise omit controls to use defaults. Existing nodes retain omitted settings. Do not select the highest option without a task reason. Recover accepted tasks with the original key and arguments, not new defaults. Do not copy raw schema/config/remoteExecution."
+    }
+  },
+  "uploads": [
+    {
+      "role": "source-opening",
+      "status": "completed",
+      "nodeId": "i-tWQyv3Rlcy",
+      "resourceId": "res_5544d03084f844ef9a5a28ebc57354e1",
+      "taskId": "cop_f825e96b0b15eb6618ffaa9412abb4fd"
+    },
+    {
+      "role": "source-floor",
+      "status": "completed",
+      "nodeId": "i-LxBmH9bTDP",
+      "resourceId": "res_23d66e19f75f41f88f899a8ab04ea033",
+      "taskId": "cop_cf40fd22805ab954ffff31c56b14d616"
+    },
+    {
+      "role": "woman",
+      "status": "completed",
+      "nodeId": "i-q3eT2iM89g",
+      "resourceId": "res_0b3a7afbd8074f75817dd6effa1c95d6",
+      "taskId": "cop_b4c976b810e433f9d26615482ca51132"
+    },
+    {
+      "role": "man",
+      "status": "completed",
+      "nodeId": "i-AcTDeLVWcR",
+      "resourceId": "res_b7ec99b0173a4b8d919e7c91831cafff",
+      "taskId": "cop_608c1067db9e66ef507c8fe9cec9b992"
+    },
+    {
+      "role": "packaging",
+      "status": "completed",
+      "nodeId": "i-0GXnP11ibx",
+      "resourceId": "res_536ff61a7f2d4944af107b8d35defd05",
+      "taskId": "cop_47c45ee0fadc15a1e5dbec101f2fcf06"
+    }
+  ],
+  "images": [
+    {
+      "args": {
+        "projectId": "7ae8b1d0675540bebc215a8f84f74ce7",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "12_9655_原片0.767秒_关柜替换_v001",
+        "prompt": "对真实原视频截图进行写实换人编辑，输出单张9:16竖屏照片，不是拼版。原片截图是严格编辑底图：保留原机位、透视、取景、人物大小位置、姿态和手势接触、道具归属。女人用{{Node i-q3eT2iM89g}}的成年人物脸、深棕长微卷发、珍珠发夹、奶油白长袖短款交叠上衣与同色内搭、奶油白及小腿长纱裙。男人用{{Node i-AcTDeLVWcR}}的成年脸、短黑发、深蓝色外套黑色内搭与深色长裤。只取人物参考的身份发型服装，绝不取白底排版或参考图中的车窗、姿势。两个人自然清爽轻度美颜，保留皮肤及发丝质感，无蜡感无噪点。背景保留衣柜、柜门和后方房门的朝向、尺度和位置，可将银色雕花更新为低调浅金色细节，墙面变暖灰米色；仍是同一空间。删除源图所有对白字幕、底部备案小字、“AI生成”字样、水印，画面不添加任何额外文字、促销字卡。仅真实包装原有印刷例外。\n编辑底图={{Node i-tWQyv3Rlcy}}，这是0.767秒柜门仍关闭的开场状态：女人保持原图前景左侧、侧脸朝左、上身前倾、两手掌按在关闭柜门上，同样屈肘和掌指位置；不要改成面对镜头摆拍。男人保持原图后方门口位置，原图手在房门把手和行李箱拉杆的归属不变，黑灰拉杆箱仍在右后方地上。男女人脸均替换。柜门仍关闭，地板干净，没有商品掉落，没有提前出现包装、手机或展开内裤。长裙随原动作自然垂落，不改变身体比例与开场姿势。",
+        "left": [
+          "i-tWQyv3Rlcy",
+          "i-q3eT2iM89g",
+          "i-AcTDeLVWcR"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-009-12-9655-keyframe-opening-v001",
+        "x": 0,
+        "y": 650
+      },
+      "taskId": "20261119164303926127450",
+      "nodeId": "i-EAfj6qPz4z"
+    },
+    {
+      "args": {
+        "projectId": "7ae8b1d0675540bebc215a8f84f74ce7",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "12_9655_原片12秒_蹲下双人替换_v001",
+        "prompt": "对真实原视频截图进行写实换人编辑，输出单张9:16竖屏照片，不是拼版。原片截图是严格编辑底图：保留原机位、透视、取景、人物大小位置、姿态和手势接触、道具归属。女人用{{Node i-q3eT2iM89g}}的成年人物脸、深棕长微卷发、珍珠发夹、奶油白长袖短款交叠上衣与同色内搭、奶油白及小腿长纱裙。男人用{{Node i-AcTDeLVWcR}}的成年脸、短黑发、深蓝色外套黑色内搭与深色长裤。只取人物参考的身份发型服装，绝不取白底排版或参考图中的车窗、姿势。两个人自然清爽轻度美颜，保留皮肤及发丝质感，无蜡感无噪点。背景保留衣柜、柜门和后方房门的朝向、尺度和位置，可将银色雕花更新为低调浅金色细节，墙面变暖灰米色；仍是同一空间。删除源图所有对白字幕、底部备案小字、“AI生成”字样、水印，画面不添加任何额外文字、促销字卡。仅真实包装原有印刷例外。\n编辑底图={{Node i-LxBmH9bTDP}}，这是12秒两人已经蹲在地面囤货堆中对话的状态：男人保持画面左侧单膝蹲下、侧身朝女人，女人保持右侧蹲跪、原图双手扶住男人前臂的动作与相对高度，女人脸上有解释优惠的热切表情，男人从震惊转为感兴趣。保持原图身位、相机高度、地面商品占比，不改成站着展示商品。女人长纱裙要自然铺在膝盖周围，不能换成原图碎花吊带裙。把画面中地上、前景及任何局部的全部蓝色圆罐，逐一替换为{{Node i-0GXnP11ibx}}同款真实草本初色薄白色近方形独立包装袋：绿色左上小标、黑色草本初色/Herbfree印刷、柔软哑光袋身，每袋约一只手掌到双掌大小，有自然厚度、折痕、遮挡和堆叠。保留原图已经堆满一地的囤货范围、局部高低层次，但包装是扁袋，不能仍有蓝色罐盖或圆柱轮廓，不变成巨大购物袋、纸箱或真空床品袋。原图此时人物没有持手机或拿起产品，保持空手与扶臂接触，不能提前加手机。后方衣柜门沿用本截图关闭状态。真实包装参考只用于袋子的外观，绝不照搬包装参考图的手、灰色摄影背景。",
+        "left": [
+          "i-LxBmH9bTDP",
+          "i-q3eT2iM89g",
+          "i-AcTDeLVWcR",
+          "i-0GXnP11ibx"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-009-12-9655-keyframe-floor-v001",
+        "x": 500,
+        "y": 650
+      },
+      "taskId": "20261119164303533187450",
+      "nodeId": "i-Ih3p0oxPBh"
+    }
+  ]
+}

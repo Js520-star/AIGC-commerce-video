@@ -1,0 +1,86 @@
+{
+  "request": {
+    "projectId": "d95e9527a5264410a5bd840de6654ba3",
+    "nodeType": "image",
+    "model": "doubao-seedream-5-5",
+    "name": "3.mp4 第38帧 新生成圆润脸 v001",
+    "params": {
+      "quality": "1.5K",
+      "ratio": "1:1",
+      "background": "opaque",
+      "count": 1
+    },
+    "left": [
+      "i-Bgegi8UPTd"
+    ],
+    "prompt": "编辑原片第38帧的 1:1 头部局部图 {{Node i-Bgegi8UPTd}}。只在同一位置换成一张全新设计的虚构成年东亚女性面孔。她有明显圆润的肉感脸型、饱满的脸颊、柔和宽圆的下颌和短圆下巴，成年约三十岁，清楚区别于原模特的五官。自然略宽而圆的鼻尖、短平眉、自然微笑而嘴唇轻合、肤质带细小毛孔和轻雀斑，妆容淡。眼睛继续低垂看手机方向。严格匹配底图的脸的中心、三分之二侧面方向、头部倾角、眼睛的实际高度与柔和侧光。脸以外尽量逐像素保留原截图的黑色长发发型、发丝边界、耳外、脖子、白色针织领口、背景门框和镜头，不移动或放大整个头，不换身形。饱满主要体现在原图脸区相邻的脸颊与下颌，五官清晰又自然，不做尖下巴或瘦脸。生成一张，无新增画面文字。",
+    "run": true,
+    "idempotencyKey": "aigc-1124-3-new-round-adult-face-v001",
+    "x": 640,
+    "y": 200
+  },
+  "reference": {
+    "node": "i-Bgegi8UPTd",
+    "resource": "res_c1749d4ca7294325a7586cf7528427fb",
+    "crop": {
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\039_1124_3_随机圆脸\\拉片分析\\第38帧脸部裁切参考_v001.jpg",
+      "bytes": 48455,
+      "sha256": "be77fbe88a452e79baad2d9e5d0d84684a62a87de3f108b57bf998bff156a322",
+      "frame": 38,
+      "x": 170,
+      "y": 50,
+      "size": 660
+    }
+  },
+  "source": {
+    "sha256": "a22e0254b52d9df57f8d3d7ed8330b153761ba90be04e4c564724c39fcfca15e",
+    "uploadedVideo": false,
+    "uploadedAudio": false
+  },
+  "libraryUsed": false,
+  "rules": {
+    "checkedAt": "2026-11-24T10:45:02.8352055+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "file": "公共规则/直接投视频接单_v001.md",
+        "sha256": "43c94866482f79356c1a7a05cbb65a1838fb5ca6b733e29cb169a7d7fc373ed5"
+      },
+      {
+        "file": "公共规则/多聊天协作_v003.md",
+        "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+      },
+      {
+        "file": "公共规则/制作复盘机制_v001.md",
+        "sha256": "af261fe1604e5214dd9d8a63b8314447772988d65132880c953502417fc0e3ec"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      }
+    ]
+  }
+}

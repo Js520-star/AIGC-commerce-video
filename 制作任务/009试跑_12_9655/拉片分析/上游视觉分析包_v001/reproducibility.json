@@ -1,0 +1,65 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "92401a1eb4668cb7ba61c75cea356204515caa5ba6a039d39d16faac929b5aca",
+  "spec_sha256": "f0235559c5fa85193efcf7f90d5cb67fd2b310a6ed4c92ceb0f6fefc79c22990",
+  "prompt_zh_bundle_sha256": "91731f2d5552ae25e369eaaf9d7f686086ae6b438e0cda479cb30656212d18c8",
+  "prompt_en_bundle_sha256": "0322fc72037ba5ac19da5d15f1614c8d400bea08d4ffabd27e035c497806077c",
+  "prompt_zh_positive_sha256": "54eb8ee081c5a6d6a322d9b1d7d3a0fdaa32fbb37dfcf10beb47ee578797b41d",
+  "prompt_zh_negative_sha256": "47c0eaeded1194b46bcb2c02295f4827007d6edd5e76215a91f13054d2367f4b",
+  "prompt_en_positive_sha256": "603f940078927adcaa7d4df6fa43be8a2f1fcabb568148326852aa37290c3da5",
+  "prompt_en_negative_sha256": "419c19ef128d2691119681b5d82471c3cb98a72d9cb1ada6b7c37d80fde96c6a",
+  "prompt_zh_sha256": "54eb8ee081c5a6d6a322d9b1d7d3a0fdaa32fbb37dfcf10beb47ee578797b41d",
+  "prompt_native_sha256": "75f507950bd5f953f5962ac7ce9d430a2139f78182a3b27f425a9f285d0def25",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.766667,
+      "sha256": "d03fd38f1433606f8e1e8dfda59b010198c7f38d4666b422e86ce082c74a9cfa"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 3.4,
+      "sha256": "3c0ab3cddbd1af2e0bd31e730769cd872eff2c5334e760372cdd6e11cd6f7e33"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S02",
+      "timestamp": 6.0,
+      "sha256": "ba158df16b4efc09353bb79691af6e898df2ab05f26a53e3b6986f86b34c4d89"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S03",
+      "timestamp": 7.5,
+      "sha256": "428b0f107a2f23c4a6c07d9d31ab1b1023b7f16d24c430cd0f530332128057c3"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S04",
+      "timestamp": 10.5,
+      "sha256": "a2140f5db61fddf4c373f3642176ad8eb7492eb1eb7ae3fc08cead86de5143b9"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S05",
+      "timestamp": 12.0,
+      "sha256": "7df93850662706d7a47ba9289eff371a798bf8050af5a293e537e71744487483"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S05",
+      "timestamp": 14.266667,
+      "sha256": "312075ddc8e634b1113e104593f9c69a2b15836125a8ba204861ed954a8cfe11"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "机器转写与TXT主要一致，但非独立人工听辨",
+    "手机取出起点部分遮挡，具体口袋待核",
+    "局部镜头为硬切，原镜头焦距与布光设备未知",
+    "柜门关闭和持续掉落是原片夸张物理表现，目标按扁袋改为开柜倾泻后关门停止"
+  ]
+}

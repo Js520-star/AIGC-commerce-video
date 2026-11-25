@@ -1,0 +1,37 @@
+{
+  "reviewer": "/root/commerce_qc",
+  "role": "commerce-replica-review",
+  "scope": "本条一次独立只读复核，未读取主助手成片结论，未重复抽帧转写或调用生成。",
+  "sourceFramesActuallyViewed": 26,
+  "sourceSheets": 3,
+  "sourceRange": [
+    0,
+    19.066667
+  ],
+  "generatedFramesActuallyViewed": 62,
+  "generatedSheets": 7,
+  "generatedRange": [
+    0,
+    21.966667
+  ],
+  "additionalFullSizeTimestamps": [
+    6.5,
+    6.6,
+    10.266667,
+    21.966667
+  ],
+  "note": "原尺寸复看属于62个样本，不增加独立帧数；未逐帧查看所有660帧。",
+  "holdFindings": [
+    "开场空手，约4.267秒开始回身。6.500秒低位灰色布料在女主手下部分可见，早于ASR女主大首字约6.56秒，6.600秒完整双手展示。",
+    "后续正面持同一灰品至片尾，18.767秒后收拢布料但仍拿着。10.267至11.267秒和16.233至17.267秒反打遮挡产品，不能由此判为空手，也不能证明遮挡期间每一帧都持物。"
+  ],
+  "concerns": [
+    "未发现确定的新阻塞问题。拿入过程部分受前景遮挡，不能宣称所有抓握和商品进入的每一帧均可验证。"
+  ],
+  "otherObservations": [
+    "主要三人议论、转身接话、反问、解释、惊讶反应与催进直播间的顺序保留。",
+    "人物与服装身份基本连续。真实红色9655/灰色1016结构基本对应，480像素细纹和小圆标不能逐字逐针验收。",
+    "已看样本未见对白字幕、营销浮字、原CAMEL、水印、包装包、台面或递物者。"
+  ],
+  "manualListeningCompleted": false
+}

@@ -1,0 +1,161 @@
+{
+  "recordedAt": "2026-11-20T14:36:51.340276+08:00",
+  "file": {
+    "path": "制作任务/015试跑_爱哭的1120_1016/生成视频/爱哭的1120_1016_商品展示_Wan3_22秒_v001.mp4",
+    "bytes": 9985847,
+    "sha256": "8ed59fcc689df0f8bbf217cde2125a6302db68d69c8ff880d252930adc2fadf9",
+    "duration_seconds": 22.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "downloadBytesAndSHA256Verified": true,
+  "fullDecode": {
+    "status": "passed",
+    "video_frames": 660,
+    "audio_streams": 1
+  },
+  "extractedFrames": 70,
+  "actuallyViewedFrames": 70,
+  "actuallyViewedContactSheets": [
+    "制作任务/015试跑_爱哭的1120_1016/审核记录/爱哭的1120_成片抽帧_v001/contact_01.jpg",
+    "制作任务/015试跑_爱哭的1120_1016/审核记录/爱哭的1120_成片抽帧_v001/contact_02.jpg",
+    "制作任务/015试跑_爱哭的1120_1016/审核记录/爱哭的1120_成片抽帧_v001/contact_03.jpg",
+    "制作任务/015试跑_爱哭的1120_1016/审核记录/爱哭的1120_成片抽帧_v001/contact_04.jpg",
+    "制作任务/015试跑_爱哭的1120_1016/审核记录/爱哭的1120_成片抽帧_v001/contact_05.jpg",
+    "制作任务/015试跑_爱哭的1120_1016/审核记录/爱哭的1120_成片抽帧_v001/contact_06.jpg",
+    "制作任务/015试跑_爱哭的1120_1016/审核记录/爱哭的1120_成片抽帧_v001/contact_07.jpg"
+  ],
+  "all660FramesIndividuallyViewed": false,
+  "sampledRange": [
+    0.0,
+    21.966667
+  ],
+  "findings": [
+    {
+      "kind": "observation",
+      "item": "主要镜头顺序",
+      "detail": "叠放轻压/提角→双手展示→走线/面料微距→再次手持展示→穿着局部→椅面收放→单品→真实包装。主要段落可见，具体切点较原片有偏移；未标为逐帧一致。"
+    },
+    {
+      "kind": "observation",
+      "item": "字幕和标记",
+      "detail": "已实际查看70张样本（含首尾/切点加密），未见额外字幕、营销浮字、播放器或AI角标；包装/产品原印刷单独核对。不等同全部660帧逐帧检查。"
+    },
+    {
+      "kind": "deviation",
+      "item": "展示状态及包装结尾",
+      "detail": "包装段从源白底平面图变为实际手持包装定格，结构/品牌归属对应本款；包装小字未逐字验收。原黑底字幕尾已按无字幕目标改成包装保持，音画完整到结尾。"
+    },
+    {
+      "kind": "limitation",
+      "item": "产品细节",
+      "detail": "款式、选色和主要拼接按实物对照检查，细纹及内部未给实拍的结构不能视为精确复原；微距已用真实外侧走线替代未确认15厘米双层底裆。"
+    },
+    {
+      "kind": "observation",
+      "item": "后腰圆标",
+      "time": "约15.0–17.0s",
+      "detail": "侧前挑腰与侧后轻抚的已看样本，后腰没有圆形10A标签；错误侧后图i-4k6qKxwjBu未接入。"
+    },
+    {
+      "kind": "deviation",
+      "item": "穿着色差",
+      "time": "约15.0–17.0s",
+      "detail": "穿着镜头商品比手持浅绿色更偏浅白，前部可见拼接不如手持图清楚，不能写颜色/结构全部一致。"
+    },
+    {
+      "kind": "machine_check_unverified",
+      "item": "后段旁白重复",
+      "time": "约17.32–21.36s",
+      "detail": "目标88字，原始识别109字；识别完首轮福利后又出现拍交发五以前三位数现在两位数三位数拍一发五。先列听辨待核，机器转写不是人工确认，但不能写口播全部通过。"
+    },
+    {
+      "kind": "inference",
+      "item": "提示词后续可改点",
+      "detail": "完整福利在旁白块和尾部强调中出现两处，可能增加重复风险；仅为提示词风险推断，不证明这是模型重复或ASR异常的唯一原因，未自动修稿重生。"
+    }
+  ],
+  "dialogue": {
+    "targetHan": 88,
+    "rawHan": 109,
+    "targetText": "这才是懂品质的女士该穿的高开叉内裤。棉质面料，亲肤柔软，舒服又好看。纯棉底裆，独立包装，日常替换更方便。高开叉剪裁，版型利落，棉质触感柔软。日常做家务，出门遛弯都轻松自在。以前三位数，现在两位数，拍一发五。",
+    "rawText": "这才是懂品质的女士该穿的高开叉内裤棉质面料亲肤柔软舒服又好看纯棉底裆独立包装日常替换更方便高开叉剪裁版型利落棉质触感柔软日常做家务出门遛弯都轻松自在以前三位数现在两位数拍一发五拍交发五以前三位数现在两位数三位数拍一发五",
+    "exactMatch": false,
+    "comparisonOnlyNormalization": null,
+    "normalizedExactMatch": false,
+    "differences": [
+      {
+        "op": "insert",
+        "target": "",
+        "recognized": "拍交发五以前三位数现在两位数三位数拍一发五"
+      }
+    ],
+    "lastTokens": [
+      {
+        "token": "数",
+        "time": 20.52
+      },
+      {
+        "token": "拍",
+        "time": 20.88
+      },
+      {
+        "token": "一",
+        "time": 21.04
+      },
+      {
+        "token": "发",
+        "time": 21.2
+      },
+      {
+        "token": "五",
+        "time": 21.36
+      }
+    ],
+    "manualListeningCompleted": false,
+    "rawASRNotFilledFromTarget": true
+  },
+  "manualListeningCompleted": false,
+  "lipSync": "本条为画外旁白，无露脸口播；未作人工听辨",
+  "userVideoApproval": "pending",
+  "decision": "完成生成及本地检查，作为待用户评价的候选交付；保留明确镜头动作偏差及声音待核，不自动追加生成。",
+  "execution": {
+    "sku": "1016",
+    "projectId": "2ada1306930f43e685f96f8e643621d6",
+    "nodeId": "v-PG6acTBVbl",
+    "taskId": "20261120142003418987450",
+    "resourceId": "res_47ee4791a27e48c29f1f7cec16dee49c",
+    "status": "completed",
+    "model": "wanx3.0",
+    "idempotencyKey": "commerce-015-cry1120-1016-wan3-22s-v001",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 22,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": false
+    },
+    "referenceImageNodes": [
+      "i-5kmi7mDQ5v",
+      "i-Shwu4MZizp",
+      "i-JJtsb87t1X",
+      "i-PBRAWgZtqJ",
+      "i-3BBI15gBqZ"
+    ],
+    "sourceVideoUploaded": false,
+    "delivery": {
+      "status": "ready",
+      "filename": "爱哭的1120_1016_商品展示_Wan3_22秒_v001.mp4",
+      "expectedBytes": 9985847,
+      "source": "resource-permanent-original"
+    },
+    "userVideoApproval": "pending"
+  }
+}

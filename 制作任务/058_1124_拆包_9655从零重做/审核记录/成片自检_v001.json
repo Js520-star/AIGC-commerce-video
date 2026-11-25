@@ -1,0 +1,43 @@
+{
+  "index": 0,
+  "nodeId": "v-f8P38sYlbi",
+  "filename": "9655_安可拉红_拆包重制_v001.mp4",
+  "path": "制作任务/058_1124_拆包_9655从零重做/生成视频/9655_安可拉红_拆包重制_v001.mp4",
+  "folder": "制作任务/058_1124_拆包_9655从零重做",
+  "taskId": "20261124173103879637450",
+  "resourceId": "res_7c28504063c24313817d00fd81069d5b",
+  "sizeBytes": 7534016,
+  "sourceIdentity": "sha256-6d71e6edf1cdabbfd9f46935d12283fa443bf71950e59503ff3b46d32eaf9da5",
+  "request": "aigc-1124-redo-058-wan3-v1",
+  "refs": [
+    "i-sr9gXcENa5",
+    "i-7ChHcIqkoA",
+    "i-yxXF2fcd1l"
+  ],
+  "visual": "约3.6秒离袋，6秒展平。正面弧形腰缝及双侧腿口在展开、推近及收尾可见。",
+  "audio": "草本出色，实际读音待听辨。",
+  "source": {
+    "path": "制作任务/058_1124_拆包_9655从零重做/生成视频/9655_安可拉红_拆包重制_v001.mp4",
+    "bytes": 7534016,
+    "sha256": "90126bf430a19911034c27cf2ae1652d4387b4ca61d108d9e08b95c30644bf09",
+    "duration_seconds": 13.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "decode": {
+    "status": "passed",
+    "video_frames": 390,
+    "audio_streams": 1
+  },
+  "visualSamples": 37,
+  "subtitleReview": "抽帧未见外挂对白字幕",
+  "brandPronunciation": "待用户听辨",
+  "humanListening": false,
+  "deliveryStatus": "用户要求先交付原生成版自行查看"
+}

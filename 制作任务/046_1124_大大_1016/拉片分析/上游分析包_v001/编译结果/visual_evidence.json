@@ -1,0 +1,112 @@
+[
+  {
+    "id": "E1",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "左手空，右手持手机贴右耳，站于沙发侧。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E1_000000.000s.jpg",
+    "sha256": "ae1fc5beebf5f02504c26b5aaef43d16608f2e3db043d89f7a52137923c1a846"
+  },
+  {
+    "id": "E2",
+    "shot_id": "S01",
+    "timestamp": 0.5,
+    "role": "action",
+    "caption_zh": "左手空，边迈向镜头边弯膝准备落座。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E2_000000.500s.jpg",
+    "sha256": "4bb4bc513dae45ba14f43db906e6540e6c89dec7a85b0afa4f620aa432528185"
+  },
+  {
+    "id": "E3",
+    "shot_id": "S01",
+    "timestamp": 1.0,
+    "role": "action",
+    "caption_zh": "臀部正在落座，手沿身体左侧朝坐垫上的袋移。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E3_000001.000s.jpg",
+    "sha256": "1e11f13e7736663d07552d83d3a4066264259d3fe735ed6bb5c6b028176dcf03"
+  },
+  {
+    "id": "E4",
+    "shot_id": "S01",
+    "timestamp": 1.5,
+    "role": "action",
+    "caption_zh": "已坐，左指接触包口，商品未离袋。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E4_000001.500s.jpg",
+    "sha256": "e5ceed35c825c0fd17dd492dd73371faeda8e7ffb4990fb8acb0186fe192015a"
+  },
+  {
+    "id": "E5",
+    "shot_id": "S01",
+    "timestamp": 2.0,
+    "role": "action",
+    "caption_zh": "左指握住一件商品上沿并开始提起，衣物从袋口出现。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E5_000002.000s.jpg",
+    "sha256": "331d6189f62be852f50fe91f992f6e0ea7e7504f4e0ecd82a02737c5606a42ad"
+  },
+  {
+    "id": "E6",
+    "shot_id": "S01",
+    "timestamp": 2.5,
+    "role": "action",
+    "caption_zh": "衣物已完全离袋，上提至肩旁，形状和前片可辨。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E6_000002.500s.jpg",
+    "sha256": "cd7d0e884f56ce1e31eb47dd89bf0b82527cf7bbcd0609d02047eedf48dca2cd"
+  },
+  {
+    "id": "E7",
+    "shot_id": "S01",
+    "timestamp": 3.0,
+    "role": "action",
+    "caption_zh": "身体向镜头靠，左手举衣近镜，手机仍贴耳。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E7_000003.000s.jpg",
+    "sha256": "ac009e5a5b04efe17b07340e569139223272589101956ca2073199a77e23b39f"
+  },
+  {
+    "id": "E8",
+    "shot_id": "S01",
+    "timestamp": 3.5,
+    "role": "action",
+    "caption_zh": "左手靠镜展示产品，右手手机持续贴耳。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E8_000003.500s.jpg",
+    "sha256": "534806d35edd84bd1634cc6c92ed5c231e7f67987c27b668f1f4e10c65fb53d1"
+  },
+  {
+    "id": "E9",
+    "shot_id": "S01",
+    "timestamp": 4.0,
+    "role": "action",
+    "caption_zh": "左手稳定正面，靠近镜头。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E9_000004.000s.jpg",
+    "sha256": "871224d3e9e522e111e5280b4f916286664ae8112494be207571a5f9437a8ce9"
+  },
+  {
+    "id": "E10",
+    "shot_id": "S01",
+    "timestamp": 4.5,
+    "role": "ending",
+    "caption_zh": "近镜持续展示并落句。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E10_000004.500s.jpg",
+    "sha256": "d747bcd4ad733645f2c7e31f88230c66b180971ced8431287a06f7101e60dc5b"
+  },
+  {
+    "id": "E11",
+    "shot_id": "S02",
+    "timestamp": 4.833333,
+    "role": "ending",
+    "caption_zh": "最后一帧跳回较宽景，手还持同一件衣物。",
+    "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\上游分析包_v001\\编译结果\\evidence_frames\\E11_000004.833s.jpg",
+    "sha256": "6e0d9d41e22d44b27b670235c38ade69bf669bf52e76e3d6215b05174cda0ef8"
+  }
+]

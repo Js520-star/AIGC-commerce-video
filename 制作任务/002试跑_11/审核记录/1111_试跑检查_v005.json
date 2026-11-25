@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-18",
+  "projectId": "9f54c53501d34439804a7a45bff1fcb4",
+  "nodeId": "v-0vtfT3U56i",
+  "resourceId": "res_096fc320314044c8981e383237a70d79",
+  "taskId": "20261118143603129227450",
+  "referenceAudit": {
+    "imageNodeIds": [
+      "i-npp0trQ5K3",
+      "i-tzE5rBnuCl",
+      "i-XZF91WYBNS",
+      "i-TJyNWmIytD"
+    ],
+    "videoCount": 0,
+    "audioCount": 0
+  },
+  "serviceMetadata": {
+    "mediaId": "v-0vtfT3U56i",
+    "nodeId": "v-0vtfT3U56i",
+    "name": "1111_v005｜四图无原片｜完整13句｜Wan 3.0 480P 有声",
+    "nodeType": "video",
+    "identity": {
+      "state": "resource",
+      "resourceIds": [
+        "res_096fc320314044c8981e383237a70d79"
+      ]
+    },
+    "kind": "video",
+    "dimensions": {
+      "width": 480,
+      "height": 854
+    },
+    "durationSeconds": 15.023,
+    "metadata": {
+      "kind": "video",
+      "durationSec": 15.023,
+      "hasVideoTrack": true,
+      "hasAudioTrack": true
+    },
+    "audioTrackStatus": "present",
+    "audioTrackEvidenceSource": "mediainfo-http"
+  },
+  "localDelivery": {
+    "status": "blocked",
+    "error": "DELIVERY_REQUEST_FAILED",
+    "operationIds": [],
+    "automaticResendAllowed": false,
+    "downloaded": false,
+    "fullDecode": "not_run",
+    "fullTimestampExtraction": "not_run",
+    "asr": "not_run",
+    "dialogueIndependentlyListened": false
+  },
+  "reviewSamples": [
+    {
+      "timeSeconds": 0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\002试跑_11\\审核记录\\1111_v005_服务采样帧\\start_0s.jpg"
+    },
+    {
+      "timeSeconds": 3.756,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\002试跑_11\\审核记录\\1111_v005_服务采样帧\\quarter_3.756s.jpg"
+    },
+    {
+      "timeSeconds": 7.512,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\002试跑_11\\审核记录\\1111_v005_服务采样帧\\middle_7.512s.jpg"
+    },
+    {
+      "timeSeconds": 11.267,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\002试跑_11\\审核记录\\1111_v005_服务采样帧\\three-quarter_11.267s.jpg"
+    },
+    {
+      "timeSeconds": 14.943,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\002试跑_11\\审核记录\\1111_v005_服务采样帧\\end_14.943s.jpg"
+    }
+  ],
+  "userReview": {
+    "decision": "保留为可用试跑样片，容忍本轮小问题",
+    "verbatim": [
+      "可以 你自己检查一下 有一点小bug 袋子凭空出现 最后的话没讲完",
+      "但是我觉得问题不大"
+    ],
+    "issues": [
+      "袋子凭空出现",
+      "结尾对白未说完，具体截断位置待独立听辨"
+    ],
+    "newGenerationAuthorized": false
+  }
+}

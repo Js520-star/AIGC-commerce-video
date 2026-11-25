@@ -1,0 +1,18 @@
+{
+  "claimedAt": "2026-11-23T17:11:53.7164565+08:00",
+  "authorization": "用户明确允许上传10.mp4静音画面，使用LibTV编辑，本次只换1016内裤并在本地接回原声",
+  "scope": "10.mp4，仅替换内裤为1016",
+  "sourceSha256": "64a2c05e3490c355be8828d82760d3a8dd7247c0740703b8305d5a1b75ed4626",
+  "source": "C:\\yjm\\已调整的开头\\11.23\\10.mp4",
+  "owner": "视频制作1",
+  "status": "waiting",
+  "delivery": "C:\\AIGC带货视频复刻\\制作任务\\033_1123_10_1016局部换款\\生成视频\\1016_10_五色局部换款_原声_v001.mp4",
+  "userAcceptance": "待用户验收",
+  "completedAt": "2026-11-23T17:28:50.9639286+08:00",
+  "revision": "v002",
+  "resumedAt": "2026-11-23T17:32:16.1071848+08:00",
+  "platformBlocker": "VIDEO_MEDIA_AGREEMENT_REQUIRED",
+  "projectId": "9edb027ebb404f81a7be3873081d51f8",
+  "nodeId": "v-TO7OG9s8bB",
+  "editKey": "aigc-1123-10-1016-only-underwear-edit-v002"
+}

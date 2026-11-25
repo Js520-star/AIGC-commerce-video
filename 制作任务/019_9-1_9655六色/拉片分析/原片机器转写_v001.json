@@ -1,0 +1,44 @@
+{
+  "engine": "Local GrowASR ONNX CPU / approximate NumPy features / greedy CTC",
+  "text": "今天穿明天穿后天穿",
+  "tokens": [
+    {
+      "token": "今",
+      "time": 0.04
+    },
+    {
+      "token": "天",
+      "time": 0.12
+    },
+    {
+      "token": "穿",
+      "time": 0.32
+    },
+    {
+      "token": "明",
+      "time": 0.84
+    },
+    {
+      "token": "天",
+      "time": 0.96
+    },
+    {
+      "token": "穿",
+      "time": 1.12
+    },
+    {
+      "token": "后",
+      "time": 1.56
+    },
+    {
+      "token": "天",
+      "time": 1.76
+    },
+    {
+      "token": "穿",
+      "time": 1.96
+    }
+  ],
+  "outputFrames": 56,
+  "humanListening": false
+}

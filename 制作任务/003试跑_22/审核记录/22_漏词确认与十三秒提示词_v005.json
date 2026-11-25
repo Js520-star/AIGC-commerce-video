@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-18",
+  "feedbackSource": "用户实际播放听辨",
+  "userReportedActual": "买了，跟之前，一百多",
+  "requiredDialogue": "买了，跟之前一样，一百多。",
+  "confirmedMissing": "一样",
+  "confirmation": "成片漏词已由用户听辨确认，不再仅标为ASR疑似；不声称助手独立听辨",
+  "sourceVideo": "制作任务/003试跑_22/生成视频/22_蕾丝款_Wan3_12秒_v004.mp4",
+  "sourceVideoSha256": "3891b1a127d35b369277d594118fda59824a5cb84abbc85d59ac51040b89e2d5",
+  "otherAsrSuspicions": "两处“啊”仍待听辨，本次用户只确认“一样”漏词",
+  "latestInstruction": "改为13秒吧 然后继续去生成提示词",
+  "newPrompt": "制作任务/003试跑_22/视频提示词/22_蕾丝款_Wan3_单图参考_v005.txt",
+  "newPromptSha256": "c47619436c5ef1e0148784238faaaf9a0b24299a6ffaa1ae8f772905ff0a6470",
+  "seconds": 13,
+  "dialogueLines": 8,
+  "han": 76,
+  "dialogueExactMatch": true,
+  "timeline": [
+    [
+      0,
+      3.1
+    ],
+    [
+      3.1,
+      4.4
+    ],
+    [
+      4.4,
+      6.5
+    ],
+    [
+      6.5,
+      7.3
+    ],
+    [
+      7.3,
+      10.6
+    ],
+    [
+      10.6,
+      13
+    ]
+  ],
+  "targetOldPriceReplySeconds": 2.1,
+  "dialogueCompleteBy": 12.5,
+  "tailReserveSeconds": 0.5,
+  "keyframeApprovedUnchanged": true,
+  "referenceVideoPlanned": false,
+  "status": "prompt_revised_not_generated",
+  "notes": "增加该句时长和语义分组是修订尝试，不保证生成一定逐字遵循；需实际成片验收。"
+}

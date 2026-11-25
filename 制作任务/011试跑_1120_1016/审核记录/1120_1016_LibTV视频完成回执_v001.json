@@ -1,0 +1,25 @@
+{
+  "projectId": "2780d3a6520a4ab28ca6774277da0f79",
+  "nodeId": "v-IcdHoKki0j",
+  "taskId": "20261120103603229407450",
+  "resourceId": "res_b855dfd3d0e0421bb86741fb015e090d",
+  "idempotencyKey": "commerce-011-1120-1016-wan3-22s-v001",
+  "status": "completed",
+  "file": "生成视频/1120_1016_电梯持续持物_Wan3_22秒_v001.mp4",
+  "bytes": 10104015,
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 22,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  },
+  "references": [
+    "i-XCQW2COEtB",
+    "i-NUPXhYxxeH",
+    "i-uvTZdrSF0b",
+    "i-D5dEc9Kpdm"
+  ],
+  "sourceVideoUploaded": false
+}

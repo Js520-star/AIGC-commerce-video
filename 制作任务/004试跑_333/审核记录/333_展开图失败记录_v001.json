@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-18",
+  "tool": "built-in imagegen",
+  "requestedOutput": "人物手持展开商品状态图",
+  "status": "no_output",
+  "errorCode": "moderation_blocked",
+  "category": "sexual",
+  "requestId": "b5c80922-500e-4008-88ee-8c4161ada114",
+  "promptFile": "制作任务/004试跑_333/关键帧/333_展开状态尝试提示词_v001.txt",
+  "handling": "未换服务重发同一被拦截请求；保留已生成开场图，改用已有真实商品图和包装图提供产品参考。本轮不生成视频，待用户审核开场与方案。"
+}

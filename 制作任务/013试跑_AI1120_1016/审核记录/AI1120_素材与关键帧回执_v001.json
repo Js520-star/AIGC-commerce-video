@@ -1,0 +1,139 @@
+{
+  "projectId": "b8a5c943c57445d78c8f0f7aeaa4971b",
+  "uploads": [
+    {
+      "role": "opening",
+      "status": "completed",
+      "nodeId": "i-ohBD593tVx",
+      "resourceId": "res_3aa29fa6885549e2adfb284a729dcae0"
+    },
+    {
+      "role": "display",
+      "status": "completed",
+      "nodeId": "i-CRrhRhEenu",
+      "resourceId": "res_47858957b69e4dbf867853b54ea4f6bf"
+    },
+    {
+      "role": "waist",
+      "status": "completed",
+      "nodeId": "i-5iXdOjCwLX",
+      "resourceId": "res_617cee5d0da444d2bac4db39c7834014"
+    },
+    {
+      "role": "woman1016",
+      "status": "completed",
+      "nodeId": "i-1OetKutoFO",
+      "resourceId": "res_a2cded129df9414e9055001912598ec1"
+    },
+    {
+      "role": "product1016",
+      "status": "completed",
+      "nodeId": "i-k2NwYrjeAU",
+      "resourceId": "res_9b46b6b21cbe4500aab83b3badda46de"
+    },
+    {
+      "role": "pack1016",
+      "status": "completed",
+      "nodeId": "i-ZiAvO6HYdV",
+      "resourceId": "res_54a12820955e4e79974acd0afeb973d8"
+    },
+    {
+      "role": "waist1016",
+      "status": "completed",
+      "nodeId": "i-NPr6XP0so0",
+      "resourceId": "res_cae8913944b94d48962a929eed84a2fb"
+    }
+  ],
+  "images": [
+    {
+      "args": {
+        "projectId": "b8a5c943c57445d78c8f0f7aeaa4971b",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "AI1120_1016_opening_v001",
+        "prompt": "编辑实际原片截图，输出单张9:16写实照片。原片底图严格决定机位、景别、裁切、人物大小位置与姿态、手势、视线、道具接触、车站空间。不得拉远镜头或为拍全衣服而重设机位。人物身份服装只取{{Node i-1OetKutoFO}}的成年女人的脸、黑色长直发与轻薄刘海、灰色短袖修身短T恤和项链、牛仔短裤与白色皮带。脸和发型替换原片丸子头，保留自然淡妆和皮肤发丝质感，不取参考白底拼版、站姿或旧商品纹理。原灰背心/丸子头与白裤已由上述本款人物替换。穿在外衣内的内裤腰边仅露出原片相近高度，参考{{Node i-NPr6XP0so0}}真实商品腰口的同款浅灰1016高开叉棉质内裤：平直连续宽腰口、棉织纹理、斜向前幅拼接、高开叉腿口和原有小圆标；不要蕾丝或大字印花。只一圈连续腰边，无额外第二条松紧带、无原LEMON SECRET品牌大字、无自行加入的蝴蝶结或花边。外裙/牛仔裤的腰头或皮带属于外衣，在商品腰边下方分清结构。车站保留原列车、站台、行李箱、黄线、立柱、雨棚和路人的空间位置，表面色调可略改但不换地点。删除原字幕、角标水印、AI生成标签、原品牌文字，画面无额外营销浮字。\n底图={{Node i-ohBD593tVx}}，保留原片0.767秒背侧站位和回头前状态，右手持同一银灰手机靠近拉杆箱把手，行李箱在画面右前侧，脚和手不改位。原片箱顶粉色硬礼盒替换成{{Node i-ZiAvO6HYdV}}的薄白色独立包装袋，近方形柔软哑光袋身，按参考真实印刷，仅外观原印刷允许可见；袋子平放箱顶、正面向上，保持合理掌到双掌大小。不能保留粉盒或变成巨大购物袋。商品此时封在包装里，不额外画独立内裤在手中、身后或箱顶。真实包装参考的手和摄影背景不要复制进来。人物照片内的腰边只是穿着状态，不是手持商品。",
+        "left": [
+          "i-ohBD593tVx",
+          "i-1OetKutoFO",
+          "i-ZiAvO6HYdV",
+          "i-NPr6XP0so0"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-013-ai1120-1016-keyframe-opening-v001",
+        "x": 0,
+        "y": 700
+      },
+      "taskId": "20261120113003364587450",
+      "artifact": {
+        "artifact_id": "libtv-task-artifact:273639774",
+        "kind": "image",
+        "node_key": "i-8eiqvZKhOA",
+        "resource_id": "res_5532cf671a5a4b6f88fc36d7a14f6b9e"
+      }
+    },
+    {
+      "args": {
+        "projectId": "b8a5c943c57445d78c8f0f7aeaa4971b",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "AI1120_1016_display_v001",
+        "prompt": "编辑实际原片截图，输出单张9:16写实照片。原片底图严格决定机位、景别、裁切、人物大小位置与姿态、手势、视线、道具接触、车站空间。不得拉远镜头或为拍全衣服而重设机位。人物身份服装只取{{Node i-1OetKutoFO}}的成年女人的脸、黑色长直发与轻薄刘海、灰色短袖修身短T恤和项链、牛仔短裤与白色皮带。脸和发型替换原片丸子头，保留自然淡妆和皮肤发丝质感，不取参考白底拼版、站姿或旧商品纹理。原灰背心/丸子头与白裤已由上述本款人物替换。穿在外衣内的内裤腰边仅露出原片相近高度，参考{{Node i-NPr6XP0so0}}真实商品腰口的同款浅灰1016高开叉棉质内裤：平直连续宽腰口、棉织纹理、斜向前幅拼接、高开叉腿口和原有小圆标；不要蕾丝或大字印花。只一圈连续腰边，无额外第二条松紧带、无原LEMON SECRET品牌大字、无自行加入的蝴蝶结或花边。外裙/牛仔裤的腰头或皮带属于外衣，在商品腰边下方分清结构。车站保留原列车、站台、行李箱、黄线、立柱、雨棚和路人的空间位置，表面色调可略改但不换地点。删除原字幕、角标水印、AI生成标签、原品牌文字，画面无额外营销浮字。\n底图={{Node i-CRrhRhEenu}}，保持原片6秒正面展示状态和相同取景边界、头部大小：双手捏同一条{{Node i-k2NwYrjeAU}}真实产品的腰头两端，上腹/胸下展示正面，手与布料自然接触，正常尺寸，正面版型和腿口严格对应商品图。不换色不无限拉宽。手持与身上穿着的腰边均为同款浅灰1016高开叉棉质内裤：平直连续宽腰口、棉织纹理、斜向前幅拼接、高开叉腿口和原有小圆标；不要蕾丝或大字印花。箱顶原粉色空盒改为{{Node i-ZiAvO6HYdV}}同款已打开的空独立包装袋，平摊箱顶。一个银灰手机平放/靠在同一箱顶靠前处，不在手中；双手都持产品，禁止新增第三只手持手机。只生成此时已拆出展示的状态，不拍开袋过程、不额外加包。",
+        "left": [
+          "i-CRrhRhEenu",
+          "i-1OetKutoFO",
+          "i-k2NwYrjeAU",
+          "i-ZiAvO6HYdV",
+          "i-NPr6XP0so0"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-013-ai1120-1016-keyframe-display-v001",
+        "x": 500,
+        "y": 700
+      },
+      "taskId": "20261120113003364907450",
+      "artifact": {
+        "artifact_id": "libtv-task-artifact:273639848",
+        "kind": "image",
+        "node_key": "i-3TuHPu9G8c",
+        "resource_id": "res_1c77dd628a3a45f1a60b0dcd58a4964d"
+      }
+    },
+    {
+      "args": {
+        "projectId": "b8a5c943c57445d78c8f0f7aeaa4971b",
+        "nodeType": "image",
+        "model": "doubao-seedream-5-5",
+        "name": "AI1120_1016_waist_v001",
+        "prompt": "编辑实际原片截图，输出单张9:16写实照片。原片底图严格决定机位、景别、裁切、人物大小位置与姿态、手势、视线、道具接触、车站空间。不得拉远镜头或为拍全衣服而重设机位。人物身份服装只取{{Node i-1OetKutoFO}}的成年女人的脸、黑色长直发与轻薄刘海、灰色短袖修身短T恤和项链、牛仔短裤与白色皮带。脸和发型替换原片丸子头，保留自然淡妆和皮肤发丝质感，不取参考白底拼版、站姿或旧商品纹理。原灰背心/丸子头与白裤已由上述本款人物替换。穿在外衣内的内裤腰边仅露出原片相近高度，参考{{Node i-NPr6XP0so0}}真实商品腰口的同款浅灰1016高开叉棉质内裤：平直连续宽腰口、棉织纹理、斜向前幅拼接、高开叉腿口和原有小圆标；不要蕾丝或大字印花。只一圈连续腰边，无额外第二条松紧带、无原LEMON SECRET品牌大字、无自行加入的蝴蝶结或花边。外裙/牛仔裤的腰头或皮带属于外衣，在商品腰边下方分清结构。车站保留原列车、站台、行李箱、黄线、立柱、雨棚和路人的空间位置，表面色调可略改但不换地点。删除原字幕、角标水印、AI生成标签、原品牌文字，画面无额外营销浮字。\n底图={{Node i-5iXdOjCwLX}}，这是原片8秒腰部特写，严格保留从上衣下缘到外衣胯部的原裁切、手指捏腰边位置、轻拉松量和裸露腰腹高度；不要扩图露出整个人或拍成商品白底照。仅一只手在原位置轻捏穿着的内裤上边，不拉出整条、不脱衣。腰边面料照真实腰口裁片，仅露正常一圈同款浅灰1016高开叉棉质内裤：平直连续宽腰口、棉织纹理、斜向前幅拼接、高开叉腿口和原有小圆标；不要蕾丝或大字印花，不要复制原片粉色、花边或LEMON SECRET文字。外衣为牛仔短裤，白色皮带保留在牛仔裤腰下层；浅灰商品腰口在牛仔裤上方，只一圈平口棉织面，不照搬人物旧图过厚凹凸纹理。另一手及已取出的同款产品在原片画外侧，不能为露产品而新增手或悬浮衣物。",
+        "left": [
+          "i-5iXdOjCwLX",
+          "i-1OetKutoFO",
+          "i-NPr6XP0so0"
+        ],
+        "params": {
+          "ratio": "9:16",
+          "count": 1
+        },
+        "run": true,
+        "idempotencyKey": "commerce-013-ai1120-1016-keyframe-waist-v001",
+        "x": 1000,
+        "y": 700
+      },
+      "taskId": "20261120113003711107450",
+      "artifact": {
+        "artifact_id": "libtv-task-artifact:273639901",
+        "kind": "image",
+        "node_key": "i-pvUn9zitVh",
+        "resource_id": "res_1fc12a7f1c9a4f28b1441eea2d7957c0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "status": "generated_pending_user_review",
+  "style": "奶绿",
+  "source": {
+    "path": "制作任务/049_1124_333333_2662/原始素材/333333.mp4",
+    "sha256": "ff3e05739b507801c61defdfe9c5dd76d5e0b67714a29abd6ae8efe87492a34e"
+  },
+  "resultSource": "LibTV真实画布持久视频节点，保存原始生成MP4用于交付与核查",
+  "platform": {
+    "projectId": "2fa39a668c824e3688e058dbc4273d21",
+    "taskId": "20261124141303976027450",
+    "nodeId": "v-bFWLkJQw8p",
+    "resourceId": "res_eae87f0884474ac9840900defe397da8",
+    "idempotencyKey": "1124-333333-1016-wan-v001"
+  },
+  "keyframe": {
+    "taskId": "20261124140803958007450",
+    "nodeId": "i-5RWWB4hNeh",
+    "resourceId": "res_49f45462723044948648630a04e896ab"
+  },
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "review": {
+    "action": "左侧从画面左边入场，右侧约0.8秒转头接话。手机开场就有一截露在袋口，约8.0–8.8秒由右侧人物从腰侧抽离、举到胸前，末段可见手指点屏。",
+    "product": "奶绿独立布腰边在外裤上缘以上，交谈与持机阶段均可辨。原片与成片均无裸品和包装镜头。",
+    "text": "全片抽帧未见字幕、额外叠字或平台标识。",
+    "continuity": "一镜跟随右侧。手机抽出前一度有口袋位置跳变，人物仍由自己拿出并操作。",
+    "visualScope": "0.4秒全片间隔抽帧与首尾，实际查看26帧",
+    "audio": "本地机器转写包含全部问答、福利和末句。发音及情绪未作人工听辨。",
+    "asrFile": "成片机器转写_v001.json",
+    "humanListening": false
+  },
+  "userAcceptance": "pending",
+  "technical": {
+    "file": "制作任务/051_1124_333333_1016/生成视频/1016_奶绿_健身房双人问答_v001.mp4",
+    "sha256": "61ae2b9537ce741004e5518ae9cd37b5537954cba75f704fe7ec24e92531cf2d",
+    "bytes": 5957674,
+    "durationSeconds": 10.0,
+    "width": 480,
+    "height": 854,
+    "videoCodec": "h264",
+    "audioCodecs": [
+      "aac"
+    ],
+    "decode": {
+      "status": "passed",
+      "video_frames": 300,
+      "audio_streams": 1
+    }
+  }
+}

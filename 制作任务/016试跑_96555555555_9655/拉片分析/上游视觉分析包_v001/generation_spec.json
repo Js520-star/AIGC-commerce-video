@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/016试跑_96555555555_9655/原始素材/96555555555.mp4",
+    "bytes": 19011550,
+    "sha256": "6eb6ef13c883a8d2dbf80d2a8a28c71442e8e8c75d4f40091479f0fe7f29fb96",
+    "duration_seconds": 15.133333,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "sampling_timestamps": [
+      0.0,
+      0.1,
+      0.2,
+      0.333333,
+      0.5,
+      0.766667,
+      1.0,
+      1.266667,
+      1.5,
+      2.0,
+      2.266667,
+      2.5,
+      3.0,
+      3.766667,
+      4.0,
+      4.5,
+      5.0,
+      5.266667,
+      5.5,
+      6.0,
+      6.5,
+      6.7,
+      6.733333,
+      6.766667,
+      6.8,
+      7.0,
+      7.2,
+      7.5,
+      7.666667,
+      8.266667,
+      8.5,
+      9.0,
+      9.5,
+      9.766667,
+      10.333333,
+      10.5,
+      10.8,
+      10.833333,
+      10.933333,
+      11.266667,
+      11.5,
+      12.0,
+      12.5,
+      12.766667,
+      13.0,
+      13.066667,
+      13.133333,
+      13.5,
+      13.666667,
+      14.266667,
+      14.5,
+      15.0,
+      15.066667,
+      15.1
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "Two adult hands in a tabletop overhead product demonstration; no visible face or worn-body scene",
+    "identity_anchors": [
+      "仅手部，保持自然指甲、肤色与左右手一致"
+    ],
+    "wardrobe_material_anchors": [
+      "源浅灰绿色螺纹商品，目标替换为真实9655结构",
+      "开场薄白独立包装替换为真实草本初色包装"
+    ],
+    "environment": "棕色长方桌、窗边木地板、右上角棉花枝、斜射日光与长影",
+    "foreground_midground_background": "前景双手和商品，桌面为主体，画面顶部有桌边/地板和棉花枝",
+    "time_and_weather": "室内暖侧光，具体时间天气无法可靠判断",
+    "lighting": {
+      "type": "soft warm interior side light",
+      "direction": "side/back side as visible",
+      "intensity": "soft",
+      "color_temperature": "warm, exact Kelvin unknown",
+      "contrast": "gentle"
+    },
+    "palette_and_materials": "棕色桌面和暖日光，原商品灰绿，末段五色，目标实物色",
+    "visual_style": "日常俯拍开箱与手感展示、自然暖侧光",
+    "narrative_logic": "拆袋→展开轻拉→放平抚摸→翻成后片指示→翻折局部→五条错排收尾",
+    "pacing_logic": "源15.13秒，目标完整改写75字并保留自然停顿，用18秒；不是加剧情",
+    "continuity_invariants": [
+      "同一桌面/棉花枝位置",
+      "同一单件演示商品与真实9655前后结构",
+      "双手接触和翻折连续",
+      "末段五条为同款不同真实色",
+      "无额外字幕"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 6.733333,
+      "shot_size": "桌面商品/手部俯拍近景",
+      "camera_angle": "俯拍，具体俯角/焦段无法可靠判断",
+      "focal_length": "无法从视频可靠判断",
+      "composition": "拆袋、正面展示、放平抚摸",
+      "depth_of_field": "木质家居浅景深、暖色背景虚化；白底段平面图",
+      "opening_frame": "拆袋、正面展示、放平抚摸起始状态",
+      "subject_action": "双手打开白袋取一件折叠内裤，展开，捏腰口左右轻拉再回松；放平在桌上，一手轻抚前片。",
+      "motion_trajectory": "手部和商品局部连续运动，人物躯干和脸不入画",
+      "expression_change": "人脸不在画面，情绪无法从面部可靠判断",
+      "camera_motion": "俯拍机位大体稳定；动作状态处可见剪接，不当一镜到底绝对结论",
+      "camera_speed": "缓慢、稳定；无证据确认具体速度数值",
+      "lighting_change": "暖窗光/灯光贯穿家居段，末两镜白底",
+      "ending_frame": "拆袋、正面展示、放平抚摸结束状态",
+      "transition_in": "opening",
+      "transition_out": "cut",
+      "speech_function": "女声商品分享；品牌/微压收腹/源特殊后片与内裆/五条推荐，原始机器转写未经人工听辨",
+      "subtitle_function": "源单层/叠写中文文字条；目标无字幕",
+      "sound_and_music": "本地音轨已解码并机器识别，声线情绪与背景音乐未经人工听辨",
+      "effects": "源叠化保留作用，不新增福利特效",
+      "continuity_anchors": [
+        "同一俯拍桌面/棉花枝",
+        "同一双手",
+        "单条展示后切五条错位铺排"
+      ],
+      "confidence": 0.85,
+      "evidence_timestamps": [
+        0.0,
+        0.1,
+        0.2,
+        0.333333,
+        0.5,
+        0.766667,
+        1.0,
+        1.266667,
+        1.5,
+        2.0
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 6.733333,
+      "end": 10.833333,
+      "shot_size": "桌面商品/手部俯拍近景",
+      "camera_angle": "俯拍，具体俯角/焦段无法可靠判断",
+      "focal_length": "无法从视频可靠判断",
+      "composition": "翻面并指示后片",
+      "depth_of_field": "木质家居浅景深、暖色背景虚化；白底段平面图",
+      "opening_frame": "翻面并指示后片起始状态",
+      "subject_action": "短切到折叠状态，两手翻展开后片朝上，手指沿原片两侧后片位置小幅指示；商品仍是一件。",
+      "motion_trajectory": "手部和商品局部连续运动，人物躯干和脸不入画",
+      "expression_change": "人脸不在画面，情绪无法从面部可靠判断",
+      "camera_motion": "俯拍机位大体稳定；动作状态处可见剪接，不当一镜到底绝对结论",
+      "camera_speed": "缓慢、稳定；无证据确认具体速度数值",
+      "lighting_change": "暖窗光/灯光贯穿家居段，末两镜白底",
+      "ending_frame": "翻面并指示后片结束状态",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "speech_function": "女声商品分享；品牌/微压收腹/源特殊后片与内裆/五条推荐，原始机器转写未经人工听辨",
+      "subtitle_function": "源单层/叠写中文文字条；目标无字幕",
+      "sound_and_music": "本地音轨已解码并机器识别，声线情绪与背景音乐未经人工听辨",
+      "effects": "源叠化保留作用，不新增福利特效",
+      "continuity_anchors": [
+        "同一俯拍桌面/棉花枝",
+        "同一双手",
+        "单条展示后切五条错位铺排"
+      ],
+      "confidence": 0.85,
+      "evidence_timestamps": [
+        6.733333,
+        6.766667,
+        6.8,
+        7.0,
+        7.2,
+        7.5,
+        7.666667,
+        8.266667,
+        8.5,
+        9.0
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 10.833333,
+      "end": 13.066667,
+      "shot_size": "桌面商品/手部俯拍近景",
+      "camera_angle": "俯拍，具体俯角/焦段无法可靠判断",
+      "focal_length": "无法从视频可靠判断",
+      "composition": "翻折内裆局部",
+      "depth_of_field": "木质家居浅景深、暖色背景虚化；白底段平面图",
+      "opening_frame": "翻折内裆局部起始状态",
+      "subject_action": "切到手把内侧折开托起、双手轻拉两边。源白色内层可见，但本款内部结构/成分未定，不转移其尺寸与材料结论。",
+      "motion_trajectory": "手部和商品局部连续运动，人物躯干和脸不入画",
+      "expression_change": "人脸不在画面，情绪无法从面部可靠判断",
+      "camera_motion": "俯拍机位大体稳定；动作状态处可见剪接，不当一镜到底绝对结论",
+      "camera_speed": "缓慢、稳定；无证据确认具体速度数值",
+      "lighting_change": "暖窗光/灯光贯穿家居段，末两镜白底",
+      "ending_frame": "翻折内裆局部结束状态",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "speech_function": "女声商品分享；品牌/微压收腹/源特殊后片与内裆/五条推荐，原始机器转写未经人工听辨",
+      "subtitle_function": "源单层/叠写中文文字条；目标无字幕",
+      "sound_and_music": "本地音轨已解码并机器识别，声线情绪与背景音乐未经人工听辨",
+      "effects": "源叠化保留作用，不新增福利特效",
+      "continuity_anchors": [
+        "同一俯拍桌面/棉花枝",
+        "同一双手",
+        "单条展示后切五条错位铺排"
+      ],
+      "confidence": 0.85,
+      "evidence_timestamps": [
+        10.833333,
+        10.933333,
+        11.266667,
+        11.5,
+        12.0,
+        12.5,
+        12.766667,
+        13.0
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 13.066667,
+      "end": 15.133333,
+      "shot_size": "桌面商品/手部俯拍近景",
+      "camera_angle": "俯拍，具体俯角/焦段无法可靠判断",
+      "focal_length": "无法从视频可靠判断",
+      "composition": "五条铺排收尾",
+      "depth_of_field": "木质家居浅景深、暖色背景虚化；白底段平面图",
+      "opening_frame": "五条铺排收尾起始状态",
+      "subject_action": "切到桌面五条错位叠排，一手轻扫/按最前一件后收出。",
+      "motion_trajectory": "手部和商品局部连续运动，人物躯干和脸不入画",
+      "expression_change": "人脸不在画面，情绪无法从面部可靠判断",
+      "camera_motion": "俯拍机位大体稳定；动作状态处可见剪接，不当一镜到底绝对结论",
+      "camera_speed": "缓慢、稳定；无证据确认具体速度数值",
+      "lighting_change": "暖窗光/灯光贯穿家居段，末两镜白底",
+      "ending_frame": "五条铺排收尾结束状态",
+      "transition_in": "cut",
+      "transition_out": "ending hold",
+      "speech_function": "女声商品分享；品牌/微压收腹/源特殊后片与内裆/五条推荐，原始机器转写未经人工听辨",
+      "subtitle_function": "源单层/叠写中文文字条；目标无字幕",
+      "sound_and_music": "本地音轨已解码并机器识别，声线情绪与背景音乐未经人工听辨",
+      "effects": "源叠化保留作用，不新增福利特效",
+      "continuity_anchors": [
+        "同一俯拍桌面/棉花枝",
+        "同一双手",
+        "单条展示后切五条错位铺排"
+      ],
+      "confidence": 0.85,
+      "evidence_timestamps": [
+        13.066667,
+        13.133333,
+        13.5,
+        13.666667,
+        14.266667,
+        14.5,
+        15.0,
+        15.066667,
+        15.1
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "path": "制作任务/016试跑_96555555555_9655/拉片分析/原片证据帧_v001/frames/frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "本条真实源帧 S01",
+      "caption_en": "Unedited actual source frame S01"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 2.266667,
+      "path": "制作任务/016试跑_96555555555_9655/拉片分析/原片证据帧_v001/frames/frame_000068_002.266667s.jpg",
+      "role": "action",
+      "caption_zh": "本条真实源帧 S01",
+      "caption_en": "Unedited actual source frame S01"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S02",
+      "timestamp": 9.0,
+      "path": "制作任务/016试跑_96555555555_9655/拉片分析/原片证据帧_v001/frames/frame_000270_009.000000s.jpg",
+      "role": "detail",
+      "caption_zh": "本条真实源帧 S02",
+      "caption_en": "Unedited actual source frame S02"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S04",
+      "timestamp": 13.5,
+      "path": "制作任务/016试跑_96555555555_9655/拉片分析/原片证据帧_v001/frames/frame_000405_013.500000s.jpg",
+      "role": "ending",
+      "caption_zh": "本条真实源帧 S04",
+      "caption_en": "Unedited actual source frame S04"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "no extra face, torso or mannequin shot"
+    ],
+    "anatomy": [
+      "no extra fingers or impossible grips"
+    ],
+    "wardrobe_props": [
+      "no source ribbed-lift-band construction invented for target",
+      "no unsupported elongated white gusset construction",
+      "no wrong brand or added garment printing"
+    ],
+    "environment": [
+      "preserve tabletop and cotton branch layout"
+    ],
+    "motion_physics": [
+      "no spawning garment or extra layers"
+    ],
+    "camera_editing": [
+      "preserve action order and necessary cuts"
+    ],
+    "rendering": [
+      "no subtitles, caption card, AI mark or watermark"
+    ]
+  },
+  "english_prompt": {
+    "positive": "Overhead tabletop product replication, preserving opening the real individual packet, extracting and unfolding one garment, gently stretching its waist, laying it flat and smoothing, turning to its actual back and indicating fabric, folding and inspecting the seam, then ending on five overlapping same-style units. Natural warm side sunlight and cotton branch at upper right. Use actual target product geometry and correct individual packet. Keep a conversational Mandarin female voiceover with varied cadence and clear complete words. Unconfirmed source posterior lifting bands and gusset specifications are not transferred.",
+    "negative": "No source brand, invented rear lifting bands, unsupported elongated gusset, extra garment labels or printed product names, subtitles, watermark, extra hands or body shots."
+  },
+  "uncertainties": [
+    "原始ASR不是人工听辨；不声称原声情绪已听验",
+    "原片特殊螺纹提拉带、加长棉裆和防塌陷无9655对应资料，不套用；翻折特写用已知外侧面料和包边呈现",
+    "声音更自然为本次创作目标，不能凭ASR或文字提示宣称实际听感已验收",
+    "色差按用户要求不作缺陷"
+  ]
+}

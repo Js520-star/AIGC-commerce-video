@@ -1,0 +1,122 @@
+{
+  "method": "GrowASR v2 CTC, local CPU, approximate timestamps, machine evidence only",
+  "text": "老公你现在赶紧打开抖音这款内裤以前三位数现在两位数拍一发五",
+  "tokens": [
+    {
+      "approx_s": 0.04,
+      "text": "老"
+    },
+    {
+      "approx_s": 0.16,
+      "text": "公"
+    },
+    {
+      "approx_s": 0.56,
+      "text": "你"
+    },
+    {
+      "approx_s": 0.68,
+      "text": "现"
+    },
+    {
+      "approx_s": 0.8,
+      "text": "在"
+    },
+    {
+      "approx_s": 0.96,
+      "text": "赶"
+    },
+    {
+      "approx_s": 1.12,
+      "text": "紧"
+    },
+    {
+      "approx_s": 1.32,
+      "text": "打"
+    },
+    {
+      "approx_s": 1.44,
+      "text": "开"
+    },
+    {
+      "approx_s": 1.6,
+      "text": "抖"
+    },
+    {
+      "approx_s": 1.72,
+      "text": "音"
+    },
+    {
+      "approx_s": 2.12,
+      "text": "这"
+    },
+    {
+      "approx_s": 2.24,
+      "text": "款"
+    },
+    {
+      "approx_s": 2.44,
+      "text": "内"
+    },
+    {
+      "approx_s": 2.6,
+      "text": "裤"
+    },
+    {
+      "approx_s": 2.8,
+      "text": "以"
+    },
+    {
+      "approx_s": 2.96,
+      "text": "前"
+    },
+    {
+      "approx_s": 3.16,
+      "text": "三"
+    },
+    {
+      "approx_s": 3.32,
+      "text": "位"
+    },
+    {
+      "approx_s": 3.52,
+      "text": "数"
+    },
+    {
+      "approx_s": 3.92,
+      "text": "现"
+    },
+    {
+      "approx_s": 4.04,
+      "text": "在"
+    },
+    {
+      "approx_s": 4.28,
+      "text": "两"
+    },
+    {
+      "approx_s": 4.44,
+      "text": "位"
+    },
+    {
+      "approx_s": 4.68,
+      "text": "数"
+    },
+    {
+      "approx_s": 5.08,
+      "text": "拍"
+    },
+    {
+      "approx_s": 5.24,
+      "text": "一"
+    },
+    {
+      "approx_s": 5.4,
+      "text": "发"
+    },
+    {
+      "approx_s": 5.6,
+      "text": "五"
+    }
+  ]
+}

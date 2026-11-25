@@ -1,0 +1,81 @@
+{
+  "sourceSha256": "8a1b35a513062c9420c1524431e1ee60b213edf64689ab955130f03181201bd9",
+  "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+  "nodeId": "v-5E5JOEvLww",
+  "taskId": "20261122112203569287450",
+  "resourceId": "res_8d8f12a37afb43cb9dbb47aabfdcfff8",
+  "artifactId": "libtv-task-artifact:276910648",
+  "idempotencyKey": "aigc-019-9655-six-color-wan3-v001",
+  "canvasOperation": "cop_f2bfae4e6ada917d078d468f2dd4a9ae",
+  "local": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\019_9-1_9655六色\\生成视频\\9655_六色卡点_Wan3_6秒_v001.mp4",
+    "bytes": 602832,
+    "sha256": "28282a000d45d82d8d7763ac4bde5134bf3b1dea8d0a1f08b3d75bae137af882",
+    "mime": "video/mp4"
+  },
+  "technical": {
+    "source": {
+      "path": "制作任务/019_9-1_9655六色/生成视频/9655_六色卡点_Wan3_6秒_v001.mp4",
+      "bytes": 602832,
+      "sha256": "28282a000d45d82d8d7763ac4bde5134bf3b1dea8d0a1f08b3d75bae137af882",
+      "duration_seconds": 6,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "full_decode": {
+      "status": "passed",
+      "video_frames": 180,
+      "audio_streams": 1
+    },
+    "container_duration_seconds": 6.037007,
+    "contact_sheets": [
+      "制作任务/019_9-1_9655六色/审核记录/成片证据帧_v001/contact_01.jpg",
+      "制作任务/019_9-1_9655六色/审核记录/成片证据帧_v001/contact_02.jpg",
+      "制作任务/019_9-1_9655六色/审核记录/成片证据帧_v001/contact_03.jpg",
+      "制作任务/019_9-1_9655六色/审核记录/成片证据帧_v001/contact_04.jpg"
+    ],
+    "scene_candidates": [
+      1.1
+    ]
+  },
+  "actualCutsSeconds": [
+    1.1,
+    1.966667,
+    2.933333,
+    3.966667,
+    4.766667
+  ],
+  "visualReview": {
+    "framesViewed": 36,
+    "colorsInOrder": [
+      "粉底肤",
+      "优雅黑",
+      "浅灰粉（档案第6张）",
+      "枫叶橙",
+      "安可拉红",
+      "摩卡灰"
+    ],
+    "product": "六段均为正面宽腰头、弧形拼接、平整前片及弧形包边，黑色段接缝对比较低但仍可辨。未见蕾丝、蝴蝶结或新增商品标识。",
+    "action": "固定机位，双手持续抓在牛仔裤两侧，主要是轻拉和姿态匹配换色，下拉幅度小于原片。橙转红前有一帧中间色，其他切点为单帧色变。",
+    "graphics": "无额外宣传浮字和口播字幕，保留平台AI生成标记。"
+  },
+  "audio": {
+    "machineText": "今天穿明天穿后天穿大后天穿再换一色每天换着穿",
+    "expectedDialogueRecovered": true,
+    "lastWordAtApproxSeconds": 5.44,
+    "humanListening": false
+  },
+  "assistantChecksCompleted": true,
+  "userAcceptance": "待用户观看",
+  "paidGenerations": {
+    "keyframes": 1,
+    "video": 1,
+    "additionalRetries": 0
+  }
+}

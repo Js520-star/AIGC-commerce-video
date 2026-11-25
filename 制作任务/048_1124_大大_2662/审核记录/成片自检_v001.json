@@ -1,0 +1,71 @@
+{
+  "state": "已交付待用户验收",
+  "product": "2662",
+  "color": "雾屿灰",
+  "sourceTask": "制作任务/046_1124_大大_1016",
+  "sourceSha256": "f6690d8f3dba3c4dacb7ba9f73157b69e375f3a14f6e23bff573a5ff8036a72d",
+  "rawVideoUploaded": false,
+  "rawAudioUploaded": false,
+  "result": {
+    "sku": "2662",
+    "platform": {
+      "id": "2662",
+      "taskId": "20261124113303580287450",
+      "nodeId": "v-aaobx9MmVH",
+      "status": "TERMINAL_READY",
+      "resourceId": "res_a06c5f6d4baa4fe3bdfc312af9bfa8a0",
+      "outcome": "SUCCEEDED"
+    },
+    "path": "制作任务/048_1124_大大_2662/生成视频/2662_雾屿灰_打电话取货_v001.mp4",
+    "frames": "制作任务/048_1124_大大_2662/审核记录/成片帧证据_v001",
+    "source": {
+      "path": "制作任务/048_1124_大大_2662/生成视频/2662_雾屿灰_打电话取货_v001.mp4",
+      "bytes": 989011,
+      "sha256": "ddda0f0d13a5647ec69dd616c621883e2b6b757ea67a93a547290118b4eccbb4",
+      "duration_seconds": 6,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 180,
+      "audio_streams": 1
+    },
+    "asr": "老公你现在赶紧打开抖音这款内裤以前三位数现在两位数拍一发五",
+    "sampling": {
+      "interval_seconds": 0.25,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [],
+      "dense_windows_seconds": [
+        [
+          0.75,
+          3.75
+        ]
+      ],
+      "dense_interval_seconds": 0.125
+    },
+    "deliverySource": "watermark-service-result",
+    "derivation": {
+      "kind": "watermark",
+      "operationId": "wop_3101e962e5c0f3634d38227ed8bb5909cc9ecd426a1a792439b59de01e96b61c",
+      "watermark": true,
+      "communityWatermark": false
+    }
+  },
+  "request": "视频执行请求_v001.json",
+  "visual": {
+    "action": "约1.5秒落座，约2秒伸手到袋，约3.25秒灰色商品从袋口露出，约3.6秒整件离袋，4秒后近镜展示。手机保持贴耳同侧。",
+    "waist": "站、坐和举货可看到波浪形灰色蕾丝在棕色皮带及深色牛仔裤上方，分层可辨。",
+    "props": "约0.5–1.4秒画面左下短暂多出白袋，坐稳开始取货后画面仅一只。",
+    "product": "近景保留蕾丝花边、前片波点及前幅拼线；精细纹样有模型近似。",
+    "caption": "抽看未发现口播字幕或底部说明，左上平台AI生成标记存在。"
+  },
+  "dialogue": "本地机器转写覆盖目标完整口播，未人工听辨。",
+  "userAccepted": false
+}

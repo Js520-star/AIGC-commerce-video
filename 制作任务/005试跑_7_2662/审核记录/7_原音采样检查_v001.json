@@ -1,0 +1,9 @@
+{
+  "sampleRate": 16000,
+  "samples": 288671,
+  "seconds": 18.0419375,
+  "nonzeroSamples": 0,
+  "peakAbs": 0.0,
+  "rms": 0.0,
+  "method": "decode source file audio to mono16k float32; no recording devices used"
+}

@@ -1,0 +1,391 @@
+{
+  "engine": "Local GrowASR ONNX CPU / approximate NumPy features / greedy CTC",
+  "text": "美女你可真有钱还穿▁YOU▁FEEL呢哎呀▁U▁FEEL现在又不贵这条不是一千多吗平时一千多现在活动这么便宜现在多少钱一折不到还能收肚子不勒裆不卷边还是董璇同款哇那你给个链接我也要买一条可以啊活动还没结束呢你去看看",
+  "tokens": [
+    {
+      "token": "美",
+      "time": 0
+    },
+    {
+      "token": "女",
+      "time": 0.12
+    },
+    {
+      "token": "你",
+      "time": 0.24
+    },
+    {
+      "token": "可",
+      "time": 0.36
+    },
+    {
+      "token": "真",
+      "time": 0.44
+    },
+    {
+      "token": "有",
+      "time": 0.56
+    },
+    {
+      "token": "钱",
+      "time": 0.68
+    },
+    {
+      "token": "还",
+      "time": 0.84
+    },
+    {
+      "token": "穿",
+      "time": 0.96
+    },
+    {
+      "token": "▁YOU",
+      "time": 1.08
+    },
+    {
+      "token": "▁FEEL",
+      "time": 1.24
+    },
+    {
+      "token": "呢",
+      "time": 1.48
+    },
+    {
+      "token": "哎",
+      "time": 1.68
+    },
+    {
+      "token": "呀",
+      "time": 1.84
+    },
+    {
+      "token": "▁U",
+      "time": 1.96
+    },
+    {
+      "token": "▁FEEL",
+      "time": 2.12
+    },
+    {
+      "token": "现",
+      "time": 2.32
+    },
+    {
+      "token": "在",
+      "time": 2.4
+    },
+    {
+      "token": "又",
+      "time": 2.52
+    },
+    {
+      "token": "不",
+      "time": 2.64
+    },
+    {
+      "token": "贵",
+      "time": 2.76
+    },
+    {
+      "token": "这",
+      "time": 3
+    },
+    {
+      "token": "条",
+      "time": 3.12
+    },
+    {
+      "token": "不",
+      "time": 3.24
+    },
+    {
+      "token": "是",
+      "time": 3.32
+    },
+    {
+      "token": "一",
+      "time": 3.4
+    },
+    {
+      "token": "千",
+      "time": 3.52
+    },
+    {
+      "token": "多",
+      "time": 3.64
+    },
+    {
+      "token": "吗",
+      "time": 3.84
+    },
+    {
+      "token": "平",
+      "time": 4.08
+    },
+    {
+      "token": "时",
+      "time": 4.2
+    },
+    {
+      "token": "一",
+      "time": 4.32
+    },
+    {
+      "token": "千",
+      "time": 4.44
+    },
+    {
+      "token": "多",
+      "time": 4.6
+    },
+    {
+      "token": "现",
+      "time": 4.8
+    },
+    {
+      "token": "在",
+      "time": 4.88
+    },
+    {
+      "token": "活",
+      "time": 5
+    },
+    {
+      "token": "动",
+      "time": 5.12
+    },
+    {
+      "token": "这",
+      "time": 5.28
+    },
+    {
+      "token": "么",
+      "time": 5.36
+    },
+    {
+      "token": "便",
+      "time": 5.44
+    },
+    {
+      "token": "宜",
+      "time": 5.56
+    },
+    {
+      "token": "现",
+      "time": 5.8
+    },
+    {
+      "token": "在",
+      "time": 5.88
+    },
+    {
+      "token": "多",
+      "time": 6
+    },
+    {
+      "token": "少",
+      "time": 6.08
+    },
+    {
+      "token": "钱",
+      "time": 6.16
+    },
+    {
+      "token": "一",
+      "time": 6.28
+    },
+    {
+      "token": "折",
+      "time": 6.4
+    },
+    {
+      "token": "不",
+      "time": 6.52
+    },
+    {
+      "token": "到",
+      "time": 6.64
+    },
+    {
+      "token": "还",
+      "time": 6.8
+    },
+    {
+      "token": "能",
+      "time": 6.92
+    },
+    {
+      "token": "收",
+      "time": 7.04
+    },
+    {
+      "token": "肚",
+      "time": 7.2
+    },
+    {
+      "token": "子",
+      "time": 7.36
+    },
+    {
+      "token": "不",
+      "time": 7.56
+    },
+    {
+      "token": "勒",
+      "time": 7.68
+    },
+    {
+      "token": "裆",
+      "time": 7.84
+    },
+    {
+      "token": "不",
+      "time": 7.96
+    },
+    {
+      "token": "卷",
+      "time": 8.08
+    },
+    {
+      "token": "边",
+      "time": 8.24
+    },
+    {
+      "token": "还",
+      "time": 8.52
+    },
+    {
+      "token": "是",
+      "time": 8.68
+    },
+    {
+      "token": "董",
+      "time": 8.84
+    },
+    {
+      "token": "璇",
+      "time": 9
+    },
+    {
+      "token": "同",
+      "time": 9.12
+    },
+    {
+      "token": "款",
+      "time": 9.28
+    },
+    {
+      "token": "哇",
+      "time": 9.52
+    },
+    {
+      "token": "那",
+      "time": 9.76
+    },
+    {
+      "token": "你",
+      "time": 9.88
+    },
+    {
+      "token": "给",
+      "time": 9.96
+    },
+    {
+      "token": "个",
+      "time": 10.08
+    },
+    {
+      "token": "链",
+      "time": 10.2
+    },
+    {
+      "token": "接",
+      "time": 10.32
+    },
+    {
+      "token": "我",
+      "time": 10.52
+    },
+    {
+      "token": "也",
+      "time": 10.64
+    },
+    {
+      "token": "要",
+      "time": 10.72
+    },
+    {
+      "token": "买",
+      "time": 10.8
+    },
+    {
+      "token": "一",
+      "time": 10.92
+    },
+    {
+      "token": "条",
+      "time": 11
+    },
+    {
+      "token": "可",
+      "time": 11.2
+    },
+    {
+      "token": "以",
+      "time": 11.32
+    },
+    {
+      "token": "啊",
+      "time": 11.44
+    },
+    {
+      "token": "活",
+      "time": 11.56
+    },
+    {
+      "token": "动",
+      "time": 11.68
+    },
+    {
+      "token": "还",
+      "time": 11.8
+    },
+    {
+      "token": "没",
+      "time": 11.88
+    },
+    {
+      "token": "结",
+      "time": 12
+    },
+    {
+      "token": "束",
+      "time": 12.12
+    },
+    {
+      "token": "呢",
+      "time": 12.24
+    },
+    {
+      "token": "你",
+      "time": 12.32
+    },
+    {
+      "token": "去",
+      "time": 12.4
+    },
+    {
+      "token": "看",
+      "time": 12.52
+    },
+    {
+      "token": "看",
+      "time": 12.64
+    }
+  ],
+  "limitations": [
+    "机器转写不是人工听辨",
+    "原始结果未用定稿补齐",
+    "时间戳近似，未验收口型同步"
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\原始素材\\9.mp4",
+    "sha256": "410f0d0e493e7482c88074316b017fa675f2754228e5834c5ca6c34f8b21847f",
+    "duration_seconds": 10.033333,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "sampling_timestamps": [
+      0,
+      0.5,
+      2.5,
+      3.5,
+      3.733333,
+      4,
+      4.5,
+      4.633333,
+      5,
+      5.5,
+      7,
+      7.333333,
+      7.5,
+      8,
+      8.5,
+      9,
+      10
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "两位成年演员的床边生活短剧",
+    "identity_anchors": [
+      "各版女主用完整人物穿搭档",
+      "同版统一男演员，炭灰家居服"
+    ],
+    "wardrobe_material_anchors": [
+      "女主保留原人物腰边与全套穿搭",
+      "实际白软袋及对应款号",
+      "男主炭灰棉质开襟家居服"
+    ],
+    "environment": "暖色卧室床边、浅米矮桌、书、米色地毯、窗帘、绿植",
+    "foreground_midground_background": "桌、袋与书在前，两人一左一右在中，窗帘和绿植在后",
+    "time_and_weather": "暖光室内，时间未知",
+    "lighting": {
+      "type": "自然室内柔光",
+      "direction": "偏画左前",
+      "intensity": "中等",
+      "color_temperature": "暖中性",
+      "contrast": "柔和"
+    },
+    "palette_and_materials": "奶油色桌与床、白杯白袋、黑手机、灰家居服",
+    "visual_style": "真人竖屏生活带货短剧情景",
+    "narrative_logic": "请求→追问→提袋说明→放杯拿手机",
+    "pacing_logic": "双人→反应近景→提袋特写→回双人硬切",
+    "continuity_invariants": [
+      "袋着桌→提离桌→回桌",
+      "杯在手→放桌→改拿黑手机",
+      "同人同衣同场景"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 3.733333,
+      "shot_size": "床边双人中全景",
+      "camera_angle": "正面偏侧自然视角",
+      "focal_length": "无法由画面确认",
+      "composition": "女生左坐床边，男子右坐地毯，方桌左前景",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "女生低头翻书，男生捧杯望右，袋底贴桌",
+      "subject_action": "女生抬眼倾身说两句，男生回头看她，杯一直在手",
+      "motion_trajectory": "女由书页向右抬眼，男头向左回看",
+      "expression_change": "女随口请求，男先微笑再疑问",
+      "camera_motion": "稳定机位，轻微自然呼吸",
+      "camera_speed": "低",
+      "lighting_change": "镜间柔光一致",
+      "ending_frame": "男看女生，袋与书在原处",
+      "transition_in": "直接开场",
+      "transition_out": "硬切",
+      "speech_function": "女请男买有活动的内裤",
+      "subtitle_function": "原带口播字幕和底字，交付目标无增字",
+      "sound_and_music": "原有声，文稿与口型线索对应；目标重新演绎",
+      "effects": "不加营销浮字",
+      "continuity_anchors": [
+        "该镜道具动作符合首尾状态",
+        "切换机位不换人不换装"
+      ],
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        0,
+        0.5,
+        2.5,
+        3.5
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 3.733333,
+      "end": 4.633333,
+      "shot_size": "男子近景",
+      "camera_angle": "正面偏侧自然视角",
+      "focal_length": "无法由画面确认",
+      "composition": "男子偏右，窗幕和散焦灯在后",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "同一个男演员抬眼看左上",
+      "subject_action": "男稍侧头蹙眉反问",
+      "motion_trajectory": "视线仍望画左上女生",
+      "expression_change": "皱眉发问",
+      "camera_motion": "稳定机位，轻微自然呼吸",
+      "camera_speed": "低",
+      "lighting_change": "镜间柔光一致",
+      "ending_frame": "刚问完，保持视线",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "speech_function": "男追问是什么优惠",
+      "subtitle_function": "原带口播字幕和底字，交付目标无增字",
+      "sound_and_music": "原有声，文稿与口型线索对应；目标重新演绎",
+      "effects": "不加营销浮字",
+      "continuity_anchors": [
+        "该镜道具动作符合首尾状态",
+        "切换机位不换人不换装"
+      ],
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        3.733333,
+        4,
+        4.5
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 4.633333,
+      "end": 7.333333,
+      "shot_size": "桌面手部商品近景",
+      "camera_angle": "桌面略俯",
+      "focal_length": "无法由画面确认",
+      "composition": "左后书堆，浅色桌面，右上手入画，袋居中",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "袋底贴桌，右上女生手到袋上边",
+      "subject_action": "拇指食指捏同一袋的上封边，将它提离桌面并稳住",
+      "motion_trajectory": "从接触桌面到上提半袋高，露出袋底与桌面之间的空隙",
+      "expression_change": "不露脸，动作从容",
+      "camera_motion": "稳定机位，轻微自然呼吸",
+      "camera_speed": "低",
+      "lighting_change": "镜间柔光一致",
+      "ending_frame": "袋底明确悬空，女生画外说完",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "speech_function": "女生画外说已确认的活动话术",
+      "subtitle_function": "原带口播字幕和底字，交付目标无增字",
+      "sound_and_music": "原有声，文稿与口型线索对应；目标重新演绎",
+      "effects": "不加营销浮字",
+      "continuity_anchors": [
+        "该镜道具动作符合首尾状态",
+        "切换机位不换人不换装"
+      ],
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        4.633333,
+        5,
+        5.5,
+        7
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 7.333333,
+      "end": 10.033333,
+      "shot_size": "回床边双人中全景",
+      "camera_angle": "正面偏侧自然视角",
+      "focal_length": "无法由画面确认",
+      "composition": "与开场同机位",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "袋已回桌，男仍捧杯",
+      "subject_action": "男惊喜，放稳杯子松手，再从身侧拿黑手机至胸前，用拇指点按；女微笑低眼看",
+      "motion_trajectory": "杯从胸前到桌上，松手后再拿手机",
+      "expression_change": "男先惊喜再低头认真，女生笑",
+      "camera_motion": "稳定机位，轻微自然呼吸",
+      "camera_speed": "低",
+      "lighting_change": "镜间柔光一致",
+      "ending_frame": "黑手机在男手，白杯和白袋在桌",
+      "transition_in": "硬切",
+      "transition_out": "直接收尾",
+      "speech_function": "男表示去拍两单",
+      "subtitle_function": "原带口播字幕和底字，交付目标无增字",
+      "sound_and_music": "原有声，文稿与口型线索对应；目标重新演绎",
+      "effects": "不加营销浮字",
+      "continuity_anchors": [
+        "该镜道具动作符合首尾状态",
+        "切换机位不换人不换装"
+      ],
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        7.333333,
+        7.5,
+        8,
+        8.5,
+        9,
+        10
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E11",
+      "shot_id": "S01",
+      "timestamp": 0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "女生低头翻书，男生捧杯望右，袋底贴桌",
+      "caption_en": "Bedroom two shot"
+    },
+    {
+      "id": "E12",
+      "shot_id": "S01",
+      "timestamp": 0.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000015_000.500000s.jpg",
+      "role": "action",
+      "caption_zh": "女生抬眼倾身说两句，男生回头看她，杯一直在手",
+      "caption_en": "Bedroom two shot"
+    },
+    {
+      "id": "E13",
+      "shot_id": "S01",
+      "timestamp": 2.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000075_002.500000s.jpg",
+      "role": "action",
+      "caption_zh": "女生抬眼倾身说两句，男生回头看她，杯一直在手",
+      "caption_en": "Bedroom two shot"
+    },
+    {
+      "id": "E14",
+      "shot_id": "S01",
+      "timestamp": 3.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000105_003.500000s.jpg",
+      "role": "ending",
+      "caption_zh": "男看女生，袋与书在原处",
+      "caption_en": "Bedroom two shot"
+    },
+    {
+      "id": "E21",
+      "shot_id": "S02",
+      "timestamp": 3.733333,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000112_003.733333s.jpg",
+      "role": "opening",
+      "caption_zh": "同一个男演员抬眼看左上",
+      "caption_en": "Male reaction"
+    },
+    {
+      "id": "E22",
+      "shot_id": "S02",
+      "timestamp": 4,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000120_004.000000s.jpg",
+      "role": "action",
+      "caption_zh": "男稍侧头蹙眉反问",
+      "caption_en": "Male reaction"
+    },
+    {
+      "id": "E23",
+      "shot_id": "S02",
+      "timestamp": 4.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000135_004.500000s.jpg",
+      "role": "ending",
+      "caption_zh": "刚问完，保持视线",
+      "caption_en": "Male reaction"
+    },
+    {
+      "id": "E31",
+      "shot_id": "S03",
+      "timestamp": 4.633333,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000139_004.633333s.jpg",
+      "role": "opening",
+      "caption_zh": "袋底贴桌，右上女生手到袋上边",
+      "caption_en": "Pouch lift"
+    },
+    {
+      "id": "E32",
+      "shot_id": "S03",
+      "timestamp": 5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000150_005.000000s.jpg",
+      "role": "action",
+      "caption_zh": "拇指食指捏同一袋的上封边，将它提离桌面并稳住",
+      "caption_en": "Pouch lift"
+    },
+    {
+      "id": "E33",
+      "shot_id": "S03",
+      "timestamp": 5.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000165_005.500000s.jpg",
+      "role": "action",
+      "caption_zh": "拇指食指捏同一袋的上封边，将它提离桌面并稳住",
+      "caption_en": "Pouch lift"
+    },
+    {
+      "id": "E34",
+      "shot_id": "S03",
+      "timestamp": 7,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000210_007.000000s.jpg",
+      "role": "ending",
+      "caption_zh": "袋底明确悬空，女生画外说完",
+      "caption_en": "Pouch lift"
+    },
+    {
+      "id": "E41",
+      "shot_id": "S04",
+      "timestamp": 7.333333,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000220_007.333333s.jpg",
+      "role": "opening",
+      "caption_zh": "袋已回桌，男仍捧杯",
+      "caption_en": "Mug down, phone up"
+    },
+    {
+      "id": "E42",
+      "shot_id": "S04",
+      "timestamp": 7.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000225_007.500000s.jpg",
+      "role": "action",
+      "caption_zh": "男惊喜，放稳杯子松手，再从身侧拿黑手机至胸前，用拇指点按；女微笑低眼看",
+      "caption_en": "Mug down, phone up"
+    },
+    {
+      "id": "E43",
+      "shot_id": "S04",
+      "timestamp": 8,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000240_008.000000s.jpg",
+      "role": "action",
+      "caption_zh": "男惊喜，放稳杯子松手，再从身侧拿黑手机至胸前，用拇指点按；女微笑低眼看",
+      "caption_en": "Mug down, phone up"
+    },
+    {
+      "id": "E44",
+      "shot_id": "S04",
+      "timestamp": 8.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000255_008.500000s.jpg",
+      "role": "action",
+      "caption_zh": "男惊喜，放稳杯子松手，再从身侧拿黑手机至胸前，用拇指点按；女微笑低眼看",
+      "caption_en": "Mug down, phone up"
+    },
+    {
+      "id": "E45",
+      "shot_id": "S04",
+      "timestamp": 9,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000270_009.000000s.jpg",
+      "role": "action",
+      "caption_zh": "男惊喜，放稳杯子松手，再从身侧拿黑手机至胸前，用拇指点按；女微笑低眼看",
+      "caption_en": "Mug down, phone up"
+    },
+    {
+      "id": "E46",
+      "shot_id": "S04",
+      "timestamp": 10,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\031_1123-9_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000300_010.000000s.jpg",
+      "role": "ending",
+      "caption_zh": "黑手机在男手，白杯和白袋在桌",
+      "caption_en": "Mug down, phone up"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "同版换人"
+    ],
+    "anatomy": [
+      "手穿物、多手"
+    ],
+    "wardrobe_props": [
+      "紫色旧袋、裤缘挡独立腰边"
+    ],
+    "environment": [
+      "场景或道具位置跳变"
+    ],
+    "motion_physics": [
+      "无接触悬浮、杯没放稳就消失"
+    ],
+    "camera_editing": [
+      "错视线或新增跳切"
+    ],
+    "rendering": [
+      "口播字幕与底字"
+    ]
+  },
+  "english_prompt": {
+    "negative": "No extra people or captions, no old purple pouch, no disappearing mug, no doubled waistband.",
+    "positive": "Natural vertical bedroom dialogue in four cuts: opening two-shot, male reaction, one real white SKU pouch picked up from the tabletop, and a return two-shot where the man places his mug down before retrieving and tapping a black phone. Preserve clothing and the distinctive waistband. No captions or promotional overlays."
+  },
+  "uncertainties": [
+    "原片竞品赠安睡裤，仅按已确认口径替换",
+    "杯接触与手机出现的时点由画面采样估计"
+  ]
+}

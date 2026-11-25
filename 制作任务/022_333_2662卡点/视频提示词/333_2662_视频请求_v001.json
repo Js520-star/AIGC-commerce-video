@@ -1,0 +1,105 @@
+{
+  "sourceTask": "制作任务/020_333_9655卡点",
+  "sourceSHA256": "c85b675a4723c0dcdf4d922bdaf1494b0ab378d88276b4b5d1346f660007d855",
+  "sourceCutSeconds": [
+    0.633333,
+    1.266667
+  ],
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "requiredNoCaptions": true,
+  "inputs": [
+    {
+      "key": "crop2662",
+      "status": "completed",
+      "projectId": "e80862cebe3d4be699c12f1f8489d953",
+      "nodeId": "i-7DKFv1CF4O",
+      "resourceId": "res_be5ee689d54e44758ba891dbab3e9751",
+      "path": "制作任务/020_333_9655卡点/拉片分析/333_开场构图底图_v001.png",
+      "sha256": "bc422706e74f5f49b2df9a7bf8d9b293d3d5208c17881fd4f7532917a2636b5a",
+      "errorCode": null
+    },
+    {
+      "key": "2662_color0",
+      "status": "completed",
+      "projectId": "e80862cebe3d4be699c12f1f8489d953",
+      "nodeId": "i-jO9IOH6FH1",
+      "resourceId": "res_7e06a46f2bc04f4aaa87cf369ce96a3b",
+      "path": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (11).png",
+      "sha256": "02a78fd11e72360611249eca427c6a53c5e3938799a36953cc5680a7aa9c99db",
+      "errorCode": null
+    },
+    {
+      "key": "2662_color1",
+      "status": "completed",
+      "projectId": "e80862cebe3d4be699c12f1f8489d953",
+      "nodeId": "i-XtVm3PkIT6",
+      "resourceId": "res_50adbc9c81774f20a53cdfb258aa5fc9",
+      "path": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (7).png",
+      "sha256": "dc3f9796b40ecea47936c3333cdba3fe792cabac3f2f58e6dafb97c589b0b47c",
+      "errorCode": null
+    },
+    {
+      "key": "2662_color2",
+      "status": "completed",
+      "projectId": "e80862cebe3d4be699c12f1f8489d953",
+      "nodeId": "i-EMZ1mPejIu",
+      "resourceId": "res_d12e691a20ca44a4808eb800373c4b0d",
+      "path": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (8).png",
+      "sha256": "f13700c359dac57935e19914f9937532484ce8097dcbb2a01e568535fd66cb8d",
+      "errorCode": null
+    },
+    {
+      "key": "2662_form",
+      "status": "completed",
+      "projectId": "e80862cebe3d4be699c12f1f8489d953",
+      "nodeId": "i-kRIMmcQ8Vz",
+      "resourceId": "res_1678811ce903478aa3c53ce8a130157c",
+      "path": "产品档案/蕾丝款/建模图/假模上身/蕾丝上身假模图.png",
+      "sha256": "1462118e59f5376411dbebf71260bb4d1d5bef6071734b3018db64c1a3ea6d52",
+      "errorCode": null
+    }
+  ],
+  "startFrame": {
+    "id": "2662",
+    "outcome": "SUCCEEDED",
+    "status": "saved",
+    "taskId": "20261122141503701957450",
+    "artifact": {
+      "nodeId": "i-u8IyqYpuBt",
+      "resourceId": "res_571e836fdcea485c9e4e7f95e0f7b338"
+    },
+    "marker": "watermark-service-result",
+    "path": "制作任务/022_333_2662卡点/关键帧/333_2662_开场关键帧_v001.png",
+    "bytes": 4454288,
+    "sha256": "e91f7a039e6e682eda30154e063de51900c327bd4b09dbefdca10ed298739061",
+    "review": "实际看过。深红款保留波点纱、蕾丝边、腰边与前幅拼接；开臂姿态与背景一致。",
+    "previewMarkerIsDeliveryDerivation": true
+  },
+  "request": {
+    "projectId": "e80862cebe3d4be699c12f1f8489d953",
+    "model": "wanx3.0",
+    "name": "22_333_2662_三色无字幕卡点_3秒_v001",
+    "intent": "reference",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 3,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": 0
+    },
+    "referenceImageNodes": [
+      "i-u8IyqYpuBt",
+      "i-jO9IOH6FH1",
+      "i-XtVm3PkIT6",
+      "i-EMZ1mPejIu",
+      "i-kRIMmcQ8Vz"
+    ],
+    "prompt": "3秒，9:16竖屏，固定正面机位的成人服装试穿卡点。以 {{Node i-u8IyqYpuBt}} 锁人物、开场姿态和构图。保持白色圆领短袖、棕色竖纹木门、颈下到膝下的构图，脸始终在画外。双手空着。每段从两臂略向斜下方打开起步，手在身体两侧自然往内落一点，身体随拍轻移重心，始终正面站在原处。两次换色用同机位硬切，下一色接回相近的开臂姿态。\n\n0–1秒 安克拉红 {{Node i-jO9IOH6FH1}}，1–2秒 豆沙紫 {{Node i-XtVm3PkIT6}}，2–3秒 奶霜白 {{Node i-EMZ1mPejIu}}。只展示三色，各一次。{{Node i-kRIMmcQ8Vz}} 只锁 2662 正面穿着轮廓。保持波点柔纱、蕾丝花边、腰边和正面拼接，里外层次按实物，正常遮盖。\n\n成年女声画外音，按三拍各念一个色名：“安克拉红，豆沙紫，奶霜白。” 背景用轻节拍托住两个换色点，口播清楚收完。语音只存在于音轨。全片绝对无字幕、无色名卡、无自动转写、无角标小字、无广告浮字、无包装。画面不保留原款叶纹，不做色彩渐变、混色、叠化、闪白或运镜。",
+    "run": true,
+    "idempotencyKey": "task333-2662-three-color-no-captions-wan-v1",
+    "x": 2450,
+    "y": 2910
+  }
+}

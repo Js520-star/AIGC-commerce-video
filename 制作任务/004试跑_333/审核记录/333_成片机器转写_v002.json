@@ -1,0 +1,338 @@
+{
+  "engine": "Local GrowASR v2 ONNX CPU / NumPy Kaldi-style / greedy CTC",
+  "modelScore": [
+    0.9631730914115906
+  ],
+  "text": "哪个女人要说她冬天不爱穿内裤啊那指定是她老公不会买哎你看我买的这个草本出色棉感蕾丝的波点网纱内裤这个穿着真的老舒服了以前三位数现在两位数拍一发五你去看看五条才多少钱",
+  "tokens": [
+    {
+      "token": "哪",
+      "timeSeconds": 0.16
+    },
+    {
+      "token": "个",
+      "timeSeconds": 0.32
+    },
+    {
+      "token": "女",
+      "timeSeconds": 0.44
+    },
+    {
+      "token": "人",
+      "timeSeconds": 0.6
+    },
+    {
+      "token": "要",
+      "timeSeconds": 0.72
+    },
+    {
+      "token": "说",
+      "timeSeconds": 0.88
+    },
+    {
+      "token": "她",
+      "timeSeconds": 1.04
+    },
+    {
+      "token": "冬",
+      "timeSeconds": 1.16
+    },
+    {
+      "token": "天",
+      "timeSeconds": 1.32
+    },
+    {
+      "token": "不",
+      "timeSeconds": 1.56
+    },
+    {
+      "token": "爱",
+      "timeSeconds": 1.68
+    },
+    {
+      "token": "穿",
+      "timeSeconds": 1.84
+    },
+    {
+      "token": "内",
+      "timeSeconds": 2
+    },
+    {
+      "token": "裤",
+      "timeSeconds": 2.16
+    },
+    {
+      "token": "啊",
+      "timeSeconds": 2.36
+    },
+    {
+      "token": "那",
+      "timeSeconds": 2.52
+    },
+    {
+      "token": "指",
+      "timeSeconds": 2.68
+    },
+    {
+      "token": "定",
+      "timeSeconds": 2.8
+    },
+    {
+      "token": "是",
+      "timeSeconds": 2.96
+    },
+    {
+      "token": "她",
+      "timeSeconds": 3.08
+    },
+    {
+      "token": "老",
+      "timeSeconds": 3.24
+    },
+    {
+      "token": "公",
+      "timeSeconds": 3.36
+    },
+    {
+      "token": "不",
+      "timeSeconds": 3.52
+    },
+    {
+      "token": "会",
+      "timeSeconds": 3.68
+    },
+    {
+      "token": "买",
+      "timeSeconds": 3.8
+    },
+    {
+      "token": "哎",
+      "timeSeconds": 4.36
+    },
+    {
+      "token": "你",
+      "timeSeconds": 4.52
+    },
+    {
+      "token": "看",
+      "timeSeconds": 4.64
+    },
+    {
+      "token": "我",
+      "timeSeconds": 4.92
+    },
+    {
+      "token": "买",
+      "timeSeconds": 5.08
+    },
+    {
+      "token": "的",
+      "timeSeconds": 5.24
+    },
+    {
+      "token": "这",
+      "timeSeconds": 5.36
+    },
+    {
+      "token": "个",
+      "timeSeconds": 5.48
+    },
+    {
+      "token": "草",
+      "timeSeconds": 5.64
+    },
+    {
+      "token": "本",
+      "timeSeconds": 5.84
+    },
+    {
+      "token": "出",
+      "timeSeconds": 6.08
+    },
+    {
+      "token": "色",
+      "timeSeconds": 6.24
+    },
+    {
+      "token": "棉",
+      "timeSeconds": 6.88
+    },
+    {
+      "token": "感",
+      "timeSeconds": 7.08
+    },
+    {
+      "token": "蕾",
+      "timeSeconds": 7.36
+    },
+    {
+      "token": "丝",
+      "timeSeconds": 7.56
+    },
+    {
+      "token": "的",
+      "timeSeconds": 7.8
+    },
+    {
+      "token": "波",
+      "timeSeconds": 8.04
+    },
+    {
+      "token": "点",
+      "timeSeconds": 8.28
+    },
+    {
+      "token": "网",
+      "timeSeconds": 8.56
+    },
+    {
+      "token": "纱",
+      "timeSeconds": 8.76
+    },
+    {
+      "token": "内",
+      "timeSeconds": 8.96
+    },
+    {
+      "token": "裤",
+      "timeSeconds": 9.16
+    },
+    {
+      "token": "这",
+      "timeSeconds": 9.72
+    },
+    {
+      "token": "个",
+      "timeSeconds": 9.84
+    },
+    {
+      "token": "穿",
+      "timeSeconds": 10
+    },
+    {
+      "token": "着",
+      "timeSeconds": 10.16
+    },
+    {
+      "token": "真",
+      "timeSeconds": 10.32
+    },
+    {
+      "token": "的",
+      "timeSeconds": 10.44
+    },
+    {
+      "token": "老",
+      "timeSeconds": 10.6
+    },
+    {
+      "token": "舒",
+      "timeSeconds": 10.84
+    },
+    {
+      "token": "服",
+      "timeSeconds": 11
+    },
+    {
+      "token": "了",
+      "timeSeconds": 11.2
+    },
+    {
+      "token": "以",
+      "timeSeconds": 11.6
+    },
+    {
+      "token": "前",
+      "timeSeconds": 11.72
+    },
+    {
+      "token": "三",
+      "timeSeconds": 11.96
+    },
+    {
+      "token": "位",
+      "timeSeconds": 12.12
+    },
+    {
+      "token": "数",
+      "timeSeconds": 12.28
+    },
+    {
+      "token": "现",
+      "timeSeconds": 12.52
+    },
+    {
+      "token": "在",
+      "timeSeconds": 12.64
+    },
+    {
+      "token": "两",
+      "timeSeconds": 12.8
+    },
+    {
+      "token": "位",
+      "timeSeconds": 12.96
+    },
+    {
+      "token": "数",
+      "timeSeconds": 13.12
+    },
+    {
+      "token": "拍",
+      "timeSeconds": 13.44
+    },
+    {
+      "token": "一",
+      "timeSeconds": 13.64
+    },
+    {
+      "token": "发",
+      "timeSeconds": 13.8
+    },
+    {
+      "token": "五",
+      "timeSeconds": 14
+    },
+    {
+      "token": "你",
+      "timeSeconds": 14.4
+    },
+    {
+      "token": "去",
+      "timeSeconds": 14.52
+    },
+    {
+      "token": "看",
+      "timeSeconds": 14.64
+    },
+    {
+      "token": "看",
+      "timeSeconds": 14.8
+    },
+    {
+      "token": "五",
+      "timeSeconds": 15
+    },
+    {
+      "token": "条",
+      "timeSeconds": 15.12
+    },
+    {
+      "token": "才",
+      "timeSeconds": 15.32
+    },
+    {
+      "token": "多",
+      "timeSeconds": 15.48
+    },
+    {
+      "token": "少",
+      "timeSeconds": 15.6
+    },
+    {
+      "token": "钱",
+      "timeSeconds": 15.72
+    }
+  ],
+  "qualification": "原始机器结果，非人工听辨；未输入定稿补齐；CTC时间约值"
+}

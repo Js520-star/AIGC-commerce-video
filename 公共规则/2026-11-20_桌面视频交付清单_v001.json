@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-20",
+  "scope": "今天全部11条，含重抽和修改版本，直接放桌面，不创建文件夹",
+  "desktop": "C:\\Users\\剪辑2\\Desktop",
+  "count": 11,
+  "files": [
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\生成视频\\1120_9655_电梯持续持物_Wan3_22秒_v001.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_1120_9655_电梯持续持物_Wan3_22秒_v001.mp4",
+      "bytes": 9583144,
+      "sha256": "589a79185437ab4cf9f71a646160f35d7185f5287f06f6e3d487e2c11fb911dc",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\生成视频\\1120_9655_电梯持续持物_Wan3_22秒_重抽_v002.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_1120_9655_电梯持续持物_Wan3_22秒_重抽_v002.mp4",
+      "bytes": 10110525,
+      "sha256": "edf59a276ea1e0582a47d9e40423565fd246f32606ac31da2de7b096068024de",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\011试跑_1120_1016\\生成视频\\1120_1016_电梯持续持物_Wan3_22秒_v001.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_1120_1016_电梯持续持物_Wan3_22秒_v001.mp4",
+      "bytes": 10104015,
+      "sha256": "68a51a99e674957922c78f107704a4b24b904169aaabd6f9d2626b73e143e0a7",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\生成视频\\AI1120_9655_车站轮换人物_Wan3_16秒_v001.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_AI1120_9655_车站轮换人物_Wan3_16秒_v001.mp4",
+      "bytes": 12177101,
+      "sha256": "f81e622af8dc90b9194eef971eec1162957e8e25a631e9a9c7c60c025c147c2a",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\013试跑_AI1120_1016\\生成视频\\AI1120_1016_指定人物4_Wan3_16秒_v002.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_AI1120_1016_指定人物4_Wan3_16秒_v002.mp4",
+      "bytes": 11505304,
+      "sha256": "e6c7f9d443f206fed425ed71f17e2d0cef882ee40bce9918eaffed6176d05d3f",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\013试跑_AI1120_1016\\生成视频\\AI1120_1016_车站轮换人物_Wan3_16秒_v001.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_AI1120_1016_车站轮换人物_Wan3_16秒_v001.mp4",
+      "bytes": 14219661,
+      "sha256": "df30ff847339a168459b8532745aa7e13959849aa8350447e942240fe61f862e",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\014试跑_爱哭的1120_9655\\生成视频\\爱哭的1120_9655_商品展示_Wan3_22秒_v001.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_爱哭的1120_9655_商品展示_Wan3_22秒_v001.mp4",
+      "bytes": 11438240,
+      "sha256": "48f167ce97b0986538c9be59a04c35ba8b3aa7ca184881f5472dcaffe64fdc25",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\015试跑_爱哭的1120_1016\\生成视频\\爱哭的1120_1016_商品展示_Wan3_22秒_v001.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_爱哭的1120_1016_商品展示_Wan3_22秒_v001.mp4",
+      "bytes": 9985847,
+      "sha256": "8ed59fcc689df0f8bbf217cde2125a6302db68d69c8ff880d252930adc2fadf9",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\生成视频\\96555555555_9655_正反面与品牌读音_Wan3_13秒_v003.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_96555555555_9655_正反面与品牌读音_Wan3_13秒_v003.mp4",
+      "bytes": 7177127,
+      "sha256": "55b0d77c62d4a32359a05d32dfdca7db6e6ab95d999ff60863b46768a6570d46",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\生成视频\\96555555555_9655_自然人声_Wan3_18秒_v001.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_96555555555_9655_自然人声_Wan3_18秒_v001.mp4",
+      "bytes": 9764936,
+      "sha256": "4a951bac3e040f3d8a242a81b5e52c2971e0b4ddcfc61eea50194d73a30d7d19",
+      "status": "copied",
+      "verified": true
+    },
+    {
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\生成视频\\96555555555_9655_袋内取出_快节奏_Wan3_13秒_v002.mp4",
+      "destination": "C:\\Users\\剪辑2\\Desktop\\11月20日_96555555555_9655_袋内取出_快节奏_Wan3_13秒_v002.mp4",
+      "bytes": 7681018,
+      "sha256": "f10fabab935130621511dad34463a1ccf5b7261c65ef674def9f2fd388fc6cc2",
+      "status": "copied",
+      "verified": true
+    }
+  ],
+  "sourceFilesPreserved": true
+}

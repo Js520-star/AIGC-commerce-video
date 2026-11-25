@@ -1,0 +1,72 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.766667,
+    "role": "unedited-source-evidence",
+    "caption_zh": "女挡柜门男拉箱进门",
+    "caption_en": "Woman blocks closed wardrobe, man enters with suitcase",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E01_000000.767s.jpg",
+    "sha256": "d03fd38f1433606f8e1e8dfda59b010198c7f38d4666b422e86ce082c74a9cfa"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S01",
+    "timestamp": 3.4,
+    "role": "unedited-source-evidence",
+    "caption_zh": "开柜蓝罐开始掉落",
+    "caption_en": "Blue jars pour from opened wardrobe",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E02_000003.400s.jpg",
+    "sha256": "3c0ab3cddbd1af2e0bd31e730769cd872eff2c5334e760372cdd6e11cd6f7e33"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S02",
+    "timestamp": 6.0,
+    "role": "unedited-source-evidence",
+    "caption_zh": "男蹲下拿罐质问",
+    "caption_en": "Crouching man picks up a jar",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E03_000006.000s.jpg",
+    "sha256": "ba158df16b4efc09353bb79691af6e898df2ab05f26a53e3b6986f86b34c4d89"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S03",
+    "timestamp": 7.5,
+    "role": "unedited-source-evidence",
+    "caption_zh": "女双手扶头解释",
+    "caption_en": "Woman holds head and explains",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E04_000007.500s.jpg",
+    "sha256": "428b0f107a2f23c4a6c07d9d31ab1b1023b7f16d24c430cd0f530332128057c3"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S04",
+    "timestamp": 10.5,
+    "role": "unedited-source-evidence",
+    "caption_zh": "男惊讶特写",
+    "caption_en": "Man reacts in close-up",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E05_000010.500s.jpg",
+    "sha256": "a2140f5db61fddf4c373f3642176ad8eb7492eb1eb7ae3fc08cead86de5143b9"
+  },
+  {
+    "id": "E06",
+    "shot_id": "S05",
+    "timestamp": 12.0,
+    "role": "unedited-source-evidence",
+    "caption_zh": "女扶男前臂重复优惠",
+    "caption_en": "Woman holds man forearm in crouching two-shot",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E06_000012.000s.jpg",
+    "sha256": "7df93850662706d7a47ba9289eff371a798bf8050af5a293e537e71744487483"
+  },
+  {
+    "id": "E07",
+    "shot_id": "S05",
+    "timestamp": 14.266667,
+    "role": "unedited-source-evidence",
+    "caption_zh": "男持手机操作结尾",
+    "caption_en": "Man uses phone in final two-shot",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E07_000014.267s.jpg",
+    "sha256": "312075ddc8e634b1113e104593f9c69a2b15836125a8ba204861ed954a8cfe11"
+  }
+]

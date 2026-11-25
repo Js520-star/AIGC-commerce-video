@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-19",
+  "authorization": "用户通过婆婆原片底图v002后接续原任务，其余必要帧按站立自检授权执行",
+  "comparisonFile": "制作任务/007试跑_8_9655/审核记录/8_后续原片替换对照_v003.jpg",
+  "frames": [
+    {
+      "status": "助手自检通过",
+      "sourceFrame": {
+        "file": "制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000024_000.800000s.jpg",
+        "sha256": "e4ea1242bb7de00332e7d9efe552594a5d4e5206f64855ba66ae86e3629e3a32"
+      },
+      "editedImage": {
+        "file": "制作任务\\007试跑_8_9655\\关键帧\\8_原片0.8秒_儿媳替换_v003.png",
+        "sha256": "71fab514df96123e65938fd82929f69cae83fce94000b9afed9110df42d98b39",
+        "bytes": 4808213,
+        "dimensions": [
+          1584,
+          2816
+        ],
+        "nodeId": "i-KdphLQIJ2Q",
+        "taskId": "20261119143703506247450",
+        "resourceId": "res_01b4c8a8c05c4b58b00a0b2e2103c21b",
+        "actualInputNodes": [
+          "i-4oznJBcZFL",
+          "i-4x5UKioJWL"
+        ]
+      },
+      "actualViewed": "实际查看完整原图及完整编辑输出；儿媳图与双人图分别独立查看，未把被工具丢弃的图片计为已查看",
+      "checks": {
+        "sourceComposition": "源帧的门口遮挡/双人左右与柜门动作状态基本保留，未改成新设计全景",
+        "identityClothing": "成年儿媳面容、长发发夹、交叠长袖及长裙一致；婆婆沿用已通过图的低盘发与浅蓝睡衣",
+        "poseAndContact": "儿媳门口探身握把手；双人反应婆婆扶头，儿媳右前景；未见明显多指穿模",
+        "packaging": "门口图没有提前加袋；双人图柜内和地面原红袋均替为白色草本初色软袋，未加拆袋/展开动作",
+        "textQuality": "源字幕、角标及小字去除，无额外浮字或可见水印"
+      },
+      "limits": [
+        "允许自然细节变化，不宣称逐像素一致",
+        "只把图像自检记作助手通过，不冒充用户逐张批准"
+      ]
+    },
+    {
+      "status": "助手自检通过",
+      "sourceFrame": {
+        "file": "制作任务\\007试跑_8_9655\\拉片分析\\原片证据帧_v004\\frames\\frame_000162_005.400000s.jpg",
+        "sha256": "d9d659fe8319eeee1035eb7db0f87ecc424a760d3af14691305ea1a691e363af"
+      },
+      "editedImage": {
+        "file": "制作任务\\007试跑_8_9655\\关键帧\\8_原片5.4秒_双人白袋替换_v003.png",
+        "sha256": "d0e28d3286d1f755621b2f00b3e467c394ab2aeda0bcb702623ba6e20116341b",
+        "bytes": 5428261,
+        "dimensions": [
+          1584,
+          2816
+        ],
+        "nodeId": "i-RQlDQiQx4N",
+        "taskId": "20261119143703269117450",
+        "resourceId": "res_ff993274e1714d9cb0671cd8cc768e2e",
+        "actualInputNodes": [
+          "i-wytZhicdt2",
+          "i-BoTr7aDjVj",
+          "i-4x5UKioJWL",
+          "i-5JcM3IYJDv"
+        ]
+      },
+      "actualViewed": "实际查看完整原图及完整编辑输出；儿媳图与双人图分别独立查看，未把被工具丢弃的图片计为已查看",
+      "checks": {
+        "sourceComposition": "源帧的门口遮挡/双人左右与柜门动作状态基本保留，未改成新设计全景",
+        "identityClothing": "成年儿媳面容、长发发夹、交叠长袖及长裙一致；婆婆沿用已通过图的低盘发与浅蓝睡衣",
+        "poseAndContact": "儿媳门口探身握把手；双人反应婆婆扶头，儿媳右前景；未见明显多指穿模",
+        "packaging": "门口图没有提前加袋；双人图柜内和地面原红袋均替为白色草本初色软袋，未加拆袋/展开动作",
+        "textQuality": "源字幕、角标及小字去除，无额外浮字或可见水印"
+      },
+      "limits": [
+        "允许自然细节变化，不宣称逐像素一致",
+        "只把图像自检记作助手通过，不冒充用户逐张批准"
+      ]
+    }
+  ],
+  "decision": "两张可用，接续同一任务修正版单条视频，原片不上传"
+}

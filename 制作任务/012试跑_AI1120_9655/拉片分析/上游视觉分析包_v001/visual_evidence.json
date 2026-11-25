@@ -1,0 +1,52 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.766667,
+    "role": "unedited-source-evidence",
+    "caption_zh": "开场回身前，手机与原礼盒在箱旁",
+    "caption_en": "Opening phone and suitcase setup",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E01_000000.767s.jpg",
+    "sha256": "29ea74fdbfa4ac55fec76b40010f7b78ad939ed9283669cde389f56202978563"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S02",
+    "timestamp": 3.3333333333333335,
+    "role": "unedited-source-evidence",
+    "caption_zh": "放手机后开原盒",
+    "caption_en": "Phone set down and source box opened",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E02_000003.333s.png",
+    "sha256": "9ead75df3345f36ec640b05a898499951a75ae27f82f5944c3da617ce5b6867f"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S03",
+    "timestamp": 6.0,
+    "role": "unedited-source-evidence",
+    "caption_zh": "展开实物正面",
+    "caption_en": "Same item unfolded toward camera",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E03_000006.000s.jpg",
+    "sha256": "55940a81c6998941b4cdc4b943b051abadc996098e1f01a6fca53c90fc18cc49"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S04",
+    "timestamp": 8.0,
+    "role": "unedited-source-evidence",
+    "caption_zh": "轻拉穿着的腰边",
+    "caption_en": "Small pull on worn waistband",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E04_000008.000s.png",
+    "sha256": "057dcce8232c446a4d57b908742dce09cf8b1cdd02c8593aee642849d142c1c6"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S05",
+    "timestamp": 12.0,
+    "role": "unedited-source-evidence",
+    "caption_zh": "举手机给链接",
+    "caption_en": "Phone screen raised toward camera",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\012试跑_AI1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E05_000012.000s.jpg",
+    "sha256": "3d647afaf2e03ff6d43d53f491e452778c6d6326303ef90086fecbcfaeac5c6b"
+  }
+]

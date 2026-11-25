@@ -1,0 +1,240 @@
+{
+  "request": {
+    "projectId": "76bc99fddf274bf6ac45effb0783c052",
+    "model": "wanx3.0",
+    "name": "11.24 三个 1016 六色｜窗前放臂卡点",
+    "prompt": "5秒，9:16，固定窗边全身构图的真人服装电商六色短片。同一位成年模特、白短袖短上衣、长波浪发、白纱帘、落地窗、右后暖光与右下床边从头到尾一致。只有一次连续动作：开头双臂在头顶两侧成高V，随后双臂向外下降，经肩高横展、肩下斜展、髋外低位，最后双手自然停在大腿外侧，头从微仰回到平视，轻微微笑，双手空手、不碰裤腰、不复位、不再次举臂。身体站位稳定，腰头、前片和腿口清楚。五次硬切只换商品颜色，动作相位沿切点自然接续；每段完整保持一种同款实物颜色。段落依次约0–0.83、0.83–1.67、1.67–2.50、2.50–3.33、3.33–4.17、4.17–5.00秒。无渐变、跳镜、闪白、数字、字幕、品牌角字、底部说明或包装。输出静音画面，后期逐色对英文六拍。\n{{Node i-2QDAHITrD7}} 定高举开场、人物、衣服与机位。{{Node i-CzJUGbLu4B}} 定同一窗前双臂落下的终点。{{Node i-vvg5zUQIq5}} 定1016实物的上身比例与结构。以宽腰头、两侧斜向前幅拼接、高开叉腿口和细包边为准，棉质素面。圆形标只限真实参考的左前腰原位，后腰无圆标。 依次六色：浅灰 {{Node i-EtMiF5e6af}}、浅粉 {{Node i-IWKTuhUkBI}}、深灰 {{Node i-5AEpjyhL3O}}、奶黄 {{Node i-t6op7AFYHZ}}、中灰 {{Node i-Vykz3zFgPt}}、奶绿 {{Node i-SqBiMKhnbM}}。",
+    "intent": "reference",
+    "referenceImageNodes": [
+      "i-2QDAHITrD7",
+      "i-CzJUGbLu4B",
+      "i-vvg5zUQIq5",
+      "i-EtMiF5e6af",
+      "i-IWKTuhUkBI",
+      "i-5AEpjyhL3O",
+      "i-t6op7AFYHZ",
+      "i-Vykz3zFgPt",
+      "i-SqBiMKhnbM"
+    ],
+    "params": {
+      "duration": 5,
+      "ratio": "9:16",
+      "resolution": "480P",
+      "enableSound": "off",
+      "extendPrompt": 0,
+      "count": 1
+    },
+    "run": true,
+    "idempotencyKey": "1124-three-1016-wan-v001",
+    "x": 1570,
+    "y": 2500
+  },
+  "ruleRead": {
+    "readAt": "2026-11-24T10:51:48.9817148+08:00",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "path": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "path": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "path": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "path": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "path": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "path": "公共规则/直接投视频接单_v001.md",
+        "sha256": "43c94866482f79356c1a7a05cbb65a1838fb5ca6b733e29cb169a7d7fc373ed5"
+      },
+      {
+        "path": "公共规则/多聊天协作_v003.md",
+        "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+      },
+      {
+        "path": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "path": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "path": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "path": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "path": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      },
+      {
+        "path": "产品档案/蕾丝款/产品说明_v004.md",
+        "sha256": "95897e2ba6c8d825ec34c92576a695551391b4a8cc75a74fd0fed07cd832b20f"
+      }
+    ]
+  },
+  "sourceSha256": "e790afa872826f897523f22b0f934baf1b5907c2c988ad43f3a9153e05923e59",
+  "keyframes": {
+    "id": "1016",
+    "arts": [
+      {
+        "role": "start",
+        "node": "i-2QDAHITrD7",
+        "resource": "res_ee6723e6cc324c9a90077a0c9176973e",
+        "outcome": "SUCCEEDED",
+        "taskId": "20261124104903493457450"
+      },
+      {
+        "role": "end",
+        "node": "i-CzJUGbLu4B",
+        "resource": "res_f2fbdc26864d485098dc9dd2674032bb",
+        "outcome": "SUCCEEDED",
+        "taskId": "20261124104903068607450"
+      }
+    ],
+    "saved": [
+      {
+        "path": "制作任务/040_1124_三个_1016六色/关键帧/高举起点_v001.png",
+        "node": "i-2QDAHITrD7",
+        "resource": "res_ee6723e6cc324c9a90077a0c9176973e",
+        "size": 5031817,
+        "sha256": "e85e209c38b5df221a1e24b617f9978fb6def9b1499a15dc4355bc925a3a2de9"
+      },
+      {
+        "path": "制作任务/040_1124_三个_1016六色/关键帧/落臂终点_v001.png",
+        "node": "i-CzJUGbLu4B",
+        "resource": "res_f2fbdc26864d485098dc9dd2674032bb",
+        "size": 4978324,
+        "sha256": "4dd95378387918047599cee428d22e19d813f014e1c4cd36d124649d48d66e9b"
+      }
+    ],
+    "delivery": "ready"
+  },
+  "references": [
+    {
+      "key": "color1",
+      "label": "1016 实物 浅灰",
+      "src": "产品档案/高腰高开叉纯棉款/产品图/立体商品图/秒提立体感 (3).png",
+      "sku": "1016",
+      "out": "制作任务/028_1123_8_1016六色卡点/拉片分析/参考素材/color1.jpg",
+      "x": 730,
+      "y": 220,
+      "sourceSha256": "07ab0503407820365e378dc89a301f295d0cf6a62b321041f2415736a03a499f",
+      "bytes": 326705,
+      "sha256": "5489a7a9b02cd393f4979962e06ea756d4c1ba94dfc128684344cb3fe95b5ac0",
+      "node": "i-EtMiF5e6af",
+      "resource": "res_509e07d88d2d45e3bab58ed8ca8084de",
+      "used": true
+    },
+    {
+      "key": "color2",
+      "label": "1016 实物 浅粉",
+      "src": "产品档案/高腰高开叉纯棉款/产品图/立体商品图/1016_浅粉_用户补充_v001.jpg",
+      "sku": "1016",
+      "out": "制作任务/028_1123_8_1016六色卡点/拉片分析/参考素材/color2.jpg",
+      "x": 200,
+      "y": 685,
+      "sourceSha256": "39d166bd99ee32fe4bf495da4e93147f28d9be7d9c23b13916b2fa2e5d98e8fc",
+      "bytes": 157512,
+      "sha256": "82f2529814d5a7beb15f02b4f0964904355d2ef450d09ba35d51b6c74c2c812d",
+      "node": "i-IWKTuhUkBI",
+      "resource": "res_7d14d391d919490dbb51d52c1e584c57",
+      "used": true
+    },
+    {
+      "key": "color3",
+      "label": "1016 实物 深灰",
+      "src": "产品档案/高腰高开叉纯棉款/产品图/立体商品图/秒提立体感 (2).png",
+      "sku": "1016",
+      "out": "制作任务/028_1123_8_1016六色卡点/拉片分析/参考素材/color3.jpg",
+      "x": 465,
+      "y": 685,
+      "sourceSha256": "afcd037ddc2a420c80c7aaf772a118d0dce14549c6ea6e22dd7013a897620c33",
+      "bytes": 358560,
+      "sha256": "71fb2e3a4d7157e6f6eebf9306f71e6842abaeb4f94bea53879c19f047b5864c",
+      "node": "i-5AEpjyhL3O",
+      "resource": "res_e72b3ffa2ee04d37b7e1fd0c786ea4c7",
+      "used": true
+    },
+    {
+      "key": "color4",
+      "label": "1016 实物 奶黄",
+      "src": "产品档案/高腰高开叉纯棉款/产品图/立体商品图/秒提立体感 (5).png",
+      "sku": "1016",
+      "out": "制作任务/028_1123_8_1016六色卡点/拉片分析/参考素材/color4.jpg",
+      "x": 730,
+      "y": 685,
+      "sourceSha256": "b57c334a79efe89022defba4958c64ef1f0fdc6affd7b25ca47c255d3146de8f",
+      "bytes": 244028,
+      "sha256": "0a4bd7f1bcaaac45957755b1e6dbd0b23c56c6bfd87a91be4deda1cc6597095a",
+      "node": "i-t6op7AFYHZ",
+      "resource": "res_b714e603770d492ca19c35c6a3a08951",
+      "used": true
+    },
+    {
+      "key": "color5",
+      "label": "1016 实物 中灰",
+      "src": "产品档案/高腰高开叉纯棉款/产品图/立体商品图/秒提立体感 (1).png",
+      "sku": "1016",
+      "out": "制作任务/028_1123_8_1016六色卡点/拉片分析/参考素材/color5.jpg",
+      "x": 200,
+      "y": 1150,
+      "sourceSha256": "80927d2f48288b2dae362f28c3c3eec03dccd70a36e77706c14a3bfa418b36e7",
+      "bytes": 466941,
+      "sha256": "da0ca35d7dfa81ed8db88129f0942e37dc53e83792bd30211e1c2e3c7d6f01e1",
+      "node": "i-Vykz3zFgPt",
+      "resource": "res_edced5e7c4ce4f1da7904603465bac97",
+      "used": true
+    },
+    {
+      "key": "color6",
+      "label": "1016 实物 奶绿",
+      "src": "产品档案/高腰高开叉纯棉款/产品图/立体商品图/秒提立体感 (4).png",
+      "sku": "1016",
+      "out": "制作任务/028_1123_8_1016六色卡点/拉片分析/参考素材/color6.jpg",
+      "x": 465,
+      "y": 1150,
+      "sourceSha256": "237bfeea493709b4a52983f8b907c6377af6e790bb91ea00907d1d839086ca3f",
+      "bytes": 263743,
+      "sha256": "facbead99ff79c3b20d0a3aee021eb6184d4606a3266dc712cbf9f9561a326a1",
+      "node": "i-SqBiMKhnbM",
+      "resource": "res_3dd6d3ba21374dd297ecb498c809a83c",
+      "used": true
+    },
+    {
+      "key": "shape",
+      "label": "1016 真实正面穿着结构",
+      "src": "产品档案/高腰高开叉纯棉款/建模图/假模参考/高开叉建模上身图.png",
+      "sku": "1016",
+      "out": "制作任务/028_1123_8_1016六色卡点/拉片分析/参考素材/shape.jpg",
+      "x": 730,
+      "y": 1150,
+      "sourceSha256": "898932be362c425516ce2c3da9c3b61cd7c994ca4802e781edb127786b34714b",
+      "bytes": 167431,
+      "sha256": "c495fdb0d2cdb2b9051f16a7286bfb2b8304b17f66e05e88a6a58325f9a4be21",
+      "node": "i-vvg5zUQIq5",
+      "resource": "res_2448209663de49579b531fcb4925e364",
+      "used": true
+    }
+  ],
+  "rawVideoUploaded": false,
+  "sourceAudioUploaded": false,
+  "postPlan": "臂位连贯、六色独立后按0.60秒一卡调整，另将本地英文一至六的短数与五个切点对齐。"
+}

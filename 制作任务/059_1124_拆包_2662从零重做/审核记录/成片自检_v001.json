@@ -1,0 +1,43 @@
+{
+  "index": 1,
+  "nodeId": "v-cVKTOlh9xu",
+  "filename": "2662_雾屿灰_拆包重制_v001.mp4",
+  "path": "制作任务/059_1124_拆包_2662从零重做/生成视频/2662_雾屿灰_拆包重制_v001.mp4",
+  "folder": "制作任务/059_1124_拆包_2662从零重做",
+  "taskId": "20261124173103146837450",
+  "resourceId": "res_75ee7f12764747e5a8b5b7d65886ee8b",
+  "sizeBytes": 9210259,
+  "sourceIdentity": "sha256-6114ee779ca74baa1c2558b1cddd01568826def848be724e081a5acfacd5ef5b",
+  "request": "aigc-1124-redo-059-wan3-v1",
+  "refs": [
+    "i-9yNtE2WY7V",
+    "i-xsdoYEGfbY",
+    "i-DxJmqexsgF"
+  ],
+  "visual": "约3.2–3.6秒离袋，约5.6秒展平，随后指沿纹样，约10.9秒回中景。",
+  "audio": "全片机器识别「成本出色」，慢速局部识别「层本出色」。首字有疑点，待听辨。",
+  "source": {
+    "path": "制作任务/059_1124_拆包_2662从零重做/生成视频/2662_雾屿灰_拆包重制_v001.mp4",
+    "bytes": 9210259,
+    "sha256": "2d7af6dfb60ef2087225db775771859123c646ec6fc318fc1beb285134dd693e",
+    "duration_seconds": 13.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "decode": {
+    "status": "passed",
+    "video_frames": 390,
+    "audio_streams": 1
+  },
+  "visualSamples": 36,
+  "subtitleReview": "抽帧未见外挂对白字幕",
+  "brandPronunciation": "待用户听辨",
+  "humanListening": false,
+  "deliveryStatus": "用户要求先交付原生成版自行查看"
+}

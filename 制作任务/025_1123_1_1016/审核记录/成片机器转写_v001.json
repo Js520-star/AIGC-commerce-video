@@ -1,0 +1,231 @@
+{
+  "engine": "Local GrowASR ONNX / CTC",
+  "text": "哪个女人不想内裤穿着舒服那指定得选对款哎你看我买的这条高开叉棉内裤棉混纺的腿口开叉带包边现在啊你去看看到手多少钱",
+  "tokens": [
+    {
+      "token": "哪",
+      "time": 0.28
+    },
+    {
+      "token": "个",
+      "time": 0.48
+    },
+    {
+      "token": "女",
+      "time": 0.64
+    },
+    {
+      "token": "人",
+      "time": 0.8
+    },
+    {
+      "token": "不",
+      "time": 0.96
+    },
+    {
+      "token": "想",
+      "time": 1.12
+    },
+    {
+      "token": "内",
+      "time": 1.28
+    },
+    {
+      "token": "裤",
+      "time": 1.48
+    },
+    {
+      "token": "穿",
+      "time": 1.72
+    },
+    {
+      "token": "着",
+      "time": 1.88
+    },
+    {
+      "token": "舒",
+      "time": 2.08
+    },
+    {
+      "token": "服",
+      "time": 2.28
+    },
+    {
+      "token": "那",
+      "time": 2.6
+    },
+    {
+      "token": "指",
+      "time": 2.8
+    },
+    {
+      "token": "定",
+      "time": 2.96
+    },
+    {
+      "token": "得",
+      "time": 3.16
+    },
+    {
+      "token": "选",
+      "time": 3.36
+    },
+    {
+      "token": "对",
+      "time": 3.52
+    },
+    {
+      "token": "款",
+      "time": 3.72
+    },
+    {
+      "token": "哎",
+      "time": 4.2
+    },
+    {
+      "token": "你",
+      "time": 4.64
+    },
+    {
+      "token": "看",
+      "time": 4.8
+    },
+    {
+      "token": "我",
+      "time": 5.0
+    },
+    {
+      "token": "买",
+      "time": 5.12
+    },
+    {
+      "token": "的",
+      "time": 5.28
+    },
+    {
+      "token": "这",
+      "time": 5.44
+    },
+    {
+      "token": "条",
+      "time": 5.6
+    },
+    {
+      "token": "高",
+      "time": 5.92
+    },
+    {
+      "token": "开",
+      "time": 6.12
+    },
+    {
+      "token": "叉",
+      "time": 6.36
+    },
+    {
+      "token": "棉",
+      "time": 6.64
+    },
+    {
+      "token": "内",
+      "time": 6.84
+    },
+    {
+      "token": "裤",
+      "time": 7.04
+    },
+    {
+      "token": "棉",
+      "time": 7.68
+    },
+    {
+      "token": "混",
+      "time": 7.96
+    },
+    {
+      "token": "纺",
+      "time": 8.2
+    },
+    {
+      "token": "的",
+      "time": 8.44
+    },
+    {
+      "token": "腿",
+      "time": 8.84
+    },
+    {
+      "token": "口",
+      "time": 9.04
+    },
+    {
+      "token": "开",
+      "time": 9.28
+    },
+    {
+      "token": "叉",
+      "time": 9.52
+    },
+    {
+      "token": "带",
+      "time": 9.8
+    },
+    {
+      "token": "包",
+      "time": 9.96
+    },
+    {
+      "token": "边",
+      "time": 10.16
+    },
+    {
+      "token": "现",
+      "time": 10.68
+    },
+    {
+      "token": "在",
+      "time": 10.84
+    },
+    {
+      "token": "啊",
+      "time": 11.04
+    },
+    {
+      "token": "你",
+      "time": 11.2
+    },
+    {
+      "token": "去",
+      "time": 11.32
+    },
+    {
+      "token": "看",
+      "time": 11.48
+    },
+    {
+      "token": "看",
+      "time": 11.64
+    },
+    {
+      "token": "到",
+      "time": 11.92
+    },
+    {
+      "token": "手",
+      "time": 12.12
+    },
+    {
+      "token": "多",
+      "time": 12.28
+    },
+    {
+      "token": "少",
+      "time": 12.44
+    },
+    {
+      "token": "钱",
+      "time": 12.56
+    }
+  ],
+  "humanListening": false
+}

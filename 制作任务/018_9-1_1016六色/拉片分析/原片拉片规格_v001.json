@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/018_9-1_1016六色/原始素材/9 1.mp4",
+    "sha256": "8a1b35a513062c9420c1524431e1ee60b213edf64689ab955130f03181201bd9",
+    "duration_seconds": 2.233333,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "sampling_timestamps": [
+      0,
+      0.3,
+      0.6,
+      0.666667,
+      0.7,
+      0.733333,
+      0.766667,
+      0.8,
+      0.833333,
+      0.866667,
+      0.9,
+      0.933333,
+      1.2,
+      1.466667,
+      1.5,
+      1.533333,
+      1.566667,
+      1.6,
+      1.633333,
+      1.666667,
+      1.7,
+      1.8,
+      2.1,
+      2.2
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "成年女性服装模特，正面试穿展示，脸在画面外。",
+    "identity_anchors": [
+      "正面固定机位，成年服装人物居中，头面裁出",
+      "白色短上衣及白色长袖外搭，长深发垂在画面左侧"
+    ],
+    "wardrobe_material_anchors": [
+      "白色短上衣及白色长袖外搭，长深发垂在画面左侧",
+      "双手各握一侧深色破洞牛仔裤腰，深裤与上衣持续一致"
+    ],
+    "environment": "暖米色室内平整墙面与低位线条，背景持续稳定。",
+    "foreground_midground_background": "人物与牛仔布近景居中，背景为暖米色墙面。",
+    "time_and_weather": "不可从固定室内构图可靠判断。",
+    "lighting": {
+      "type": "室内均匀柔光",
+      "direction": "前侧广域亮度，具体灯位无法确认",
+      "intensity": "明亮，商品结构可见",
+      "color_temperature": "整体略暖",
+      "contrast": "中低对比"
+    },
+    "palette_and_materials": "白色上衣、深色牛仔布、暖米背景。源款有蕾丝，目标改为1016素面棉质外观。",
+    "visual_style": "竖屏固定机位的服装商品开头，平视正面，商品为视觉重点。",
+    "narrative_logic": "逐段展示已穿着的颜色，硬切替换本段状态。",
+    "pacing_logic": "原片在0.900和1.600秒硬切；目标扩到5秒六段，每色留约0.8秒。",
+    "continuity_invariants": [
+      "正面固定机位，成年服装人物居中，头面裁出",
+      "白色短上衣及白色长袖外搭，长深发垂在画面左侧",
+      "双手各握一侧深色破洞牛仔裤腰，深裤与上衣持续一致",
+      "暖米色室内背景与明亮柔光，切点不换景"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 0.9,
+      "shot_size": "正面中近景，锁骨至大腿上方",
+      "camera_angle": "镜头正对人物躯干，机位基本固定",
+      "focal_length": "焦距无法可靠判断",
+      "composition": "中心线对齐，双手分别在两侧，暖米色背景",
+      "depth_of_field": "人物、服装清楚，背景简洁",
+      "opening_frame": "原片起点两手分开握住裤腰两侧，裤腰位于商品下缘附近。",
+      "subject_action": "双手小幅向下带动裤腰，身体轻微重心变化。",
+      "motion_trajectory": "手和裤腰主要向下小幅移动；两臂相互独立；切点直接复位",
+      "expression_change": "脸部全程画外",
+      "camera_motion": "画面固定",
+      "camera_speed": "固定",
+      "lighting_change": "未见明显变化",
+      "ending_frame": "0.867 秒时裤腰更低，商品前面持续可见。",
+      "transition_in": "直接进入",
+      "transition_out": "同构图硬切到下一色",
+      "speech_function": "画外女声的日序短句。画面字幕与本地机器转写对应为「今天穿」；未人工听辨。",
+      "subtitle_function": "画面可见字幕「今天穿」，另含边角叠字；目标按项目规则清理",
+      "sound_and_music": "原片有 AAC 双声道。机器转写识别出三句日序短句。音乐与精确节拍未人工听辨。",
+      "effects": "原款浅粉蕾丝；源画面有轻微心形装饰及角落标记",
+      "continuity_anchors": [
+        "正面固定机位，成年服装人物居中，头面裁出",
+        "白色短上衣及白色长袖外搭，长深发垂在画面左侧",
+        "双手各握一侧深色破洞牛仔裤腰，深裤与上衣持续一致",
+        "暖米色室内背景与明亮柔光，切点不换景"
+      ],
+      "confidence": 0.96,
+      "evidence_timestamps": [
+        0,
+        0.866667
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 0.9,
+      "end": 1.6,
+      "shot_size": "正面中近景，锁骨至大腿上方",
+      "camera_angle": "镜头正对人物躯干，机位基本固定",
+      "focal_length": "焦距无法可靠判断",
+      "composition": "中心线对齐，双手分别在两侧，暖米色背景",
+      "depth_of_field": "人物、服装清楚，背景简洁",
+      "opening_frame": "0.900 秒硬切成黑底白蕾丝，裤腰回到更高的位置。",
+      "subject_action": "双手仍各握一侧，小幅向下带动裤腰。",
+      "motion_trajectory": "手和裤腰主要向下小幅移动；两臂相互独立；切点直接复位",
+      "expression_change": "脸部全程画外",
+      "camera_motion": "画面固定",
+      "camera_speed": "固定",
+      "lighting_change": "未见明显变化",
+      "ending_frame": "1.567 秒商品仍是黑底白蕾丝，裤腰降到更低位置。",
+      "transition_in": "硬切，服装状态变色、动作复位",
+      "transition_out": "同构图硬切到下一色",
+      "speech_function": "画外女声的日序短句。画面字幕与本地机器转写对应为「明天穿」；未人工听辨。",
+      "subtitle_function": "画面可见字幕「明天穿」，另含边角叠字；目标按项目规则清理",
+      "sound_and_music": "原片有 AAC 双声道。机器转写识别出三句日序短句。音乐与精确节拍未人工听辨。",
+      "effects": "原款黑底白蕾丝；源画面有轻微心形装饰及角落标记",
+      "continuity_anchors": [
+        "正面固定机位，成年服装人物居中，头面裁出",
+        "白色短上衣及白色长袖外搭，长深发垂在画面左侧",
+        "双手各握一侧深色破洞牛仔裤腰，深裤与上衣持续一致",
+        "暖米色室内背景与明亮柔光，切点不换景"
+      ],
+      "confidence": 0.96,
+      "evidence_timestamps": [
+        0.9,
+        1.566667
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 1.6,
+      "end": 2.233333,
+      "shot_size": "正面中近景，锁骨至大腿上方",
+      "camera_angle": "镜头正对人物躯干，机位基本固定",
+      "focal_length": "焦距无法可靠判断",
+      "composition": "中心线对齐，双手分别在两侧，暖米色背景",
+      "depth_of_field": "人物、服装清楚，背景简洁",
+      "opening_frame": "1.600 秒硬切成浅黄，手仍握两侧，裤腰位置跳回更高。",
+      "subject_action": "双手随布料下移少许，保持正面。",
+      "motion_trajectory": "手和裤腰主要向下小幅移动；两臂相互独立；切点直接复位",
+      "expression_change": "脸部全程画外",
+      "camera_motion": "画面固定",
+      "camera_speed": "固定",
+      "lighting_change": "未见明显变化",
+      "ending_frame": "2.200 秒末帧仍为浅黄，双手未松开。",
+      "transition_in": "硬切，服装状态变色、动作复位",
+      "transition_out": "在当前姿态结束",
+      "speech_function": "画外女声的日序短句。画面字幕与本地机器转写对应为「后天穿」；未人工听辨。",
+      "subtitle_function": "画面可见字幕「后天穿」，另含边角叠字；目标按项目规则清理",
+      "sound_and_music": "原片有 AAC 双声道。机器转写识别出三句日序短句。音乐与精确节拍未人工听辨。",
+      "effects": "原款浅黄蕾丝；源画面有轻微心形装饰及角落标记",
+      "continuity_anchors": [
+        "正面固定机位，成年服装人物居中，头面裁出",
+        "白色短上衣及白色长袖外搭，长深发垂在画面左侧",
+        "双手各握一侧深色破洞牛仔裤腰，深裤与上衣持续一致",
+        "暖米色室内背景与明亮柔光，切点不换景"
+      ],
+      "confidence": 0.96,
+      "evidence_timestamps": [
+        1.6,
+        2.2
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0,
+      "path": "制作任务/018_9-1_1016六色/拉片分析/原片切点证据_v001/frames/frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "浅粉开场，双手抓住裤腰的两侧。",
+      "caption_en": "Pink opening, hands gripping opposite sides of the jeans waistband."
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 0.866667,
+      "path": "制作任务/018_9-1_1016六色/拉片分析/原片切点证据_v001/frames/frame_000026_000.866667s.jpg",
+      "role": "before cut",
+      "caption_zh": "首段末尾裤腰下降，颜色仍为浅粉。",
+      "caption_en": "Near the first cut, the lowered waistband leaves the pink garment visible."
+    },
+    {
+      "id": "E03",
+      "shot_id": "S02",
+      "timestamp": 0.9,
+      "path": "制作任务/018_9-1_1016六色/拉片分析/原片切点证据_v001/frames/frame_000027_000.900000s.jpg",
+      "role": "after cut",
+      "caption_zh": "第二段硬切到黑色，双手与裤腰复位。",
+      "caption_en": "A hard cut reveals black, with the hands and waistband reset."
+    },
+    {
+      "id": "E04",
+      "shot_id": "S02",
+      "timestamp": 1.566667,
+      "path": "制作任务/018_9-1_1016六色/拉片分析/原片切点证据_v001/frames/frame_000047_001.566667s.jpg",
+      "role": "before cut",
+      "caption_zh": "第二段末尾黑色清楚可见，裤腰已下移。",
+      "caption_en": "Black remains visible near the second cut, with the jeans waistband lowered."
+    },
+    {
+      "id": "E05",
+      "shot_id": "S03",
+      "timestamp": 1.6,
+      "path": "制作任务/018_9-1_1016六色/拉片分析/原片切点证据_v001/frames/frame_000048_001.600000s.jpg",
+      "role": "after cut",
+      "caption_zh": "第三段硬切为浅黄，人物仍处于同一机位。",
+      "caption_en": "The third shot hard-cuts to pale yellow in the same locked framing."
+    },
+    {
+      "id": "E06",
+      "shot_id": "S03",
+      "timestamp": 2.2,
+      "path": "制作任务/018_9-1_1016六色/拉片分析/原片切点证据_v001/frames/frame_000066_002.200000s.jpg",
+      "role": "ending",
+      "caption_zh": "末帧双手未松开，浅黄色商品留在正面。",
+      "caption_en": "In the last frame both hands still grip the jeans, with the pale yellow garment facing front."
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "人物、上衣、发型漂移"
+    ],
+    "anatomy": [
+      "手指融合、多手"
+    ],
+    "wardrobe_props": [
+      "旧款蕾丝、蝴蝶结、网纱；错误款式、缺色重复、错位后标；包装"
+    ],
+    "environment": [
+      "换背景、光线跳变"
+    ],
+    "motion_physics": [
+      "手穿过布料、向下大幅拉裤、转身"
+    ],
+    "camera_editing": [
+      "推拉、抖动、色彩渐变、闪白、叠化、拼屏"
+    ],
+    "rendering": [
+      "字幕、营销字、装饰爱心、平台水印、新增歌声"
+    ]
+  },
+  "english_prompt": {
+    "positive": "A 5-second 9:16 apparel try-on with a fixed front camera, cropped from the collarbones to the upper thighs. An adult model holds both sides of the same dark distressed jeans; the light top, dark hair and warm indoor wall stay unchanged. Show the same 1016 cut in exactly six short sections: pale pink, darkest charcoal, milky yellow, medium gray, milky green, light gray. Use hard match cuts. Each shot starts with hands holding the waistband, then a subtle controlled movement and a readable front-facing pose. Preserve the flat wide waistband, diagonal front seams and bound high-cut leg openings of the physical references. Any existing small product sticker stays at the front reference location only. Use quiet fabric and room sound.",
+    "negative": "No camera moves, dissolves, blended colors, color repeats, split screens or dramatic pulling. No original lace, bow, mesh, altered cut, back sticker, false fingers, packaging, captions, overlays, watermarks, or newly invented spoken advertising."
+  },
+  "uncertainties": [
+    "具体拍摄设备、焦段及灯位无原片证据。",
+    "本地机器转写与画面字幕一致。音乐、发音与精确节拍未人工听辨。",
+    "颜色档案最深色实物近炭黑，商品介绍用深灰。"
+  ]
+}

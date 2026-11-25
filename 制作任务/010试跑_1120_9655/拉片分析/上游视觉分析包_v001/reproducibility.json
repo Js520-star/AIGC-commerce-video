@@ -1,0 +1,59 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "554f6ad8f8df136fd38f8da43fa3915064a5fc42c4aa5b1c7cbfce6a8425ee68",
+  "spec_sha256": "e2c33fc712f332ed375696d933880df8df56e2e35f0ab913a63e149fc2e9fe91",
+  "prompt_zh_bundle_sha256": "543823bcf0405ed1032e528395eb360996c174cabd4d7aeeff81ee79f87e34aa",
+  "prompt_en_bundle_sha256": "fd0b9a87021872c541d781d89f4ababdca6be35399a42c5e981167a6b7a8ad18",
+  "prompt_zh_positive_sha256": "c14b60e9114766ea13033bebbe924718702afac87186411084287fac3fede6d4",
+  "prompt_zh_negative_sha256": "6dab05fe52a87b4367984c38a165c79d86b1be600a84a55ba72d55afa243225a",
+  "prompt_en_positive_sha256": "9e75420cc43943b0959fedc339a20218f57761d74e0d5299dcf43e0fd9a9b52e",
+  "prompt_en_negative_sha256": "0d015719f1462688086f2fb00fc74936a4412054a067c1aba80c5024e69c2bbd",
+  "prompt_zh_sha256": "c14b60e9114766ea13033bebbe924718702afac87186411084287fac3fede6d4",
+  "prompt_native_sha256": "1586d1797942ac5dd94622b75243227421a1098d43f69ea61e428209489691c4",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "10783cd4bf2cfc5e5c426f70c2955c325255e2d337116a66b4a3dfcc9eaa01be"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S02",
+      "timestamp": 6.0,
+      "sha256": "22558723795cea261b91e75e62cfa1d7160e036876858e22befba77267a9ec26"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S03",
+      "timestamp": 10.0,
+      "sha256": "ef76a52d71d449dd12c3eb4feb2cdb34a58202536ec15ee4d5cdee715b3e8b11"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S04",
+      "timestamp": 12.0,
+      "sha256": "7210f46da6d5761f24ed360ecb1abb175dcb62332710324a42a8bfe5cc155c59"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S05",
+      "timestamp": 15.0,
+      "sha256": "87bd8d53599184f3f8fa826d562b4b95abee285cfd44c75302f56ea30dd39c46"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S06",
+      "timestamp": 19.066667,
+      "sha256": "6c25e09b8da3015a08f8d0461bddebea5f01202de4eef7ee41d9010f926c45b9"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "原声机器识别漏服字，不能根据TXT补齐后声称准确",
+    "原片转身跨切镜，不声称整段一镜到底",
+    "手持内裤为用户本轮要求的创作新增，不是原片观察",
+    "第一轮编辑图偏离原构图和持物要求，已停在关键帧等待用户处理"
+  ]
+}

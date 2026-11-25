@@ -1,0 +1,64 @@
+{
+  "source": {
+    "dir": "制作任务/039_1124_3_随机圆脸",
+    "path": "C:\\yjm\\已调整的开头\\11.24\\3.mp4",
+    "bytes": 3834474,
+    "sha256": "a22e0254b52d9df57f8d3d7ed8330b153761ba90be04e4c564724c39fcfca15e"
+  },
+  "face": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\039_1124_3_随机圆脸\\关键帧\\新生成圆润脸_第38帧_v001.png",
+    "node": "i-U45hbO6yXg",
+    "resource": "res_bce762cec7234aaa8364c0e211208a4b",
+    "task": "20261124104503716327450",
+    "sha256": "a3ff46e06e67c4c087e55766e6bfe9e2cb7316e06d16db49080a351795db4a5e",
+    "projectId": "d95e9527a5264410a5bd840de6654ba3",
+    "model": "doubao-seedream-5-5",
+    "libraryUsed": false,
+    "reference": "第38帧局部用于角度和光线"
+  },
+  "edit": {
+    "script": "跟踪合成_v002.py",
+    "render": {
+      "frames": 90,
+      "pixelsChangedBeforeEncodingMin": 70307,
+      "pixelsChangedBeforeEncodingMax": 82646
+    },
+    "preview": "换脸全段预览_v002.jpg",
+    "mouth": "约0.5–1.4秒复核原片张嘴动作，张嘴期间局部使用源帧唇部运动",
+    "scope": "仅脸部局部合成。编码前原帧的其余画面直接保留，整片视频重新编码。"
+  },
+  "checks": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\039_1124_3_随机圆脸\\生成视频\\3_新生成圆脸_原声_v001.mp4",
+    "source": {
+      "path": "制作任务/039_1124_3_随机圆脸/生成视频/3_新生成圆脸_原声_v001.mp4",
+      "bytes": 4475182,
+      "sha256": "64dbaee9203407000e77e4bd13988d4f4bd4e0ddd377c7dda3363637e77eb89d",
+      "duration_seconds": 3,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 90,
+      "audio_streams": 1
+    },
+    "sheets": [
+      "制作任务/039_1124_3_随机圆脸/审核记录/成片核验_v001/contact_01.jpg",
+      "制作任务/039_1124_3_随机圆脸/审核记录/成片核验_v001/contact_02.jpg"
+    ],
+    "scenes": [],
+    "audioHash": "SHA256=65b27235c671e0af2650f0faf0d1835eb68333956ac17f94cf8b93ea0086fcc1",
+    "matchesOriginal": true,
+    "visual": "查看了原片及交付全程的采样图，验首、中、尾及张嘴时点，原有字幕、衣着、手机、手部动作和背景仍在；个别过渡帧嘴角轮廓略柔和。",
+    "audioUnchanged": true,
+    "originalVideoUploaded": false,
+    "originalAudioUploaded": false
+  },
+  "userAcceptance": "待用户验收"
+}

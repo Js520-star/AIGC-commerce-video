@@ -1,0 +1,80 @@
+{
+  "request": {
+    "projectId": "1ffb5b50cef84132bc89b3b7eab4a7fe",
+    "model": "doubao-seedream-5-5",
+    "nodeType": "image",
+    "name": "1016 镜前 侧后与反射起始 v001",
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "left": [
+      "i-gmsUFZIsi8",
+      "i-TxEVa4dI97",
+      "i-J8lwA76VNq",
+      "i-06j3sQoujZ"
+    ],
+    "prompt": "用实际镜前源截图 {{Node i-gmsUFZIsi8}} 编辑竖屏动作起始帧。真实成年女模特在画面右侧近处半背对大镜子，镜中在画面左侧只反射同一个人的正面。保持原镜子的边和地面关系、健身器材与自然窗光；一只手在脸侧举手机，另一只手自然垂下。身体刚准备把重心移向一侧，转动尚未发生，腰线和镜像均能看清。\n采用 {{Node i-TxEVa4dI97}} 的完整人物、服装、腰边造型，身份和发型与卧室参考 {{Node i-06j3sQoujZ}} 一致；穿搭是灰色短袖短上衣、低腰牛仔短裤及白色细皮带、白鞋、长直黑发。保留档案完整搭配，白带留在外短裤上方的扣带位，内裤腰边在牛仔裤和皮带上方独立露出。实际商品由 {{Node i-J8lwA76VNq}} 锁定：浅灰 1016，细棉质单层连续腰边，外裤腰线上方清楚露出，背侧和背面的腰边没有圆形贴标，镜像里看见的正面标识仅可在真实位置。镜像与真人在这一镜使用完全相同的商品颜色、上衣、发型、手机和动作状态，只有一个真实人物。手机和其镜像符合空间，手不发生交换。用人物参考重建衣着，勿照抄原片的另一套运动装。清去来源的文字、时间字和广告浮字，保留真实服装与室内日光。",
+    "run": true,
+    "idempotencyKey": "aigc-1123-5-1016-gym-frame-v001",
+    "x": 800,
+    "y": 690
+  },
+  "rule": {
+    "readAt": "2026-11-23T11:10:18.4909238+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "6efd9c7992b9c8b9e913126469c93b0e2bf365f9eb8bfdf61a947a3b66822ea1"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/制作经验速查_v004.md",
+        "sha256": "37c99c6d3c8669ae86243abcaf47924e7c537bd52e5d0d03f912dbaf109a5d50"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/公共参考/人物与画质/人物参考索引_v007.md",
+        "sha256": "36aa32dcdeb5c10ff0719e91471c41d38767bdd6599cb5c69c90c77843f64416"
+      },
+      {
+        "file": "公共规则/1016标签位置与背面检查_v001.md",
+        "sha256": "7c135d2f38af5c87c844bce25fcc4b3d8856dd7a3ab0f5f4d63e9488bcd4eb8e"
+      },
+      {
+        "file": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      }
+    ]
+  },
+  "motion": {
+    "nodeId": "v-E5OSe1OZOV",
+    "resourceId": "res_4bdefdcf6927449c9ca65c77ea8f225d",
+    "sha256": "a9b926d9322c112c5d0d0bf93fe465e9f8ccbccecdac9a04edb0241db369bfb7"
+  },
+  "purpose": "镜前切入时同一人、对镜站位、完整穿搭和第二色腰边，动作尚未完成。"
+}

@@ -1,0 +1,58 @@
+{
+  "projectId": "8e880c5fcea3410092817a9a7d2d71eb",
+  "request": {
+    "nodeType": "image",
+    "name": "006_7_9655_五袋开场_v001",
+    "model": "doubao-seedream-5-5",
+    "prompt": "生成一张9:16竖屏、高清写实、自然美颜的带货视频开场照片，单一真实场景，不要拼图，不要三视图版式。重新构建场景，只使用参考中的成年女主身份与服装，不复制参考图版式。\n人物身份与穿搭={{Node i-bJyItB6qeP}}：同一位成年中国女主，深棕长发自然微卷、侧边珍珠发夹、清爽自然淡妆，五官稳定、皮肤真实细腻；米白色长袖交叠短上衣、同图内搭、米白色及小腿长纱裙、米色黑交叉带平底鞋。保持参考人物整体穿搭，不缩短长裙。腰间若露出一点暖橙色内裤上沿，形态和颜色服从真实9655产品={{Node i-iV771EXL6l}}，是单件连续布料，不能改成蕾丝、两层腰带或添加皮带；不专门突出腰部。\n包装外观={{Node i-QnCD1CFZuK}}：薄、近方形、软白色独立包装，左上绿色小标、草本初色 Herbfree原有黑色印刷。不是1016的MU包装。不要把参考图中的手复制成额外手。\n开场构图：白天柔和自然光，新的小区停车院落，远景绿篱、树木和住宅。成年女主位于画面左侧偏中，对镜头开口前的自然明亮笑容。深灰SUV打开的后备箱占画面右侧，车内平整底面可见，保持她随即向右转身放袋的合理距离。镜头为自然平视中景，头顶到膝下，既容纳脸、完整持物双手，也留出右侧后备箱操作空间。\n明确起始状态：女主左前臂从下方托住同一叠五袋扁平白包装，包装正面朝向镜头，右手自然搭住这叠袋子的上缘稳住；五袋轻微错开，可见叠层但不需要像书本般厚硬。包装处在胸下到腰间，肘和手腕自然，真实五指与袋子接触。后备箱内另有少量同款白袋，物理放置在底面上。\n此图只锁定开场，不提前开袋、不拿出内裤、不摆最终展开商品状态，双手只持同一叠包装。背景不照搬原片，人物不使用原片短发和无袖穿搭。\n画质：真实现场手机拍摄质感，柔和光线，发丝和衣物细纹清晰，轻度美颜，脸部紧致自然；没有塑料皮肤、明显噪点或AI涂抹感。\n禁止任何字幕、营销浮字、价格、贴纸、文字说明、三视图标题、水印、播放器界面；只保留实物包装原有印刷。禁止多余人物、多指、穿模、漂浮包装、鼓包成枕头、提前展示商品。",
+    "left": [
+      "i-bJyItB6qeP",
+      "i-QnCD1CFZuK",
+      "i-iV771EXL6l"
+    ],
+    "params": {
+      "ratio": "9:16",
+      "count": 1
+    },
+    "run": true,
+    "projectId": "8e880c5fcea3410092817a9a7d2d71eb",
+    "idempotencyKey": "commerce-006-7-9655-keyframe-v001",
+    "x": 350,
+    "y": 500
+  },
+  "references": [
+    {
+      "role": "character",
+      "nodeId": "i-bJyItB6qeP",
+      "resourceId": "res_155786bcc8d1412ba39d931852c6b9e2",
+      "status": "completed",
+      "sha256": "90945da687af079673082b7feea21d1fe57a12942207ff1cc25eb50be54433ae"
+    },
+    {
+      "role": "front",
+      "nodeId": "i-iV771EXL6l",
+      "resourceId": "res_51218168a61b4eb2aa0f7d58806b68fe",
+      "status": "completed",
+      "sha256": "9834511764cd3a2acb0bd2ef169ad84dc1324f16c6c29a80832e8d3e8cba1c47"
+    },
+    {
+      "role": "views",
+      "nodeId": "i-ZHweW3nQE4",
+      "resourceId": "res_9cb2f54da72045aa801c21e3628a2676",
+      "status": "completed",
+      "sha256": "0438d960ea6001a50076e8ae99589c200eca3984eb06a2bc19a97c14cefeb648"
+    },
+    {
+      "role": "packaging",
+      "nodeId": "i-QnCD1CFZuK",
+      "resourceId": "res_e392a463a51747739f21d7d6836dd638",
+      "status": "completed",
+      "sha256": "126903bcb13a3f8d7500d27c417f707c63908d86ba09e9ce44529b6fc55c7817"
+    }
+  ],
+  "doctor": {
+    "status": "ready",
+    "canvasRun": true
+  },
+  "sourceVideoUploaded": false
+}

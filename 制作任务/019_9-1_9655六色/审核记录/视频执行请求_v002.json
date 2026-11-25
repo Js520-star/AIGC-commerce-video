@@ -1,0 +1,47 @@
+{
+  "request": {
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "model": "wanx3.0",
+    "name": "9655 六色下放动作 6秒 v002",
+    "intent": "reference",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 6,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": 0
+    },
+    "run": true,
+    "prompt": "6 秒，9:16，固定正面机位的 9655 暖暖裤六色试穿短片。动作以静音视频 {{Node v-510Qqqmmh7}} 为准，逐段照着双手握牛仔裤腰的起点、向下轨迹、位移和低位停点来做。将视频中的六次完整动作均匀展开到 6 秒。{{Node i-K3uOKVuEJp}} 提供同一成年模特、白色斜肩打结短上衣、长直发、深灰牛仔长裤和暖米色背景的外观。锁骨下至大腿中段取景，脸在画外。每段的起手高度以动作视频为准。\n\n每色开场，左右手各抓住已经敞开的牛仔裤腰一侧，握点和裤腰在胯侧高位。两手保持握住原处，带着两侧裤腰和中间 V 形开口沿大腿向下，一起从胯侧移到大腿前上段。位移约为画面高度的八分之一，外裤随双手下降，内搭始终穿好。下放到低位后停一下，再硬切到下一色的高位起手。六段各有一次完整的高位到低位动作。固定镜头和躯干站位，双手与裤腰的下移清楚可见。\n\n六色各出现一段。0–1 秒粉底肤 {{Node i-7u21m64RzY}}，1–2 秒优雅黑 {{Node i-p6cDUBpkXT}}，2–3 秒浅灰粉 {{Node i-nOTwjyz9Y7}}，3–4 秒枫叶橙 {{Node i-CuyJcJryUq}}，4–5 秒安可拉红 {{Node i-yT4eGZa8KH}}，5–6 秒摩卡灰 {{Node i-2X1I3pagcr}}。用每张单品图确认该段颜色。{{Node i-eICsWW25uk}} 只提供 9655 正面穿着结构：连续宽腰头、微弧形前腰接缝、平整不透明的前片和两侧弧形包边。所有颜色保持同款结构，换色干净利落。\n\n画面按干净米色墙面重拍，保留衣料和自然褶皱。动作视频里的蕾丝款式、蝴蝶结、字幕、侧边竖排字、账号、爱心和广告叠字均不进入新画面。无新增字幕、贴纸或价签。同一成年女声作画外音，六段依次说：“今天穿。明天穿。后天穿。大后天穿。再换一色。每天换着穿。” 语气轻快自然，轻布料声与弱节拍，末句完整收音。",
+    "idempotencyKey": "aigc-019-9655-six-color-motion-wan3-v002",
+    "referenceImageNodes": [
+      "i-K3uOKVuEJp",
+      "i-eICsWW25uk",
+      "i-7u21m64RzY",
+      "i-p6cDUBpkXT",
+      "i-nOTwjyz9Y7",
+      "i-CuyJcJryUq",
+      "i-yT4eGZa8KH",
+      "i-2X1I3pagcr"
+    ],
+    "referenceVideoNodes": [
+      "v-510Qqqmmh7"
+    ],
+    "x": 1530,
+    "y": 1240
+  },
+  "displayedBeforeGeneration": true,
+  "sourceMotion": {
+    "sourceFile": "C:\\AIGC带货视频复刻\\制作任务\\018_9-1_1016六色\\拉片分析\\动作追踪_v001\\原片动作_六段5秒_静音参考_v001.mp4",
+    "sha256": "b212990fb01ea6d4d9fbff5ee8e192039edde45f17dcfe18190973e0366541c",
+    "bytes": 1517437,
+    "duration": 5,
+    "silent": true,
+    "nodeId": "v-510Qqqmmh7",
+    "resourceId": "res_a910c2652e9644499b849f47300faf85",
+    "canvasTaskId": "cop_01b3e4898310637708af57d9f5c36323"
+  },
+  "referenceAudioConnected": false,
+  "userAuthorization": "那你还是继续上传参考视频吧 再去跑一边"
+}

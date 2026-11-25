@@ -1,0 +1,111 @@
+{
+  "key": "greyOpen",
+  "folder": "059_1124_拆包_2662从零重做",
+  "request": {
+    "projectId": "4e8cc84fe329447899cea82dbc42a7e2",
+    "nodeType": "image",
+    "model": "doubao-seedream-5-5",
+    "name": "2662 雾屿灰 · 重制开场持包装",
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "left": [
+      "i-dnE3NKhtFN",
+      "i-5Ag1B3gcLX",
+      "i-WBzZkQg3St"
+    ],
+    "prompt": "以原片真实时点 {{Node i-dnE3NKhtFN}} 为编辑底图，锁定房间空间、站位、镜头中景及双手位置。把原主播替换成档案成年女主播 {{Node i-5Ag1B3gcLX}}，脸和发型按该档案。穿奶油白圆领短袖针织衫搭浅米色直筒长裤，无其他配饰变化。双手持真实白软袋 {{Node i-WBzZkQg3St}}，一手斜托袋下角，一手捏袋口，看镜头准备开口。袋子尚未打开，商品在包装内。只保留真实软包装本身印刷。画布内只出现写实照片本身，画面无烧录对白、角落旧字、底部说明、营销贴纸、数字或价格，不补写任何新的画面叠字。",
+    "run": true,
+    "idempotencyKey": "aigc-1124-redo058-062-key-greyOpen-r1",
+    "x": 1020,
+    "y": 350
+  },
+  "inputSources": [
+    {
+      "key": "openRaw",
+      "nodeId": "i-dnE3NKhtFN",
+      "resourceId": "res_19c1ab9c304944159882a2f34461c995",
+      "source": "制作任务/052_1124_33333333333333_9655/拉片分析/原片证据_v001/frames/frame_000000_000.000000s.jpg"
+    },
+    {
+      "key": "actorGrey",
+      "nodeId": "i-5Ag1B3gcLX",
+      "resourceId": "res_597e195cbb9c40f880c4e4bdbd2383ff",
+      "source": "产品档案/蕾丝款/建模图/人物露腰边/2662-1_淡妆四视图_v002.png"
+    },
+    {
+      "key": "herbBag",
+      "nodeId": "i-WBzZkQg3St",
+      "resourceId": "res_26283f8d87714e2eaf3aa251f453ae26",
+      "source": "公共规则/公共参考/包装图/三个产品产品白底图.png"
+    }
+  ],
+  "ruleRead": {
+    "checkedAt": "2026-11-24T17:22:09.9737520+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "5d75458ff72e187ae380299a6248a2af64d6f0ba21aa6fff69a53a110f70125f"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/制作经验速查_v009.md",
+        "sha256": "9dfc1fd31a5105c395cd2062534ba2ff4031b2a9c88d8b08b450771056d4693c"
+      },
+      {
+        "file": "公共规则/生成字幕交付处理_v002.md",
+        "sha256": "d3a60cf73f2f5f279ed853df8d5ab3e4ea8cef4e10aba7439afb4d70d93bac89"
+      },
+      {
+        "file": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "file": "公共规则/活动口径_v001.md",
+        "sha256": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      },
+      {
+        "file": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "file": "产品档案/蕾丝款/产品说明_v004.md",
+        "sha256": "95897e2ba6c8d825ec34c92576a695551391b4a8cc75a74fd0fed07cd832b20f"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "file": "公共规则/公共参考/包装归属备注_v002.md",
+        "sha256": "08da8c95adf0fb54867e6044944436bfaebf9b553f9e69f334e90401ab7f303c"
+      },
+      {
+        "file": "公共规则/视频生成前展示与品牌发音_v002.md",
+        "sha256": "931434420aa545a0b389180bf2dafd4e60c0c3c85a10fcbd309f016933a37337"
+      }
+    ]
+  }
+}

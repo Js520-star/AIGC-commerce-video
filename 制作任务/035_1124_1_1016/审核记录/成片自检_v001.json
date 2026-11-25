@@ -1,0 +1,20 @@
+{
+  "sku": "1016",
+  "color": "奶绿",
+  "source": {
+    "file": "C:\\yjm\\已调整的开头\\11.24\\1.mp4",
+    "sha256": "729e31c9350dee28be2e40bcf9f37dadd4881ad4724d1c97e557cb098b42dd50",
+    "frames": 132,
+    "originalCutSeconds": 2.2
+  },
+  "request": "视频执行请求_v001.json",
+  "platform": {
+    "taskId": "20261124101003710467450",
+    "projectId": "5376ce4776b342c7a86fadce3c2a515c",
+    "node": "v-y2H66Lx1gl",
+    "code": "REVIEW_REJECTED",
+    "usedStableRecovery": false
+  },
+  "disposition": "暂停。LibTV 最终返回视频审核未通过（REVIEW_REJECTED），没有该款成片。用户回复“先交付两条，1016 暂停”。",
+  "confirmation": "先交付两条，1016 暂停"
+}

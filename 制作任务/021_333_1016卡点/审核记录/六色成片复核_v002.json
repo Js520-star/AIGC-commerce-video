@@ -1,0 +1,85 @@
+{
+  "status": "已完成六色版交付，待用户验收",
+  "product": "1016",
+  "generation": {
+    "id": "1016",
+    "status": "saved",
+    "taskId": "20261122144003889067450",
+    "nodeId": "v-rnUIKOTIt0",
+    "err": false,
+    "resourceId": "res_24cece76b689400da4a539ca9fccd825",
+    "deliverySource": "resource-permanent-original",
+    "path": "制作任务/021_333_1016卡点/生成视频/333_1016_六色原片动作_Wan3原始_v002.mp4",
+    "bytes": 1868612,
+    "sha256": "6adc47380b584955a4e1aeedaa8f1b38450467acb45371bca00276655d1db6a3"
+  },
+  "delivery": {
+    "source": {
+      "path": "制作任务/021_333_1016卡点/生成视频/333_1016_六色原片动作_Wan3原始_v002.mp4",
+      "bytes": 1868612,
+      "sha256": "6adc47380b584955a4e1aeedaa8f1b38450467acb45371bca00276655d1db6a3",
+      "duration_seconds": 4,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "full_decode": {
+      "status": "passed",
+      "video_frames": 120,
+      "audio_streams": 1
+    },
+    "container_duration_seconds": 4.04
+  },
+  "guide": {
+    "key": "motion1016",
+    "projectId": "2fa39a668c824e3688e058dbc4273d21",
+    "status": "completed",
+    "nodeId": "v-PnAx6EEERb",
+    "resourceId": "res_83024bfe23694c3a9aaf2c97e05ab0cd",
+    "path": "制作任务/021_333_1016卡点/拉片分析/333_六段原片动作_4秒去字静音参考_v001.mp4",
+    "sha256": "be223ec9ec69f5f7cb0d1f89e6119450d74fd3617fd80f447bbf11b31ed85371",
+    "errorCode": null
+  },
+  "requestFile": "制作任务/021_333_1016卡点/视频提示词/333_1016_六色动作请求_v002.json",
+  "idempotencyKey": "task333-1016-six-motion-no-captions-wan-v2",
+  "expectedColors": [
+    "浅粉",
+    "深灰",
+    "奶黄",
+    "中灰",
+    "奶绿",
+    "浅灰"
+  ],
+  "observedColors": [
+    "浅粉",
+    "深灰",
+    "奶黄",
+    "中灰",
+    "奶绿",
+    "浅灰"
+  ],
+  "firstFrameOfColors": [
+    0,
+    20,
+    39,
+    59,
+    79,
+    98
+  ],
+  "visualReview": {
+    "framesViewed": 120,
+    "captionObserved": false,
+    "numberOverlayObserved": false,
+    "sourceBodyMotion": "复刻两轮三段的摆臂回落与轻微重心变化，第三和第六段对应原动作更轻。固定正面，两手空着。",
+    "product": "六段均清楚区分，宽腰头、高开叉腿口和斜拼接可见。深灰段的深色包边对比较低。圆标限正面真实位置。"
+  },
+  "machineSpeech": "浅粉深灰奶黄中灰奶绿浅灰",
+  "speechReview": "六个颜色的机器转写与目标词一致。尚未人工听辨。",
+  "newVideoGenerations": 1,
+  "newImageGenerations": 0
+}

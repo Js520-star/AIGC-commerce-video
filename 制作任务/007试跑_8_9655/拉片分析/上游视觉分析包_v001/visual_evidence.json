@@ -1,0 +1,102 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "婆婆靠住闭合柜门，扶柜顶，转脸看向房门",
+    "caption_en": "Source evidence for S01: elder woman at closed cabinet",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E01_000000.000s.jpg",
+    "sha256": "23416e4227d6b55a20a9580db5b95de6de3959cbef88d3d6e07dadeddc509eea"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S02",
+    "timestamp": 0.8,
+    "role": "action",
+    "caption_zh": "儿媳扶房门把手探身，抬眉看室内询问",
+    "caption_en": "Source evidence for S02: daughter-in-law entering",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E02_000000.800s.jpg",
+    "sha256": "e4ea1242bb7de00332e7d9efe552594a5d4e5206f64855ba66ae86e3629e3a32"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S03",
+    "timestamp": 2.6,
+    "role": "action",
+    "caption_zh": "婆婆左手扶柜顶，右手抬起阻挡、随后向儿媳伸出",
+    "caption_en": "Source evidence for S03: elder woman trying to stop her",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E03_000002.600s.jpg",
+    "sha256": "22d72769bf0c6d84448decaff60b7635171e14d6eb6804a28b73fcef20000965"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S04",
+    "timestamp": 3.4,
+    "role": "action",
+    "caption_zh": "儿媳微笑，从门口向内迈步",
+    "caption_en": "Source evidence for S04: daughter-in-law stepping inside",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E04_000003.400s.jpg",
+    "sha256": "2ce4f284e8f1116784f69df22dce25cbc7551154447bc47cec1a708942a923eb"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S05",
+    "timestamp": 4.4,
+    "role": "action",
+    "caption_zh": "双手拉开两扇柜门，柜内红包装和折叠布料滑落",
+    "caption_en": "Source evidence for S05: cabinet opening and pouches falling",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E05_000004.400s.jpg",
+    "sha256": "12851b823286fe14554cdc4f1a5e4026cdc70776d497ff82cd1f89af3c92baa1"
+  },
+  {
+    "id": "E06",
+    "shot_id": "S06",
+    "timestamp": 5.4,
+    "role": "action",
+    "caption_zh": "婆婆站在落袋前，双手抬到头侧；儿媳向下看",
+    "caption_en": "Source evidence for S06: elder woman reacting with both hands near her head",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E06_000005.400s.jpg",
+    "sha256": "d9d659fe8319eeee1035eb7db0f87ecc424a760d3af14691305ea1a691e363af"
+  },
+  {
+    "id": "E07",
+    "shot_id": "S07",
+    "timestamp": 6.8,
+    "role": "action",
+    "caption_zh": "儿媳降低身位拾起一袋并用双手查看，抬头看婆婆",
+    "caption_en": "Source evidence for S07: daughter-in-law picking and examining a pouch",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E07_000006.800s.jpg",
+    "sha256": "6a8f1a43da8ed05dd8cecba49aaf7cebf143f5b731d099e14b2f289abeb70f1f"
+  },
+  {
+    "id": "E08",
+    "shot_id": "S08",
+    "timestamp": 8.266667,
+    "role": "action",
+    "caption_zh": "儿媳双手持同一红袋，镜头给包装正面特写",
+    "caption_en": "Source evidence for S08: pouch front close-up",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E08_000008.267s.jpg",
+    "sha256": "78f3cf99e961ff67e6c59c82ca2dd9002bf1ac6d0d596054aa6cfb978231bd06"
+  },
+  {
+    "id": "E09",
+    "shot_id": "S09",
+    "timestamp": 10.5,
+    "role": "action",
+    "caption_zh": "婆婆看向儿媳讲优惠，伴随轻点头和微笑",
+    "caption_en": "Source evidence for S09: elder woman explaining the offer",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E09_000010.500s.jpg",
+    "sha256": "2d996d6761afdd88b88ee95c95ef55a2b81fe45d35f04de13ceed56c09cb7855"
+  },
+  {
+    "id": "E10",
+    "shot_id": "S10",
+    "timestamp": 14.6,
+    "role": "action",
+    "caption_zh": "儿媳惊喜抬眼，随后起身或提高身位，拿出手机低头点按",
+    "caption_en": "Source evidence for S10: daughter-in-law using her phone",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\007试跑_8_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E10_000014.600s.jpg",
+    "sha256": "d073e3794e3aaeb9e562819bdc6a470e952b86d3a931f3528bb21cb319ad97e3"
+  }
+]

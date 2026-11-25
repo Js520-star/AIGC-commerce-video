@@ -1,0 +1,149 @@
+{
+  "request": {
+    "projectId": "9edb027ebb404f81a7be3873081d51f8",
+    "model": "star-video2.5",
+    "intent": "edit",
+    "params": {
+      "ratio_auto": "adaptive",
+      "resolution": "480p",
+      "duration_auto": 0,
+      "enableSound": "off",
+      "count": 1
+    },
+    "name": "10.mp4 · 1016五人只换内裤 · 原视频编辑 v002",
+    "referenceVideoNodes": [
+      "v-eGvXFzx9aC"
+    ],
+    "referenceImageNodes": [
+      "i-vhknNafzSg",
+      "i-wxc4MKKIMw",
+      "i-i3mMEyMBXI",
+      "i-g0K4YcH4Qy",
+      "i-wyIIRrMaYD"
+    ],
+    "prompt": "编辑整段源视频 {{Node v-eGvXFzx9aC}}。唯一的修改是把从左到右五位成年模特身上穿着的内裤换成 1016。严格保留五人的身份、发型、体型、站位、走步时序、步幅、摆臂、上衣、袖套和袜靴。沿用原镜头、景别、光线、背景、边框和画面已有文字。跟随原片的遮挡关系，手和衣袖从内裤前方经过时保持在前。整段保留原画面速度和时长。\n\n从左到右固定为深灰 {{Node i-vhknNafzSg}}、浅粉 {{Node i-wxc4MKKIMw}}、奶绿 {{Node i-i3mMEyMBXI}}、奶黄 {{Node i-g0K4YcH4Qy}}、浅灰 {{Node i-wyIIRrMaYD}}。各张实物图只确定对应一人的商品颜色和结构。五件都使用同一 1016 版型：连续平整的宽腰头、左右斜向前片拼接、高开叉腿口与细包边，棉质素面，保持正常遮盖。圆形小标只在实物对应的左前腰，后腰无圆标。原有内裤上的大字样随商品更换去掉。五人全程各自同色，不换位、不新增镜头、文字或贴纸。输出静音画面。",
+    "run": true,
+    "idempotencyKey": "aigc-1123-10-1016-only-underwear-edit-v002",
+    "x": 1250,
+    "y": 400
+  },
+  "rules": {
+    "readAt": "2026-11-23T17:33:35.4045291+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "file": "公共规则/1016标签位置与背面检查_v001.md",
+        "sha256": "7c135d2f38af5c87c844bce25fcc4b3d8856dd7a3ab0f5f4d63e9488bcd4eb8e"
+      },
+      {
+        "file": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      }
+    ]
+  },
+  "authorization": "用户明确同意上传静音画面后用 LibTV 编辑；原声留本地。",
+  "source": {
+    "file": "C:\\AIGC带货视频复刻\\制作任务\\033_1123_10_1016局部换款\\拉片分析\\10_原画静音_LibTV源_v002.mp4",
+    "bytes": 3212408,
+    "sha256": "cf34e483727bce7d795bdd69952a2f5463b33ababd6cc44470c9c9e8d49f1652",
+    "pictureStreamHash": "SHA256=bcffe60e0c89ade07db79ee6048d2a4e4f80a1f90fac86798191110ed7e6c99f",
+    "frames": 92,
+    "duration": "3.066667",
+    "audio": false
+  },
+  "assets": [
+    {
+      "key": "source",
+      "label": "10.mp4 原画静音 编辑源 v002",
+      "file": "C:\\AIGC带货视频复刻\\制作任务\\033_1123_10_1016局部换款\\拉片分析\\10_原画静音_LibTV源_v002.mp4",
+      "bytes": 3212408,
+      "sha256": "cf34e483727bce7d795bdd69952a2f5463b33ababd6cc44470c9c9e8d49f1652",
+      "mediaType": "video",
+      "node": "v-eGvXFzx9aC",
+      "resource": "res_cb496e2de16142b4b62b85b88d311203"
+    },
+    {
+      "key": "dark",
+      "label": "1016 深灰",
+      "source": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (2).png",
+      "file": "制作任务\\033_1123_10_1016局部换款\\拉片分析\\换款参考\\dark.jpg",
+      "bytes": 416535,
+      "sha256": "b6fcaf5fce2236e308c839529abaa5bc15075282d308b10059b577e939a938a8",
+      "mediaType": "image",
+      "node": "i-vhknNafzSg",
+      "resource": "res_951129e74002437893d69d596d98973f"
+    },
+    {
+      "key": "pink",
+      "label": "1016 浅粉",
+      "source": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\1016_浅粉_用户补充_v001.jpg",
+      "file": "制作任务\\033_1123_10_1016局部换款\\拉片分析\\换款参考\\pink.jpg",
+      "bytes": 182597,
+      "sha256": "5e5c55c80797603fdcacdc05f293955fb1892f501ad59c2cbe3df8913134690e",
+      "mediaType": "image",
+      "node": "i-wxc4MKKIMw",
+      "resource": "res_a31ea6899a7b4a3fa1a5649cb0771736"
+    },
+    {
+      "key": "green",
+      "label": "1016 奶绿",
+      "source": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (4).png",
+      "file": "制作任务\\033_1123_10_1016局部换款\\拉片分析\\换款参考\\green.jpg",
+      "bytes": 317878,
+      "sha256": "24ca86a03932fce38fcb698469387fa07d8dda346d78d47d3cfd7ee15e039b30",
+      "mediaType": "image",
+      "node": "i-i3mMEyMBXI",
+      "resource": "res_aee984d316bc4adba66f0fd228406e42"
+    },
+    {
+      "key": "yellow",
+      "label": "1016 奶黄",
+      "source": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (5).png",
+      "file": "制作任务\\033_1123_10_1016局部换款\\拉片分析\\换款参考\\yellow.jpg",
+      "bytes": 296577,
+      "sha256": "9afee08655ebb2037a0a2fa27c7f16a617c519fb3b096d98b9eae8eb589e5c9f",
+      "mediaType": "image",
+      "node": "i-g0K4YcH4Qy",
+      "resource": "res_64fa5ccd55804190bc3037c022cecf11"
+    },
+    {
+      "key": "light",
+      "label": "1016 浅灰",
+      "source": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (3).png",
+      "file": "制作任务\\033_1123_10_1016局部换款\\拉片分析\\换款参考\\light.jpg",
+      "bytes": 383038,
+      "sha256": "043bb76c2132170fa2e7d27251121efb13e87852318cdda8680d15f89308b03c",
+      "mediaType": "image",
+      "node": "i-wyIIRrMaYD",
+      "resource": "res_736755f61b7a451f9179fc7e4d94c4ba"
+    }
+  ],
+  "shownToUser": true
+}

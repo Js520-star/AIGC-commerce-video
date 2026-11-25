@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-18",
+  "source": {
+    "path": "制作任务/004试跑_333/原始素材/333.mp4",
+    "bytes": 15840377,
+    "sha256": "fd5c9c444bdc40ab6ad723ed4c3f4f5046eecfc128eef7068a13a5a28a19d321",
+    "duration_seconds": 15.033333,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "copyHashesVerified": true,
+  "sourceDecode": {
+    "status": "passed",
+    "video_frames": 451,
+    "audio_streams": 1
+  },
+  "audio": {
+    "trackPresent": true,
+    "notSilent": true,
+    "peakDbfs": -0.837186,
+    "rmsDbfs": -13.239535,
+    "samplesPerChannel": 663552,
+    "method": "FFmpeg file decoding; no capture devices",
+    "machineTranscriptFile": "口播改写/333_原音机器转写_v001.json",
+    "machineRawText": "哪个女人要说她冬天不爱穿内裤啊那指定是她老公不会买哎你看我买的这个草本出色加肌理棉的高腰收腹内裤这个穿着真的老舒服了现在反季啊一折到手你去看看五条才多少钱",
+    "modelScore": [
+      0.9882732629776001
+    ],
+    "independentListening": false
+  },
+  "frames": {
+    "v001": {
+      "extracted": 23,
+      "viewed": 23,
+      "sheetsViewed": 3
+    },
+    "v002": {
+      "extracted": 56,
+      "viewed": 56,
+      "sheetsViewed": 6
+    }
+  },
+  "keyframes": [
+    {
+      "file": "关键帧/333_四袋开场_v001.png",
+      "status": "rejected_by_user",
+      "reason": "你的第一张也错了 拿的包装错了"
+    },
+    {
+      "file": "关键帧/333_四袋开场_v002.png",
+      "status": "awaiting_user_review",
+      "bytes": 2596147,
+      "sha256": "f686bafcddd5d623438fb5f5e714383c60d050dba437f67e2d796155dcb5a393",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "check": "方形扁平软袋替代鼓起长条包；上层正面与下层薄边/封口；四袋叠放；人物场景大体沿用",
+      "reviewLimit": "模型生成印字与局部封边仍可能有细小差异，不声明实物字形逐像素准确"
+    },
+    {
+      "intended": "展开状态图",
+      "status": "no_output_moderation_blocked",
+      "log": "审核记录/333_展开图失败记录_v001.json"
+    }
+  ],
+  "proposedInputReferences": [
+    "关键帧/333_四袋开场_v002.png",
+    "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (9).png",
+    "公共规则/公共参考/包装图/三个产品产品白底图.png"
+  ],
+  "prompt": "视频提示词/333_蕾丝款_Wan3_参考图版_v002.txt",
+  "promptSha256": "14a18123b1ac372cc3c0d75e65f3f9127df565830067fd7312061ab1facef416",
+  "proposedSettings": {
+    "model": "Wan 3.0",
+    "resolution": "480P",
+    "seconds": 16,
+    "ratio": "9:16",
+    "sound": true,
+    "count": 1
+  },
+  "dialogueLines": 9,
+  "dialogueHan": 82,
+  "sourceDialogueHan": 77,
+  "durationQualification": "原片约15.03秒，文稿密度推算改稿约16秒，非合成或真人试读",
+  "generation": "not_submitted",
+  "uploads": 0,
+  "referenceVideoPlanned": false
+}

@@ -1,0 +1,114 @@
+{
+  "references": [
+    {
+      "role": "color1",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\六色单图\\暖暖库六个颜色 (1).png",
+      "sha256": "6b4eb1d84bcd71451244b6084576b2d2af6c1cb2c9bea4f8af5f934dc9a7e631",
+      "bytes": 2254042,
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "i-p6cDUBpkXT",
+      "resourceId": "res_9d5a38d0e8a1489d80d60a9c5c4e3401",
+      "status": "completed"
+    },
+    {
+      "role": "color2",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\六色单图\\暖暖库六个颜色 (2).png",
+      "sha256": "6f44afcf03df1011ba16e0dd356bca64dd2b3d7c10c3843bdefce7c82bbcd10b",
+      "bytes": 2373243,
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "i-yT4eGZa8KH",
+      "resourceId": "res_a0f6da32f2f14b80876e3671edfdfee9",
+      "status": "completed"
+    },
+    {
+      "role": "color3",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\六色单图\\暖暖库六个颜色 (3).png",
+      "sha256": "efca1ec1cfae1c7aa8e61cc87af375d3fda45b259a8761cf4cfe86193e4640e9",
+      "bytes": 2469110,
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "i-7u21m64RzY",
+      "resourceId": "res_15a9b756691e4686aa1ef1df2f07a974",
+      "status": "completed"
+    },
+    {
+      "role": "color4",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\六色单图\\暖暖库六个颜色 (4).png",
+      "sha256": "d5db59e2b994dacf7d4c7c6936479e749acdd4d0c4e6a0c08fd9c2544b153e30",
+      "bytes": 2433889,
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "i-2X1I3pagcr",
+      "resourceId": "res_23b343c61959401dbd4544e905dcbc95",
+      "status": "completed"
+    },
+    {
+      "role": "color5",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\六色单图\\暖暖库六个颜色 (5).png",
+      "sha256": "9834511764cd3a2acb0bd2ef169ad84dc1324f16c6c29a80832e8d3e8cba1c47",
+      "bytes": 2559168,
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "i-CuyJcJryUq",
+      "resourceId": "res_159da709af44454596f626f852cde288",
+      "status": "completed"
+    },
+    {
+      "role": "color6",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\六色单图\\暖暖库六个颜色 (6).png",
+      "sha256": "afa4e50ce916a8d4ee6effa07a93dc93645c221bca78633cd022e486491944da",
+      "bytes": 2384132,
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "i-nOTwjyz9Y7",
+      "resourceId": "res_ecb19564932a4fed9275dccf51b017fb",
+      "status": "completed"
+    },
+    {
+      "role": "shot",
+      "source": "C:\\AIGC带货视频复刻\\制作任务\\018_9-1_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000009_000.300000s.jpg",
+      "bytes": 188163,
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "i-VFuJeMtzjv",
+      "resourceId": "res_69cd9f135b1c4f5dbaea1f48486ace3e",
+      "status": "completed"
+    },
+    {
+      "role": "person",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-3_实物腰头重新生成_v009.png",
+      "bytes": 5385233,
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "i-iS01McCFPP",
+      "resourceId": "res_c206790ffb034bd3babd451582a9ed34",
+      "status": "completed"
+    },
+    {
+      "role": "fit",
+      "source": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\假模实拍\\暖暖裤 实拍 (6).jpg",
+      "bytes": 8139576,
+      "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+      "nodeId": "i-eICsWW25uk",
+      "resourceId": "res_1e8f8383f91a4bfca439471392b346b2",
+      "status": "completed"
+    }
+  ],
+  "keyframeRequest": {
+    "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+    "name": "9655 粉底肤起始关键帧 v001",
+    "nodeType": "image",
+    "model": "doubao-seedream-5-5",
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "left": [
+      "i-VFuJeMtzjv",
+      "i-iS01McCFPP",
+      "i-eICsWW25uk",
+      "i-7u21m64RzY"
+    ],
+    "idempotencyKey": "aigc-019-9655-start-seedream-v001",
+    "run": true,
+    "x": 1150,
+    "y": 0,
+    "prompt": "基于实际视频截图{{Node i-VFuJeMtzjv}}做一张9:16电商服装试穿关键帧。以底图锁住正面机位、锁骨下至大腿中段的自然构图、直立重心、左右手位置、暖米色室内墙面和柔和光线。用{{Node i-iS01McCFPP}}的成年女模特9655-3，保留乌黑长直发、白色斜肩打结短上衣，面部全程在画框上缘以外。保留底图的深灰牛仔长裤、自然褶皱和双手分别抓住外裤两侧开口的动作。牛仔裤已经放低到大腿上缘，双手只抓牛仔裤，前方暖暖裤稳定穿着、完整可见。擦净来自底图的所有字幕、竖排字、角标、账号、爱心和底部字，背景简单，画面无新增字。\n把底图整件内搭替换成9655暖暖裤粉底肤。{{Node i-eICsWW25uk}}只锁实际正面穿着轮廓与结构：一条宽腰头，与前片之间一条微弧接缝，平整完整的不透明前片，左右弧形包边腿口，贴合而无夸张塑形。只沿用假模的衣物结构，不复制其颜色、人体、背景。{{Node i-7u21m64RzY}}只锁粉底肤颜色和同款面料，暖浅米肤色。没有蕾丝、蝴蝶结、镂空、小贴标、皮带或第二层腰边。平视服装上身示意，简洁自然，手指完整，外裤不遮住商品正面的弧形接缝和主要轮廓。"
+  }
+}

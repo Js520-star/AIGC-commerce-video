@@ -1,0 +1,276 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\原始素材\\大大.mp4",
+    "bytes": 6661280,
+    "sha256": "f6690d8f3dba3c4dacb7ba9f73157b69e375f3a14f6e23bff573a5ff8036a72d",
+    "duration_seconds": 4.866667,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "sampling_timestamps": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5,
+      3,
+      3.5,
+      4,
+      4.5,
+      4.833333
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "一位成年女性在暖色卧室电话催促下单",
+    "identity_anchors": [
+      "1016-3成年女性长直发、同一整套造型"
+    ],
+    "wardrobe_material_anchors": [
+      "米色细肩带上衣、独立奶绿布腰边、低位深色牛仔短裤"
+    ],
+    "environment": "米黄卧室、白色单椅、床与暖落地灯",
+    "foreground_midground_background": "椅侧专用白袋和手机；人物与动作在中间；暖光床和灯在后",
+    "time_and_weather": "暖室内，时间未知",
+    "lighting": {
+      "type": "室内柔光",
+      "direction": "向前补光，后侧暖台灯",
+      "intensity": "中等",
+      "color_temperature": "暖",
+      "contrast": "自然柔和"
+    },
+    "palette_and_materials": "奶米暖墙、白椅白袋、奶绿棉质内裤",
+    "visual_style": "真人竖屏生活带货短剧情景",
+    "narrative_logic": "走近提醒，坐下伸手取单件商品，举近镜头说福利",
+    "pacing_logic": "快接话；说话时同步动作；全片约6秒给落座取出和结句余量",
+    "continuity_invariants": [
+      "右手机贴右耳不换手",
+      "左手先空，后从开口MU袋取一件",
+      "同款手持实物、穿搭奶绿腰边独立"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 4.833333,
+      "shot_size": "全身中景逐步至半身近景",
+      "camera_angle": "近正面略侧、自然平视",
+      "focal_length": "无法由画面确认",
+      "composition": "女子进入暖色卧室白色单椅中间，右手机贴耳、画左见包；最终商品在脸的相反侧",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "左手空，右手持手机贴右耳，站于沙发侧。",
+      "subject_action": "右手一直通话，向前坐下；左手由空手伸向椅左的包装，抓一件从袋口提起，肩侧展示，然后举向镜头。",
+      "motion_trajectory": "身体向前和下降至坐姿；左手低位到袋口→沿同一衣物腰头提离→镜头前保持；右手持续在耳边",
+      "expression_change": "急切提醒、期盼、兴奋展示",
+      "camera_motion": "自然轻微跟近，后半身体主动靠镜",
+      "camera_speed": "基本不变",
+      "lighting_change": "灯与环境一致",
+      "ending_frame": "近镜持续展示并落句。",
+      "transition_in": "直接开场",
+      "transition_out": "仅源末尾有一帧回宽，目标用保持展示结束",
+      "speech_function": "急促叫老公去看，再完整说已有活动口径",
+      "subtitle_function": "源含顶角和下方文字，目标无字幕无营销叠字",
+      "sound_and_music": "原源台词以本地ASR核对，改用当期既有福利写法",
+      "effects": "目标无字幕",
+      "continuity_anchors": [
+        "右手不离耳",
+        "左手空到袋到手持；单件衣物",
+        "同款腰边独立外露"
+      ],
+      "confidence": 0.97,
+      "evidence_timestamps": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5,
+        4,
+        4.5
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 4.833333,
+      "end": 4.866667,
+      "shot_size": "单帧较宽坐姿",
+      "camera_angle": "接近正面",
+      "focal_length": "无法由画面确认",
+      "composition": "白椅、右耳手机及举货仍同位",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "最后一帧跳回较宽景，手还持同一件衣物。",
+      "subject_action": "最后一帧跳回较宽景，手还持同一件衣物。",
+      "motion_trajectory": "左手机从低位向中间上抬并向右女轻转，右手机留在自己胸腹前，右女只转头凝视。",
+      "expression_change": "平常→左女惊讶兴奋→右女错愕，最后相互对视。",
+      "camera_motion": "同一个固定镜头，极轻自然动感。",
+      "camera_speed": "基本不变",
+      "lighting_change": "无明显变化",
+      "ending_frame": "最后一帧跳回较宽景，手还持同一件衣物。",
+      "transition_in": "直接开场",
+      "transition_out": "源结束；目标保持展示姿势仍足以识别",
+      "speech_function": "左女问是否已经购入，右女说买了，左女要求退掉并指出眼前福利。",
+      "subtitle_function": "原片口播字幕、品牌角标和底部说明在目标画面移除。",
+      "sound_and_music": "本地机器转写与文稿相合。双人短促对话，左→右→左。",
+      "effects": "目标无字卡。",
+      "continuity_anchors": [
+        "双人一镜到底",
+        "左右手机归属不变",
+        "起初各自看；左手机抬起并指点后右女才抬眼"
+      ],
+      "confidence": 0.95,
+      "evidence_timestamps": [
+        4.833333
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E1",
+      "shot_id": "S01",
+      "timestamp": 0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "左手空，右手持手机贴右耳，站于沙发侧。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    },
+    {
+      "id": "E2",
+      "shot_id": "S01",
+      "timestamp": 0.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000015_000.500000s.jpg",
+      "role": "action",
+      "caption_zh": "左手空，边迈向镜头边弯膝准备落座。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    },
+    {
+      "id": "E3",
+      "shot_id": "S01",
+      "timestamp": 1,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000030_001.000000s.jpg",
+      "role": "action",
+      "caption_zh": "臀部正在落座，手沿身体左侧朝坐垫上的袋移。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    },
+    {
+      "id": "E4",
+      "shot_id": "S01",
+      "timestamp": 1.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000045_001.500000s.jpg",
+      "role": "action",
+      "caption_zh": "已坐，左指接触包口，商品未离袋。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    },
+    {
+      "id": "E5",
+      "shot_id": "S01",
+      "timestamp": 2,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000060_002.000000s.jpg",
+      "role": "action",
+      "caption_zh": "左指握住一件商品上沿并开始提起，衣物从袋口出现。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    },
+    {
+      "id": "E6",
+      "shot_id": "S01",
+      "timestamp": 2.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000075_002.500000s.jpg",
+      "role": "action",
+      "caption_zh": "衣物已完全离袋，上提至肩旁，形状和前片可辨。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    },
+    {
+      "id": "E7",
+      "shot_id": "S01",
+      "timestamp": 3,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000090_003.000000s.jpg",
+      "role": "action",
+      "caption_zh": "身体向镜头靠，左手举衣近镜，手机仍贴耳。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    },
+    {
+      "id": "E8",
+      "shot_id": "S01",
+      "timestamp": 3.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000105_003.500000s.jpg",
+      "role": "action",
+      "caption_zh": "左手靠镜展示产品，右手手机持续贴耳。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    },
+    {
+      "id": "E9",
+      "shot_id": "S01",
+      "timestamp": 4,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000120_004.000000s.jpg",
+      "role": "action",
+      "caption_zh": "左手稳定正面，靠近镜头。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    },
+    {
+      "id": "E10",
+      "shot_id": "S01",
+      "timestamp": 4.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000135_004.500000s.jpg",
+      "role": "ending",
+      "caption_zh": "近镜持续展示并落句。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    },
+    {
+      "id": "E11",
+      "shot_id": "S02",
+      "timestamp": 4.833333,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\046_1124_大大_1016\\拉片分析\\原片证据帧_v001\\frames\\frame_000145_004.833333s.jpg",
+      "role": "ending",
+      "caption_zh": "最后一帧跳回较宽景，手还持同一件衣物。",
+      "caption_en": "Observed phone, bag, garment or sitting state in this sampled frame"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "同版换人换衣"
+    ],
+    "anatomy": [
+      "多指或两手持手机"
+    ],
+    "wardrobe_props": [
+      "橙色竞品袋、牛仔裤腰上盖住奶绿腰头、手持旧米色竞品、1016背面假标"
+    ],
+    "environment": [
+      "换主场景"
+    ],
+    "motion_physics": [
+      "在左手到袋前凭空出现商品",
+      "立起时提前持货",
+      "未离袋就直接放大"
+    ],
+    "camera_editing": [
+      "突然跳镜或拉慢"
+    ],
+    "rendering": [
+      "字幕、底字和营销贴片"
+    ]
+  },
+  "english_prompt": {
+    "positive": "Adult caller walks toward a white chair, sits, and keeps her phone to her right ear. Her left hand reaches into one pre-opened MU pouch, extracts one mint cotton garment by its upper edge, then lifts it close to camera, front facing out. Preserve recognizable independent mint waistband with the same outfit. No captions.",
+    "negative": "No premature garment, phone hand swap, new overlays, duplicate items, retail-brand swap or deformed seams."
+  },
+  "uncertainties": [
+    "源最后一帧回宽对目标叙事无实质作用",
+    "原片品名材质和价格为竞品，不从附件推定本款活动"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "method": "本地 GrowASR ONNX / NumPy Mel 滤波，近似词元时间",
+  "humanListening": false,
+  "text": "你看我手上这条层本出色蕾丝内裤现在",
+  "tokens": [
+    {
+      "token": "你",
+      "timeApproxSeconds": 0.2
+    },
+    {
+      "token": "看",
+      "timeApproxSeconds": 0.32
+    },
+    {
+      "token": "我",
+      "timeApproxSeconds": 0.52
+    },
+    {
+      "token": "手",
+      "timeApproxSeconds": 0.68
+    },
+    {
+      "token": "上",
+      "timeApproxSeconds": 0.88
+    },
+    {
+      "token": "这",
+      "timeApproxSeconds": 1.08
+    },
+    {
+      "token": "条",
+      "timeApproxSeconds": 1.28
+    },
+    {
+      "token": "层",
+      "timeApproxSeconds": 1.96
+    },
+    {
+      "token": "本",
+      "timeApproxSeconds": 2.24
+    },
+    {
+      "token": "出",
+      "timeApproxSeconds": 2.56
+    },
+    {
+      "token": "色",
+      "timeApproxSeconds": 2.8
+    },
+    {
+      "token": "蕾",
+      "timeApproxSeconds": 3.12
+    },
+    {
+      "token": "丝",
+      "timeApproxSeconds": 3.32
+    },
+    {
+      "token": "内",
+      "timeApproxSeconds": 3.56
+    },
+    {
+      "token": "裤",
+      "timeApproxSeconds": 3.76
+    },
+    {
+      "token": "现",
+      "timeApproxSeconds": 4.44
+    },
+    {
+      "token": "在",
+      "timeApproxSeconds": 4.6
+    }
+  ]
+}

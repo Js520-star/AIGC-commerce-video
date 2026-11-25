@@ -1,0 +1,7 @@
+English Positive Prompt
+
+A fixed vertical fashion try-on shot of one adult model by a full-height window in warm backlight. One continuous arm sweep from a high overhead V to shoulder-height and down by the thighs, with six garment-color match cuts and unchanged face, top, framing, and window. Keep retail garment construction faithful and coverage normal.
+
+English Negative Prompt
+
+No arm reset, no text overlays, no clothing or scene drift, no fade or gradient color change.

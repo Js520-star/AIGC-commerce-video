@@ -1,0 +1,51 @@
+{
+  "sku": "9655",
+  "figure": "9655-1",
+  "sourceFile": "C:\\yjm\\已调整的开头\\11.23\\5.mp4",
+  "guide": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\026_1123_5_9655双色\\拉片分析\\卧室与镜前_两段静音动作参考_v002.mp4",
+    "length": 699768,
+    "sha": "a9b926d9322c112c5d0d0bf93fe465e9f8ccbccecdac9a04edb0241db369bfb7",
+    "uploadNode": "v-ZvtJXLe5cD",
+    "fullSourceUploaded": false
+  },
+  "submission": {
+    "canvas": "45e4796c1c05419eaec827b439a8d6b3",
+    "taskId": "20261123111603895077450",
+    "outputNode": "v-XiADAS3CCg",
+    "resource": "res_0b30c02a342d47ac9a844764297ef275",
+    "wan3Executions": 1,
+    "videoExecutionRecord": "视频执行请求_v001.json"
+  },
+  "delivery": {
+    "path": "制作任务/026_1123_5_9655双色/生成视频/9655_卧室镜前双色_4秒静音_Wan3_v001.mp4",
+    "bytes": 434828,
+    "sha256": "adfe368056e0be346c08d685a03b735244b608d2f851158265a10077f0c5f7d5",
+    "duration_seconds": 4,
+    "fps": 30,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": false,
+    "audio_codecs": [],
+    "decode": {
+      "status": "passed",
+      "video_frames": 120,
+      "audio_streams": 0
+    },
+    "detectedCutSeconds": 1.6,
+    "sheets": [
+      "制作任务/026_1123_5_9655双色/审核记录/成片证据帧_v001/contact_01.jpg",
+      "制作任务/026_1123_5_9655双色/审核记录/成片证据帧_v001/contact_02.jpg"
+    ],
+    "bedroomColor": "优雅黑",
+    "mirrorColor": "摩卡灰"
+  },
+  "rawOutput": null,
+  "visualChecks": {
+    "bedroom": "灰色背心衣摆下落后，优雅黑商品腰边仍可见，与百褶裙裙腰有清楚分界。",
+    "mirror": "摩卡灰腰边出现在真人和镜像上，可见轻微侧转及重心变化。",
+    "weakness": "镜前侧转幅度较小，可见重心变化。"
+  },
+  "userAcceptance": "待用户验收"
+}

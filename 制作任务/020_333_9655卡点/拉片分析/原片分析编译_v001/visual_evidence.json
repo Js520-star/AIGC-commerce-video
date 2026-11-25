@@ -1,0 +1,62 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "第一色高位开臂起始",
+    "caption_en": "Opening pose with arms hanging outward.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\020_333_9655卡点\\拉片分析\\原片分析编译_v001\\evidence_frames\\E01_000000.000s.jpg",
+    "sha256": "4ec4a59ddb89d95e7ab3cfe57db6972f10704d0a09ed63a6bf1684e7001046cf"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S01",
+    "timestamp": 0.6,
+    "role": "ending",
+    "caption_zh": "切前仍是第一色，双手已经收回一些",
+    "caption_en": "Hands settle inwards before the first cut.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\020_333_9655卡点\\拉片分析\\原片分析编译_v001\\evidence_frames\\E02_000000.600s.jpg",
+    "sha256": "b33e95ae408d8b7689e05a653d92237e814347be2447c51341e7f8144bb4dae6"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S02",
+    "timestamp": 0.633333,
+    "role": "opening",
+    "caption_zh": "第二色在同一机位直切进入",
+    "caption_en": "Second color on the locked camera.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\020_333_9655卡点\\拉片分析\\原片分析编译_v001\\evidence_frames\\E03_000000.633s.jpg",
+    "sha256": "178a0773bc56bfc611f9a7ddcd6b6d615aeb317ae715828d1c2ebeff49f04109"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S02",
+    "timestamp": 1.233333,
+    "role": "ending",
+    "caption_zh": "第二色段尾仍正面",
+    "caption_en": "Front-facing end of color two.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\020_333_9655卡点\\拉片分析\\原片分析编译_v001\\evidence_frames\\E04_000001.233s.jpg",
+    "sha256": "cf1d5f4dfd99e6320a75bf7e14efdef5f5a83c0d0178d31d579a7990a7bc6139"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S03",
+    "timestamp": 1.266667,
+    "role": "opening",
+    "caption_zh": "第三色直切进入",
+    "caption_en": "Hard cut into the third color.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\020_333_9655卡点\\拉片分析\\原片分析编译_v001\\evidence_frames\\E05_000001.267s.jpg",
+    "sha256": "6aefdaf44e2af594341a677e749c204d8dde7cd498b7c16ea7227d8b8618fc7e"
+  },
+  {
+    "id": "E06",
+    "shot_id": "S03",
+    "timestamp": 1.8,
+    "role": "ending",
+    "caption_zh": "第三色末帧",
+    "caption_en": "Last frame in the third color.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\020_333_9655卡点\\拉片分析\\原片分析编译_v001\\evidence_frames\\E06_000001.800s.jpg",
+    "sha256": "ecde2ccc643fc301b014be72c9fcaaf709fc527a15c8a37dde9b9477db60778a"
+  }
+]

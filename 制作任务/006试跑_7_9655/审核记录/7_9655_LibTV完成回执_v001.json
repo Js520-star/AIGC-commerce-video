@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-19",
+  "projectId": "8e880c5fcea3410092817a9a7d2d71eb",
+  "taskId": "20261119132003717847450",
+  "nodeId": "v-L9lw4s8Irq",
+  "resourceId": "res_a8229b5365fc4a65bebc69bfc278d4e0",
+  "idempotencyKey": "commerce-006-7-9655-wan3-18s-v001",
+  "status": "completed",
+  "model": "wanx3.0",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 18,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  },
+  "delivery": {
+    "filename": "7_9655枫叶橙_Wan3_18秒_v001.mp4",
+    "bytes": 10605461,
+    "sourceIdentity": "sha256-dd451d61fd58ebd10ce060ed3daae0d897e9202dbce97e8912c71e89f8ce27b2"
+  },
+  "sourceVideoUploaded": false
+}

@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/020_333_9655卡点/原始素材/333.mp4",
+    "sha256": "c85b675a4723c0dcdf4d922bdaf1494b0ab378d88276b4b5d1346f660007d855",
+    "duration_seconds": 1.833333,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "sampling_timestamps": [
+      0,
+      0.2,
+      0.533333,
+      0.566667,
+      0.6,
+      0.633333,
+      0.666667,
+      0.7,
+      0.733333,
+      0.766667,
+      0.8,
+      0.833333,
+      1.133333,
+      1.166667,
+      1.2,
+      1.233333,
+      1.266667,
+      1.3,
+      1.333333,
+      1.366667,
+      1.4,
+      1.433333,
+      1.6,
+      1.8
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "成年模特正面站定，面部画外",
+    "identity_anchors": [
+      "成年模特正面站定，面部画外",
+      "白色贴身圆领短袖，棕色竖纹木门"
+    ],
+    "wardrobe_material_anchors": [
+      "白色贴身圆领短袖，棕色竖纹木门"
+    ],
+    "environment": "室内棕色竖条木门和固定边缝。",
+    "foreground_midground_background": "近前为模特和商品，背景门缝稳定可用作机位基准。",
+    "time_and_weather": "不能可靠判断。",
+    "lighting": {
+      "type": "柔和照明",
+      "direction": "正前偏侧，灯位无法证实",
+      "intensity": "人物和纹理可见",
+      "color_temperature": "略暖中性",
+      "contrast": "中低"
+    },
+    "palette_and_materials": "白色圆领短上衣，棕色木门；商品随切点改色，原款带浮雕叶纹。",
+    "visual_style": "固定正面卡点商品试穿展示。",
+    "narrative_logic": "三个同机位色段。保持正面、双手空着、动作贯穿每色。",
+    "pacing_logic": "0.633秒和1.267秒硬切；三款各做同一三拍结构，按对应实物色口播，无字。",
+    "continuity_invariants": [
+      "成年模特正面站定，面部画外",
+      "白色贴身圆领短袖，棕色竖纹木门",
+      "手空着，两侧自然摆，躯干重心轻移",
+      "商品正面持续可见，固定机位"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 0.633333,
+      "shot_size": "固定正面中景，颈下至膝下",
+      "camera_angle": "前方正对躯干",
+      "focal_length": "无法可靠判断",
+      "composition": "人物居中，木门缝垂直固定",
+      "depth_of_field": "画面整体清楚",
+      "opening_frame": "双臂略外展，身体接近正中",
+      "subject_action": "双手放松向内落少许，膝与身体轻移",
+      "motion_trajectory": "双手在体侧移动，躯干横向微移",
+      "expression_change": "面部画外",
+      "camera_motion": "机位固定",
+      "camera_speed": "固定",
+      "lighting_change": "切点间无明显需要仿制的光变",
+      "ending_frame": "双手较接近大腿外缘，保持正面",
+      "transition_in": "直接进入",
+      "transition_out": "固定构图硬切",
+      "speech_function": "相邻时段听感待人工核对；机器转写短句对应「珊瑚粉」。",
+      "subtitle_function": "原片在腿部叠显色名，底部另有小字；此次不保留。",
+      "sound_and_music": "短跨度的中文报色。没有人工听辨音乐。",
+      "effects": "仅复刻直切；商品颜色和结构使用对应产品参考。",
+      "continuity_anchors": [
+        "成年模特正面站定，面部画外",
+        "白色贴身圆领短袖，棕色竖纹木门",
+        "手空着，两侧自然摆，躯干重心轻移",
+        "商品正面持续可见，固定机位"
+      ],
+      "confidence": 0.95,
+      "evidence_timestamps": [
+        0,
+        0.6
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 0.633333,
+      "end": 1.266667,
+      "shot_size": "固定正面中景，颈下至膝下",
+      "camera_angle": "前方正对躯干",
+      "focal_length": "无法可靠判断",
+      "composition": "人物居中，木门缝垂直固定",
+      "depth_of_field": "画面整体清楚",
+      "opening_frame": "硬切后双臂回到略向斜下方打开的位置，人物有很小的横向复位",
+      "subject_action": "双手轻摆向内，身体从一侧移回",
+      "motion_trajectory": "双手在体侧移动，躯干横向微移",
+      "expression_change": "面部画外",
+      "camera_motion": "机位固定",
+      "camera_speed": "固定",
+      "lighting_change": "切点间无明显需要仿制的光变",
+      "ending_frame": "镜头直对正面，商品区域持续看清",
+      "transition_in": "硬切到下一色",
+      "transition_out": "固定构图硬切",
+      "speech_function": "相邻时段听感待人工核对；机器转写短句对应「丁香紫」。",
+      "subtitle_function": "原片在腿部叠显色名，底部另有小字；此次不保留。",
+      "sound_and_music": "短跨度的中文报色。没有人工听辨音乐。",
+      "effects": "仅复刻直切；商品颜色和结构使用对应产品参考。",
+      "continuity_anchors": [
+        "成年模特正面站定，面部画外",
+        "白色贴身圆领短袖，棕色竖纹木门",
+        "手空着，两侧自然摆，躯干重心轻移",
+        "商品正面持续可见，固定机位"
+      ],
+      "confidence": 0.95,
+      "evidence_timestamps": [
+        0.633333,
+        1.233333
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 1.266667,
+      "end": 1.833333,
+      "shot_size": "固定正面中景，颈下至膝下",
+      "camera_angle": "前方正对躯干",
+      "focal_length": "无法可靠判断",
+      "composition": "人物居中，木门缝垂直固定",
+      "depth_of_field": "画面整体清楚",
+      "opening_frame": "硬切回到相近的正面开臂姿态",
+      "subject_action": "轻微摆臂与重心变化",
+      "motion_trajectory": "双手在体侧移动，躯干横向微移",
+      "expression_change": "面部画外",
+      "camera_motion": "机位固定",
+      "camera_speed": "固定",
+      "lighting_change": "切点间无明显需要仿制的光变",
+      "ending_frame": "商品还是正面，画幅保持固定",
+      "transition_in": "硬切到下一色",
+      "transition_out": "结束",
+      "speech_function": "相邻时段听感待人工核对；机器转写短句对应「鹅黄色」。",
+      "subtitle_function": "原片在腿部叠显色名，底部另有小字；此次不保留。",
+      "sound_and_music": "短跨度的中文报色。没有人工听辨音乐。",
+      "effects": "仅复刻直切；商品颜色和结构使用对应产品参考。",
+      "continuity_anchors": [
+        "成年模特正面站定，面部画外",
+        "白色贴身圆领短袖，棕色竖纹木门",
+        "手空着，两侧自然摆，躯干重心轻移",
+        "商品正面持续可见，固定机位"
+      ],
+      "confidence": 0.95,
+      "evidence_timestamps": [
+        1.266667,
+        1.8
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0,
+      "path": "制作任务/020_333_9655卡点/拉片分析/原片切点证据_v001/frames/frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "第一色高位开臂起始",
+      "caption_en": "Opening pose with arms hanging outward."
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 0.6,
+      "path": "制作任务/020_333_9655卡点/拉片分析/原片切点证据_v001/frames/frame_000018_000.600000s.jpg",
+      "role": "ending",
+      "caption_zh": "切前仍是第一色，双手已经收回一些",
+      "caption_en": "Hands settle inwards before the first cut."
+    },
+    {
+      "id": "E03",
+      "shot_id": "S02",
+      "timestamp": 0.633333,
+      "path": "制作任务/020_333_9655卡点/拉片分析/原片切点证据_v001/frames/frame_000019_000.633333s.jpg",
+      "role": "opening",
+      "caption_zh": "第二色在同一机位直切进入",
+      "caption_en": "Second color on the locked camera."
+    },
+    {
+      "id": "E04",
+      "shot_id": "S02",
+      "timestamp": 1.233333,
+      "path": "制作任务/020_333_9655卡点/拉片分析/原片切点证据_v001/frames/frame_000037_001.233333s.jpg",
+      "role": "ending",
+      "caption_zh": "第二色段尾仍正面",
+      "caption_en": "Front-facing end of color two."
+    },
+    {
+      "id": "E05",
+      "shot_id": "S03",
+      "timestamp": 1.266667,
+      "path": "制作任务/020_333_9655卡点/拉片分析/原片切点证据_v001/frames/frame_000038_001.266667s.jpg",
+      "role": "opening",
+      "caption_zh": "第三色直切进入",
+      "caption_en": "Hard cut into the third color."
+    },
+    {
+      "id": "E06",
+      "shot_id": "S03",
+      "timestamp": 1.8,
+      "path": "制作任务/020_333_9655卡点/拉片分析/原片切点证据_v001/frames/frame_000054_001.800000s.jpg",
+      "role": "ending",
+      "caption_zh": "第三色末帧",
+      "caption_en": "Last frame in the third color."
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "脸进入画面或人物漂移"
+    ],
+    "anatomy": [
+      "手指融合、肢体增生"
+    ],
+    "wardrobe_props": [
+      "原款叶纹、商品版型跨段漂移、持物、包装"
+    ],
+    "environment": [
+      "改变棕门背景或灯位"
+    ],
+    "motion_physics": [
+      "跳舞、大幅走位、手穿过服装"
+    ],
+    "camera_editing": [
+      "相机推拉、拼屏、叠化、渐变混色"
+    ],
+    "rendering": [
+      "色名字卡、字幕、营销文字、角标"
+    ]
+  },
+  "english_prompt": {
+    "positive": "Make a three-second vertical 9:16 three-colour apparel try-on for the selected product. Keep the front-facing adult model, white crew-neck crop top, neck-to-below-knee composition, and brown wood-grain door from the evidence. Arms begin slightly outward and settle with a small transfer of body weight within each slice. Keep hands empty. Use fixed-camera hard cuts at roughly one and two seconds for the three approved colors of the same cut. Sound contains a clear Mandarin voice saying each chosen name once.",
+    "negative": "No generated text, captions, colour tags, promotional overlays, badges, packages, held objects, inherited original leaf embossing, garment morphs, fade or zoom."
+  },
+  "uncertainties": [
+    "无人工听辨；原片色名为机器转写并对照可见字幕。",
+    "主要起落动作位于双手和重心，手在部分边缘帧被裁切。"
+  ]
+}

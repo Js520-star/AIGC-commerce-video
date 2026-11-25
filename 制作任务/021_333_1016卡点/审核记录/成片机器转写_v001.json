@@ -1,0 +1,15 @@
+{
+  "engine": "Local GrowASR v2 ONNX CPU, approximate 80 log-Mel features, greedy CTC",
+  "seconds": 3.018625,
+  "rmsDbfs": -13.22,
+  "text": "浅粉中灰奶黄",
+  "tokens": [
+    "浅",
+    "粉",
+    "中",
+    "灰",
+    "奶",
+    "黄"
+  ],
+  "limitations": "Machine recognition only. The source is short with no listening confirmation, and an empty or fragmentary result cannot establish absence of speech."
+}

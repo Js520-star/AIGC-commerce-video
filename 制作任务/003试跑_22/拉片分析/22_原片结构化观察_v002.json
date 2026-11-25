@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/003试跑_22/原始素材/22.mp4",
+    "sha256": "b266555efaeaa320b752e958590fd97a617392319789a3e9d68c0d8bf1065a0d",
+    "duration_seconds": 10.033333,
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "has_audio": true,
+    "sampling_timestamps": [
+      0.0,
+      0.766667,
+      1.5,
+      1.9,
+      2.0,
+      2.066667,
+      2.1,
+      2.2,
+      2.266667,
+      3.0,
+      3.1,
+      3.2,
+      3.3,
+      3.333333,
+      3.4,
+      3.5,
+      3.766667,
+      4.5,
+      5.1,
+      5.2,
+      5.266667,
+      5.3,
+      5.333333,
+      5.4,
+      5.5,
+      5.6,
+      5.7,
+      5.8,
+      5.9,
+      6.0,
+      6.1,
+      6.2,
+      6.3,
+      6.4,
+      6.5,
+      6.6,
+      6.7,
+      6.766667,
+      6.8,
+      6.9,
+      7.0,
+      7.5,
+      7.9,
+      8.0,
+      8.1,
+      8.133333,
+      8.2,
+      8.266667,
+      8.3,
+      8.4,
+      8.5,
+      8.6,
+      8.7,
+      8.8,
+      8.9,
+      9.0,
+      9.1,
+      9.2,
+      9.3,
+      9.4,
+      9.5,
+      9.6,
+      9.7,
+      9.766667,
+      9.8,
+      9.9,
+      10.0
+    ]
+  },
+  "intent": {
+    "content_policy": "user-authorized-commercial-adaptation",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "成年情侣沙发日常带货对话",
+    "identity_anchors": [
+      "女左男右",
+      "女盘发，男短黑发"
+    ],
+    "wardrobe_material_anchors": [
+      "女浅色居家上衣",
+      "男灰蓝家居服",
+      "毛绒毯"
+    ],
+    "environment": "夜晚客厅沙发、奶油抱枕、窗外城市灯光",
+    "foreground_midground_background": "手机/毯子—人物沙发—蓝色夜窗",
+    "time_and_weather": "夜晚；天气无法可靠判断",
+    "lighting": {
+      "type": "暖室内光与冷夜窗",
+      "direction": "人物前侧柔光；精确设备未知",
+      "intensity": "人物可见",
+      "color_temperature": "具体数值无法从视频可靠判断",
+      "contrast": "背景较暗，人物前景清楚"
+    },
+    "palette_and_materials": "米白毯子与沙发、蓝灰家居服、蓝色夜窗",
+    "visual_style": "室内日常近距离对话；眼睛反应明显夸张",
+    "narrative_logic": "想换内裤→询问已购→报旧价→催退→发现福利→男方醒神下单",
+    "pacing_logic": "6次景别组合围绕对话与两次惊讶反应",
+    "continuity_invariants": [
+      "女主自始持手机",
+      "男从靠肩到坐起有连续身体过程",
+      "末段新增手机的拿取来源原片未完整展示"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 2.066667,
+      "shot_size": "双人中景",
+      "camera_angle": "平视到略俯视，随镜位变化",
+      "focal_length": "无法从视频可靠判断",
+      "composition": "女左持银色手机，男右靠肩，男一条手臂横于女腰前",
+      "depth_of_field": "背景虚化，人物前景较清楚",
+      "opening_frame": "女左持银色手机，男右靠肩，男一条手臂横于女腰前",
+      "subject_action": "女看手机轻声发问；男近闭眼依偎，手臂不动",
+      "motion_trajectory": "女看手机轻声发问；男近闭眼依偎，手臂不动",
+      "expression_change": "随对白自然反应",
+      "camera_motion": "固定观感，无可靠大幅运镜",
+      "camera_speed": "基本稳定；具体数值未知",
+      "lighting_change": "同一客厅暖前景与蓝色夜窗",
+      "ending_frame": "二人仍相靠，女持手机",
+      "transition_in": "开场",
+      "transition_out": "硬切",
+      "speech_function": "与用户配套22.txt及画面字幕相对应；音轨为静音，未独立听辨",
+      "subtitle_function": "画面中烧录对白字幕，本项目生成时去除",
+      "sound_and_music": "AAC存在但解码全零，无法从原片判断声音表现",
+      "effects": "未观察到必要额外特效",
+      "continuity_anchors": [
+        "女左男右",
+        "女手机不换手交给男",
+        "靠肩→睁眼→坐起→看手机"
+      ],
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        0
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 2.066667,
+      "end": 3.333333,
+      "shot_size": "女主近景",
+      "camera_angle": "平视到略俯视，随镜位变化",
+      "focal_length": "无法从视频可靠判断",
+      "composition": "女脸占主画面，男脸边缘在右",
+      "depth_of_field": "背景虚化，人物前景较清楚",
+      "opening_frame": "女脸占主画面，男脸边缘在右",
+      "subject_action": "女看手机后侧眼看男，说明换季不够穿",
+      "motion_trajectory": "女看手机后侧眼看男，说明换季不够穿",
+      "expression_change": "随对白自然反应",
+      "camera_motion": "切入女近景，非女身体瞬移",
+      "camera_speed": "基本稳定；具体数值未知",
+      "lighting_change": "同一客厅暖前景与蓝色夜窗",
+      "ending_frame": "女视线转向男，手机仍由女持有",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "speech_function": "与用户配套22.txt及画面字幕相对应；音轨为静音，未独立听辨",
+      "subtitle_function": "画面中烧录对白字幕，本项目生成时去除",
+      "sound_and_music": "AAC存在但解码全零，无法从原片判断声音表现",
+      "effects": "未观察到必要额外特效",
+      "continuity_anchors": [
+        "女左男右",
+        "女手机不换手交给男",
+        "靠肩→睁眼→坐起→看手机"
+      ],
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        2.266667
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 3.333333,
+      "end": 5.333333,
+      "shot_size": "男主侧近景",
+      "camera_angle": "平视到略俯视，随镜位变化",
+      "focal_length": "无法从视频可靠判断",
+      "composition": "女侧脸与手机在左前景，男靠肩",
+      "depth_of_field": "背景虚化，人物前景较清楚",
+      "opening_frame": "女侧脸与手机在左前景，男靠肩",
+      "subject_action": "男仍靠着闭眼/略抬眼回答，女听",
+      "motion_trajectory": "男仍靠着闭眼/略抬眼回答，女听",
+      "expression_change": "随对白自然反应",
+      "camera_motion": "固定侧近景",
+      "camera_speed": "基本稳定；具体数值未知",
+      "lighting_change": "同一客厅暖前景与蓝色夜窗",
+      "ending_frame": "男仍依偎没有坐起",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "speech_function": "与用户配套22.txt及画面字幕相对应；音轨为静音，未独立听辨",
+      "subtitle_function": "画面中烧录对白字幕，本项目生成时去除",
+      "sound_and_music": "AAC存在但解码全零，无法从原片判断声音表现",
+      "effects": "未观察到必要额外特效",
+      "continuity_anchors": [
+        "女左男右",
+        "女手机不换手交给男",
+        "靠肩→睁眼→坐起→看手机"
+      ],
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        4.5
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 5.333333,
+      "end": 6.166667,
+      "shot_size": "女主正面近景",
+      "camera_angle": "平视到略俯视，随镜位变化",
+      "focal_length": "无法从视频可靠判断",
+      "composition": "女脸居中，手机下方前景",
+      "depth_of_field": "背景虚化，人物前景较清楚",
+      "opening_frame": "女脸居中，手机下方前景",
+      "subject_action": "女挑眉、眼睛夸张睁大、张口惊讶",
+      "motion_trajectory": "女挑眉、眼睛夸张睁大、张口惊讶",
+      "expression_change": "女惊讶睁大眼",
+      "camera_motion": "切女正面近景；原片眼部有夸张效果观感",
+      "camera_speed": "基本稳定；具体数值未知",
+      "lighting_change": "同一客厅暖前景与蓝色夜窗",
+      "ending_frame": "女转头准备告诉男",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "speech_function": "与用户配套22.txt及画面字幕相对应；音轨为静音，未独立听辨",
+      "subtitle_function": "画面中烧录对白字幕，本项目生成时去除",
+      "sound_and_music": "AAC存在但解码全零，无法从原片判断声音表现",
+      "effects": "夸张睁眼效果观感；制作时保留惊讶作用",
+      "continuity_anchors": [
+        "女左男右",
+        "女手机不换手交给男",
+        "靠肩→睁眼→坐起→看手机"
+      ],
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        5.5
+      ]
+    },
+    {
+      "id": "S05",
+      "start": 6.166667,
+      "end": 8.133333,
+      "shot_size": "双人中近景",
+      "camera_angle": "平视到略俯视，随镜位变化",
+      "focal_length": "无法从视频可靠判断",
+      "composition": "女持手机在左，男右靠肩后抬头",
+      "depth_of_field": "背景虚化，人物前景较清楚",
+      "opening_frame": "女持手机在左，男右靠肩后抬头",
+      "subject_action": "女转头说优惠；男睁眼抬头收回贴靠，坐起向手机靠近",
+      "motion_trajectory": "女转头说优惠；男睁眼抬头收回贴靠，坐起向手机靠近",
+      "expression_change": "男困倦转惊喜",
+      "camera_motion": "切回双人构图，男的前移属于人物动作",
+      "camera_speed": "基本稳定；具体数值未知",
+      "lighting_change": "同一客厅暖前景与蓝色夜窗",
+      "ending_frame": "男靠近看女手机，女仍持同一部",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "speech_function": "与用户配套22.txt及画面字幕相对应；音轨为静音，未独立听辨",
+      "subtitle_function": "画面中烧录对白字幕，本项目生成时去除",
+      "sound_and_music": "AAC存在但解码全零，无法从原片判断声音表现",
+      "effects": "未观察到必要额外特效",
+      "continuity_anchors": [
+        "女左男右",
+        "女手机不换手交给男",
+        "靠肩→睁眼→坐起→看手机"
+      ],
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        7
+      ]
+    },
+    {
+      "id": "S06",
+      "start": 8.133333,
+      "end": 10.033333,
+      "shot_size": "男主正面近景",
+      "camera_angle": "平视到略俯视，随镜位变化",
+      "focal_length": "无法从视频可靠判断",
+      "composition": "男脸居中，女手机在左前景边缘",
+      "depth_of_field": "背景虚化，人物前景较清楚",
+      "opening_frame": "男脸居中，女手机在左前景边缘",
+      "subject_action": "男睁眼微笑看女手机；约8.7后自己举起另一部手机，低头点按",
+      "motion_trajectory": "男睁眼微笑看女手机；约8.7后自己举起另一部手机，低头点按",
+      "expression_change": "男困倦转惊喜",
+      "camera_motion": "切男近景，后段微前倾属于人物动作；拿手机来源被裁切遮挡",
+      "camera_speed": "基本稳定；具体数值未知",
+      "lighting_change": "同一客厅暖前景与蓝色夜窗",
+      "ending_frame": "男双手持手机点按，笑着下单",
+      "transition_in": "硬切",
+      "transition_out": "片尾直接结束",
+      "speech_function": "与用户配套22.txt及画面字幕相对应；音轨为静音，未独立听辨",
+      "subtitle_function": "画面中烧录对白字幕，本项目生成时去除",
+      "sound_and_music": "AAC存在但解码全零，无法从原片判断声音表现",
+      "effects": "未观察到必要额外特效",
+      "continuity_anchors": [
+        "女左男右",
+        "女手机不换手交给男",
+        "靠肩→睁眼→坐起→看手机"
+      ],
+      "confidence": 0.82,
+      "evidence_timestamps": [
+        9.5
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0,
+      "path": "C:/AIGC带货视频复刻/制作任务/003试跑_22/拉片分析/原片证据帧_v002/frames/frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "S01 双人中景",
+      "caption_en": "S01 representative source frame"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S02",
+      "timestamp": 2.266667,
+      "path": "C:/AIGC带货视频复刻/制作任务/003试跑_22/拉片分析/原片证据帧_v002/frames/frame_000068_002.266667s.jpg",
+      "role": "shot",
+      "caption_zh": "S02 女主近景",
+      "caption_en": "S02 representative source frame"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S03",
+      "timestamp": 4.5,
+      "path": "C:/AIGC带货视频复刻/制作任务/003试跑_22/拉片分析/原片证据帧_v002/frames/frame_000135_004.500000s.jpg",
+      "role": "shot",
+      "caption_zh": "S03 男主侧近景",
+      "caption_en": "S03 representative source frame"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S04",
+      "timestamp": 5.5,
+      "path": "C:/AIGC带货视频复刻/制作任务/003试跑_22/拉片分析/原片证据帧_v002/frames/frame_000165_005.500000s.jpg",
+      "role": "shot",
+      "caption_zh": "S04 女主正面近景",
+      "caption_en": "S04 representative source frame"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S05",
+      "timestamp": 7,
+      "path": "C:/AIGC带货视频复刻/制作任务/003试跑_22/拉片分析/原片证据帧_v002/frames/frame_000210_007.000000s.jpg",
+      "role": "shot",
+      "caption_zh": "S05 双人中近景",
+      "caption_en": "S05 representative source frame"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S06",
+      "timestamp": 9.5,
+      "path": "C:/AIGC带货视频复刻/制作任务/003试跑_22/拉片分析/原片证据帧_v002/frames/frame_000285_009.500000s.jpg",
+      "role": "ending",
+      "caption_zh": "S06 男主正面近景",
+      "caption_en": "S06 representative source frame"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "不把原片人物脸当项目人物"
+    ],
+    "anatomy": [
+      "不要把夸张眼睛畸变作为自然质感目标"
+    ],
+    "wardrobe_props": [
+      "不伪造手机来源观察"
+    ],
+    "environment": [
+      "保持夜间室内空间关系"
+    ],
+    "motion_physics": [
+      "区分坐起与摄影机运动"
+    ],
+    "camera_editing": [
+      "保留六镜头顺序"
+    ],
+    "rendering": [
+      "新片无字幕和水印"
+    ]
+  },
+  "english_prompt": {
+    "positive": "Observed source: a roughly ten-second vertical adult couple sofa conversation at night. Use six sequential shots: medium two-shot with woman left browsing her phone and man right resting on her shoulder; woman's close-up questioning; man's side close-up replying while leaning; woman's surprised front close-up; medium two-shot as he wakes, raises his head and sits toward her phone; man's close-up as he smiles, brings up another phone and taps it. Warm faces, pale cushions and blanket, cool blue city bokeh. The final phone pickup origin is occluded/cropped. The provided file has an AAC track that decodes to zeros; dialogue is evidenced by the supplied text and visible burned subtitles, not by independent listening.",
+    "negative": "Do not invent focal lengths, off-screen phone ownership details or audible dialogue evidence. Do not confuse actor movement with camera movement. Preserve shot order and distinguish source observations from creative replacements."
+  },
+  "uncertainties": [
+    "约6.166667切回双人由6.1/6.2密集观察定位，误差约一帧；场景检测未报此切点",
+    "末段男主另一部手机的预置来源被裁切，补写可见坐垫预置是制作方案",
+    "配套字幕文稿不等于已听辨原声；音轨是全零",
+    "旧价99与用户以前三位数口径不符，改为一百多属于本次业务改写"
+  ]
+}

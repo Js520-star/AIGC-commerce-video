@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/010试跑_1120_9655/原始素材/9655 1016.mp4",
+    "bytes": 17567730,
+    "sha256": "554f6ad8f8df136fd38f8da43fa3915064a5fc42c4aa5b1c7cbfce6a8425ee68",
+    "duration_seconds": 19.1,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "sampling_timestamps": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      5.366667,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      9.366667,
+      10.0,
+      11.0,
+      11.2,
+      12.0,
+      13.0,
+      14.0,
+      14.266667,
+      15.0,
+      15.933333,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      19.066667
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "电梯口三位成年女人议论贵价商品和福利的短剧情",
+    "identity_anchors": [
+      "原中央女短黑发蓝色毛领派克服",
+      "前景米白外套女与淡紫外套女"
+    ],
+    "wardrobe_material_anchors": [
+      "原蓝派克服毛领及CAMEL标",
+      "两侧浅色冬装"
+    ],
+    "environment": "电梯口与大堂",
+    "foreground_midground_background": "两位议论者前景两侧，中央女背面中景；反打女主肩在左前景",
+    "time_and_weather": "室内，外部气象未知",
+    "lighting": {
+      "type": "室内顶光与环境光",
+      "direction": "顶侧",
+      "intensity": "明亮",
+      "color_temperature": "中性，数值未知",
+      "contrast": "中等"
+    },
+    "palette_and_materials": "银色电梯、灰色石材、蓝白紫外套",
+    "visual_style": "写实竖屏AI生活促销短剧情",
+    "narrative_logic": "议论贵价与材质→女主回头反驳→对方追问称呼→解释优惠→两人惊讶→催进直播间",
+    "pacing_logic": "背面三人开场，正反打对话，表情反应与结尾手势",
+    "continuity_invariants": [
+      "始终三位人物",
+      "前景议论者与中央女主关系不改变",
+      "源片无包装或手持内裤"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 5.366667,
+      "shot_size": "三人中景背面",
+      "camera_angle": "平视附近，准确镜头参数未知",
+      "composition": "三人中景背面，位置关系按实际证据帧",
+      "opening_frame": "保持本切点源画面人物朝向与景别",
+      "subject_action": "中央女背向电梯，米白女左前景、淡紫女右前景，前景两人议论价格材质，中央女小幅回头；未持商品",
+      "motion_trajectory": "按可见转头、转身、表情和手势顺序",
+      "expression_change": "中央女背向电梯，米白女左前景、淡紫女右前景，前景两人议论价格材质，中央女小幅回头；未持商品",
+      "camera_motion": "较稳定机位，主体头部小动",
+      "camera_speed": "较平稳",
+      "ending_frame": "延续可见姿态至下个切点",
+      "transition_in": "开场",
+      "transition_out": "硬切",
+      "sound_and_music": "配套TXT及本地机器原始转写分存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        0
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 5.366667,
+      "end": 9.366667,
+      "shot_size": "女主正面中近景",
+      "camera_angle": "平视附近，准确镜头参数未知",
+      "composition": "女主正面中近景，位置关系按实际证据帧",
+      "opening_frame": "保持本切点源画面人物朝向与景别",
+      "subject_action": "切至女主转身后正面，面对议论者接话，轻微前倾，表情自信带反驳意味",
+      "motion_trajectory": "按可见转头、转身、表情和手势顺序",
+      "expression_change": "切至女主转身后正面，面对议论者接话，轻微前倾，表情自信带反驳意味",
+      "camera_motion": "切镜到正面，随后景别稍收紧",
+      "camera_speed": "较平稳",
+      "ending_frame": "延续可见姿态至下个切点",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "配套TXT及本地机器原始转写分存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        5.366667
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 9.366667,
+      "end": 11.2,
+      "shot_size": "反打双人近景",
+      "camera_angle": "平视附近，准确镜头参数未知",
+      "composition": "反打双人近景，位置关系按实际证据帧",
+      "opening_frame": "保持本切点源画面人物朝向与景别",
+      "subject_action": "米白女右侧张嘴质问，淡紫女后左跟随反应，女主蓝外套肩在左前景",
+      "motion_trajectory": "按可见转头、转身、表情和手势顺序",
+      "expression_change": "米白女右侧张嘴质问，淡紫女后左跟随反应，女主蓝外套肩在左前景",
+      "camera_motion": "直接切反打，基本固定",
+      "camera_speed": "较平稳",
+      "ending_frame": "延续可见姿态至下个切点",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "配套TXT及本地机器原始转写分存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        9.366667
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 11.2,
+      "end": 14.266667,
+      "shot_size": "女主近景",
+      "camera_angle": "平视附近，准确镜头参数未知",
+      "composition": "女主近景，位置关系按实际证据帧",
+      "opening_frame": "保持本切点源画面人物朝向与景别",
+      "subject_action": "女主继续解释直播间与优惠，约14秒抬右手小幅强调",
+      "motion_trajectory": "按可见转头、转身、表情和手势顺序",
+      "expression_change": "女主继续解释直播间与优惠，约14秒抬右手小幅强调",
+      "camera_motion": "直接切回正面",
+      "camera_speed": "较平稳",
+      "ending_frame": "延续可见姿态至下个切点",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "配套TXT及本地机器原始转写分存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        11.2
+      ]
+    },
+    {
+      "id": "S05",
+      "start": 14.266667,
+      "end": 15.933333,
+      "shot_size": "反打双人近景",
+      "camera_angle": "平视附近，准确镜头参数未知",
+      "composition": "反打双人近景，位置关系按实际证据帧",
+      "opening_frame": "保持本切点源画面人物朝向与景别",
+      "subject_action": "两位议论者从怀疑转为睁大眼、张嘴惊讶",
+      "motion_trajectory": "按可见转头、转身、表情和手势顺序",
+      "expression_change": "两位议论者从怀疑转为睁大眼、张嘴惊讶",
+      "camera_motion": "直接切反打",
+      "camera_speed": "较平稳",
+      "ending_frame": "延续可见姿态至下个切点",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "配套TXT及本地机器原始转写分存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        14.266667
+      ]
+    },
+    {
+      "id": "S06",
+      "start": 15.933333,
+      "end": 19.1,
+      "shot_size": "女主近景结尾",
+      "camera_angle": "平视附近，准确镜头参数未知",
+      "composition": "女主近景结尾，位置关系按实际证据帧",
+      "opening_frame": "保持本切点源画面人物朝向与景别",
+      "subject_action": "女主微笑接话，末段右手向画面右上方指示入口，结尾保持笑容",
+      "motion_trajectory": "按可见转头、转身、表情和手势顺序",
+      "expression_change": "女主微笑接话，末段右手向画面右上方指示入口，结尾保持笑容",
+      "camera_motion": "直接切正面，稳定取景",
+      "camera_speed": "较平稳",
+      "ending_frame": "延续可见姿态至下个切点",
+      "transition_in": "硬切",
+      "transition_out": "结束",
+      "sound_and_music": "配套TXT及本地机器原始转写分存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        15.933333
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000000_000.000000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "三人中景背面：中央女背向电梯，米白女左前景、淡紫女右前景，前景两人议论价格材质，中央女小幅回头；未持商品",
+      "caption_en": "Three women at elevator, lead back to camera"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S02",
+      "timestamp": 6.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000180_006.000000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "女主正面中近景：切至女主转身后正面，面对议论者接话，轻微前倾，表情自信带反驳意味",
+      "caption_en": "Lead turns to front and responds"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S03",
+      "timestamp": 10.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000300_010.000000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "反打双人近景：米白女右侧张嘴质问，淡紫女后左跟随反应，女主蓝外套肩在左前景",
+      "caption_en": "Reverse shot of two gossiping women"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S04",
+      "timestamp": 12.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000360_012.000000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "女主近景：女主继续解释直播间与优惠，约14秒抬右手小幅强调",
+      "caption_en": "Lead explains the offer"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S05",
+      "timestamp": 15.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000450_015.000000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "反打双人近景：两位议论者从怀疑转为睁大眼、张嘴惊讶",
+      "caption_en": "Two women react with surprise"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S06",
+      "timestamp": 19.066667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000572_019.066667s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "女主近景结尾：女主微笑接话，末段右手向画面右上方指示入口，结尾保持笑容",
+      "caption_en": "Lead smiles and points to the side"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "不混淆原演员与替换身份"
+    ],
+    "anatomy": [
+      "遮挡动作不猜补"
+    ],
+    "wardrobe_props": [
+      "不沿用派克服鸭绒的商品说法"
+    ],
+    "environment": [
+      "保持电梯与空间方向"
+    ],
+    "motion_physics": [
+      "新增手持必须明确来源持有人及去向"
+    ],
+    "camera_editing": [
+      "保持主要切镜顺序和景别"
+    ],
+    "rendering": [
+      "原字幕不等同于目标字幕要求"
+    ]
+  },
+  "english_prompt": {
+    "positive": "Vertical photorealistic dialogue at an elevator lobby. Two foreground women gossip while a third woman in a navy fur-collar parka faces away toward the elevator. Cut to the lead turning and responding confidently. Reverse to the two women questioning her. Return to the lead explaining the offer, with a small hand gesture. Reverse to the pair reacting in surprise. Finish on the lead smiling and pointing sideways to the livestream entry. Preserve this dialogue and reaction shot structure. This describes the source, not the final underwear adaptation.",
+    "negative": "Do not invent exact lenses, unseen actions or independently verified audio. Do not transfer parka, duck down, three-discount, free bag/hat or weather-based urgency claims to underwear. Source has no handheld underwear or packaging; handheld product is a user-requested creative adaptation."
+  },
+  "uncertainties": [
+    "原声机器识别漏服字，不能根据TXT补齐后声称准确",
+    "原片转身跨切镜，不声称整段一镜到底",
+    "手持内裤为用户本轮要求的创作新增，不是原片观察",
+    "第一轮编辑图偏离原构图和持物要求，已停在关键帧等待用户处理"
+  ]
+}

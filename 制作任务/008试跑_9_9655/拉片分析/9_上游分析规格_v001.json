@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/008试跑_9_9655/原始素材/9.mp4",
+    "bytes": 16918342,
+    "sha256": "aef0b482029517ca6b7b09c23b7f7266cc1b70babc208c52a6684671c6c83ed1",
+    "duration_seconds": 14.066667,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "sampling_timestamps": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.766667,
+      0.8,
+      1.0,
+      1.2,
+      1.4,
+      1.5,
+      1.6,
+      1.8,
+      2.0,
+      2.2,
+      2.266667,
+      2.4,
+      2.6,
+      2.8,
+      2.966667,
+      3.0,
+      3.766667,
+      4.5,
+      4.8,
+      5.0,
+      5.2,
+      5.266667,
+      5.4,
+      5.6,
+      5.8,
+      6.0,
+      6.2,
+      6.4,
+      6.6,
+      6.766667,
+      6.8,
+      7.0,
+      7.333333,
+      7.5,
+      8.266667,
+      9.0,
+      9.2,
+      9.4,
+      9.6,
+      9.766667,
+      9.8,
+      10.0,
+      10.2,
+      10.4,
+      10.5,
+      10.6,
+      11.266667,
+      12.0,
+      12.766667,
+      13.5,
+      14.033333
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "高层阳台女性与悬空飞车男司机的诙谐促销对话",
+    "identity_anchors": [
+      "女：绿色带兜帽外套、浅色裤、深色及肩发",
+      "男：黄色外套黑内搭、高耸短发"
+    ],
+    "wardrobe_material_anchors": [
+      "CAMEL绿色外套",
+      "银色棱角悬空皮卡",
+      "初始黑色手机"
+    ],
+    "environment": "住宅高层阳台与半空飞车，后段车内",
+    "foreground_midground_background": "阳台栏杆前景，坐/站女主右侧，飞车左侧，楼宇园林在下方；车内女左男右",
+    "time_and_weather": "日间蓝天与薄云，非精确气象判断",
+    "lighting": {
+      "type": "日间自然光，车内较暗",
+      "direction": "整体上方外景光，完整布光无法确定",
+      "intensity": "室外明亮，车内仍可看清人脸",
+      "color_temperature": "精确值未知",
+      "contrast": "外景中等，车内屋顶阴影明显"
+    },
+    "palette_and_materials": "浅绿和黄色外套、银灰车身、蓝天和绿化",
+    "visual_style": "竖屏AI写实夸张飞车短剧情，字幕有局部重叠",
+    "narrative_logic": "飞车接近阳台引发惊讶→司机先讲折扣→女主惊呼→催上车→甩镜切车内→解释直播间入口与福利",
+    "pacing_logic": "开场飞车运动和女主起身，正反打快对白，表情近景，横甩转场后双人接话",
+    "continuity_invariants": [
+      "女在阳台/男在悬空车驾驶位",
+      "同一银灰车体与男女性别和服装",
+      "进车过程用原片运动模糊转场省略，不凭空补攀爬",
+      "室内车内女左男右的对话关系"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 2.966667,
+      "shot_size": "广角中远景转较宽中景",
+      "camera_angle": "近似平视，阳台透视显著；车窗角度以证据为准",
+      "composition": "阳台右侧女、飞车左、栏杆斜线前景、高楼园林下方",
+      "opening_frame": "飞车从左前远处接近阳台；女主起初坐椅双手拿黑手机，抬头后站起、朝车内指",
+      "subject_action": "飞车从左前远处接近阳台；女主起初坐椅双手拿黑手机，抬头后站起、朝车内指",
+      "motion_trajectory": "沿本镜头可见方向；不推断遮挡处精确轨迹",
+      "expression_change": "人物惊讶抬眼、张口、指车",
+      "camera_motion": "车体接近是物体运动；取景略向阳台人物调整",
+      "camera_speed": "无可靠物理参数，节奏见时间范围",
+      "ending_frame": "飞车从左前远处接近阳台；女主起初坐椅双手拿黑手机，抬头后站起、朝车内指",
+      "transition_in": "直接开始",
+      "transition_out": "硬切",
+      "sound_and_music": "AAC非静音，本地原始机器识别61字；未做独立人工听辨或声音分离",
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        0.6
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "外景远处楼体可辨，光学参数未知",
+      "lighting_change": "室外明亮、车内受车顶遮挡变暗",
+      "speech_function": "问飞车、提折扣、惊讶、催进直播间、车内解释入口与赠品",
+      "subtitle_function": "白色中文字幕，部分叠字；衣服CAMEL为实体印字",
+      "effects": "车体悬空属于原片剧情/视觉效果，不声称真实飞行或增加新特效",
+      "continuity_anchors": [
+        "男女身份",
+        "银色飞车及阳台高度",
+        "最后车内女左男右"
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 2.966667,
+      "end": 5,
+      "shot_size": "男主中近景",
+      "camera_angle": "近似平视，阳台透视显著；车窗角度以证据为准",
+      "composition": "男在左侧窗、女的兜帽肩背右前景遮挡",
+      "opening_frame": "男司机从侧窗探身、扶窗沿、另一手伸出指向女主方向说话",
+      "subject_action": "男司机从侧窗探身、扶窗沿、另一手伸出指向女主方向说话",
+      "motion_trajectory": "沿本镜头可见方向；不推断遮挡处精确轨迹",
+      "expression_change": "男热情扬眉、前倾说明",
+      "camera_motion": "以对话固定机位为主，轻微收紧机制未知",
+      "camera_speed": "无可靠物理参数，节奏见时间范围",
+      "ending_frame": "男司机从侧窗探身、扶窗沿、另一手伸出指向女主方向说话",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "AAC非静音，本地原始机器识别61字；未做独立人工听辨或声音分离",
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        3.766667
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "外景远处楼体可辨，光学参数未知",
+      "lighting_change": "室外明亮、车内受车顶遮挡变暗",
+      "speech_function": "问飞车、提折扣、惊讶、催进直播间、车内解释入口与赠品",
+      "subtitle_function": "白色中文字幕，部分叠字；衣服CAMEL为实体印字",
+      "effects": "车体悬空属于原片剧情/视觉效果，不声称真实飞行或增加新特效",
+      "continuity_anchors": [
+        "男女身份",
+        "银色飞车及阳台高度",
+        "最后车内女左男右"
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 5,
+      "end": 7.333333,
+      "shot_size": "极近景逐步拉开到中景",
+      "camera_angle": "近似平视，阳台透视显著；车窗角度以证据为准",
+      "composition": "女主居中、阳台门后景、栏杆逐步进入下前景",
+      "opening_frame": "女主胸前衣领与品牌近景，她低头后瞪眼张嘴、双手捂嘴",
+      "subject_action": "女主胸前衣领与品牌近景，她低头后瞪眼张嘴、双手捂嘴",
+      "motion_trajectory": "沿本镜头可见方向；不推断遮挡处精确轨迹",
+      "expression_change": "明显惊讶张嘴、两手捂嘴",
+      "camera_motion": "画面逐步拉开，实拍退镜或数字缩放待核",
+      "camera_speed": "无可靠物理参数，节奏见时间范围",
+      "ending_frame": "女主胸前衣领与品牌近景，她低头后瞪眼张嘴、双手捂嘴",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "AAC非静音，本地原始机器识别61字；未做独立人工听辨或声音分离",
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        6.4
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "外景远处楼体可辨，光学参数未知",
+      "lighting_change": "室外明亮、车内受车顶遮挡变暗",
+      "speech_function": "问飞车、提折扣、惊讶、催进直播间、车内解释入口与赠品",
+      "subtitle_function": "白色中文字幕，部分叠字；衣服CAMEL为实体印字",
+      "effects": "车体悬空属于原片剧情/视觉效果，不声称真实飞行或增加新特效",
+      "continuity_anchors": [
+        "男女身份",
+        "银色飞车及阳台高度",
+        "最后车内女左男右"
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 7.333333,
+      "end": 9.4,
+      "shot_size": "男主中近景",
+      "camera_angle": "近似平视，阳台透视显著；车窗角度以证据为准",
+      "composition": "男主居中，窗沿下前景，蓝天上背景",
+      "opening_frame": "男主正面贴窗讲话，手扶窗沿、向镜头前下方指一次催促",
+      "subject_action": "男主正面贴窗讲话，手扶窗沿、向镜头前下方指一次催促",
+      "motion_trajectory": "沿本镜头可见方向；不推断遮挡处精确轨迹",
+      "expression_change": "扬眉、催促表情",
+      "camera_motion": "基本固定，随前倾脸变大，不当作摄影机运动",
+      "camera_speed": "无可靠物理参数，节奏见时间范围",
+      "ending_frame": "男主正面贴窗讲话，手扶窗沿、向镜头前下方指一次催促",
+      "transition_in": "硬切",
+      "transition_out": "快速横甩运动模糊转场",
+      "sound_and_music": "AAC非静音，本地原始机器识别61字；未做独立人工听辨或声音分离",
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        8.266667
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "外景远处楼体可辨，光学参数未知",
+      "lighting_change": "室外明亮、车内受车顶遮挡变暗",
+      "speech_function": "问飞车、提折扣、惊讶、催进直播间、车内解释入口与赠品",
+      "subtitle_function": "白色中文字幕，部分叠字；衣服CAMEL为实体印字",
+      "effects": "车体悬空属于原片剧情/视觉效果，不声称真实飞行或增加新特效",
+      "continuity_anchors": [
+        "男女身份",
+        "银色飞车及阳台高度",
+        "最后车内女左男右"
+      ]
+    },
+    {
+      "id": "S05",
+      "start": 9.4,
+      "end": 14.066667,
+      "shot_size": "车内双人中景",
+      "camera_angle": "近似平视，阳台透视显著；车窗角度以证据为准",
+      "composition": "女左前景、男右中景、黑色车顶上前景和车窗背景",
+      "opening_frame": "快速运动模糊转为车内双人；女坐左前副驾问男，男在右侧驾驶位指向右前方并解释，末尾手回驾驶位",
+      "subject_action": "快速运动模糊转为车内双人；女坐左前副驾问男，男在右侧驾驶位指向右前方并解释，末尾手回驾驶位",
+      "motion_trajectory": "沿本镜头可见方向；不推断遮挡处精确轨迹",
+      "expression_change": "女先惊讶后看男，男热情解说、末尾看前方",
+      "camera_motion": "开头横甩/运动模糊转场，后段双人机位较稳定",
+      "camera_speed": "无可靠物理参数，节奏见时间范围",
+      "ending_frame": "快速运动模糊转为车内双人；女坐左前副驾问男，男在右侧驾驶位指向右前方并解释，末尾手回驾驶位",
+      "transition_in": "快速横甩运动模糊转场",
+      "transition_out": "直接结束",
+      "sound_and_music": "AAC非静音，本地原始机器识别61字；未做独立人工听辨或声音分离",
+      "confidence": 0.92,
+      "evidence_timestamps": [
+        10.5
+      ],
+      "focal_length": "无法可靠判断",
+      "depth_of_field": "外景远处楼体可辨，光学参数未知",
+      "lighting_change": "室外明亮、车内受车顶遮挡变暗",
+      "speech_function": "问飞车、提折扣、惊讶、催进直播间、车内解释入口与赠品",
+      "subtitle_function": "白色中文字幕，部分叠字；衣服CAMEL为实体印字",
+      "effects": "车体悬空属于原片剧情/视觉效果，不声称真实飞行或增加新特效",
+      "continuity_anchors": [
+        "男女身份",
+        "银色飞车及阳台高度",
+        "最后车内女左男右"
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "悬空飞车从远处接近",
+      "caption_en": "Flying pickup approaching"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 0.6,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000018_000.600000s.jpg",
+      "role": "action",
+      "caption_zh": "阳台坐姿与手机",
+      "caption_en": "Seated woman holding phone"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S02",
+      "timestamp": 3.766667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000113_003.766667s.jpg",
+      "role": "action",
+      "caption_zh": "男主窗沿探身指向女主",
+      "caption_en": "Driver leaning through window"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S03",
+      "timestamp": 6.4,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000192_006.400000s.jpg",
+      "role": "action",
+      "caption_zh": "女主双手捂嘴惊讶",
+      "caption_en": "Woman covering mouth in surprise"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S04",
+      "timestamp": 8.266667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000248_008.266667s.jpg",
+      "role": "action",
+      "caption_zh": "男主正面催促",
+      "caption_en": "Driver gesturing toward camera"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S05",
+      "timestamp": 10.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000315_010.500000s.jpg",
+      "role": "action",
+      "caption_zh": "车内女左男右对话",
+      "caption_en": "Interior two-person dialogue"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S05",
+      "timestamp": 14.033333,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000421_014.033333s.jpg",
+      "role": "action",
+      "caption_zh": "结尾驾驶位朝前",
+      "caption_en": "Driver facing forward at ending"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "不混淆阳台女与驾驶位男"
+    ],
+    "anatomy": [
+      "不补写未见的隐藏手势或手机交接"
+    ],
+    "wardrobe_props": [
+      "不把源CAMEL促销当9655实物证据"
+    ],
+    "environment": [
+      "不改掉车在左半空、阳台女在右的空间因果"
+    ],
+    "motion_physics": [
+      "不将源悬空车声称为实际物理飞行",
+      "不补女主攀爬跨栏动作"
+    ],
+    "camera_editing": [
+      "不把硬切与横甩转场误记为全程一镜到底"
+    ],
+    "rendering": [
+      "源字幕不是目标允许内容"
+    ]
+  },
+  "english_prompt": {
+    "positive": "A vertical photorealistic surreal comedy: an angular silver pickup hovers toward a high-rise balcony from the left. A woman in a light-green hooded jacket and pale trousers sits on the right holding a black phone, looks up, stands and points at the flying vehicle. Cut to a man in a yellow jacket leaning from the driver window, gesturing toward her. Cut close to her branded jacket and face, then widen as she opens her eyes and covers her mouth. Return to the driver facing camera and beckoning. A fast blurred whip transition omits boarding and reveals a two-person vehicle interior, woman left foreground and man right at the driver position. They continue the offer conversation; he points forward then faces ahead. This is source analysis, not the final 9655 prompt.",
+    "negative": "No claim of true physical flight or invented boarding/climbing actions. No assumed exact focal lengths, unseen phone storage, or exact source audio performance. Do not treat source Camel jacket logos, three-discount offer, one-day validity or free bag as confirmed 9655 product information. Do not confuse source subtitles with allowed target graphics."
+  },
+  "uncertainties": [
+    "原片手机在女主起身后去向不可清晰核实，后续双手捂嘴时手机未明显可见",
+    "从阳台到车内的过程被横甩运动模糊省略，不推断真实攀爬方式",
+    "女主特写拉开景别是否物理退镜或数字缩放未知",
+    "本地机器转写未经过独立人工听辨或声线/背景音乐验证"
+  ],
+  "business_adaptation": {
+    "product": "9655草本初色暖暖内裤，沿用上条用户语境",
+    "durationSeconds": 17,
+    "speechHan": 72,
+    "changes": [
+      "女主用9655-4既有长发米白上衣长裙建模；男主新面容短碎发海军蓝外套",
+      "三张真实原片截图作编辑底图，保留阳台/车窗/车内构图",
+      "只改骆驼品牌和不适用三折、就今天、送包为草本初色福利口径",
+      "原片无持袋和拆袋，不追加产品包装或展开动作",
+      "手机起身时放回原座椅为制作安排，原片未确认来源链；车内不增加新手机",
+      "不上传原视频和音频，只引用编辑后关键帧"
+    ]
+  }
+}

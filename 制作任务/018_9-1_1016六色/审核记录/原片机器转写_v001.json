@@ -1,0 +1,18 @@
+{
+  "engine": "Local GrowASR v2 ONNX CPU, approximate 80 log-Mel features, greedy CTC",
+  "seconds": 2.252375,
+  "rmsDbfs": -8.14,
+  "text": "今天穿明天穿后天穿",
+  "tokens": [
+    "今",
+    "天",
+    "穿",
+    "明",
+    "天",
+    "穿",
+    "后",
+    "天",
+    "穿"
+  ],
+  "limitations": "Machine recognition only. The source is short with no listening confirmation, and an empty or fragmentary result cannot establish absence of speech."
+}

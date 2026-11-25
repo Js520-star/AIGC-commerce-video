@@ -1,0 +1,43 @@
+{
+  "index": 2,
+  "nodeId": "v-jYleUb0EuX",
+  "filename": "9655_安可拉红_夫妻重制_v001.mp4",
+  "path": "制作任务/060_1124_夫妻_9655从零重做/生成视频/9655_安可拉红_夫妻重制_v001.mp4",
+  "folder": "制作任务/060_1124_夫妻_9655从零重做",
+  "taskId": "20261124172903729657450",
+  "resourceId": "res_8479367a28fc4d7eacad589d91dbe239",
+  "sizeBytes": 3392296,
+  "sourceIdentity": "sha256-b9b7f28f041f0ecf462ffb1958150316956d2cd3f35ba30ae8f68ebfb1dfc532",
+  "request": "aigc-1124-redo-060-wan3-v1",
+  "refs": [
+    "i-Lxe7y6YohG",
+    "i-YS7yuIvJZp",
+    "i-yxXF2fcd1l"
+  ],
+  "visual": "约1.27秒切手机，红色暖暖裤正面可辨。6.47秒妻子持机、丈夫退手。",
+  "audio": "机器识别活动完整，品牌识别「草本出色」，末句两次识别「多码点」。实际对白待听辨。",
+  "source": {
+    "path": "制作任务/060_1124_夫妻_9655从零重做/生成视频/9655_安可拉红_夫妻重制_v001.mp4",
+    "bytes": 3392296,
+    "sha256": "b55bcc2c5733268bd4e0669d7ce286001de715bf8746806d48cecf194f64f9cb",
+    "duration_seconds": 7.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "decode": {
+    "status": "passed",
+    "video_frames": 210,
+    "audio_streams": 1
+  },
+  "visualSamples": 33,
+  "subtitleReview": "抽帧未见外挂对白字幕",
+  "brandPronunciation": "待用户听辨",
+  "humanListening": false,
+  "deliveryStatus": "用户要求先交付原生成版自行查看"
+}

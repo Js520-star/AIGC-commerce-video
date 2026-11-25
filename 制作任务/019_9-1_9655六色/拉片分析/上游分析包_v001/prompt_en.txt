@@ -1,0 +1,7 @@
+English Positive Prompt
+
+Six-second 9:16 fixed front-view try-on, neck to mid-thigh. The same adult model in a white knotted off-shoulder top gently pulls open dark jeans outward and down. Match-cut this action across six one-second colors: beige, black, pale grey pink, warm maple, deep red, mocha grey. Preserve the same broad waistband, curved front seam, opaque front panel and bound leg openings; hold the last color. Natural Mandarin voiceover in order: 今天穿。明天穿。后天穿。大后天穿。再换一色。每天换着穿。 Light denim rustle.
+
+English Negative Prompt
+
+No identity, clothes or lighting drift; malformed hands; lace, bows, cutouts, extra belts, altered construction, mixed or repeated colors; clipping, motion stutter, zoom, shake, dissolve, captions, stickers, prices or advertising text.

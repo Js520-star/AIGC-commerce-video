@@ -1,0 +1,82 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "两手持包装、边走边说，车边在左",
+    "caption_en": "Opening with packets already in both hands",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123_1_9655\\拉片分析\\上游分析包_v001\\evidence_frames\\E01_000000.000s.jpg",
+    "sha256": "58aca4acac9782c5973bcbb3b950148e34374088fd9f648a99cb760d365b25b2"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S01",
+    "timestamp": 2.766667,
+    "role": "action",
+    "caption_zh": "停到打开的车尾箱旁",
+    "caption_en": "Stops next to the open trunk",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123_1_9655\\拉片分析\\上游分析包_v001\\evidence_frames\\E02_000002.767s.jpg",
+    "sha256": "1e852c3ac84dbb48f430cd723c3f9a2d333dd8d6fa858ee9c9fc2cb3b40bcc0d"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S01",
+    "timestamp": 3.866667,
+    "role": "action",
+    "caption_zh": "右手放下多余包装，左手留一包",
+    "caption_en": "Sets the spare packet down and retains one",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123_1_9655\\拉片分析\\上游分析包_v001\\evidence_frames\\E03_000003.867s.jpg",
+    "sha256": "c210a6791f3d72cd27045eae0bca17fad736c09e0ba862cadcb2b19c0612da64"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S01",
+    "timestamp": 5.5,
+    "role": "action",
+    "caption_zh": "两手开袋后，右手准备探入",
+    "caption_en": "Opens the pouch and prepares to reach inside",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123_1_9655\\拉片分析\\上游分析包_v001\\evidence_frames\\E04_000005.500s.jpg",
+    "sha256": "b7dae8881a0fb78eb44a4667b7049fb7192d9890e700b3e34410f12ee6d37952"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S01",
+    "timestamp": 7.166667,
+    "role": "action",
+    "caption_zh": "右手取出旧商品，左手仍拿袋",
+    "caption_en": "Lifts the source garment while the other hand holds the bag",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123_1_9655\\拉片分析\\上游分析包_v001\\evidence_frames\\E05_000007.167s.jpg",
+    "sha256": "964429def3d019ac182972b2e96055a39b45494bbc06163a9c85fcddf21b84b2"
+  },
+  {
+    "id": "E06",
+    "shot_id": "S01",
+    "timestamp": 8.8,
+    "role": "action",
+    "caption_zh": "包装离手后，双手开始展开商品",
+    "caption_en": "Begins unfolding the product with both hands",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123_1_9655\\拉片分析\\上游分析包_v001\\evidence_frames\\E06_000008.800s.jpg",
+    "sha256": "411ab481007a6a4cdbea900e033cbcedff0577bd06ebbc2ba1281a86631c8009"
+  },
+  {
+    "id": "E07",
+    "shot_id": "S01",
+    "timestamp": 10.466667,
+    "role": "action",
+    "caption_zh": "稳定拿住正面展示，继续讲话",
+    "caption_en": "Holds the front steadily while speaking",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123_1_9655\\拉片分析\\上游分析包_v001\\evidence_frames\\E07_000010.467s.jpg",
+    "sha256": "73545c567c8735d61afae80ad37bce5e380bcc106c451634ec2859e64ca90f0c"
+  },
+  {
+    "id": "E08",
+    "shot_id": "S01",
+    "timestamp": 12.766667,
+    "role": "ending",
+    "caption_zh": "到片尾仍保持同件商品正面展示",
+    "caption_en": "Holds the same item to the final frame",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\024_1123_1_9655\\拉片分析\\上游分析包_v001\\evidence_frames\\E08_000012.767s.jpg",
+    "sha256": "4ec8901c1554b05922f4e606c10f206071548b3a45f9f0e26ac6b086bf290c73"
+  }
+]

@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/024_1123-2_9655/原始素材/2.mp4",
+    "sha256": "88f9ceec201fe012bfd6d9d882196811f5a85c108c72c695ea934da4ce4edf29",
+    "duration_seconds": 17.666667,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "sampling_timestamps": [
+      0,
+      0.766667,
+      1.5,
+      1.9,
+      2.1,
+      2.3,
+      2.5,
+      2.7,
+      2.9,
+      3.1,
+      3.3,
+      3.5,
+      3.7,
+      3.9,
+      4.1,
+      4.3,
+      4.5,
+      5.266667,
+      6,
+      6.766667,
+      7.5,
+      8.266667,
+      9,
+      9.5,
+      9.7,
+      9.766667,
+      9.9,
+      10.1,
+      10.5,
+      11.266667,
+      12,
+      12.766667,
+      13.5,
+      13.7,
+      13.9,
+      14.1,
+      14.3,
+      14.5,
+      14.7,
+      14.9,
+      15.1,
+      15.3,
+      15.766667,
+      16.5,
+      17.266667,
+      17.633333
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "成年女性试购者或店内商品讲解者。",
+    "identity_anchors": [
+      "门口有墨镜，店内近景无墨镜",
+      "替换后每个产品版本让同一成年演员连贯出镜"
+    ],
+    "wardrobe_material_anchors": [
+      "原片上衣是原商品，目标用人物档案里的普通上衣",
+      "产品改为手持，原片没有穿目标下装的镜头"
+    ],
+    "environment": "暖色商场店门及店内，金色竖纹立柱和衣架。",
+    "foreground_midground_background": "人物与提袋为近前；暖光门面和店内服装挂架为后景。",
+    "time_and_weather": "商场内景，时段不推断。",
+    "lighting": {
+      "type": "商空暖灯和橱窗泛光",
+      "direction": "顶灯与店前反光为主",
+      "intensity": "中等偏亮",
+      "color_temperature": "暖",
+      "contrast": "中等"
+    },
+    "palette_and_materials": "金色门柱、暖墙、衣架、深红无字购物袋和选定商品同色。",
+    "visual_style": "生活化服装店口播示范，外段逐渐收紧，内段定机位。",
+    "narrative_logic": "画外提问引出活动，门口从购物袋取出并展示，室内比较价位后再次举起同件。",
+    "pacing_logic": "正片9.767秒硬切。约2.2秒探袋，3.5–4秒完成取出，6秒后靠近，14.2–14.7秒末段举货。",
+    "continuity_invariants": [
+      "商品从有依据的位置进入画面",
+      "取出后正面可辨再靠近",
+      "店内切入时手与货维持低位，末段再双手举货",
+      "写实暖光服装店，保留门口柱子、购物袋及店内货架的空间关系"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 9.766667,
+      "shot_size": "中景到商品近景",
+      "camera_angle": "平视略斜转正，固定店铺方向",
+      "focal_length": "原片未提供焦段",
+      "depth_of_field": "人物/商品优先清楚，背景货架受距离轻微软化",
+      "expression_change": "动作伴自然眼神与表情变化",
+      "composition": "画面左为金色柱子，女主在中央偏右，袋在画面右下",
+      "opening_frame": "戴墨镜侧身看向柱，左手提袋右手触柱，货物不外露。",
+      "subject_action": "转向镜头，右手离柱伸进左手所提购物袋，右手先从袋口提起商品，左前臂挂袋并用手承托。",
+      "motion_trajectory": "右手从柱到袋口再上升至胸口；袋留在同一左前臂，展示从中景到前景。",
+      "camera_motion": "前段稳定，后段向商品推进且略偏向产品一边",
+      "camera_speed": "约6秒后逐渐收紧",
+      "lighting_change": "保留一套暖光位置",
+      "ending_frame": "商品正面占大面积，保留右手腰角和左手托位。",
+      "transition_in": "直接入画",
+      "transition_out": "9.767秒硬切",
+      "speech_function": "询问商品为何便宜，接话后转入活动与实物；问答说话人分配属制作安排。",
+      "subtitle_function": "原片有底部叠字和旧品牌，目标画面取消。",
+      "sound_and_music": "有口播，本文稿和机器识别内容对读；音乐未人工辨认。",
+      "effects": "对象真实随手移动",
+      "continuity_anchors": [
+        "商品从有依据的位置进入画面",
+        "取出后正面可辨再靠近",
+        "店内切入时手与货维持低位，末段再双手举货",
+        "写实暖光服装店，保留门口柱子、购物袋及店内货架的空间关系"
+      ],
+      "confidence": 0.95,
+      "evidence_timestamps": [
+        0,
+        2.5,
+        3.7,
+        9.7
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 9.766667,
+      "end": 17.666667,
+      "shot_size": "胸上到腰部的正面中近景",
+      "camera_angle": "固定平视正面",
+      "focal_length": "原片未提供焦段",
+      "depth_of_field": "人物/商品优先清楚，背景货架受距离轻微软化",
+      "expression_change": "动作伴自然眼神与表情变化",
+      "composition": "讲解者居中，店内衣架与暖落光",
+      "opening_frame": "切入店内时摘墨镜，双手在低位，胸前无商品。",
+      "subject_action": "对镜比较价位，手低位；末段双手从画框下方举起并展开，面对镜头维持完整正面。",
+      "motion_trajectory": "两手带商品从下向上，捏住同一腰口的两端，举高后稳定。",
+      "camera_motion": "基本固定",
+      "camera_speed": "无明显推拉",
+      "lighting_change": "背景光相对稳定",
+      "ending_frame": "胸前双手展示，商品形态完整，末句结束。",
+      "transition_in": "店内硬切",
+      "transition_out": "自然收尾",
+      "speech_function": "从能忍、犹豫的比较，转到活动超预期和忍不住；目标用已确认通用福利口径。",
+      "subtitle_function": "原片有叠字，目标无字幕。",
+      "sound_and_music": "同一出镜女声连续口播的方案。机器结果和文稿分别保留。",
+      "effects": "不加特效",
+      "continuity_anchors": [
+        "商品从有依据的位置进入画面",
+        "取出后正面可辨再靠近",
+        "店内切入时手与货维持低位，末段再双手举货",
+        "写实暖光服装店，保留门口柱子、购物袋及店内货架的空间关系"
+      ],
+      "confidence": 0.97,
+      "evidence_timestamps": [
+        9.9,
+        14.3,
+        14.9,
+        17.633333
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0,
+      "path": "制作任务/024_1123-2_9655/拉片分析/原片密帧证据_v001/frames/frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "门口左手提袋，右手触柱，手里没有商品。",
+      "caption_en": "At the shop entrance her left hand carries the bag, her right touches the pillar, and neither hand holds a product."
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 2.5,
+      "path": "制作任务/024_1123-2_9655/拉片分析/原片密帧证据_v001/frames/frame_000075_002.500000s.jpg",
+      "role": "action",
+      "caption_zh": "左手控袋，右手伸到袋口内。",
+      "caption_en": "The left hand controls the bag as the right reaches inside."
+    },
+    {
+      "id": "E03",
+      "shot_id": "S01",
+      "timestamp": 3.7,
+      "path": "制作任务/024_1123-2_9655/拉片分析/原片密帧证据_v001/frames/frame_000111_003.700000s.jpg",
+      "role": "reveal",
+      "caption_zh": "右手已举起商品，左手靠近承托。",
+      "caption_en": "The right hand holds the retrieved item up while the left moves in to support it."
+    },
+    {
+      "id": "E04",
+      "shot_id": "S01",
+      "timestamp": 9.7,
+      "path": "制作任务/024_1123-2_9655/拉片分析/原片密帧证据_v001/frames/frame_000291_009.700000s.jpg",
+      "role": "detail",
+      "caption_zh": "商品近景持续面向镜头。",
+      "caption_en": "The displayed product faces the camera in close-up."
+    },
+    {
+      "id": "E05",
+      "shot_id": "S02",
+      "timestamp": 9.9,
+      "path": "制作任务/024_1123-2_9655/拉片分析/原片密帧证据_v001/frames/frame_000297_009.900000s.jpg",
+      "role": "opening",
+      "caption_zh": "切到店内正对镜头，手低位，商品不在胸前。",
+      "caption_en": "The shop-interior shot starts with her front-facing, hands low, and the product absent from chest height."
+    },
+    {
+      "id": "E06",
+      "shot_id": "S02",
+      "timestamp": 14.3,
+      "path": "制作任务/024_1123-2_9655/拉片分析/原片密帧证据_v001/frames/frame_000429_014.300000s.jpg",
+      "role": "action",
+      "caption_zh": "双手从画框下方开始举货。",
+      "caption_en": "Both hands begin lifting the item into view from below."
+    },
+    {
+      "id": "E07",
+      "shot_id": "S02",
+      "timestamp": 14.9,
+      "path": "制作任务/024_1123-2_9655/拉片分析/原片密帧证据_v001/frames/frame_000447_014.900000s.jpg",
+      "role": "reveal",
+      "caption_zh": "商品正面展开到胸前。",
+      "caption_en": "The item is fully displayed front-facing at chest height."
+    },
+    {
+      "id": "E08",
+      "shot_id": "S02",
+      "timestamp": 17.633333,
+      "path": "制作任务/024_1123-2_9655/拉片分析/原片密帧证据_v001/frames/frame_000529_017.633333s.jpg",
+      "role": "ending",
+      "caption_zh": "正面完整双手展示，末句结束。",
+      "caption_en": "The shot ends with the complete front held in both hands."
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "跨切镜换脸"
+    ],
+    "anatomy": [
+      "手指变形或穿过布料"
+    ],
+    "wardrobe_props": [
+      "商品凭空出现、出袋前已经在手、胸衣代替目标内裤、包装和店铺标识错用"
+    ],
+    "environment": [
+      "无依据改布景"
+    ],
+    "motion_physics": [
+      "提袋复制、布料穿过袋体或变形"
+    ],
+    "camera_editing": [
+      "无缘由插镜、硬切跳过关键动作"
+    ],
+    "rendering": [
+      "原品牌浮字、字幕、促销数字、价签叠字"
+    ]
+  },
+  "english_prompt": {
+    "positive": "An 18-second vertical retail try-on style demonstration. At the boutique entrance the presenter holds an unmarked shopping bag in the left hand and touches the pillar with the right. After the off-screen question, she reaches with the right into the bag and visibly retrieves the selected item. She moves the bag to the same left forearm and supports the lower edge, showing the real front as the camera closes in. At the hard cut, preserve her identity in the boutique without sunglasses and with her hands low. In the final beat she lifts the same item from below frame with both hands, spreads the waistband at chest level, and completes the approved Chinese offers.",
+    "negative": "No inherited source logos, old brassiere in the hands or on the body, extra bags, teleporting garments, penetration, rear-view label on 1016, overlaid captions, advertising numbers or price stickers."
+  },
+  "uncertainties": [
+    "源片问句说话人由起势、语气和口型观察辅助判断，未作专业听辨或分离。",
+    "切镜店内镜头的货源不在画框中，制作时让同件商品从双手所在低位进入画面；不将不可见台面写作原片事实。",
+    "原片前段渐近是相机与人物的相对变化，具体现场运动不能完全分辨。"
+  ]
+}

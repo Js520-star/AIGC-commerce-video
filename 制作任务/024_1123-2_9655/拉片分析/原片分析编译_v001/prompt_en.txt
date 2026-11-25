@@ -1,0 +1,7 @@
+English Positive Prompt
+
+An 18-second vertical retail try-on style demonstration. At the boutique entrance the presenter holds an unmarked shopping bag in the left hand and touches the pillar with the right. After the off-screen question, she reaches with the right into the bag and visibly retrieves the selected item. She moves the bag to the same left forearm and supports the lower edge, showing the real front as the camera closes in. At the hard cut, preserve her identity in the boutique without sunglasses and with her hands low. In the final beat she lifts the same item from below frame with both hands, spreads the waistband at chest level, and completes the approved Chinese offers.
+
+English Negative Prompt
+
+No inherited source logos, old brassiere in the hands or on the body, extra bags, teleporting garments, penetration, rear-view label on 1016, overlaid captions, advertising numbers or price stickers.

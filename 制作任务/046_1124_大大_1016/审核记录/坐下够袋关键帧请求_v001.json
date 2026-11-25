@@ -1,0 +1,100 @@
+{
+  "request": {
+    "projectId": "2fa39a668c824e3688e058dbc4273d21",
+    "nodeType": "image",
+    "model": "doubao-seedream-5-5",
+    "name": "11.24 大大 1016 坐下够袋",
+    "prompt": "以 {{Node i-9pfxfe8AgW}} 的原片具体姿态、取景与卧室为底图，生成一张9:16真人电商关键帧。保留暖灯、白色单椅和后方床。主角替换为 {{Node i-L765q36w0S}} 的同一成年女演员及完整原穿搭，长棕直发、米色细肩带短上衣、低腰深色牛仔短裤。保持短上衣边缘下、外裤上，有一条独立且肉眼可辨的奶绿棉织内搭腰边，参照 {{Node i-PcDBl48K0R}}，对照 {{Node i-hgVTEjIkTN}} 的真实穿着结构。商品袋换为 {{Node i-EcsYKf9r3Q}} 的1016半透白MU软袋。人刚坐在白色椅子上，画面右侧手拿黑手机贴耳，另一只手从左边伸到椅座左侧的白色MU扁软袋，上沿已经打开，指尖刚探入，衣物仍在袋内，无衣物出袋。袋低于腰，左手靠身体外侧，不遮住奶绿独立布腰边。 去掉原片旧品牌、橙袋、字幕、角字、报价、底部广告说明和其他叠字。不要拼版或新陈列。",
+    "left": [
+      "i-9pfxfe8AgW",
+      "i-L765q36w0S",
+      "i-PcDBl48K0R",
+      "i-hgVTEjIkTN",
+      "i-EcsYKf9r3Q"
+    ],
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "run": true,
+    "idempotencyKey": "1124-dada-1016-seed-reach-v001",
+    "x": 6680,
+    "y": 4500
+  },
+  "ruleRead": {
+    "readAt": "2026-11-24T11:19:20.4864042+08:00",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "path": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "path": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "path": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "path": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "path": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "path": "公共规则/活动口径_v001.md",
+        "sha256": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138"
+      },
+      {
+        "path": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "path": "公共规则/直接投视频接单_v001.md",
+        "sha256": "43c94866482f79356c1a7a05cbb65a1838fb5ca6b733e29cb169a7d7fc373ed5"
+      },
+      {
+        "path": "公共规则/多聊天协作_v003.md",
+        "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+      },
+      {
+        "path": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "path": "公共规则/公共参考/包装归属备注_v002.md",
+        "sha256": "08da8c95adf0fb54867e6044944436bfaebf9b553f9e69f334e90401ab7f303c"
+      },
+      {
+        "path": "公共规则/公共参考/人物与画质/人物参考索引_v007.md",
+        "sha256": "36aa32dcdeb5c10ff0719e91471c41d38767bdd6599cb5c69c90c77843f64416"
+      },
+      {
+        "path": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "path": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      }
+    ]
+  },
+  "sourceScreenshot": {
+    "role": "reach",
+    "local": "制作任务/046_1124_大大_1016/拉片分析/原片证据帧_v001/frames/frame_000045_001.500000s.jpg",
+    "sha1": "d2b2b56ec17cc29d1f00852c3d785ba2c3eb8e2b",
+    "node": "i-9pfxfe8AgW",
+    "resource": "res_49af1314242f43ab91890b892f190d12"
+  },
+  "rawVideoUploaded": false,
+  "sourceAudioUploaded": false
+}

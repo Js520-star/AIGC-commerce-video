@@ -1,0 +1,36 @@
+{
+  "expectedHan": 100,
+  "recognizedHan": 95,
+  "rawText": "美女你可真有钱还穿高开叉款呢哎呀这款现在又不贵这条不是三位数吗平时三位数现在活动正便宜现在两位数拍一发五棉质软软的高开叉底裆还是纯棉的哇那你给个链接我也要买一单可以啊直播间正有福利呢你去看看",
+  "exactHanMatch": false,
+  "differences": [
+    {
+      "operation": "delete",
+      "target": "现在多少钱",
+      "recognized": ""
+    }
+  ],
+  "manualListeningCompleted": false,
+  "lastTokens": [
+    {
+      "token": "呢",
+      "time": 15.28
+    },
+    {
+      "token": "你",
+      "time": 15.48
+    },
+    {
+      "token": "去",
+      "time": 15.6
+    },
+    {
+      "token": "看",
+      "time": 15.72
+    },
+    {
+      "token": "看",
+      "time": 15.84
+    }
+  ]
+}

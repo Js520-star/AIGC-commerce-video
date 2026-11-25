@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-19",
+  "approval": {
+    "status": "approved",
+    "userWords": "可以 下一步该干什么",
+    "scope": "2662五袋开场v001及上一条85字对白、18秒方案",
+    "keyframeSha256": "a682afb1dcf1d391ebdfcfd6dfa9ad3953782eff8905145900a16bd5015fb75a",
+    "promptFile": "视频提示词/7_2662_Wan3_18秒_中文_v001.txt",
+    "promptSha256": "499614e73b9bb21f15a433050795b3d621807bf361678f6ced269ec1970f08ed"
+  },
+  "references": [
+    {
+      "role": "opening",
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\005试跑_7_2662\\关键帧\\7_2662_五袋开场_v001.png",
+      "projectPath": "制作任务/005试跑_7_2662/关键帧/7_2662_五袋开场_v001.png",
+      "bytes": 2660994,
+      "sha256": "a682afb1dcf1d391ebdfcfd6dfa9ad3953782eff8905145900a16bd5015fb75a",
+      "sha1": "7eaa4f2f46e3e6915770f4e4b7f9e4f979957856",
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "role": "product_front",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\产品图\\正面单图\\蕾丝款 (10).png",
+      "projectPath": "产品档案/蕾丝款/产品图/正面单图/蕾丝款 (10).png",
+      "bytes": 285357,
+      "sha256": "9089de722cf6b93af600c8b399f211e7866ff88958ef6c5af45ef51854e4f759",
+      "sha1": "4f63edc500c1bb4f72e30bc0278a3f91bcebd14f",
+      "size": [
+        660,
+        577
+      ]
+    },
+    {
+      "role": "product_front_back",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\产品图\\正背拼图\\蕾丝款 (1).png",
+      "projectPath": "产品档案/蕾丝款/产品图/正背拼图/蕾丝款 (1).png",
+      "bytes": 993546,
+      "sha256": "9dbbe83433a7e2806fbe66488daea7b1002e8338d2d1aa773b8979ab605d21aa",
+      "sha1": "7f63a6726fe8d770ec9532832bf715cc747b8854",
+      "size": [
+        800,
+        1424
+      ]
+    },
+    {
+      "role": "packaging",
+      "path": "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\包装图\\三个产品产品白底图.png",
+      "projectPath": "公共规则/公共参考/包装图/三个产品产品白底图.png",
+      "bytes": 114542,
+      "sha256": "126903bcb13a3f8d7500d27c417f707c63908d86ba09e9ce44529b6fc55c7817",
+      "sha1": "6e087a656d76fc9078c56f20f24ed3c8cc6b0287",
+      "size": [
+        393,
+        414
+      ]
+    }
+  ],
+  "sourceVideoUpload": false,
+  "generationCount": 1,
+  "nextBatch9655": "排队，不能复用本次关键帧批准"
+}

@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\原始素材\\三个.mp4",
+    "bytes": 2819115,
+    "sha256": "e790afa872826f897523f22b0f934baf1b5907c2c988ad43f3a9153e05923e59",
+    "duration_seconds": 2.333333,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "sampling_timestamps": [
+      0,
+      0.266667,
+      0.5,
+      0.766667,
+      1,
+      1.266667,
+      1.5,
+      1.766667,
+      2,
+      2.266667,
+      2.3
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "一位成年模特在窗前电商试穿展示",
+    "identity_anchors": [
+      "同一成年模特、同一波浪长发",
+      "固定白色短袖运动上衣"
+    ],
+    "wardrobe_material_anchors": [
+      "实物宽腰或蕾丝结构按各SKU商品和假模",
+      "统一白色短袖短上衣",
+      "六段只换内搭颜色"
+    ],
+    "environment": "室内落地窗、白纱帘、深色窗框，右下床边，楼群与水岸窗景",
+    "foreground_midground_background": "人物全身居中，白帘作边框，右下床，远处窗景",
+    "time_and_weather": "低角度暖光，具体时刻未知",
+    "lighting": {
+      "type": "落地窗逆侧暖光",
+      "direction": "右后方",
+      "intensity": "明亮，保留正面细节",
+      "color_temperature": "暖",
+      "contrast": "轻金边暖逆光"
+    },
+    "palette_and_materials": "白上衣白纱、深窗框、暖光、同款多色面料",
+    "visual_style": "克制的真人电商商品试穿画面",
+    "narrative_logic": "高举→横展→放至髋腿侧，卡点硬切只变色",
+    "pacing_logic": "原片每约0.6秒一色，动作跨色连贯，目标延展六色",
+    "continuity_invariants": [
+      "同人同景同一套上衣",
+      "手不碰商品",
+      "全片只做一次放臂，色段之间不复位"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 0.5666666666666667,
+      "shot_size": "纵向全身电商景",
+      "camera_angle": "近正面，略侧",
+      "focal_length": "未知",
+      "composition": "人居中，手臂最外伸时接近画缘",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "手在头顶两侧，正面商品清楚",
+      "subject_action": "开场双臂高位V字伸展，抬下巴迎光；双臂向外下降到接近肩高。",
+      "motion_trajectory": "从头顶向外侧下放，前三处切色保留轨迹",
+      "expression_change": "轻仰脸自然微笑",
+      "camera_motion": "同机位，无明显移动",
+      "camera_speed": "基本无",
+      "lighting_change": "光线方向保持一致",
+      "ending_frame": "双臂略高于肩，前片稳定。",
+      "transition_in": "直接开场",
+      "transition_out": "只换颜色的硬切",
+      "speech_function": "无可确认的口播目标，使用原片实际声轨节奏",
+      "subtitle_function": "原有角字及底字在目标去除",
+      "sound_and_music": "保留原片实际节奏参考；输出可本地拼接声轨",
+      "effects": "不复制原片字幕与角字",
+      "continuity_anchors": [
+        "手臂沿一次弧线下降",
+        "跨切色保持脸、脚位、衣服和场景"
+      ],
+      "confidence": 0.97,
+      "evidence_timestamps": [
+        0,
+        0.266667,
+        0.5
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 0.5666666666666667,
+      "end": 1.1666666666666667,
+      "shot_size": "纵向全身电商景",
+      "camera_angle": "近正面，略侧",
+      "focal_length": "未知",
+      "composition": "人居中，手臂最外伸时接近画缘",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "双臂略高于肩，前片稳定。",
+      "subject_action": "切换第二个颜色但动作和摄影连续。双臂继续下落，经过肩高水平线。",
+      "motion_trajectory": "从头顶向外侧下放，前三处切色保留轨迹",
+      "expression_change": "轻仰脸自然微笑",
+      "camera_motion": "同机位，无明显移动",
+      "camera_speed": "基本无",
+      "lighting_change": "光线方向保持一致",
+      "ending_frame": "两臂到肩高附近，手掌持续展开。",
+      "transition_in": "匹配姿态硬切颜色",
+      "transition_out": "只换颜色的硬切",
+      "speech_function": "无可确认的口播目标，使用原片实际声轨节奏",
+      "subtitle_function": "原有角字及底字在目标去除",
+      "sound_and_music": "保留原片实际节奏参考；输出可本地拼接声轨",
+      "effects": "不复制原片字幕与角字",
+      "continuity_anchors": [
+        "手臂沿一次弧线下降",
+        "跨切色保持脸、脚位、衣服和场景"
+      ],
+      "confidence": 0.97,
+      "evidence_timestamps": [
+        0.766667,
+        1
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 1.1666666666666667,
+      "end": 1.7666666666666666,
+      "shot_size": "纵向全身电商景",
+      "camera_angle": "近正面，略侧",
+      "focal_length": "未知",
+      "composition": "人居中，手臂最外伸时接近画缘",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "两臂到肩高附近，手掌持续展开。",
+      "subject_action": "切换第三个颜色。双臂从肩侧逐渐下降到腰高方向，头仍微仰。",
+      "motion_trajectory": "从头顶向外侧下放，前三处切色保留轨迹",
+      "expression_change": "轻仰脸自然微笑",
+      "camera_motion": "同机位，无明显移动",
+      "camera_speed": "基本无",
+      "lighting_change": "光线方向保持一致",
+      "ending_frame": "两臂仍在身体侧上方，角度变低。",
+      "transition_in": "匹配姿态硬切颜色",
+      "transition_out": "只换颜色的硬切",
+      "speech_function": "无可确认的口播目标，使用原片实际声轨节奏",
+      "subtitle_function": "原有角字及底字在目标去除",
+      "sound_and_music": "保留原片实际节奏参考；输出可本地拼接声轨",
+      "effects": "不复制原片字幕与角字",
+      "continuity_anchors": [
+        "手臂沿一次弧线下降",
+        "跨切色保持脸、脚位、衣服和场景"
+      ],
+      "confidence": 0.97,
+      "evidence_timestamps": [
+        1.266667,
+        1.5
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 1.7666666666666666,
+      "end": 2.3333333333333335,
+      "shot_size": "纵向全身电商景",
+      "camera_angle": "近正面，略侧",
+      "focal_length": "未知",
+      "composition": "人居中，手臂最外伸时接近画缘",
+      "depth_of_field": "主体清晰，近景后方虚化",
+      "opening_frame": "两臂仍在身体侧上方，角度变低。",
+      "subject_action": "切第四个深色；双臂继续缓放到髋部两侧，头回到平视，微笑，自然收稳。",
+      "motion_trajectory": "从头顶向外侧下放，前三处切色保留轨迹",
+      "expression_change": "慢慢回到平视并微笑",
+      "camera_motion": "同机位，无明显移动",
+      "camera_speed": "基本无",
+      "lighting_change": "光线方向保持一致",
+      "ending_frame": "双手靠大腿外侧，没有复位或拉拽腰头。",
+      "transition_in": "匹配姿态硬切颜色",
+      "transition_out": "直接收",
+      "speech_function": "无可确认的口播目标，使用原片实际声轨节奏",
+      "subtitle_function": "原有角字及底字在目标去除",
+      "sound_and_music": "保留原片实际节奏参考；输出可本地拼接声轨",
+      "effects": "不复制原片字幕与角字",
+      "continuity_anchors": [
+        "手臂沿一次弧线下降",
+        "跨切色保持脸、脚位、衣服和场景"
+      ],
+      "confidence": 0.97,
+      "evidence_timestamps": [
+        1.766667,
+        2,
+        2.266667,
+        2.3
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E11",
+      "shot_id": "S01",
+      "timestamp": 0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "开场双臂高位V字伸展，抬下巴迎光；双臂向外下降到接近肩高。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    },
+    {
+      "id": "E12",
+      "shot_id": "S01",
+      "timestamp": 0.266667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000008_000.266667s.jpg",
+      "role": "action",
+      "caption_zh": "开场双臂高位V字伸展，抬下巴迎光；双臂向外下降到接近肩高。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    },
+    {
+      "id": "E13",
+      "shot_id": "S01",
+      "timestamp": 0.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000015_000.500000s.jpg",
+      "role": "ending",
+      "caption_zh": "开场双臂高位V字伸展，抬下巴迎光；双臂向外下降到接近肩高。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    },
+    {
+      "id": "E21",
+      "shot_id": "S02",
+      "timestamp": 0.766667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000023_000.766667s.jpg",
+      "role": "opening",
+      "caption_zh": "切换第二个颜色但动作和摄影连续。双臂继续下落，经过肩高水平线。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    },
+    {
+      "id": "E22",
+      "shot_id": "S02",
+      "timestamp": 1,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000030_001.000000s.jpg",
+      "role": "ending",
+      "caption_zh": "切换第二个颜色但动作和摄影连续。双臂继续下落，经过肩高水平线。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    },
+    {
+      "id": "E31",
+      "shot_id": "S03",
+      "timestamp": 1.266667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000038_001.266667s.jpg",
+      "role": "opening",
+      "caption_zh": "切换第三个颜色。双臂从肩侧逐渐下降到腰高方向，头仍微仰。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    },
+    {
+      "id": "E32",
+      "shot_id": "S03",
+      "timestamp": 1.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000045_001.500000s.jpg",
+      "role": "ending",
+      "caption_zh": "切换第三个颜色。双臂从肩侧逐渐下降到腰高方向，头仍微仰。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    },
+    {
+      "id": "E41",
+      "shot_id": "S04",
+      "timestamp": 1.766667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000053_001.766667s.jpg",
+      "role": "opening",
+      "caption_zh": "切第四个深色；双臂继续缓放到髋部两侧，头回到平视，微笑，自然收稳。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    },
+    {
+      "id": "E42",
+      "shot_id": "S04",
+      "timestamp": 2,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000060_002.000000s.jpg",
+      "role": "action",
+      "caption_zh": "切第四个深色；双臂继续缓放到髋部两侧，头回到平视，微笑，自然收稳。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    },
+    {
+      "id": "E43",
+      "shot_id": "S04",
+      "timestamp": 2.266667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000068_002.266667s.jpg",
+      "role": "action",
+      "caption_zh": "切第四个深色；双臂继续缓放到髋部两侧，头回到平视，微笑，自然收稳。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    },
+    {
+      "id": "E44",
+      "shot_id": "S04",
+      "timestamp": 2.3,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\040_1124_三个_1016六色\\拉片分析\\原片证据帧_v001\\frames\\frame_000069_002.300000s.jpg",
+      "role": "ending",
+      "caption_zh": "切第四个深色；双臂继续缓放到髋部两侧，头回到平视，微笑，自然收稳。",
+      "caption_en": "Continuous downward sweep with product-color match cuts"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "中途换模特"
+    ],
+    "anatomy": [
+      "多手或手穿身"
+    ],
+    "wardrobe_props": [
+      "切色同时换版型、打底上衣跳变"
+    ],
+    "environment": [
+      "窗或床跳场景"
+    ],
+    "motion_physics": [
+      "中途复位、反向抬臂、左右臂无动作"
+    ],
+    "camera_editing": [
+      "渐变换色或推拉"
+    ],
+    "rendering": [
+      "字幕、底字、品牌角标、闪白"
+    ]
+  },
+  "english_prompt": {
+    "positive": "A fixed vertical fashion try-on shot of one adult model by a full-height window in warm backlight. One continuous arm sweep from a high overhead V to shoulder-height and down by the thighs, with six garment-color match cuts and unchanged face, top, framing, and window. Keep retail garment construction faithful and coverage normal.",
+    "negative": "No arm reset, no text overlays, no clothing or scene drift, no fade or gradient color change."
+  },
+  "uncertainties": [
+    "原片可证前三处切色和姿态；目标额外两色按相同切速重排",
+    "原声波形瞬态不全在画面切点，本地切点以源画面节拍为准"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-19",
+  "status": "已生成并本地检查，待用户验收",
+  "file": "制作任务/006试跑_7_9655/生成视频/7_9655枫叶橙_Wan3_18秒_v001.mp4",
+  "bytes": 10605461,
+  "sha256": "9c839d454441bbcfdd62c473c2b95dbabf3d1fd832d95b6b1439513718eedc04",
+  "technical": {
+    "fullDecode": {
+      "status": "passed",
+      "video_frames": 540,
+      "audio_streams": 1
+    },
+    "videoSeconds": 18.0,
+    "containerSeconds": 18.018005,
+    "width": 480,
+    "height": 854,
+    "fps": 30.0,
+    "audio": "AAC立体声44100Hz，文件解码非静音，RMS约-15.52dBFS"
+  },
+  "visual": {
+    "extractedFrames": 55,
+    "actuallyViewedFrames": 55,
+    "actuallyViewedSheets": [
+      "制作任务/006试跑_7_9655/审核记录/7_成片抽帧_v001/contact_01.jpg",
+      "制作任务/006试跑_7_9655/审核记录/7_成片抽帧_v001/contact_02.jpg",
+      "制作任务/006试跑_7_9655/审核记录/7_成片抽帧_v001/contact_03.jpg",
+      "制作任务/006试跑_7_9655/审核记录/7_成片抽帧_v001/contact_04.jpg",
+      "制作任务/006试跑_7_9655/审核记录/7_成片抽帧_v001/contact_05.jpg",
+      "制作任务/006试跑_7_9655/审核记录/7_成片抽帧_v001/contact_06.jpg"
+    ],
+    "singleFrameDetailViewedSeconds": [
+      12.0
+    ],
+    "coverage": [
+      0.0,
+      17.966667
+    ],
+    "denseWindows": [
+      [
+        3.2,
+        10.4
+      ]
+    ],
+    "denseInterval": 0.25,
+    "captionAndMarks": "实际查看55张抽帧未见额外字幕、营销浮字、播放器UI或明显水印；不能把540帧全解码称为540帧逐帧视觉验收",
+    "actions": [
+      "开场持同一叠白袋，约3秒转身，约4.2秒放稳",
+      "约5秒取一袋，5.5—6.5秒手动打开，约6.97秒可见折叠商品出袋",
+      "约7.2—7.7秒左手放空袋，约8.2秒回手接物；9—10秒连续展开，随后稳定展示",
+      "人物、长裙、发夹、车尾空间保持；后段缓慢收紧，没有检测到超过0.3的场景切点"
+    ],
+    "product": "暖橙色高腰轮廓、宽腰部同色细暗纹和腿口包边与真实参考基本相符；12秒原尺寸图进一步查看，细纹可见但不声称逐针精确。",
+    "issues": "查看范围内未发现需要阻断交付的明显动作或包装错误；未做全部540帧逐帧人工审查。"
+  },
+  "dialogue": {
+    "expectedHanCount": 86,
+    "rawRecognizedHanCount": 86,
+    "rawRecognizedText": "哪个女人要说她冬天不爱穿暖暖内裤啊那指定是她老公不会买哎你看我买的这个草本出色的暖暖内裤这个舒服又保暖穿里面真的一点不显臃肿以前三位数现在两位数拍一发五五条才两位数你去看看",
+    "rawDifferences": [
+      {
+        "type": "replace",
+        "expected": "初",
+        "recognized": "出"
+      }
+    ],
+    "qualifiedHomophoneNormalization": {
+      "草本出色": "草本初色"
+    },
+    "matchesAfterListedHomophoneNormalization": true,
+    "lastRecognizedTokenSeconds": 17.64,
+    "assessment": "机器结果覆盖预定86字及最后“你去看看”，仅品牌初/出同音替字；不等于独立人工听辨或实际逐字口型验收，不用定稿补缺。"
+  },
+  "inputs": {
+    "imageCount": 4,
+    "videoCount": 0,
+    "audioCount": 0,
+    "sourceVideoUploaded": false
+  },
+  "generation": {
+    "projectId": "8e880c5fcea3410092817a9a7d2d71eb",
+    "nodeId": "v-L9lw4s8Irq",
+    "resourceId": "res_a8229b5365fc4a65bebc69bfc278d4e0",
+    "taskId": "20261119132003717847450",
+    "idempotencyKey": "commerce-006-7-9655-wan3-18s-v001",
+    "model": "wanx3.0",
+    "count": 1
+  },
+  "notes": "首次抽帧参数误用冒号，被参数解析器拒绝，未创建产物；改为文档要求的START..END后同目录首次实际执行成功。未重新生成视频。"
+}

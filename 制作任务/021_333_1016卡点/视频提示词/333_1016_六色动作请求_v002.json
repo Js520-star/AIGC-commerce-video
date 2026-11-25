@@ -1,0 +1,67 @@
+{
+  "request": {
+    "projectId": "2fa39a668c824e3688e058dbc4273d21",
+    "name": "21_333_1016_原片动作_六色无字幕_4秒_v002",
+    "model": "wanx3.0",
+    "intent": "reference",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 4,
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": 0
+    },
+    "prompt": "4秒，9:16竖屏，固定正面机位，1016六色卡点。动作以 {{Node v-PnAx6EEERb}} 的对应六段为准，跟随原片每段双臂斜向外摆、自然回落，跟随躯干重心和膝部细小变化。双手始终空着。各段复刻自己的起势、摆幅、速度和动作终点，切到下一段时按参考硬切复位。固定木门和机位，人物和手臂在段内连续运动。\n\n{{Node i-36MuS2tNVx}} 只负责成年模特外观、白色圆领短袖、棕色竖纹木门以及颈下到膝下的画幅。脸始终画外。原片视频负责动作和剪辑节奏，画面中的商品整体换为所给实物。0–0.67秒浅粉 {{Node i-TfSKUvTAGL}}，0.67–1.33秒深灰 {{Node i-RHRMdQwfAw}}，1.33–2.00秒奶黄 {{Node i-46fzWPUz3y}}，2.00–2.67秒中灰 {{Node i-mrtWgNK9k9}}，2.67–3.33秒奶绿 {{Node i-PcDBl48K0R}}，3.33–4.00秒浅灰 {{Node i-3uHJOeClDZ}}。六色各出现一次，五处清楚硬切。穿着参考 {{Node i-hgVTEjIkTN}} 仅约束版型。六色同一条1016版型，保留连续平顺宽腰头、双侧斜向前片拼接、高开叉和细包边，真实左前腰的小圆商品标留在实物位置，背面无圆标。\n\n成年女声画外音随六拍各说一个色名：“浅粉，深灰，奶黄，中灰，奶绿，浅灰。” 轻快连贯，末字完整，伴随低音量轻拍。色名只出现在音轨。画面从头到尾都保持纯净，膝盖和画面下缘绝对无字幕、无色名字卡、无数字串、无时间码、无其他文字角标或浮字。画面无原款压花叶纹、色彩渐变、假模、包装、运镜和叠化。",
+    "referenceImageNodes": [
+      "i-36MuS2tNVx",
+      "i-TfSKUvTAGL",
+      "i-RHRMdQwfAw",
+      "i-46fzWPUz3y",
+      "i-mrtWgNK9k9",
+      "i-PcDBl48K0R",
+      "i-3uHJOeClDZ",
+      "i-hgVTEjIkTN"
+    ],
+    "referenceVideoNodes": [
+      "v-PnAx6EEERb"
+    ],
+    "run": true,
+    "idempotencyKey": "task333-1016-six-motion-no-captions-wan-v2",
+    "x": 2920,
+    "y": 2480
+  },
+  "authorization": "用户已认可9655动作并明确保留9655，要求接着给1016和2662各做六色。前序已经明确授权上传动作参考及按款制作。",
+  "assets": [
+    {
+      "key": "motion1016",
+      "projectId": "2fa39a668c824e3688e058dbc4273d21",
+      "status": "completed",
+      "nodeId": "v-PnAx6EEERb",
+      "resourceId": "res_83024bfe23694c3a9aaf2c97e05ab0cd",
+      "path": "制作任务/021_333_1016卡点/拉片分析/333_六段原片动作_4秒去字静音参考_v001.mp4",
+      "sha256": "be223ec9ec69f5f7cb0d1f89e6119450d74fd3617fd80f447bbf11b31ed85371",
+      "errorCode": null
+    }
+  ],
+  "referenceAudioConnected": false,
+  "guide": {
+    "path": "制作任务/021_333_1016卡点/拉片分析/333_六段原片动作_4秒去字静音参考_v001.mp4",
+    "bytes": 968100,
+    "sha1": "d6e092c5a9c50146229c7e4eac1a8f46d4bce2e6",
+    "sha256": "be223ec9ec69f5f7cb0d1f89e6119450d74fd3617fd80f447bbf11b31ed85371",
+    "duration": 4,
+    "frames": 120,
+    "layers": 1,
+    "audio": false,
+    "verifiedRepeatFrames": true
+  },
+  "expectedColors": [
+    "浅粉",
+    "深灰",
+    "奶黄",
+    "中灰",
+    "奶绿",
+    "浅灰"
+  ]
+}

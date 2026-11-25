@@ -1,0 +1,27 @@
+{
+  "projectId": "a4030bee1cd24a318622577bc9ef3f74",
+  "nodeId": "v-Ir24R9UlEM",
+  "taskId": "20261120105203616377450",
+  "resourceId": "res_077cc90dc29f44b0abe20a27f7f84067",
+  "status": "completed",
+  "filename": "1120_9655_电梯持续持物_Wan3_22秒_重抽_v002.mp4",
+  "bytes": 10110525,
+  "idempotencyKey": "commerce-010-1120-9655-wan3-22s-v002",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 22,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  },
+  "images": [
+    "i-GKWZGtYhko",
+    "i-PBSiqEQQTR",
+    "i-tHvPD3p9Oe",
+    "i-QrKuVoVvTK"
+  ],
+  "sourceVideoUploaded": false,
+  "promptChanged": false,
+  "userAuthorizedAttempts": 1
+}

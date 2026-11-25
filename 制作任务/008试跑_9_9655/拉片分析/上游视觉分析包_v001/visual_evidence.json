@@ -1,0 +1,72 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "悬空飞车从远处接近",
+    "caption_en": "Flying pickup approaching",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E01_000000.000s.jpg",
+    "sha256": "d4c0811704bfbc1e4032c762c7edb7914934a0a8d4b9170745fad37bdb7e8218"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S01",
+    "timestamp": 0.6,
+    "role": "action",
+    "caption_zh": "阳台坐姿与手机",
+    "caption_en": "Seated woman holding phone",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E02_000000.600s.jpg",
+    "sha256": "7fee68ebd84dca0c6d830041e1994277f09c79d0bf0275c1e946bf40c59358ca"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S02",
+    "timestamp": 3.766667,
+    "role": "action",
+    "caption_zh": "男主窗沿探身指向女主",
+    "caption_en": "Driver leaning through window",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E03_000003.767s.jpg",
+    "sha256": "3340558b32a8dbf51d5aefcb20f3e895968c90c469a727b242eea96c1cf11bca"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S03",
+    "timestamp": 6.4,
+    "role": "action",
+    "caption_zh": "女主双手捂嘴惊讶",
+    "caption_en": "Woman covering mouth in surprise",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E04_000006.400s.jpg",
+    "sha256": "f0ba3781c395dfb2ae496e8d5ebe0f22a2edc707e55fdc4c9946b7983c796b02"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S04",
+    "timestamp": 8.266667,
+    "role": "action",
+    "caption_zh": "男主正面催促",
+    "caption_en": "Driver gesturing toward camera",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E05_000008.267s.jpg",
+    "sha256": "81c4456eb0056f4fb51129387ee6dcecc2ff95d3351f2f4f3de93dc073b76102"
+  },
+  {
+    "id": "E06",
+    "shot_id": "S05",
+    "timestamp": 10.5,
+    "role": "action",
+    "caption_zh": "车内女左男右对话",
+    "caption_en": "Interior two-person dialogue",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E06_000010.500s.jpg",
+    "sha256": "eb4a3cc52d9fb245cb5476afcf24bbee155bf0e50192df76cb62134d4cb67d10"
+  },
+  {
+    "id": "E07",
+    "shot_id": "S05",
+    "timestamp": 14.033333,
+    "role": "action",
+    "caption_zh": "结尾驾驶位朝前",
+    "caption_en": "Driver facing forward at ending",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E07_000014.033s.jpg",
+    "sha256": "163c79aeba97924f6e60282dfdb9f0c817879c6ec3f1933b15b16f2d5b5c6dc9"
+  }
+]

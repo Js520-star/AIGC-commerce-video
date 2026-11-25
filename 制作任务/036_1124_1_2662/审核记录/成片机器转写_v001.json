@@ -1,0 +1,86 @@
+{
+  "rawText": "先看腿口拉一下松手再看腰头两边一起提一下",
+  "tokens": [
+    {
+      "tApprox": 0.0,
+      "token": "先"
+    },
+    {
+      "tApprox": 0.119,
+      "token": "看"
+    },
+    {
+      "tApprox": 0.279,
+      "token": "腿"
+    },
+    {
+      "tApprox": 0.438,
+      "token": "口"
+    },
+    {
+      "tApprox": 0.796,
+      "token": "拉"
+    },
+    {
+      "tApprox": 0.995,
+      "token": "一"
+    },
+    {
+      "tApprox": 1.114,
+      "token": "下"
+    },
+    {
+      "tApprox": 1.393,
+      "token": "松"
+    },
+    {
+      "tApprox": 1.632,
+      "token": "手"
+    },
+    {
+      "tApprox": 1.95,
+      "token": "再"
+    },
+    {
+      "tApprox": 2.11,
+      "token": "看"
+    },
+    {
+      "tApprox": 2.309,
+      "token": "腰"
+    },
+    {
+      "tApprox": 2.468,
+      "token": "头"
+    },
+    {
+      "tApprox": 2.786,
+      "token": "两"
+    },
+    {
+      "tApprox": 2.906,
+      "token": "边"
+    },
+    {
+      "tApprox": 3.105,
+      "token": "一"
+    },
+    {
+      "tApprox": 3.224,
+      "token": "起"
+    },
+    {
+      "tApprox": 3.383,
+      "token": "提"
+    },
+    {
+      "tApprox": 3.582,
+      "token": "一"
+    },
+    {
+      "tApprox": 3.702,
+      "token": "下"
+    }
+  ],
+  "machineOnly": true
+}

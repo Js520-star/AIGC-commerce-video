@@ -1,0 +1,29 @@
+{
+  "slot": "制作01",
+  "initialCwd": "C:\\",
+  "projectRoot": "C:\\AIGC带货视频复刻",
+  "filesRead": [
+    "AGENTS.md",
+    "项目接续入口_v002.md",
+    "公共规则/业务规则_v007.md",
+    "公共规则/制作流程_v007.md",
+    "公共规则/多聊天协作_v002.md",
+    "公共规则/制作复盘机制_v001.md",
+    "公共规则/同类经验索引_v001.md",
+    "公共规则/任务索引_v001.md",
+    ".agents/skills/commerce-video-replica/SKILL.md"
+  ],
+  "libtv": {
+    "toolDiscovery": "已发现当前连接器工具",
+    "diagnostic": "只读 doctor",
+    "status": "ready",
+    "executionAdmission": {
+      "canvasRun": true,
+      "agentStart": true,
+      "videoSelection": true
+    }
+  },
+  "ready": true,
+  "uploadsPerformed": false,
+  "generationPerformed": false
+}

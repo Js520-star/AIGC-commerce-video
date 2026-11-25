@@ -1,0 +1,41 @@
+{
+  "status": "generated_pending_user_review",
+  "before": "044_1124_10_1016",
+  "source": {
+    "sha256": "438430e02a9468401754539f80e68e362ca128d3423aea158d7565083064d7f6",
+    "textSha256": "efd08fa1863bbda1ad372f1106fad32973a91010bbb3902084ac66dc00ce2aa7",
+    "videoConnected": false,
+    "audioConnected": false
+  },
+  "selection": {
+    "sku": "1016",
+    "color": "奶绿",
+    "brand": "秒提"
+  },
+  "actualOutput": {
+    "projectId": "9959740a7d864a1fa8391d5a856cf264",
+    "taskId": "20261124165703343617450",
+    "nodeId": "v-8mUzhHmpKT",
+    "resourceId": "res_2c313cb2de094161867d6d8b15ea34e9",
+    "idempotencyKey": "aigc-1124-10-1016-fast-couple-brand-fix-wan3-v002"
+  },
+  "review": {
+    "action": "双人开场、丈夫点屏、妻子闭眼反问、丈夫举屏、妻子睁眼接手机依次出现，最后由妻子持机。",
+    "product": "手机特写与丈夫举屏镜头为单个奶绿商品卡，有宽腰头、斜向拼接和高开叉轮廓；商品留在屏幕中。",
+    "text": "开场画面下方约0.3–1.7秒可见乱码字幕；前半若干镜头左上有“AI生成”标识。",
+    "audio": "本地机器转写识别到“秒提”、五条、拍一发五和末句，未识别出旧品牌和旧价格；未作人工听辨。",
+    "humanListening": false,
+    "visualScope": "全片29帧，含首尾及自动转场候选"
+  },
+  "media": {
+    "path": "制作任务/056_1124_10_1016_品牌修正版/生成视频/1016_奶绿_夫妻快节奏_品牌修正_v002.mp4",
+    "sha256": "b14bb7c24b1a9b483fadeebe4bdd01427e32b6eefc1929216916aeb389caa1e8",
+    "seconds": 7.0,
+    "width": 480,
+    "height": 854,
+    "audioCodecs": [
+      "aac"
+    ],
+    "framesDecoded": 210
+  }
+}

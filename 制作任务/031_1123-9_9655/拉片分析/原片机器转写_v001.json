@@ -1,0 +1,202 @@
+{
+  "method": "GrowASR v2 CTC, local CPU, approximate timestamps, machine evidence only",
+  "text": "宝我内裤快穿完了你给我买送安睡裤那款呗送啥就是拍一单内裤就送四包安睡裤啊还有这好事我现在就去拍两单",
+  "tokens": [
+    {
+      "approx_s": 0.44,
+      "text": "宝"
+    },
+    {
+      "approx_s": 0.96,
+      "text": "我"
+    },
+    {
+      "approx_s": 1.08,
+      "text": "内"
+    },
+    {
+      "approx_s": 1.2,
+      "text": "裤"
+    },
+    {
+      "approx_s": 1.36,
+      "text": "快"
+    },
+    {
+      "approx_s": 1.52,
+      "text": "穿"
+    },
+    {
+      "approx_s": 1.68,
+      "text": "完"
+    },
+    {
+      "approx_s": 1.84,
+      "text": "了"
+    },
+    {
+      "approx_s": 2.12,
+      "text": "你"
+    },
+    {
+      "approx_s": 2.24,
+      "text": "给"
+    },
+    {
+      "approx_s": 2.32,
+      "text": "我"
+    },
+    {
+      "approx_s": 2.44,
+      "text": "买"
+    },
+    {
+      "approx_s": 2.6,
+      "text": "送"
+    },
+    {
+      "approx_s": 2.72,
+      "text": "安"
+    },
+    {
+      "approx_s": 2.84,
+      "text": "睡"
+    },
+    {
+      "approx_s": 3.0,
+      "text": "裤"
+    },
+    {
+      "approx_s": 3.12,
+      "text": "那"
+    },
+    {
+      "approx_s": 3.28,
+      "text": "款"
+    },
+    {
+      "approx_s": 3.44,
+      "text": "呗"
+    },
+    {
+      "approx_s": 4.04,
+      "text": "送"
+    },
+    {
+      "approx_s": 4.2,
+      "text": "啥"
+    },
+    {
+      "approx_s": 4.96,
+      "text": "就"
+    },
+    {
+      "approx_s": 5.12,
+      "text": "是"
+    },
+    {
+      "approx_s": 5.24,
+      "text": "拍"
+    },
+    {
+      "approx_s": 5.4,
+      "text": "一"
+    },
+    {
+      "approx_s": 5.52,
+      "text": "单"
+    },
+    {
+      "approx_s": 5.64,
+      "text": "内"
+    },
+    {
+      "approx_s": 5.8,
+      "text": "裤"
+    },
+    {
+      "approx_s": 6.04,
+      "text": "就"
+    },
+    {
+      "approx_s": 6.16,
+      "text": "送"
+    },
+    {
+      "approx_s": 6.32,
+      "text": "四"
+    },
+    {
+      "approx_s": 6.48,
+      "text": "包"
+    },
+    {
+      "approx_s": 6.6,
+      "text": "安"
+    },
+    {
+      "approx_s": 6.72,
+      "text": "睡"
+    },
+    {
+      "approx_s": 6.88,
+      "text": "裤"
+    },
+    {
+      "approx_s": 7.04,
+      "text": "啊"
+    },
+    {
+      "approx_s": 8.04,
+      "text": "还"
+    },
+    {
+      "approx_s": 8.16,
+      "text": "有"
+    },
+    {
+      "approx_s": 8.28,
+      "text": "这"
+    },
+    {
+      "approx_s": 8.48,
+      "text": "好"
+    },
+    {
+      "approx_s": 8.6,
+      "text": "事"
+    },
+    {
+      "approx_s": 9.0,
+      "text": "我"
+    },
+    {
+      "approx_s": 9.16,
+      "text": "现"
+    },
+    {
+      "approx_s": 9.24,
+      "text": "在"
+    },
+    {
+      "approx_s": 9.36,
+      "text": "就"
+    },
+    {
+      "approx_s": 9.48,
+      "text": "去"
+    },
+    {
+      "approx_s": 9.56,
+      "text": "拍"
+    },
+    {
+      "approx_s": 9.72,
+      "text": "两"
+    },
+    {
+      "approx_s": 9.84,
+      "text": "单"
+    }
+  ]
+}

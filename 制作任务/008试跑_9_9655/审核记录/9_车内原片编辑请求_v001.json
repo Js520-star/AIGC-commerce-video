@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-19",
+  "projectId": "f415305b85174621984cefca191f663c",
+  "nodeType": "image",
+  "model": "doubao-seedream-5-5",
+  "name": "008_9_原片10.5秒编辑_车内双人_v001",
+  "prompt": "对原片10.5秒车内截图={{Node i-WAGDn5IRpK}}作图像编辑。它是唯一的机位、镜头、构图、人物坐姿和车内空间底图，不能参照后重新设计。\n角色连续性参考：阳台图裁出的成年女主={{Node i-Vauz2gsM8b}}只锁同一面容、深棕长发、珍珠发夹、米白交叠长袖上衣与米白长纱裙；车窗图裁出的男主={{Node i-2AG9MtOQLq}}只锁同一位成年男性面容、短黑碎发、海军蓝外套和黑内搭。两张裁片的姿势、手持手机或车窗不能复制到本图，当前姿势服从原片车内底图。\n保持底图9:16竖幅、从副驾驶侧车门外向内看的机位、深色车顶和门框遮挡、前景座椅、中央扶手与中控台的大小位置。女主仍坐在画面左前景副驾驶，身躯前向、头转向右侧男主，左前臂和手仍在底图相同的位置；保持裙子包裹腿部，不改变双腿和坐姿，不为了显示全身而拉远。将原浅绿外套和浅色裤替换成同一女主米白长袖交叠短上衣与长纱裙，长发和珍珠发夹方向与参考连续；保持原头部倾斜、看向男主的视线和疑惑讲话表情。\n男主保持画面右侧驾驶位、同样上身坐姿与朝女主看来的头部方向，保留底图手臂和手的位置及中控/方向盘关系。将原高耸发型、原脸和黄色外套替换成参考的同一短黑碎发成年男主、海军蓝外套、黑内搭，表情自然热情，五官不换成另一人。不能把男女座位、人物比例和前后关系互换。\n车辆仍为前两个镜头同一辆银灰棱角飞车，深色车内结构保持底图；只更换窗外可见建筑外立面色调，仍是同样高层高度及楼体空间关系，不改成公路、车库或地面停车场。保留从室外亮光到车内阴影的自然曝光变化，不做夸张特效。\n本帧没有商品或包装，也不需要手机，不复制女性裁片手里手机进来，不给任何人额外加东西。删掉原字幕、源服装CAMEL标识、角标和水印，补回自然画面；不加新字、不加价格、品牌浮字或播放器。自然皮肤、发丝与布料，手部和座椅接触真实，不出现畸形手或穿模。",
+  "left": [
+    "i-WAGDn5IRpK",
+    "i-Vauz2gsM8b",
+    "i-2AG9MtOQLq"
+  ],
+  "params": {
+    "ratio": "9:16",
+    "count": 1
+  },
+  "run": true,
+  "idempotencyKey": "commerce-008-9-9655-keyframe-interior-v001",
+  "x": 800,
+  "y": 500,
+  "referenceReceipts": [
+    {
+      "projectId": "f415305b85174621984cefca191f663c",
+      "status": "completed",
+      "idempotencyKey": "commerce-008-9-9655-upload-womananchor-v001",
+      "resourceId": "res_48f72adf4c8a45e290da08f0ec7f8789",
+      "nodeId": "i-Vauz2gsM8b",
+      "task_id": "cop_fb47b4a5db5a06130364cc3147b18a2d",
+      "resource": {
+        "resource_id": "res_48f72adf4c8a45e290da08f0ec7f8789",
+        "remote_registered": true,
+        "review": {
+          "state": "passed"
+        }
+      },
+      "replayed": false,
+      "recovery": {
+        "action": "none",
+        "tool": "upload_media",
+        "projectId": "f415305b85174621984cefca191f663c",
+        "idempotencyKey": "commerce-008-9-9655-upload-womananchor-v001",
+        "preserveOriginalArguments": true
+      },
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering.",
+      "errorCode": null
+    },
+    {
+      "projectId": "f415305b85174621984cefca191f663c",
+      "status": "completed",
+      "idempotencyKey": "commerce-008-9-9655-upload-mananchor-v001",
+      "resourceId": "res_93f16a832b8a46dea51415cd436bfcff",
+      "nodeId": "i-2AG9MtOQLq",
+      "task_id": "cop_18f4f82eeb68ece3acab5d9cf379f077",
+      "resource": {
+        "resource_id": "res_93f16a832b8a46dea51415cd436bfcff",
+        "remote_registered": true,
+        "review": {
+          "state": "passed"
+        }
+      },
+      "replayed": false,
+      "recovery": {
+        "action": "none",
+        "tool": "upload_media",
+        "projectId": "f415305b85174621984cefca191f663c",
+        "idempotencyKey": "commerce-008-9-9655-upload-mananchor-v001",
+        "preserveOriginalArguments": true
+      },
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering.",
+      "errorCode": null
+    }
+  ],
+  "sourceVideoUploaded": false
+}

@@ -1,0 +1,265 @@
+{
+  "manifest_version": "commerce-v001",
+  "source": {
+    "path": "制作任务/033_1123_10_1016局部换款/拉片分析/10_原片.mp4",
+    "bytes": 3291640,
+    "sha256": "64a2c05e3490c355be8828d82760d3a8dd7247c0740703b8305d5a1b75ed4626",
+    "duration_seconds": 3.066667,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1922,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "Main",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 1080,
+      "height": 1922,
+      "coded_width": 1080,
+      "coded_height": 1922,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 1,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "540:961",
+      "pix_fmt": "yuv420p",
+      "level": 42,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "time_base": "1/30",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 92,
+      "duration": "3.066667",
+      "bit_rate": "8374833",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "92",
+      "extradata_size": 56,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "creation_time": "2026-11-23T09:10:06.000000Z",
+        "modification_time": "2026-11-23T09:10:07.000000Z",
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "sample_fmt": "fltp",
+      "sample_rate": "44100",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 0,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/44100",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 136181,
+      "duration": "3.088005",
+      "bit_rate": "194341",
+      "nb_frames": "134",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0
+      },
+      "tags": {
+        "creation_time": "2026-11-23T09:10:06.000000Z",
+        "modification_time": "2026-11-23T09:10:07.000000Z",
+        "language": "und",
+        "handler_name": "SoundHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    }
+  ],
+  "container_duration_seconds": 3.088005,
+  "full_decode": {
+    "status": "passed",
+    "video_frames": 92,
+    "audio_streams": 1
+  },
+  "sampling": {
+    "interval_seconds": 0.23,
+    "scene_threshold": 0.3,
+    "scene_candidates_seconds": [],
+    "dense_windows_seconds": [],
+    "dense_interval_seconds": 0.25
+  },
+  "frames": [
+    {
+      "index": 0,
+      "timestamp": 0.0,
+      "elapsed_seconds": 0.0,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000000_000.000000s.jpg",
+      "sha256": "93510996a2866371ebd77205ec7a038772b34100daa56eaf5b6f0c71f8833ccc"
+    },
+    {
+      "index": 7,
+      "timestamp": 0.233333,
+      "elapsed_seconds": 0.233333,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000007_000.233333s.jpg",
+      "sha256": "ca545b65532dac0e3c550fa8b7ef5d4ddf630af8da85ad80f54c828cc0fc4f00"
+    },
+    {
+      "index": 14,
+      "timestamp": 0.466667,
+      "elapsed_seconds": 0.466667,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000014_000.466667s.jpg",
+      "sha256": "7ca65ab228e378fbc9741a9056f2988ce0af3e0ef9982b004d72907c3807a736"
+    },
+    {
+      "index": 21,
+      "timestamp": 0.7,
+      "elapsed_seconds": 0.7,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000021_000.700000s.jpg",
+      "sha256": "9caa53d6d23fb78419978af702b65f521cee70ab7f5cbc3f370e0115c9dd4f51"
+    },
+    {
+      "index": 28,
+      "timestamp": 0.933333,
+      "elapsed_seconds": 0.933333,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000028_000.933333s.jpg",
+      "sha256": "844cec1caf177763364c856c94df111df7cc46a4473357f1a8402b031eeb3844"
+    },
+    {
+      "index": 35,
+      "timestamp": 1.166667,
+      "elapsed_seconds": 1.166667,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000035_001.166667s.jpg",
+      "sha256": "b847475e8365975d567fce3450317921fabc38abd8cdf08c5abc8f2419ea8105"
+    },
+    {
+      "index": 41,
+      "timestamp": 1.366667,
+      "elapsed_seconds": 1.366667,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000041_001.366667s.jpg",
+      "sha256": "9a00d22d026d07f1cb957866953c7b4a5dc17c4e4dafc60fb9baa3b3a27bafc9"
+    },
+    {
+      "index": 48,
+      "timestamp": 1.6,
+      "elapsed_seconds": 1.6,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000048_001.600000s.jpg",
+      "sha256": "8f9d41bb6e520a583a20dbb2075b6d235534be87ded71da03cd45e8a926bbb33"
+    },
+    {
+      "index": 55,
+      "timestamp": 1.833333,
+      "elapsed_seconds": 1.833333,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000055_001.833333s.jpg",
+      "sha256": "2b310adaaddf1d315336d0e2f7181728ff0a9abf372a07bb2cc1abacf0ddbc9f"
+    },
+    {
+      "index": 62,
+      "timestamp": 2.066667,
+      "elapsed_seconds": 2.066667,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000062_002.066667s.jpg",
+      "sha256": "931d5f73fcf41b6ab80e96941efdaa2377e56f3dcd2ccab74e08fff0186aa1be"
+    },
+    {
+      "index": 69,
+      "timestamp": 2.3,
+      "elapsed_seconds": 2.3,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000069_002.300000s.jpg",
+      "sha256": "917f92ac3e29ea9547969af94cb9b5623b035cadc40922267b5d9c1ef9af5a2f"
+    },
+    {
+      "index": 76,
+      "timestamp": 2.533333,
+      "elapsed_seconds": 2.533333,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000076_002.533333s.jpg",
+      "sha256": "f6604c81b6bcb08968307cbe3e642c5342cb7102a902df7247ccb185ef83c673"
+    },
+    {
+      "index": 83,
+      "timestamp": 2.766667,
+      "elapsed_seconds": 2.766667,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000083_002.766667s.jpg",
+      "sha256": "d0cc8e995b82f51230b9313f6bc2c3ca28ce99f8b7cd03970a960ef614ecddd1"
+    },
+    {
+      "index": 90,
+      "timestamp": 3.0,
+      "elapsed_seconds": 3.0,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000090_003.000000s.jpg",
+      "sha256": "e842ba33303820f85716ec779e345528cdd9fb73da9059361390ab83b30bdc56"
+    },
+    {
+      "index": 91,
+      "timestamp": 3.033333,
+      "elapsed_seconds": 3.033333,
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/frames/frame_000091_003.033333s.jpg",
+      "sha256": "b25cd8c1c3060cc553900a981cdfa880e40c11d6b7553910a4bd26547b009094"
+    }
+  ],
+  "contact_sheets": [
+    "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/contact_01.jpg",
+    "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/contact_02.jpg"
+  ],
+  "visual_review": "recorded separately after viewing"
+}

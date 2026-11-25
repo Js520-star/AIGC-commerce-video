@@ -1,0 +1,43 @@
+{
+  "index": 4,
+  "nodeId": "v-P7S8tQQKtT",
+  "filename": "2662_豆沙紫_夫妻重制_v001.mp4",
+  "path": "制作任务/062_1124_夫妻_2662从零重做/生成视频/2662_豆沙紫_夫妻重制_v001.mp4",
+  "folder": "制作任务/062_1124_夫妻_2662从零重做",
+  "taskId": "20261124172703466947450",
+  "resourceId": "res_2beab40592e04c15bebab1a034541c6c",
+  "sizeBytes": 3254127,
+  "sourceIdentity": "sha256-bc6fbb97c66309c3407c9d203246611d619eb774d7c160588323c3252b438230",
+  "request": "aigc-1124-redo-062-wan3-v1",
+  "refs": [
+    "i-Lxe7y6YohG",
+    "i-bmp0AfGJ75",
+    "i-UxCCNl4Bqw"
+  ],
+  "visual": "约1.33秒切手机，豆沙紫蕾丝正面可辨。约6.47秒妻子持机、丈夫退手。",
+  "audio": "机器识别活动与末句完整，品牌识别「草本出色」，实际读音待听辨。",
+  "source": {
+    "path": "制作任务/062_1124_夫妻_2662从零重做/生成视频/2662_豆沙紫_夫妻重制_v001.mp4",
+    "bytes": 3254127,
+    "sha256": "aa2085da8fb6498692dcfe0bb4a9e5e589aaef4add95bd20a69bdd3be3397df3",
+    "duration_seconds": 7.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "decode": {
+    "status": "passed",
+    "video_frames": 210,
+    "audio_streams": 1
+  },
+  "visualSamples": 34,
+  "subtitleReview": "抽帧未见外挂对白字幕",
+  "brandPronunciation": "待用户听辨",
+  "humanListening": false,
+  "deliveryStatus": "用户要求先交付原生成版自行查看"
+}

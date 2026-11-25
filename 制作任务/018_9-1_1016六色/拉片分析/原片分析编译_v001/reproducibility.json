@@ -1,0 +1,58 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "8a1b35a513062c9420c1524431e1ee60b213edf64689ab955130f03181201bd9",
+  "spec_sha256": "f7efac287d1e65bc37811a62a7633a3923ef6cd8578a40c57788bda74286cb51",
+  "prompt_zh_bundle_sha256": "07b02754e62d30e4cce3faef3325c01d37e642a5bacadf76f2356bf33a759c07",
+  "prompt_en_bundle_sha256": "67cd8da755dec77d15b5190f81dac12a17678eafdb85dde6d944dc8bc0642aa3",
+  "prompt_zh_positive_sha256": "8ad9e12205e1c00e0bfb550f0467b247860aff370979aac316e3606fda331ecd",
+  "prompt_zh_negative_sha256": "bc827ab7032c8196a1ce8f695522393c9d27f2cea99ec77646e6eeb69b288747",
+  "prompt_en_positive_sha256": "9ed6ac44918446f18a25d548cc706a41f04ca18161b938f27368f2398e046918",
+  "prompt_en_negative_sha256": "cd249429a684c8ef4ddeb0326cac2d250eca3f079892217194913f7ac06b14aa",
+  "prompt_zh_sha256": "8ad9e12205e1c00e0bfb550f0467b247860aff370979aac316e3606fda331ecd",
+  "prompt_native_sha256": "2451b99b57c14bd1e32cb88551bd8a20ae9770b91f5835190fc3583236ebe295",
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "04e5b883a5110219cbbb5802ee787c402a8e44b6ae176918808e43d6d9ac54a2"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 0.866667,
+      "sha256": "07f6aadfd7dff8ad7b537be91c5ea2a091270c11274c55c97000a8f700c59826"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S02",
+      "timestamp": 0.9,
+      "sha256": "2b1d23997cad06ba5e6d0141e69a41b23377a2f60ee4b0cc8f7046bd4d7bd6fa"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S02",
+      "timestamp": 1.566667,
+      "sha256": "ef315a192daefc8f7bb4e2f238961babe12a97c6bab6b5022e703a3903ec0026"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S03",
+      "timestamp": 1.6,
+      "sha256": "a4b65d4eaca6d1832eeddd0a2759c1de5b1541513246c0cb13861e09e38b5e71"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S03",
+      "timestamp": 2.2,
+      "sha256": "7c186771480032d2737a6f053aa24eb8222dc054183517c27a5b6fb2af7fbec6"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "具体拍摄设备、焦段及灯位无原片证据。",
+    "本地机器转写与画面字幕一致。音乐、发音与精确节拍未人工听辨。",
+    "颜色档案最深色实物近炭黑，商品介绍用深灰。"
+  ]
+}

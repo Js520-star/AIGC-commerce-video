@@ -1,0 +1,150 @@
+{
+  "method": "GrowASR v2 CTC, local CPU, approximate timestamps, machine evidence only",
+  "text": "老公你现在赶紧打开抖音自由中国家卖的特好的山羊绒内裤挂成三十九块九八条了",
+  "tokens": [
+    {
+      "approx_s": 0.08,
+      "text": "老"
+    },
+    {
+      "approx_s": 0.24,
+      "text": "公"
+    },
+    {
+      "approx_s": 0.6,
+      "text": "你"
+    },
+    {
+      "approx_s": 0.72,
+      "text": "现"
+    },
+    {
+      "approx_s": 0.84,
+      "text": "在"
+    },
+    {
+      "approx_s": 0.96,
+      "text": "赶"
+    },
+    {
+      "approx_s": 1.08,
+      "text": "紧"
+    },
+    {
+      "approx_s": 1.16,
+      "text": "打"
+    },
+    {
+      "approx_s": 1.28,
+      "text": "开"
+    },
+    {
+      "approx_s": 1.36,
+      "text": "抖"
+    },
+    {
+      "approx_s": 1.48,
+      "text": "音"
+    },
+    {
+      "approx_s": 1.76,
+      "text": "自"
+    },
+    {
+      "approx_s": 1.88,
+      "text": "由"
+    },
+    {
+      "approx_s": 2.0,
+      "text": "中"
+    },
+    {
+      "approx_s": 2.12,
+      "text": "国"
+    },
+    {
+      "approx_s": 2.24,
+      "text": "家"
+    },
+    {
+      "approx_s": 2.36,
+      "text": "卖"
+    },
+    {
+      "approx_s": 2.48,
+      "text": "的"
+    },
+    {
+      "approx_s": 2.6,
+      "text": "特"
+    },
+    {
+      "approx_s": 2.76,
+      "text": "好"
+    },
+    {
+      "approx_s": 2.88,
+      "text": "的"
+    },
+    {
+      "approx_s": 2.96,
+      "text": "山"
+    },
+    {
+      "approx_s": 3.08,
+      "text": "羊"
+    },
+    {
+      "approx_s": 3.2,
+      "text": "绒"
+    },
+    {
+      "approx_s": 3.32,
+      "text": "内"
+    },
+    {
+      "approx_s": 3.44,
+      "text": "裤"
+    },
+    {
+      "approx_s": 3.64,
+      "text": "挂"
+    },
+    {
+      "approx_s": 3.8,
+      "text": "成"
+    },
+    {
+      "approx_s": 3.92,
+      "text": "三"
+    },
+    {
+      "approx_s": 4.0,
+      "text": "十"
+    },
+    {
+      "approx_s": 4.12,
+      "text": "九"
+    },
+    {
+      "approx_s": 4.2,
+      "text": "块"
+    },
+    {
+      "approx_s": 4.32,
+      "text": "九"
+    },
+    {
+      "approx_s": 4.4,
+      "text": "八"
+    },
+    {
+      "approx_s": 4.52,
+      "text": "条"
+    },
+    {
+      "approx_s": 4.68,
+      "text": "了"
+    }
+  ]
+}

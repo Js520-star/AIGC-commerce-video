@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-19",
+  "status": "用户整体通过；保留具体检查限制",
+  "file": "制作任务/007试跑_8_9655/生成视频/8_9655_原片截图替换_Wan3_16秒_v002.mp4",
+  "bytes": 7664434,
+  "sha256": "d8b05e7d46717002aca27c8dec42d3037222bdcd40e688319723706b09149410",
+  "technical": {
+    "fullDecode": {
+      "status": "passed",
+      "video_frames": 480,
+      "audio_streams": 1
+    },
+    "videoSeconds": 16.0,
+    "containerSeconds": 16.020998,
+    "dimensions": [
+      480,
+      854
+    ],
+    "fps": 30.0,
+    "audio": "AAC；本地文件解码有效非静音，约-14.33dBFS RMS"
+  },
+  "visual": {
+    "extractedFrames": 73,
+    "actuallyViewedFrames": 73,
+    "actuallyViewedSheets": [
+      "制作任务/007试跑_8_9655/审核记录/8_成片抽帧_v002/contact_01.jpg",
+      "制作任务/007试跑_8_9655/审核记录/8_成片抽帧_v002/contact_02.jpg",
+      "制作任务/007试跑_8_9655/审核记录/8_成片抽帧_v002/contact_03.jpg",
+      "制作任务/007试跑_8_9655/审核记录/8_成片抽帧_v002/contact_04.jpg",
+      "制作任务/007试跑_8_9655/审核记录/8_成片抽帧_v002/contact_05.jpg",
+      "制作任务/007试跑_8_9655/审核记录/8_成片抽帧_v002/contact_06.jpg",
+      "制作任务/007试跑_8_9655/审核记录/8_成片抽帧_v002/contact_07.jpg",
+      "制作任务/007试跑_8_9655/审核记录/8_成片抽帧_v002/contact_08.jpg"
+    ],
+    "coverage": [
+      0,
+      15.966667
+    ],
+    "denseWindows": [
+      [
+        3.2,
+        8.4
+      ],
+      [
+        12.4,
+        15.8
+      ]
+    ],
+    "sourceFrameMethod": "使用原片0、0.8、5.4秒截图编辑后的三张关键帧；视频引用这三张与真实包装图，没有引用旧重新设计的双人开场图",
+    "observations": [
+      "开场婆婆靠柜、儿媳门口、开门掉白袋、婆婆扶头与儿媳捡袋的主要顺序保留",
+      "实际查看范围内未见额外字幕、营销浮字、原红色角标或明显水印；包装原有印刷保留",
+      "约9.27—13.8秒包装近景持续较久，未按原片节奏及时切回婆婆讲福利；约13.93秒切回双人，后半段切镜节奏与原计划有偏差",
+      "约14.6—15.2秒儿媳把同一白袋放到床沿，约15.4秒手持手机，随后点按；采样可见放袋在前拿手机在后，但不把全部480帧称为逐帧人工审查"
+    ],
+    "acceptedIssue": "用户认为后半镜头切换稍有瑕疵但没问题，接受本条，不触发重生"
+  },
+  "dialogue": {
+    "engine": "本地GrowASR ONNX / NumPy近似特征 / greedy CTC",
+    "expectedHan": 84,
+    "rawRecognizedHan": 77,
+    "rawRecognizedText": "妈你在干嘛呢没事没事儿媳妇你别看哎呀你疯了买这么多草本出色暖暖内裤现在草本出色直播间以前三位数现在两位数拍一发五价格特别划算这么划算那我赶紧再给你多囤一点",
+    "qualifiedNormalization": {
+      "草本出色": "草本初色"
+    },
+    "differencesAfterListedNormalization": [
+      {
+        "type": "delete",
+        "expected": "跟你说了不要看",
+        "recognized": ""
+      }
+    ],
+    "lastRecognizedTokenSeconds": 15.76,
+    "assessment": "机器未识别“跟你说了不要看”7字，保留疑点；不能据此确定实际漏说，也不能拿定稿补写并声称识别正确。未进行独立人工听辨，不能声明全部对白逐字验收通过。末句机器识别到囤一点。"
+  },
+  "userReview": {
+    "status": "用户通过",
+    "message": "我感觉还可以 就是后半部分的镜头切换稍微有一点瑕疵 但是没问题",
+    "scope": "本条整体可接受；不把主观通过写成机器疑点已独立核实。"
+  },
+  "generation": {
+    "projectId": "2ac39ae8305b4c89b75fd030df6f067b",
+    "nodeId": "v-0PCSTmAoyy",
+    "taskId": "20261119144903120587450",
+    "resourceId": "res_69d0bfbabcc843269b893fca7b3a25c9",
+    "idempotencyKey": "commerce-007-8-9655-wan3-16s-v002",
+    "model": "wanx3.0",
+    "count": 1,
+    "imageReferences": 4,
+    "videoReferences": 0,
+    "audioReferences": 0
+  },
+  "nextTime": [
+    "生成前按原片核对后半各镜头时长，避免包装插镜占满婆婆对白段",
+    "切点核对人物左右、视线、相机轴线、持物的手和包袋朝向；不给每个过渡新增关键帧",
+    "对白完整与口型另验，原始机器缺口保留；不自动增加付费试错"
+  ],
+  "action": "本条按用户通过归档，不继续重生。"
+}

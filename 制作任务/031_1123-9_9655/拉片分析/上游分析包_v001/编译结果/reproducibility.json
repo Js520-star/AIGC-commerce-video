@@ -1,0 +1,123 @@
+{
+  "manifest_version": "1.0",
+  "source_sha256": "410f0d0e493e7482c88074316b017fa675f2754228e5834c5ca6c34f8b21847f",
+  "spec_sha256": "89b55598e7f0d1cf020742ab620a106cd7e92c02733aef3c576b2797ddcf0004",
+  "prompt_zh_bundle_sha256": "f3cad9f6b3b370b23e2b299a202e2560df3bad733eb9112d674bb0cad9be1379",
+  "prompt_en_bundle_sha256": "c9657384bfd21941148bbff7ebf9439fb21c8a427440521b9cd8899ad82261e0",
+  "prompt_zh_positive_sha256": "ae12d5332db9a8bf02ff6b22e58fdf16f30fa0d48cccb3a6b429462ae2f74e24",
+  "prompt_zh_negative_sha256": "12cb1b9f7b3e29c8bebeec39e01e82512beaa8fb9a751a70cecce5265d08a521",
+  "prompt_en_positive_sha256": "105f3772870737310867ac3797850b5c942f7d153789a6d5063556aa46a85eef",
+  "prompt_en_negative_sha256": "c2c69b6ef07eebee0798e1945d23c1e2cc6658e9197b5d3cbc262f21ab797025",
+  "prompt_zh_sha256": "ae12d5332db9a8bf02ff6b22e58fdf16f30fa0d48cccb3a6b429462ae2f74e24",
+  "prompt_native_sha256": "30e427d9bae9cb99a368509de11b8deca3e9f56a391b1ac05219cf7a0c4524d3",
+  "visual_evidence": [
+    {
+      "id": "E11",
+      "shot_id": "S01",
+      "timestamp": 0.0,
+      "sha256": "d7ed971b85f2a3ba4067edfbba7e62b1d78edb0155a97e5374ef5e1c5c4ce95f"
+    },
+    {
+      "id": "E12",
+      "shot_id": "S01",
+      "timestamp": 0.5,
+      "sha256": "2abca293345321d8317d324e0cbfcf6a99218f61146a6f08132071f207a52bac"
+    },
+    {
+      "id": "E13",
+      "shot_id": "S01",
+      "timestamp": 2.5,
+      "sha256": "2a09b7ca85e89d3829c0b48713297c18475f0b0d53e0205bb38c5f0d8a41357a"
+    },
+    {
+      "id": "E14",
+      "shot_id": "S01",
+      "timestamp": 3.5,
+      "sha256": "ed5ad928a173271cb4f4c8584ffeddc82cd267d5f1e98b940e2dbee2c30cc1d7"
+    },
+    {
+      "id": "E21",
+      "shot_id": "S02",
+      "timestamp": 3.733333,
+      "sha256": "fa0f3d6b4c9cb26af2f5b229f0d418e1c409e5bf507c3bb66f96ae46c2ea49cf"
+    },
+    {
+      "id": "E22",
+      "shot_id": "S02",
+      "timestamp": 4.0,
+      "sha256": "78fb126a100d31415da52499049fed9181f5a123303855a5fb8b3a0af1228f00"
+    },
+    {
+      "id": "E23",
+      "shot_id": "S02",
+      "timestamp": 4.5,
+      "sha256": "e036dc8e0cda4ec9c4ca294d3de133c9817fdc26adefea8410258f134a60fbe5"
+    },
+    {
+      "id": "E31",
+      "shot_id": "S03",
+      "timestamp": 4.633333,
+      "sha256": "0cea758baed3138d13e8515b7e7c2887836b3e38d5f1cacca03a639001efc010"
+    },
+    {
+      "id": "E32",
+      "shot_id": "S03",
+      "timestamp": 5.0,
+      "sha256": "26937caf464a90e42704b31a128fa592cdf9e9bdefebd60e5fcff0d57d12fd23"
+    },
+    {
+      "id": "E33",
+      "shot_id": "S03",
+      "timestamp": 5.5,
+      "sha256": "5e178c593a2c42ecfcd2fb64716b4c7f94f50b4a8c270f4f5aa49364e1d3c591"
+    },
+    {
+      "id": "E34",
+      "shot_id": "S03",
+      "timestamp": 7.0,
+      "sha256": "e7a886bd9bf7d4919172067c1c32610eac7adb57943fbf9c063387ff9d210e7b"
+    },
+    {
+      "id": "E41",
+      "shot_id": "S04",
+      "timestamp": 7.333333,
+      "sha256": "fbd104054eee686f063b1ddb536fa71f4aeb17bff350df58fad1cc30f7e07e99"
+    },
+    {
+      "id": "E42",
+      "shot_id": "S04",
+      "timestamp": 7.5,
+      "sha256": "c0f7b8b9eebdd2eefaff63548338020762678e1b77205191cdee5a50f316c5ba"
+    },
+    {
+      "id": "E43",
+      "shot_id": "S04",
+      "timestamp": 8.0,
+      "sha256": "a051598123fd1758f5b897bd7f2adfeeba3d7a248c2e09eaf562215b78e7e949"
+    },
+    {
+      "id": "E44",
+      "shot_id": "S04",
+      "timestamp": 8.5,
+      "sha256": "b365698b17870e28f25b35076e24bf982b181ba2b6bc823a6520c49b0f1fa0cb"
+    },
+    {
+      "id": "E45",
+      "shot_id": "S04",
+      "timestamp": 9.0,
+      "sha256": "3a04a85c135b5d1dcee41182a50a28d9b9d547cc8317b699e2de819409d52f72"
+    },
+    {
+      "id": "E46",
+      "shot_id": "S04",
+      "timestamp": 10.0,
+      "sha256": "92b6b4f7bd99b51761b3a069f4116bc15e54b6c3bd27d1032879a484730d8da8"
+    }
+  ],
+  "target": "wan",
+  "profile_version": "2026-09-04",
+  "uncertainties": [
+    "原片竞品赠安睡裤，仅按已确认口径替换",
+    "杯接触与手机出现的时点由画面采样估计"
+  ]
+}

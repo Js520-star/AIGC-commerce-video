@@ -1,0 +1,13 @@
+{
+  "window": "视频制作1",
+  "filesRead": [
+    "AGENTS.md",
+    "项目接续入口_v003.md",
+    "公共规则/直接投视频接单_v001.md",
+    "公共规则/多聊天协作_v003.md"
+  ],
+  "canHandleAllThreeProducts": true,
+  "endToEnd": true,
+  "uploadsPerformed": false,
+  "generationPerformed": false
+}

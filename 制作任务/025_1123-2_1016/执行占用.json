@@ -1,0 +1,12 @@
+{
+  "owner": "视频制作2",
+  "claimedAt": "2026-11-23T09:29:37.757323+08:00",
+  "status": "complete",
+  "scope": "1123 2.mp4 加配套文稿，单色一条",
+  "product": "1016",
+  "sourceSha256": "88f9ceec201fe012bfd6d9d882196811f5a85c108c72c695ea934da4ce4edf29",
+  "sourceDirectory": "制作任务/024_1123-2_9655",
+  "authorization": "用户发本片及文稿并指定9655和1016各用一个颜色",
+  "checkpoint": "已交付，待用户观看",
+  "completedAt": "2026-11-23T09:55:24.1574206+08:00"
+}

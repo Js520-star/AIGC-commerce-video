@@ -1,0 +1,121 @@
+{
+  "request": {
+    "projectId": "2fa39a668c824e3688e058dbc4273d21",
+    "model": "wanx3.0",
+    "name": "11.24 大大 1016 奶绿｜电话坐下取货",
+    "intent": "reference",
+    "prompt": "6秒，9:16，暖色卧室真人电商短片，一镜连贯从站姿中景到坐姿近景。同一个成年女性用 {{Node i-L765q36w0S}} 的完整人物和全套穿搭，长棕直发、米色细肩带短上衣、低腰深色牛仔短裤，短上衣与牛仔裤中间露出一条独立奶绿棉织腰边。前景手臂、袋和手持物都避开她的腰。裸品颜色、腰头、斜拼缝、高开叉腿口和细包边按奶绿实物 {{Node i-PcDBl48K0R}} 及正面穿着参考 {{Node i-hgVTEjIkTN}}。白椅左侧全片只放一只 {{Node i-EcsYKf9r3Q}} 的1016半透白MU软袋，袋口已开，保留实际袋面印刷。手机从开头到收尾一直是同一部，贴在画面右侧耳边，取货手始终用画面左侧的手。\n0–1.4秒按 {{Node i-TRhKGeWXVZ}} 开场。她边通话边向白椅走一步，身体自然下沉坐好，取货手此时是空的。\n1.4–2.7秒接 {{Node i-vVXFHho8lF}} 的坐姿与够袋手位。空手探入椅左侧的白袋口，用拇指和食指捏住同一件奶绿内裤的腰头上缘，向上提，清楚拍到商品从袋口出来并整件离袋，空袋留在椅上。\n2.7–6秒按 {{Node i-MOU8EZZrko}} 展示。单手举同一件到肩外，稍倾身并将整件送近镜头，正面朝镜头，腰头及双侧腿口入画，不遮住脸或身上腰边。手机继续贴耳，语气急切、兴奋，末尾自然稳住。全片连贯说一遍：“老公，你现在赶紧打开抖音！这款内裤以前三位数，现在两位数，拍一发五！”\n口播稍快，句间少停顿，边说边坐和取，完整落句。无字幕、角标、原片底部说明、价格数字或额外广告字卡。无旧橙袋、额外商品、手穿透袋或改换持机手。后腰无圆形标。",
+    "referenceImageNodes": [
+      "i-TRhKGeWXVZ",
+      "i-vVXFHho8lF",
+      "i-MOU8EZZrko",
+      "i-L765q36w0S",
+      "i-PcDBl48K0R",
+      "i-hgVTEjIkTN",
+      "i-EcsYKf9r3Q"
+    ],
+    "params": {
+      "duration": 6,
+      "ratio": "9:16",
+      "resolution": "480P",
+      "enableSound": "on",
+      "extendPrompt": 0,
+      "count": 1
+    },
+    "run": true,
+    "idempotencyKey": "1124-dada-1016-wan-v001",
+    "x": 7350,
+    "y": 4500
+  },
+  "ruleRead": {
+    "readAt": "2026-11-24T11:21:23.5410050+08:00",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "path": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "path": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "path": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "path": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "path": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "path": "公共规则/活动口径_v001.md",
+        "sha256": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138"
+      },
+      {
+        "path": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "path": "公共规则/直接投视频接单_v001.md",
+        "sha256": "43c94866482f79356c1a7a05cbb65a1838fb5ca6b733e29cb169a7d7fc373ed5"
+      },
+      {
+        "path": "公共规则/多聊天协作_v003.md",
+        "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+      },
+      {
+        "path": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "path": "公共规则/公共参考/包装归属备注_v002.md",
+        "sha256": "08da8c95adf0fb54867e6044944436bfaebf9b553f9e69f334e90401ab7f303c"
+      },
+      {
+        "path": "公共规则/公共参考/人物与画质/人物参考索引_v007.md",
+        "sha256": "36aa32dcdeb5c10ff0719e91471c41d38767bdd6599cb5c69c90c77843f64416"
+      },
+      {
+        "path": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "path": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      }
+    ]
+  },
+  "keyframes": [
+    {
+      "path": "制作任务/046_1124_大大_1016/关键帧/起身走近_v001.png",
+      "node": "i-TRhKGeWXVZ",
+      "resource": "res_4dee02a8924a4873b8b228d7bda3bb1a",
+      "bytes": 4269788,
+      "sha256": "8b9a9302f0f85ff0323149bbfb6d851bbdc9c0def4d25c781150501ca781596a"
+    },
+    {
+      "path": "制作任务/046_1124_大大_1016/关键帧/坐下够袋_v001.png",
+      "node": "i-vVXFHho8lF",
+      "resource": "res_2081986fc2e749a99dc799a1c1665b38",
+      "bytes": 4426979,
+      "sha256": "9faf10e76a900f994f8b796b5bab4acdcfc38f5890f4a6cd2c0f6426a16e66bb"
+    },
+    {
+      "path": "制作任务/046_1124_大大_1016/关键帧/举货近镜_v001.png",
+      "node": "i-MOU8EZZrko",
+      "resource": "res_c9c2226d9f994bbb8c5aefb576062ced",
+      "bytes": 4722182,
+      "sha256": "0de1ea6add900a20d67cccb31519fff5969058061b108f745df008844693f216"
+    }
+  ],
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "decision": "三款中选择1016奶绿做一条。原片4.867秒，取货过程和口播完整按6秒。根据当前活动口径替换旧具体价格与竞品信息。"
+}

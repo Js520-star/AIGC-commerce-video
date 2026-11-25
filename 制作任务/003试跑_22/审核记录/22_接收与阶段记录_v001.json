@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-18",
+  "sourceOriginal": "C:/yjm/已调整的开头/11.18/22/22.mp4",
+  "sourceCopy": "制作任务/003试跑_22/原始素材/22.mp4",
+  "videoSha256": "b266555efaeaa320b752e958590fd97a617392319789a3e9d68c0d8bf1065a0d",
+  "originalAudio": {
+    "trackPresent": true,
+    "decodedToZeros": true,
+    "peakDbfs": "-inf",
+    "rmsDbfs": "-inf",
+    "samplesPerChannel": 443392,
+    "independentListening": false
+  },
+  "decode": {
+    "frames": 301,
+    "status": "passed"
+  },
+  "sampling": {
+    "v001": {
+      "extracted": 25,
+      "viewed": 25
+    },
+    "v002": {
+      "extracted": 67,
+      "viewed": 67
+    }
+  },
+  "keyframe": {
+    "file": "制作任务/003试跑_22/关键帧/22_情侣沙发开场_v001.png",
+    "engine": "built-in ImageGen",
+    "userApproved": false
+  },
+  "dialogue": {
+    "lines": 8,
+    "han": 71,
+    "source": "22.txt + visible subtitles; no original audio validation"
+  },
+  "videoGeneration": {
+    "status": "not_submitted",
+    "uploadPerformed": false,
+    "referenceVideoPlanned": false,
+    "modelPreference": "Wan 3.0",
+    "resolution": "480P",
+    "seconds": 15,
+    "ratio": "9:16",
+    "sound": true,
+    "count": 1
+  }
+}

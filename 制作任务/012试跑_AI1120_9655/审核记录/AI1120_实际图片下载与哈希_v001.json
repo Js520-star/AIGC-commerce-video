@@ -1,0 +1,23 @@
+{
+  "method": "交付准备blocked且不自动重发；回读已持久化节点的真实原图URL后用curl下载，无重新生成。",
+  "files": [
+    {
+      "file": "制作任务/012试跑_AI1120_9655/关键帧/AI1120_9655_opening_v001.png",
+      "bytes": 5792998,
+      "sha256": "770bb9bac1a6a6ee1d23353cdcd55d9cb6c32f6c221664f3fb42a2e39b067dad",
+      "imageDecode": "passed"
+    },
+    {
+      "file": "制作任务/012试跑_AI1120_9655/关键帧/AI1120_9655_display_v001.png",
+      "bytes": 5856323,
+      "sha256": "d5184b57c6eaec1dbc003f50d7c80f80928265c392f81d050229e56025cc6f93",
+      "imageDecode": "passed"
+    },
+    {
+      "file": "制作任务/012试跑_AI1120_9655/关键帧/AI1120_9655_waist_v001.png",
+      "bytes": 5956821,
+      "sha256": "d4fd4d2602c851a3234c8749d5b607fe3b3fe29d5946d6e92cd2da4514b06b34",
+      "imageDecode": "passed"
+    }
+  ]
+}

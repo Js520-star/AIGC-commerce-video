@@ -1,0 +1,33 @@
+{
+  "sku": "1016",
+  "projectId": "2ada1306930f43e685f96f8e643621d6",
+  "nodeId": "v-PG6acTBVbl",
+  "taskId": "20261120142003418987450",
+  "resourceId": "res_47ee4791a27e48c29f1f7cec16dee49c",
+  "status": "completed",
+  "model": "wanx3.0",
+  "idempotencyKey": "commerce-015-cry1120-1016-wan3-22s-v001",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 22,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  },
+  "referenceImageNodes": [
+    "i-5kmi7mDQ5v",
+    "i-Shwu4MZizp",
+    "i-JJtsb87t1X",
+    "i-PBRAWgZtqJ",
+    "i-3BBI15gBqZ"
+  ],
+  "sourceVideoUploaded": false,
+  "delivery": {
+    "status": "ready",
+    "filename": "爱哭的1120_1016_商品展示_Wan3_22秒_v001.mp4",
+    "expectedBytes": 9985847,
+    "source": "resource-permanent-original"
+  },
+  "userVideoApproval": "pending"
+}

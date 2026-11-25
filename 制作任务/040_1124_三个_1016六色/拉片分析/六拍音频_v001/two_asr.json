@@ -1,0 +1,14 @@
+{
+  "method": "GrowASR v2 CTC, local CPU, approximate timestamps, machine evidence only",
+  "text": "就样",
+  "tokens": [
+    {
+      "approx_s": 0.08,
+      "text": "就"
+    },
+    {
+      "approx_s": 0.64,
+      "text": "样"
+    }
+  ]
+}

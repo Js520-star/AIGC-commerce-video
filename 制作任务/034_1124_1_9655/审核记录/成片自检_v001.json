@@ -1,0 +1,69 @@
+{
+  "sku": "9655",
+  "color": "优雅黑",
+  "source": {
+    "file": "C:\\yjm\\已调整的开头\\11.24\\1.mp4",
+    "sha256": "729e31c9350dee28be2e40bcf9f37dadd4881ad4724d1c97e557cb098b42dd50",
+    "frames": 132,
+    "originalCutSeconds": 2.2
+  },
+  "request": "视频执行请求_v001.json",
+  "platform": {
+    "taskId": "20261124101303990927450",
+    "projectId": "2b017c3fabf54536a61092415c360743",
+    "node": "v-vupdh8FT0t",
+    "resources": [
+      "res_0f2018d987f64ab9a558f30333691f56"
+    ],
+    "usedStableRecovery": false
+  },
+  "disposition": "交付一条，待用户验收。",
+  "delivery": {
+    "delivery": "C:\\AIGC带货视频复刻\\制作任务\\034_1124_1_9655\\生成视频\\9655_优雅黑_拉腿口提腰头_v001.mp4",
+    "source": {
+      "path": "制作任务/034_1124_1_9655/生成视频/9655_优雅黑_拉腿口提腰头_v001.mp4",
+      "bytes": 451063,
+      "sha256": "47e407477b818e242f4b96a18ff66c10fd1165148bb903c7c68a59d92d994578",
+      "duration_seconds": 4,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 120,
+      "audio_streams": 1
+    },
+    "sampling": {
+      "interval_seconds": 0.2,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [],
+      "dense_windows_seconds": [],
+      "dense_interval_seconds": 0.25
+    },
+    "contact": [
+      "制作任务/034_1124_1_9655/审核记录/成片证据_v001/contact_01.jpg",
+      "制作任务/034_1124_1_9655/审核记录/成片证据_v001/contact_02.jpg",
+      "制作任务/034_1124_1_9655/审核记录/成片证据_v001/contact_03.jpg"
+    ]
+  },
+  "visual": {
+    "observed": "0–约1.5秒多次保持或轻拉腿口，约1.6秒松手回弹。约2.4秒开始双手到腰头，往外上提后保持。腿口拉伸段比预排多半秒。",
+    "notes": "开场外拉时一侧裤脚轮廓较长，松手后回到短腿口；未见原片长腿蜂窝纹和竞品字。",
+    "captions": "0.2秒间隔样本和终帧未见字幕或竞品叠字，左上保留AI生成标识"
+  },
+  "audio": {
+    "raw": "先看腿口拉一下松手再看腰头两边一起提一下",
+    "lastToken": {
+      "tApprox": 3.741,
+      "token": "下"
+    },
+    "humanAudition": false
+  },
+  "confirmation": null
+}

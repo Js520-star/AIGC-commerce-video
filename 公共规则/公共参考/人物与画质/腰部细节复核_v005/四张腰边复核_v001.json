@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-19",
+  "records": [
+    {
+      "id": "1016-1",
+      "attachment": "C:\\yjm\\11111111111\\xwechat_files\\wxid_spk94eloaonb22_85ad\\temp\\RWTemp\\2026-11\\9e20f478899dc29eb19741386f9343c8\\61af76aeddbb7b6ab673c700b066774c.png",
+      "attachmentSha256": "eb57e002193ef9d16b9e956b8e11ef31556fd1294bce0d514574265d2eaa6f2b",
+      "product": "产品档案/高腰高开叉纯棉款/产品图/白底正面/秒提 (5).png",
+      "productCropForReview": [
+        80,
+        98,
+        1180,
+        338
+      ],
+      "finding": "生成了不对应实物的花纹；应为连续细密棉针织。",
+      "status": "rejected_waist_by_user",
+      "viewed": true
+    },
+    {
+      "id": "9655-1",
+      "attachment": "C:\\yjm\\11111111111\\xwechat_files\\wxid_spk94eloaonb22_85ad\\temp\\RWTemp\\2026-11\\9e20f478899dc29eb19741386f9343c8\\6ed54317665e7860e2ac0a4ba9e24188.png",
+      "attachmentSha256": "61a3225ab848b24d0da8cdd7e41fa5993a0da3d834db28f4b38172ac78822b3d",
+      "product": "产品档案/暖暖裤/产品图/三视图/暖暖裤六个颜色三视图 (4).png",
+      "productCropForReview": [
+        26,
+        208,
+        656,
+        320
+      ],
+      "finding": "原商品明显同色不规则纹样，生成图变成素色黑带。",
+      "status": "rejected_waist_by_user",
+      "viewed": true
+    },
+    {
+      "id": "9655-3",
+      "attachment": "C:\\yjm\\11111111111\\xwechat_files\\wxid_spk94eloaonb22_85ad\\temp\\RWTemp\\2026-11\\9e20f478899dc29eb19741386f9343c8\\c4992afe852a574acd8c765da47357e2.png",
+      "attachmentSha256": "b89a095d79922bb1f3805ae005b861e77f9e7485778f53422c53f6853c36fc9d",
+      "product": "产品档案/暖暖裤/产品图/三视图/暖暖裤六个颜色三视图 (3).png",
+      "productCropForReview": [
+        26,
+        208,
+        656,
+        320
+      ],
+      "finding": "原商品不规则同色纹样未保留；生成额外平滑分层和横线。",
+      "status": "rejected_waist_by_user",
+      "viewed": true
+    },
+    {
+      "id": "9655-4",
+      "attachment": "C:\\yjm\\11111111111\\xwechat_files\\wxid_spk94eloaonb22_85ad\\temp\\RWTemp\\2026-11\\9e20f478899dc29eb19741386f9343c8\\2ed6d644dd9ad8c9897dd7e25c45ef89.png",
+      "attachmentSha256": "5b1c147568823b4447a9dd9d01dd3a08cfb42827c46c15f35af832af679fc451",
+      "product": "产品档案/暖暖裤/产品图/三视图/暖暖裤六个颜色三视图 (1).png",
+      "productCropForReview": [
+        26,
+        208,
+        656,
+        320
+      ],
+      "finding": "生成成纯橙色带，原商品同色不规则纹样缺失且颜色偏浓。",
+      "status": "rejected_waist_by_user",
+      "viewed": true
+    }
+  ],
+  "note": "对照图仅将原图裁切并排列供检查，无AI补纹；仅检查和标记，不新增生成任务。"
+}

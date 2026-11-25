@@ -1,0 +1,70 @@
+{
+  "status": "已交付，用户验收待反馈",
+  "projectId": "2fa39a668c824e3688e058dbc4273d21",
+  "videoTaskId": "20261122112203697877450",
+  "videoNodeId": "v-Du5QmXWqjM",
+  "resourceId": "res_26bc154643cc4a4e9ed6d89f882339ac",
+  "idempotencyKey": "task018-9-1-1016-six-colors-wan-v1",
+  "requestPath": "制作任务/018_9-1_1016六色/视频提示词/1016六色_Wan3_请求_v001.json",
+  "sourceVideoUploaded": false,
+  "sourceAudioUploaded": false,
+  "sourceScreenshotUploaded": true,
+  "imagesGenerated": 1,
+  "videosGenerated": 1,
+  "generatedOriginal": {
+    "path": "制作任务/018_9-1_1016六色/生成视频/1016_9-1_六色开头_Wan3_5秒_v001.mp4",
+    "bytes": 2616698,
+    "sha256": "baa9792661dfc4ee98241b6d7a9d16f89f8f50bc89f60b52e624fe3e95795336"
+  },
+  "delivery": {
+    "path": "制作任务/018_9-1_1016六色/生成视频/1016_9-1_六色开头_5秒_硬切交付_v002.mp4",
+    "sha256": "c4c657fdd9803fed6bd2fb2c6eb3788fb4d769febb91e1193de16e3d5019284b",
+    "bytes": 1249238,
+    "width": 480,
+    "height": 854,
+    "fps": 30,
+    "videoFrames": 150,
+    "videoSeconds": 5,
+    "containerSeconds": 5.038005,
+    "audioPacketSha256": "ce9f79bab7add3862f676638cdc149a0459486c2f1d5e4ec64a7add97a6ab371",
+    "sameAudioPacketsAsGeneratedOriginal": true,
+    "fullDecodePassed": true
+  },
+  "changes": [
+    {
+      "originalZeroBasedFrame": 29,
+      "replacementFrame": 28
+    },
+    {
+      "originalZeroBasedFrame": 103,
+      "replacementFrame": 102
+    }
+  ],
+  "visualReview": {
+    "referenceImagesReused": 7,
+    "outputActualViewedFrames": 25,
+    "allSixColorsVisible": true,
+    "colors": [
+      "浅粉",
+      "深灰",
+      "奶黄",
+      "中灰",
+      "奶绿",
+      "浅灰"
+    ],
+    "colorStartFrames": [
+      0,
+      30,
+      54,
+      79,
+      104,
+      127
+    ],
+    "continuity": "固定机位，双手保持握裤腰，原片下拉幅度被减弱，商品持续正面可见。深灰版斜线在480P相对不显眼，其余色前幅斜线与包边可见。",
+    "text": "抽查未见任何字幕或额外营销字；前腰商品贴标在穿着者左前，背面无展示。",
+    "speechMachineTranscript": "今天穿明天穿后天穿接着穿换着穿六色轮着穿",
+    "speechHumanListening": false,
+    "exactMusicSyncVerified": false
+  },
+  "userAcceptance": "待反馈"
+}

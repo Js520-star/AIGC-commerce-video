@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-19",
+  "projectId": "f415305b85174621984cefca191f663c",
+  "nodeId": "v-YMm02mEfkA",
+  "taskId": "20261119155203144697450",
+  "resourceId": "res_99d28ec880d14c14bb84cc636d482269",
+  "status": "completed",
+  "idempotencyKey": "commerce-008-9-9655-wan3-17s-v001",
+  "model": "wanx3.0",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 17,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  },
+  "referenceImageNodes": [
+    "i-OavYV16Owb",
+    "i-ZNWVGhgdKS",
+    "i-I0doIQRb8o"
+  ],
+  "sourceVideoUploaded": false,
+  "sourceAudioUploaded": false,
+  "productPackagingUploaded": false,
+  "delivery": {
+    "filename": "9_9655_飞车阳台_Wan3_17秒_v001.mp4",
+    "bytes": 8035607,
+    "sourceIdentity": "sha256-81a51845f34497482892453c1fd34e21173fc820abe2012cf987a6bef26a8bff"
+  }
+}

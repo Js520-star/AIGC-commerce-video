@@ -1,0 +1,7 @@
+English Positive Prompt
+
+A vertical photorealistic surreal comedy: an angular silver pickup hovers toward a high-rise balcony from the left. A woman in a light-green hooded jacket and pale trousers sits on the right holding a black phone, looks up, stands and points at the flying vehicle. Cut to a man in a yellow jacket leaning from the driver window, gesturing toward her. Cut close to her branded jacket and face, then widen as she opens her eyes and covers her mouth. Return to the driver facing camera and beckoning. A fast blurred whip transition omits boarding and reveals a two-person vehicle interior, woman left foreground and man right at the driver position. They continue the offer conversation; he points forward then faces ahead. This is source analysis, not the final 9655 prompt.
+
+English Negative Prompt
+
+No claim of true physical flight or invented boarding/climbing actions. No assumed exact focal lengths, unseen phone storage, or exact source audio performance. Do not treat source Camel jacket logos, three-discount offer, one-day validity or free bag as confirmed 9655 product information. Do not confuse source subtitles with allowed target graphics.

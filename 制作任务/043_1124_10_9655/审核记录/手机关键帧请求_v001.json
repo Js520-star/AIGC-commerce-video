@@ -1,0 +1,97 @@
+{
+  "request": {
+    "projectId": "8113ae3bf3424137b826c4b39b69a8bb",
+    "nodeType": "image",
+    "model": "doubao-seedream-5-5",
+    "name": "9655 安可拉红 · 丈夫手机镜头 v001",
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "left": [
+      "i-Xwneb099jU",
+      "i-PIYZ7QR1rV"
+    ],
+    "prompt": "以源片第61帧 {{Node i-Xwneb099jU}} 为编辑底图。只改手机屏幕里的商品主图和去掉画面额外字幕。保留室内夜晚暖黄床头灯、同一位成年男子的浅蓝动物纹长袖睡衣和真实手部姿态；一手持黑边手机在枕头前，竖屏倾斜方向、角度、手指和屏幕遮挡位置严格沿用，另一只手的食指正在点屏幕下半部分。商品照片只出现在手机玻璃和边框内，在屏幕上部显示一张清楚、占主要面积的 9655 安可拉红 的正面商品卡照片 {{Node i-PIYZ7QR1rV}}。纯色暖暖裤，宽腰头、平整不透明前片、弧形包边，腰下微弧缝线。 屏内只呈现此款此色，上半部商品形状清楚；底部以简单店铺控件图形作背景，手指落在商品卡下方。手机之外保持这帧的原构图和背景。不要画包装、其他颜色、可读价格、品牌或任何外挂字幕。",
+    "run": true,
+    "idempotencyKey": "aigc-1124-10-9655-phone-seedream-v001",
+    "x": 1200,
+    "y": 200
+  },
+  "sourceFrame": 61,
+  "rules": {
+    "checkedAt": "2026-11-24T11:12:31.7207128+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "b6078ce922f04b897c56e05538ee12f9ff9e314a148c450c52aab7de4ebb5ebd"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/制作经验速查_v007.md",
+        "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+      },
+      {
+        "file": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "file": "公共规则/活动口径_v001.md",
+        "sha256": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138"
+      },
+      {
+        "file": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "file": "公共规则/多聊天协作_v003.md",
+        "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+      },
+      {
+        "file": "公共规则/制作复盘机制_v001.md",
+        "sha256": "af261fe1604e5214dd9d8a63b8314447772988d65132880c953502417fc0e3ec"
+      },
+      {
+        "file": "公共规则/公共参考/包装归属备注_v002.md",
+        "sha256": "08da8c95adf0fb54867e6044944436bfaebf9b553f9e69f334e90401ab7f303c"
+      },
+      {
+        "file": "公共规则/1016标签位置与背面检查_v001.md",
+        "sha256": "7c135d2f38af5c87c844bce25fcc4b3d8856dd7a3ab0f5f4d63e9488bcd4eb8e"
+      },
+      {
+        "file": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "file": "产品档案/蕾丝款/产品说明_v004.md",
+        "sha256": "95897e2ba6c8d825ec34c92576a695551391b4a8cc75a74fd0fed07cd832b20f"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      }
+    ]
+  }
+}

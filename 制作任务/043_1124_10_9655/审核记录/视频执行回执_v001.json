@@ -1,0 +1,12 @@
+{
+  "sku": "9655",
+  "project": "8113ae3bf3424137b826c4b39b69a8bb",
+  "status": "completed",
+  "task": "20261124112003728247450",
+  "node": "v-DoaWV9esq4",
+  "resources": [
+    "res_d908a75ab3b04e1c91714c7758d3ecb5"
+  ],
+  "outcome": "SUCCEEDED",
+  "error": false
+}

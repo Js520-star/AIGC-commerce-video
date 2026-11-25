@@ -1,0 +1,7 @@
+English Positive Prompt
+
+In a vertical daylight parking scene, an adult host walks toward the camera already holding two sealed retail pouches. At the left-side open trunk she puts one pouch down, opens the other, extracts exactly one garment, sets the empty pouch into the trunk, then holds the waistband corners with both hands and displays the item's front while speaking. Preserve the continuous movement and hold the front through the price call to action.
+
+English Negative Prompt
+
+No changes of identity or place, extra hands or garments, premature appearance of the item, hovering wrappers, old bras or bags, abrupt camera movement, captions or original promotional graphics.

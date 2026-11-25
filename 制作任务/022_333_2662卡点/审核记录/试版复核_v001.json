@@ -1,0 +1,40 @@
+{
+  "status": "试版已核验，用户反馈原片动作不到位",
+  "video": {
+    "id": "2662",
+    "ok": true,
+    "status": "saved",
+    "taskId": "20261122142103031207450",
+    "nodeId": "v-GRdIHYfgz8",
+    "resourceId": "res_ca65376549ff48aabd194d6033a0db8a",
+    "deliverySource": "resource-permanent-original",
+    "path": "制作任务/022_333_2662卡点/生成视频/333_2662_三色卡点_3秒_v001.mp4",
+    "bytes": 1312571,
+    "sha256": "cd298c94df9113156a871d255f70b8fbb7fd6b7ba5155f5160df643244666c5a"
+  },
+  "videoRequestKey": "task333-2662-three-color-no-captions-wan-v1",
+  "projectId": "e80862cebe3d4be699c12f1f8489d953",
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "captionAudit": {
+    "fullFramesViewed": 90,
+    "captionsObserved": false,
+    "autoLabelObserved": false
+  },
+  "technical": {
+    "duration": 3,
+    "fps": 30,
+    "videoFrames": 90,
+    "width": 480,
+    "height": 854,
+    "audioTrack": "AAC",
+    "decoded": true
+  },
+  "actualCutFrames": [
+    38,
+    64
+  ],
+  "voiceMachine": "安克拉红豆沙紫奶霜白",
+  "humanListening": false,
+  "review": "三色按序，波点网纱和蕾丝腰边按实物；浅色腰头印字来自实物商品样式。第二切附近第63帧有轻微过渡。用户反馈动作尚不符合原片。"
+}

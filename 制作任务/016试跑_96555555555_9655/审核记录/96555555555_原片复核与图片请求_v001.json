@@ -1,0 +1,166 @@
+{
+  "projectId": "da79c3cc7cb8432994ede1b3d297e504",
+  "sourceVideoUploaded": false,
+  "sourceReview": {
+    "decodeVideoFrames": 454,
+    "regularExtractedAndActuallyViewed": 25,
+    "denseExtractedAndActuallyViewed": 29,
+    "manualListening": false,
+    "sourceMachineASR": "96555555555_原片机器转写_v001.json",
+    "sourceSHA256": "6eb6ef13c883a8d2dbf80d2a8a28c71442e8e8c75d4f40091479f0fe7f29fb96"
+  },
+  "references": [
+    {
+      "role": "opening",
+      "path": "制作任务\\016试跑_96555555555_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000000_000.000000s.jpg",
+      "sha256": "04def9830956f35518eaf078aae2ee98fc83517983257fc9821fe3cde3e5d871",
+      "nodeId": "i-iS8ockw4yY",
+      "resourceId": "res_cdf6615fe5184f72b5dd36024affeb99",
+      "status": "completed"
+    },
+    {
+      "role": "front",
+      "path": "制作任务\\016试跑_96555555555_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000068_002.266667s.jpg",
+      "sha256": "3cba4a770219e554a8c7d2a9a22c870b541abf95ea1f643f93c91acc0a674b53",
+      "nodeId": "i-xJAikGsjYx",
+      "resourceId": "res_776caf8637d747b2b19d55089d5eda16",
+      "status": "completed"
+    },
+    {
+      "role": "back",
+      "path": "制作任务\\016试跑_96555555555_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000270_009.000000s.jpg",
+      "sha256": "5712782aa21f01751c0cd95af7cefe7758634a5212b60e5320a8fa367375a090",
+      "nodeId": "i-0uLIBMZd3i",
+      "resourceId": "res_750a39a6a0c94e26b7dc29d50d70b2cb",
+      "status": "completed"
+    },
+    {
+      "role": "five",
+      "path": "制作任务\\016试跑_96555555555_9655\\拉片分析\\原片证据帧_v001\\frames\\frame_000405_013.500000s.jpg",
+      "sha256": "11604e0553ec4f4c6ef4ebb4f4212336d107388c20449cf6035e4e898cc8f0f5",
+      "nodeId": "i-Hiah4H0xLw",
+      "resourceId": "res_abc949cd11e94328a728de26804f02ee",
+      "status": "completed"
+    },
+    {
+      "role": "product",
+      "path": "产品档案\\暖暖裤\\产品图\\六色单图\\暖暖库六个颜色 (3).png",
+      "sha256": "efca1ec1cfae1c7aa8e61cc87af375d3fda45b259a8761cf4cfe86193e4640e9",
+      "nodeId": "i-aDsHzGMIkP",
+      "resourceId": "res_1e2ff725757c4ee48e2783419bb56234",
+      "status": "completed"
+    },
+    {
+      "role": "structure",
+      "path": "产品档案\\暖暖裤\\产品图\\三视图\\暖暖裤六个颜色三视图 (3).png",
+      "sha256": "4e554910416fa04f411e36ef8800cc87fe147583d21e17747cf25458903b1eb4",
+      "nodeId": "i-8Lom4bxbyk",
+      "resourceId": "res_d261f83c489940e88d2f6862558f37e7",
+      "status": "completed"
+    },
+    {
+      "role": "package",
+      "path": "公共规则\\公共参考\\包装图\\三个产品产品白底图.png",
+      "sha256": "126903bcb13a3f8d7500d27c417f707c63908d86ba09e9ce44529b6fc55c7817",
+      "nodeId": "i-ItORi0dS0w",
+      "resourceId": "res_44da2f1579b04c79b2a06d0f02ab1483",
+      "status": "completed"
+    },
+    {
+      "role": "colors",
+      "path": "制作任务\\016试跑_96555555555_9655\\关键帧\\真实五色商品参考_v001.jpg",
+      "sha256": "db6865fdff973bded55d2f14963fe22193197a138266f335e188aafa1efb24f3",
+      "nodeId": "i-R9pLlpPpX3",
+      "resourceId": "res_812128b0a3a34ce7a18f8317c7d57a57",
+      "status": "completed"
+    }
+  ],
+  "imageRequests": [
+    {
+      "projectId": "da79c3cc7cb8432994ede1b3d297e504",
+      "nodeType": "image",
+      "model": "doubao-seedream-5-5",
+      "name": "96555555555_9655_opening_v001",
+      "prompt": "以真实原片截图作编辑底图，输出一张9:16写实桌面俯拍商品照片。底图={{Node i-iS8ockw4yY}}，严格保留俯拍机位、原裁切、双手姿态/接触点、桌边透视、桌上棉花枝与窗边斜射光的空间关系；不改成白底棚拍、不拉远，不出现人物脸、身体或假模。画面是自然日常拆包/展示的一瞬间。用{{Node i-aDsHzGMIkP}}真实单品图锁定本次浅米色内裤的正面、腰口轮廓、前幅弧线拼接及腿口包边；用{{Node i-8Lom4bxbyk}}的正面/侧面/背面三格分别核对本款结构，不把三格排版画进输出。前面与后面必须区分，不照抄底图原内裤螺纹、源款额外弧形提拉结构或白色补片。商品本体不增加任何印字、数字、圆标、标签、花边、蝴蝶结，也不要把产品名印在腰头。仅原包装段允许真实包装自带印刷。保留真实尺寸和小褶皱，两手各五指、接触自然，衣物只有两个腿口，不叠出额外内裤。删除底图全部字幕、条形字卡、角标和水印，不出现额外浮字。\n这是原片0秒，双手正从袋口打开一袋，商品尚在袋中。把原包装替换为{{Node i-ItORi0dS0w}}的薄白色独立包装袋，真实草本初色/Herbfree版面，仅包装原有印刷可见；大小足以放下一条折叠内裤，平放原图位置，两手仍捏原袋口两端。不要增加已展开商品，不增加第二只袋或额外手。包装图自带拍摄者的手和背景不得复制。",
+      "left": [
+        "i-iS8ockw4yY",
+        "i-aDsHzGMIkP",
+        "i-8Lom4bxbyk",
+        "i-ItORi0dS0w"
+      ],
+      "params": {
+        "ratio": "9:16",
+        "count": 1
+      },
+      "run": true,
+      "idempotencyKey": "commerce-016-96555555555-9655-keyframe-opening-v001",
+      "x": 0,
+      "y": 800
+    },
+    {
+      "projectId": "da79c3cc7cb8432994ede1b3d297e504",
+      "nodeType": "image",
+      "model": "doubao-seedream-5-5",
+      "name": "96555555555_9655_front_v001",
+      "prompt": "以真实原片截图作编辑底图，输出一张9:16写实桌面俯拍商品照片。底图={{Node i-xJAikGsjYx}}，严格保留俯拍机位、原裁切、双手姿态/接触点、桌边透视、桌上棉花枝与窗边斜射光的空间关系；不改成白底棚拍、不拉远，不出现人物脸、身体或假模。画面是自然日常拆包/展示的一瞬间。用{{Node i-aDsHzGMIkP}}真实单品图锁定本次浅米色内裤的正面、腰口轮廓、前幅弧线拼接及腿口包边；用{{Node i-8Lom4bxbyk}}的正面/侧面/背面三格分别核对本款结构，不把三格排版画进输出。前面与后面必须区分，不照抄底图原内裤螺纹、源款额外弧形提拉结构或白色补片。商品本体不增加任何印字、数字、圆标、标签、花边、蝴蝶结，也不要把产品名印在腰头。仅原包装段允许真实包装自带印刷。保留真实尺寸和小褶皱，两手各五指、接触自然，衣物只有两个腿口，不叠出额外内裤。删除底图全部字幕、条形字卡、角标和水印，不出现额外浮字。\n这是原片2.267秒，两手分别捏商品腰头左右两角轻拉，正面朝上，保持底图商品在画面的位置和手指落点。只替换成真实单品正面版型，不保留源商品前幅细竖纹。腰口平整连续，略有松量，正常尺度，不把布拉成长方形大布片。",
+      "left": [
+        "i-xJAikGsjYx",
+        "i-aDsHzGMIkP",
+        "i-8Lom4bxbyk"
+      ],
+      "params": {
+        "ratio": "9:16",
+        "count": 1
+      },
+      "run": true,
+      "idempotencyKey": "commerce-016-96555555555-9655-keyframe-front-v001",
+      "x": 500,
+      "y": 800
+    },
+    {
+      "projectId": "da79c3cc7cb8432994ede1b3d297e504",
+      "nodeType": "image",
+      "model": "doubao-seedream-5-5",
+      "name": "96555555555_9655_back_v001",
+      "prompt": "以真实原片截图作编辑底图，输出一张9:16写实桌面俯拍商品照片。底图={{Node i-0uLIBMZd3i}}，严格保留俯拍机位、原裁切、双手姿态/接触点、桌边透视、桌上棉花枝与窗边斜射光的空间关系；不改成白底棚拍、不拉远，不出现人物脸、身体或假模。画面是自然日常拆包/展示的一瞬间。用{{Node i-aDsHzGMIkP}}真实单品图锁定本次浅米色内裤的正面、腰口轮廓、前幅弧线拼接及腿口包边；用{{Node i-8Lom4bxbyk}}的正面/侧面/背面三格分别核对本款结构，不把三格排版画进输出。前面与后面必须区分，不照抄底图原内裤螺纹、源款额外弧形提拉结构或白色补片。商品本体不增加任何印字、数字、圆标、标签、花边、蝴蝶结，也不要把产品名印在腰头。仅原包装段允许真实包装自带印刷。保留真实尺寸和小褶皱，两手各五指、接触自然，衣物只有两个腿口，不叠出额外内裤。删除底图全部字幕、条形字卡、角标和水印，不出现额外浮字。\n这是原片9秒，内裤后片朝上平铺在桌面，一只手的食指在底图同样位置指向后片，另一手按底图位置扶边或留在画外。请按三视图真实背面重建后片，不把真实商品正面拼线印到背面，不绘制底图原款螺纹提拉带。指尖自然接触普通布面，不为了说明功能而新增带状结构。腰口、腿口和后片只保留本款实际结构。",
+      "left": [
+        "i-0uLIBMZd3i",
+        "i-aDsHzGMIkP",
+        "i-8Lom4bxbyk"
+      ],
+      "params": {
+        "ratio": "9:16",
+        "count": 1
+      },
+      "run": true,
+      "idempotencyKey": "commerce-016-96555555555-9655-keyframe-back-v001",
+      "x": 1000,
+      "y": 800
+    },
+    {
+      "projectId": "da79c3cc7cb8432994ede1b3d297e504",
+      "nodeType": "image",
+      "model": "doubao-seedream-5-5",
+      "name": "96555555555_9655_five_v001",
+      "prompt": "以真实原片截图作编辑底图，输出一张9:16写实桌面俯拍商品照片。底图={{Node i-Hiah4H0xLw}}，严格保留俯拍机位、原裁切、双手姿态/接触点、桌边透视、桌上棉花枝与窗边斜射光的空间关系；不改成白底棚拍、不拉远，不出现人物脸、身体或假模。画面是自然日常拆包/展示的一瞬间。用{{Node i-aDsHzGMIkP}}真实单品图锁定本次浅米色内裤的正面、腰口轮廓、前幅弧线拼接及腿口包边；用{{Node i-8Lom4bxbyk}}的正面/侧面/背面三格分别核对本款结构，不把三格排版画进输出。前面与后面必须区分，不照抄底图原内裤螺纹、源款额外弧形提拉结构或白色补片。商品本体不增加任何印字、数字、圆标、标签、花边、蝴蝶结，也不要把产品名印在腰头。仅原包装段允许真实包装自带印刷。保留真实尺寸和小褶皱，两手各五指、接触自然，衣物只有两个腿口，不叠出额外内裤。删除底图全部字幕、条形字卡、角标和水印，不出现额外浮字。\n这是原片13.5秒收尾，五条展开内裤按原图自上向下错位叠排，只露出各件腰口和前幅必要部分，一只手轻按最前一件。必须准确五条，同一个商品款式，真实正面结构一致。颜色从{{Node i-R9pLlpPpX3}}的五份真实单品原件取得，黑、红、浅米、灰和暖橙这五个视觉色；合图仅作选色与款式参考，不复制其五横列白底版式。按底图叠排位置重新摆放，不能变成五个印在纸上的图或多出第六条。不要原品牌、商品字样、标签。",
+      "left": [
+        "i-Hiah4H0xLw",
+        "i-aDsHzGMIkP",
+        "i-8Lom4bxbyk",
+        "i-R9pLlpPpX3"
+      ],
+      "params": {
+        "ratio": "9:16",
+        "count": 1
+      },
+      "run": true,
+      "idempotencyKey": "commerce-016-96555555555-9655-keyframe-five-v001",
+      "x": 1500,
+      "y": 800
+    }
+  ],
+  "notes": [
+    "无上身镜头，假模和人物脸图不额外接入；色差不作问题",
+    "开场首个PUT已实际完成，宿主超过默认等待后丢失session结果；沿用原ticket上传完成得到file_ref并入画布，未重传、未换键。后续上传保留运行session并等待"
+  ]
+}

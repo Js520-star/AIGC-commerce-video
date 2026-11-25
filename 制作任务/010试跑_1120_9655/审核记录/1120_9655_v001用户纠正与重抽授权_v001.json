@@ -1,0 +1,18 @@
+{
+  "userInstruction": "对，对白错位了，再试一下，抽卡",
+  "sourceVideoVersion": "1120_9655_电梯持续持物_Wan3_22秒_v001.mp4",
+  "sourceSHA256": "589a79185437ab4cf9f71a646160f35d7185f5287f06f6e3d487e2c11fb911dc",
+  "oldVersionAssessment": "用户确认对白错位，留档，不计为已通过成片",
+  "authorizedRetryCount": 1,
+  "newIdempotencyKey": "commerce-010-1120-9655-wan3-22s-v002",
+  "mode": "同提示词、同参考、同参数重抽；仅新任务身份和名称改变",
+  "appliesTo": "9655；不重抽1016",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 22,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  }
+}

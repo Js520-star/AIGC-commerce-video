@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-19",
+  "projectId": "2ac39ae8305b4c89b75fd030df6f067b",
+  "nodeId": "v-0PCSTmAoyy",
+  "taskId": "20261119144903120587450",
+  "resourceId": "res_69d0bfbabcc843269b893fca7b3a25c9",
+  "idempotencyKey": "commerce-007-8-9655-wan3-16s-v002",
+  "status": "completed",
+  "model": "wanx3.0",
+  "params": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 16,
+    "enableSound": "on",
+    "count": 1,
+    "extendPrompt": false
+  },
+  "referenceImageNodes": [
+    "i-OGDnT5fs81",
+    "i-KdphLQIJ2Q",
+    "i-RQlDQiQx4N",
+    "i-5JcM3IYJDv"
+  ],
+  "sourceVideoUploaded": false,
+  "sourceAudioUploaded": false,
+  "delivery": {
+    "filename": "8_9655_原片截图替换_Wan3_16秒_v002.mp4",
+    "bytes": 7664434,
+    "sourceIdentity": "sha256-51e4a4cb15ac5da60553d9885d3e6cc198de91f5b36c190a11281808cf90e123"
+  }
+}

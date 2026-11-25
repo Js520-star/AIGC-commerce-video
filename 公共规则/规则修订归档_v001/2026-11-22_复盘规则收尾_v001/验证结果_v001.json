@@ -1,0 +1,28 @@
+{
+  "implementedDate": "2026-11-22",
+  "reflectionDate": "2026-11-20",
+  "localLinksChecked": 44,
+  "brokenLinks": 0,
+  "skills": [
+    {
+      "name": "commerce-video-replica",
+      "result": "valid"
+    },
+    {
+      "name": "commerce-replica-review",
+      "result": "valid"
+    }
+  ],
+  "validationDependency": "复用AppData/Local/AIGCCommerceReplica/review-skill-validator/deps中既有PyYAML；未安装新依赖",
+  "initialValidatorAttempt": "默认Python环境缺yaml，随后使用既有隔离依赖完成校验",
+  "upstreamFilesCompared": 14,
+  "upstreamUnchanged": true,
+  "backup": "旧AGENTS与两个Skill入口已按原字节归档",
+  "newFiles": [
+    "公共规则/业务规则_v007.md",
+    "公共规则/制作流程_v007.md",
+    "公共规则/今日制作复盘与规则修改_v002.md"
+  ],
+  "scope": "仅文档及入口；未生成媒体、未修改旧素材/成片或上游源码",
+  "limits": "格式、链接及字节保全检查不代表新流程已通过实际生成效果验证"
+}

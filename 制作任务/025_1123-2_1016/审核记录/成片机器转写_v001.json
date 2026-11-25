@@ -1,0 +1,424 @@
+{
+  "engine": "Local GrowASR v2 ONNX CPU; approximate log-Mel, greedy CTC",
+  "durationSeconds": 18.018,
+  "text": "为啥你买的这条高开叉内裤这么便宜呢肯定要趁着品牌做活动的时候买呀你看这就是我手里这款现在来活动了这个价格我都惊呆了以前三位数的时候我能忍两位数的时候我也会犹豫一下你现在跟我说这个价格居然拍一发五那我真的忍不了",
+  "tokens": [
+    {
+      "word": "为",
+      "approxSeconds": 0.08
+    },
+    {
+      "word": "啥",
+      "approxSeconds": 0.24
+    },
+    {
+      "word": "你",
+      "approxSeconds": 0.4
+    },
+    {
+      "word": "买",
+      "approxSeconds": 0.56
+    },
+    {
+      "word": "的",
+      "approxSeconds": 0.68
+    },
+    {
+      "word": "这",
+      "approxSeconds": 0.8
+    },
+    {
+      "word": "条",
+      "approxSeconds": 0.92
+    },
+    {
+      "word": "高",
+      "approxSeconds": 1.12
+    },
+    {
+      "word": "开",
+      "approxSeconds": 1.28
+    },
+    {
+      "word": "叉",
+      "approxSeconds": 1.44
+    },
+    {
+      "word": "内",
+      "approxSeconds": 1.6
+    },
+    {
+      "word": "裤",
+      "approxSeconds": 1.76
+    },
+    {
+      "word": "这",
+      "approxSeconds": 1.96
+    },
+    {
+      "word": "么",
+      "approxSeconds": 2.08
+    },
+    {
+      "word": "便",
+      "approxSeconds": 2.28
+    },
+    {
+      "word": "宜",
+      "approxSeconds": 2.44
+    },
+    {
+      "word": "呢",
+      "approxSeconds": 2.64
+    },
+    {
+      "word": "肯",
+      "approxSeconds": 3.04
+    },
+    {
+      "word": "定",
+      "approxSeconds": 3.16
+    },
+    {
+      "word": "要",
+      "approxSeconds": 3.32
+    },
+    {
+      "word": "趁",
+      "approxSeconds": 3.44
+    },
+    {
+      "word": "着",
+      "approxSeconds": 3.6
+    },
+    {
+      "word": "品",
+      "approxSeconds": 3.76
+    },
+    {
+      "word": "牌",
+      "approxSeconds": 3.92
+    },
+    {
+      "word": "做",
+      "approxSeconds": 4.08
+    },
+    {
+      "word": "活",
+      "approxSeconds": 4.32
+    },
+    {
+      "word": "动",
+      "approxSeconds": 4.48
+    },
+    {
+      "word": "的",
+      "approxSeconds": 4.64
+    },
+    {
+      "word": "时",
+      "approxSeconds": 4.76
+    },
+    {
+      "word": "候",
+      "approxSeconds": 4.88
+    },
+    {
+      "word": "买",
+      "approxSeconds": 5.04
+    },
+    {
+      "word": "呀",
+      "approxSeconds": 5.24
+    },
+    {
+      "word": "你",
+      "approxSeconds": 5.52
+    },
+    {
+      "word": "看",
+      "approxSeconds": 5.68
+    },
+    {
+      "word": "这",
+      "approxSeconds": 5.88
+    },
+    {
+      "word": "就",
+      "approxSeconds": 6.0
+    },
+    {
+      "word": "是",
+      "approxSeconds": 6.12
+    },
+    {
+      "word": "我",
+      "approxSeconds": 6.24
+    },
+    {
+      "word": "手",
+      "approxSeconds": 6.4
+    },
+    {
+      "word": "里",
+      "approxSeconds": 6.56
+    },
+    {
+      "word": "这",
+      "approxSeconds": 6.72
+    },
+    {
+      "word": "款",
+      "approxSeconds": 6.88
+    },
+    {
+      "word": "现",
+      "approxSeconds": 7.32
+    },
+    {
+      "word": "在",
+      "approxSeconds": 7.48
+    },
+    {
+      "word": "来",
+      "approxSeconds": 7.64
+    },
+    {
+      "word": "活",
+      "approxSeconds": 7.8
+    },
+    {
+      "word": "动",
+      "approxSeconds": 7.96
+    },
+    {
+      "word": "了",
+      "approxSeconds": 8.12
+    },
+    {
+      "word": "这",
+      "approxSeconds": 8.36
+    },
+    {
+      "word": "个",
+      "approxSeconds": 8.48
+    },
+    {
+      "word": "价",
+      "approxSeconds": 8.64
+    },
+    {
+      "word": "格",
+      "approxSeconds": 8.8
+    },
+    {
+      "word": "我",
+      "approxSeconds": 8.96
+    },
+    {
+      "word": "都",
+      "approxSeconds": 9.08
+    },
+    {
+      "word": "惊",
+      "approxSeconds": 9.24
+    },
+    {
+      "word": "呆",
+      "approxSeconds": 9.44
+    },
+    {
+      "word": "了",
+      "approxSeconds": 9.68
+    },
+    {
+      "word": "以",
+      "approxSeconds": 10.2
+    },
+    {
+      "word": "前",
+      "approxSeconds": 10.36
+    },
+    {
+      "word": "三",
+      "approxSeconds": 10.56
+    },
+    {
+      "word": "位",
+      "approxSeconds": 10.72
+    },
+    {
+      "word": "数",
+      "approxSeconds": 10.88
+    },
+    {
+      "word": "的",
+      "approxSeconds": 11.04
+    },
+    {
+      "word": "时",
+      "approxSeconds": 11.16
+    },
+    {
+      "word": "候",
+      "approxSeconds": 11.24
+    },
+    {
+      "word": "我",
+      "approxSeconds": 11.36
+    },
+    {
+      "word": "能",
+      "approxSeconds": 11.48
+    },
+    {
+      "word": "忍",
+      "approxSeconds": 11.64
+    },
+    {
+      "word": "两",
+      "approxSeconds": 11.96
+    },
+    {
+      "word": "位",
+      "approxSeconds": 12.12
+    },
+    {
+      "word": "数",
+      "approxSeconds": 12.28
+    },
+    {
+      "word": "的",
+      "approxSeconds": 12.4
+    },
+    {
+      "word": "时",
+      "approxSeconds": 12.52
+    },
+    {
+      "word": "候",
+      "approxSeconds": 12.64
+    },
+    {
+      "word": "我",
+      "approxSeconds": 12.72
+    },
+    {
+      "word": "也",
+      "approxSeconds": 12.88
+    },
+    {
+      "word": "会",
+      "approxSeconds": 13.0
+    },
+    {
+      "word": "犹",
+      "approxSeconds": 13.12
+    },
+    {
+      "word": "豫",
+      "approxSeconds": 13.28
+    },
+    {
+      "word": "一",
+      "approxSeconds": 13.44
+    },
+    {
+      "word": "下",
+      "approxSeconds": 13.56
+    },
+    {
+      "word": "你",
+      "approxSeconds": 13.96
+    },
+    {
+      "word": "现",
+      "approxSeconds": 14.12
+    },
+    {
+      "word": "在",
+      "approxSeconds": 14.2
+    },
+    {
+      "word": "跟",
+      "approxSeconds": 14.36
+    },
+    {
+      "word": "我",
+      "approxSeconds": 14.52
+    },
+    {
+      "word": "说",
+      "approxSeconds": 14.64
+    },
+    {
+      "word": "这",
+      "approxSeconds": 14.84
+    },
+    {
+      "word": "个",
+      "approxSeconds": 15.0
+    },
+    {
+      "word": "价",
+      "approxSeconds": 15.12
+    },
+    {
+      "word": "格",
+      "approxSeconds": 15.28
+    },
+    {
+      "word": "居",
+      "approxSeconds": 15.56
+    },
+    {
+      "word": "然",
+      "approxSeconds": 15.72
+    },
+    {
+      "word": "拍",
+      "approxSeconds": 15.88
+    },
+    {
+      "word": "一",
+      "approxSeconds": 16.12
+    },
+    {
+      "word": "发",
+      "approxSeconds": 16.32
+    },
+    {
+      "word": "五",
+      "approxSeconds": 16.52
+    },
+    {
+      "word": "那",
+      "approxSeconds": 16.96
+    },
+    {
+      "word": "我",
+      "approxSeconds": 17.12
+    },
+    {
+      "word": "真",
+      "approxSeconds": 17.28
+    },
+    {
+      "word": "的",
+      "approxSeconds": 17.4
+    },
+    {
+      "word": "忍",
+      "approxSeconds": 17.52
+    },
+    {
+      "word": "不",
+      "approxSeconds": 17.68
+    },
+    {
+      "word": "了",
+      "approxSeconds": 17.8
+    }
+  ],
+  "scope": "ASR data only. Timing is approximate; speaker identity and spoken pronunciation not confirmed."
+}

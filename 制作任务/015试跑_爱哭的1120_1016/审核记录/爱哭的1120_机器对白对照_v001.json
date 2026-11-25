@@ -1,0 +1,40 @@
+{
+  "targetHan": 88,
+  "rawHan": 109,
+  "targetText": "这才是懂品质的女士该穿的高开叉内裤。棉质面料，亲肤柔软，舒服又好看。纯棉底裆，独立包装，日常替换更方便。高开叉剪裁，版型利落，棉质触感柔软。日常做家务，出门遛弯都轻松自在。以前三位数，现在两位数，拍一发五。",
+  "rawText": "这才是懂品质的女士该穿的高开叉内裤棉质面料亲肤柔软舒服又好看纯棉底裆独立包装日常替换更方便高开叉剪裁版型利落棉质触感柔软日常做家务出门遛弯都轻松自在以前三位数现在两位数拍一发五拍交发五以前三位数现在两位数三位数拍一发五",
+  "exactMatch": false,
+  "comparisonOnlyNormalization": null,
+  "normalizedExactMatch": false,
+  "differences": [
+    {
+      "op": "insert",
+      "target": "",
+      "recognized": "拍交发五以前三位数现在两位数三位数拍一发五"
+    }
+  ],
+  "lastTokens": [
+    {
+      "token": "数",
+      "time": 20.52
+    },
+    {
+      "token": "拍",
+      "time": 20.88
+    },
+    {
+      "token": "一",
+      "time": 21.04
+    },
+    {
+      "token": "发",
+      "time": 21.2
+    },
+    {
+      "token": "五",
+      "time": 21.36
+    }
+  ],
+  "manualListeningCompleted": false,
+  "rawASRNotFilledFromTarget": true
+}

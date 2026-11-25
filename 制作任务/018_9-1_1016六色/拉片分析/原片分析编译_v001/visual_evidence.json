@@ -1,0 +1,62 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "opening",
+    "caption_zh": "浅粉开场，双手抓住裤腰的两侧。",
+    "caption_en": "Pink opening, hands gripping opposite sides of the jeans waistband.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\018_9-1_1016六色\\拉片分析\\原片分析编译_v001\\evidence_frames\\E01_000000.000s.jpg",
+    "sha256": "04e5b883a5110219cbbb5802ee787c402a8e44b6ae176918808e43d6d9ac54a2"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S01",
+    "timestamp": 0.866667,
+    "role": "before cut",
+    "caption_zh": "首段末尾裤腰下降，颜色仍为浅粉。",
+    "caption_en": "Near the first cut, the lowered waistband leaves the pink garment visible.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\018_9-1_1016六色\\拉片分析\\原片分析编译_v001\\evidence_frames\\E02_000000.867s.jpg",
+    "sha256": "07f6aadfd7dff8ad7b537be91c5ea2a091270c11274c55c97000a8f700c59826"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S02",
+    "timestamp": 0.9,
+    "role": "after cut",
+    "caption_zh": "第二段硬切到黑色，双手与裤腰复位。",
+    "caption_en": "A hard cut reveals black, with the hands and waistband reset.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\018_9-1_1016六色\\拉片分析\\原片分析编译_v001\\evidence_frames\\E03_000000.900s.jpg",
+    "sha256": "2b1d23997cad06ba5e6d0141e69a41b23377a2f60ee4b0cc8f7046bd4d7bd6fa"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S02",
+    "timestamp": 1.566667,
+    "role": "before cut",
+    "caption_zh": "第二段末尾黑色清楚可见，裤腰已下移。",
+    "caption_en": "Black remains visible near the second cut, with the jeans waistband lowered.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\018_9-1_1016六色\\拉片分析\\原片分析编译_v001\\evidence_frames\\E04_000001.567s.jpg",
+    "sha256": "ef315a192daefc8f7bb4e2f238961babe12a97c6bab6b5022e703a3903ec0026"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S03",
+    "timestamp": 1.6,
+    "role": "after cut",
+    "caption_zh": "第三段硬切为浅黄，人物仍处于同一机位。",
+    "caption_en": "The third shot hard-cuts to pale yellow in the same locked framing.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\018_9-1_1016六色\\拉片分析\\原片分析编译_v001\\evidence_frames\\E05_000001.600s.jpg",
+    "sha256": "a4b65d4eaca6d1832eeddd0a2759c1de5b1541513246c0cb13861e09e38b5e71"
+  },
+  {
+    "id": "E06",
+    "shot_id": "S03",
+    "timestamp": 2.2,
+    "role": "ending",
+    "caption_zh": "末帧双手未松开，浅黄色商品留在正面。",
+    "caption_en": "In the last frame both hands still grip the jeans, with the pale yellow garment facing front.",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\018_9-1_1016六色\\拉片分析\\原片分析编译_v001\\evidence_frames\\E06_000002.200s.jpg",
+    "sha256": "7c186771480032d2737a6f053aa24eb8222dc054183517c27a5b6fb2af7fbec6"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "projectId": "2fa39a668c824e3688e058dbc4273d21",
+  "receipts": [
+    {
+      "role": "mint",
+      "status": "completed",
+      "nodeId": "i-PcDBl48K0R",
+      "resourceId": "res_27f80aa211cb44b2b31afd5aceb2ac10",
+      "uploadReview": "passed",
+      "idempotencyKey": "commerce-017-1122-1016-upload-mint-v001"
+    },
+    {
+      "role": "yellow",
+      "status": "completed",
+      "nodeId": "i-46fzWPUz3y",
+      "resourceId": "res_8f264a450e79419daca673c390736a07",
+      "uploadReview": "passed",
+      "idempotencyKey": "commerce-017-1122-1016-upload-yellow-v001"
+    },
+    {
+      "role": "lightgray",
+      "status": "completed",
+      "nodeId": "i-3uHJOeClDZ",
+      "resourceId": "res_9f405defc33247b7962abc486235b641",
+      "uploadReview": "passed",
+      "idempotencyKey": "commerce-017-1122-1016-upload-lightgray-v001"
+    },
+    {
+      "role": "black",
+      "status": "completed",
+      "nodeId": "i-RHRMdQwfAw",
+      "resourceId": "res_582e081989dd4656a7d796ddc6fe4edf",
+      "uploadReview": "passed",
+      "idempotencyKey": "commerce-017-1122-1016-upload-black-v001"
+    },
+    {
+      "role": "gray",
+      "status": "completed",
+      "nodeId": "i-mrtWgNK9k9",
+      "resourceId": "res_fe9a93dc7eb34f79a441053b7bcf31a9",
+      "uploadReview": "passed",
+      "idempotencyKey": "commerce-017-1122-1016-upload-gray-v001"
+    },
+    {
+      "role": "pink",
+      "status": "completed",
+      "nodeId": "i-TfSKUvTAGL",
+      "resourceId": "res_683f19edef284b4e837eb8df72c86865",
+      "uploadReview": "passed",
+      "idempotencyKey": "commerce-017-1122-1016-upload-pink-v001"
+    },
+    {
+      "role": "mannequin",
+      "status": "completed",
+      "nodeId": "i-hgVTEjIkTN",
+      "resourceId": "res_dfdb553135f1448c8e238c2a6b676437",
+      "uploadReview": "passed",
+      "idempotencyKey": "commerce-017-1122-1016-upload-mannequin-v001"
+    },
+    {
+      "role": "motion",
+      "status": "completed",
+      "nodeId": "v-gct5fiK8Hp",
+      "resourceId": "res_d1f69f8206cc4e55858260fd3256bfd8",
+      "uploadReview": "passed",
+      "idempotencyKey": "commerce-017-1122-1016-upload-motion-v001"
+    }
+  ],
+  "sourceVideoException": "本条用户明确采用原片全能参考的换款方案；已授权本轮视频上传，不推广到其他任务。",
+  "reviewPendingRecovered": "原片先审核中，之后按原fileRef及原幂等键恢复完成；未重传字节",
+  "newImageGeneration": 0,
+  "newVideoCountAuthorized": 1
+}

@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-19",
+  "requests": [
+    {
+      "projectId": "f415305b85174621984cefca191f663c",
+      "nodeType": "image",
+      "model": "doubao-seedream-5-5",
+      "name": "008_9_原片0.6秒编辑_阳台女主_v001",
+      "prompt": "编辑原片0.6秒截图={{Node i-2Ba68GeMwv}}。这张真实截图是唯一的构图、机位、透视和动作底图，不能只当灵感后重新画另一幅画。\n女主人物身份和服装参考={{Node i-qXAY5dyD0R}}，只锁成年女主的面容、深棕长微卷发、侧边珍珠发夹、米白长袖交叠短上衣与内搭、米白及小腿长纱裙；不要复制七视图的白底版式、正面站姿或脸部朝向。\n保留底图9:16竖幅、高层阳台的透视、右侧墙体和窗、画面上方遮檐、从下方延伸到远处的金属栏杆。银色棱角未来感皮卡在画面左侧半空，左前轮与车身的尺寸、位置和裁切保持原图，不能落到阳台地板或改成普通公路行驶。远处住宅与园林仍在下方，保持同样高度感和空间关系。\n女主保留在右下方椅子上坐着的位置和画面占比，身体、腿和坐姿不重摆。两手仍拿着原来的黑色手机放在胸腹前，保持握持接触。头部转向、抬眼看向左上飞车的视线和初始好奇表情与底图一致，不让她提前站起、指车、捂嘴或坐进车里。\n只替换女主人物面容与服装：换成角色参考的同一成年女性，长发和珍珠发夹，不保留原绿色兜帽或原女孩面容；米白交叠长袖上衣和米白长纱裙自然适应相同坐姿与原图裁切，不为展示整条裙子而拉远或换机位。腰边如自然露出少量暖橙色一圈布料，保持人物参考，不强行增加露腰或商品特写。真实细腻肤质、轻度美颜、自然发丝。\n背景只调整可见楼宇外立面色调、窗框和园林表面外观，使其不同于原片；保留建筑体块、道路、树木、阳台与飞车之间的相同位置、朝向、尺度和遮挡，不重新设计小区或阳台。车保持相同银灰金属外观，不添加任何车标品牌或其他文字。\n本帧不添加产品、包装、购物袋、衣物展示或其他人物。去除源截图可能存在的字幕、水印、品牌字与角标，不加新字或三视图排版。无畸形手、穿模、噪点、塑料皮肤。首先保留原图构图与动作状态，再完成替换。",
+      "left": [
+        "i-2Ba68GeMwv",
+        "i-qXAY5dyD0R"
+      ],
+      "params": {
+        "ratio": "9:16",
+        "count": 1
+      },
+      "run": true,
+      "idempotencyKey": "commerce-008-9-9655-keyframe-balcony-v001",
+      "x": 0,
+      "y": 500
+    },
+    {
+      "projectId": "f415305b85174621984cefca191f663c",
+      "nodeType": "image",
+      "model": "doubao-seedream-5-5",
+      "name": "008_9_原片3.766秒编辑_车窗男主_v001",
+      "prompt": "对原片3.766667秒截图={{Node i-lc2m0nWtPP}}进行局部替换编辑；它是构图、机位、动作和空间关系的唯一底图。\n右侧前景女主服装参考={{Node i-qXAY5dyD0R}}只锁米白长袖交叠上衣、深棕长发和珍珠发夹等角色外观，不复制正面站姿。\n严格保持底图银色悬空皮卡的侧车身、开着的驾驶位车窗、车门线条和前景遮挡、下方高楼与天空的位置。男主仍在画面左侧车窗内探出上半身，靠着窗沿，同样的身体前倾、头部角度、眼神看右侧女主、右手伸出指向前下方的手势及手指落点；另一只手与窗沿的接触仍自然。不要让他离开驾驶位、站到车外或拿出商品。\n将男主改为另一位35—40岁的成年中国男性，清爽自然，轮廓略方、眼型较修长、自然眉、干净无胡须，发型为短黑碎发带自然小刘海，不保留原片高耸油头。嘴部和眉眼保留原图热情解释的神情，不改变头部朝向或手势。黄色冲锋衣改成无标识的海军蓝短外套，黑色内搭，外套衣袖与原手臂姿势一致。真实轻度美颜，不要网红塑料脸。\n右前景保持原图只见女主部分后脑和肩背的遮挡，不把她转成正面。原绿色兜帽换为角色参考的深棕长发与米白长袖交叠上衣的肩背，保留相同人物位置、遮挡范围和看向车内男主的方向。该帧不需要强行显示她的五官或全身，不改变男主镜头来迁就人物参考图。\n背景仅更换楼宇外立面与绿化表面色调，建筑体块、相对位置、飞车高度、相机透视和车辆悬空状态保持底图。删掉底部原字幕、所有CAMEL/骆驼或其他品牌字、角标和水印；不加新的品牌浮字、价格或说明。不得添加产品或包装。皮肤、头发和布料自然，手部结构真实。",
+      "left": [
+        "i-lc2m0nWtPP",
+        "i-qXAY5dyD0R"
+      ],
+      "params": {
+        "ratio": "9:16",
+        "count": 1
+      },
+      "run": true,
+      "idempotencyKey": "commerce-008-9-9655-keyframe-driver-v001",
+      "x": 400,
+      "y": 500
+    }
+  ],
+  "uploads": [
+    {
+      "projectId": "f415305b85174621984cefca191f663c",
+      "status": "completed",
+      "idempotencyKey": "commerce-008-9-9655-upload-balcony-v001",
+      "resourceId": "res_a7ae108b5c0a495a855523eb717a4d40",
+      "nodeId": "i-2Ba68GeMwv",
+      "task_id": "cop_22df8bb70607ac6b7490301ad8db05ea",
+      "resource": {
+        "resource_id": "res_a7ae108b5c0a495a855523eb717a4d40",
+        "remote_registered": true,
+        "review": {
+          "state": "passed"
+        }
+      },
+      "replayed": false,
+      "recovery": {
+        "action": "none",
+        "tool": "upload_media",
+        "projectId": "f415305b85174621984cefca191f663c",
+        "idempotencyKey": "commerce-008-9-9655-upload-balcony-v001",
+        "preserveOriginalArguments": true
+      },
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering.",
+      "errorCode": null
+    },
+    {
+      "projectId": "f415305b85174621984cefca191f663c",
+      "status": "completed",
+      "idempotencyKey": "commerce-008-9-9655-upload-driver-v001",
+      "resourceId": "res_fb8996499ede4e4c9990db49338ede06",
+      "nodeId": "i-lc2m0nWtPP",
+      "task_id": "cop_5fd5ba41b07c825d3b7f64c4576824ae",
+      "resource": {
+        "resource_id": "res_fb8996499ede4e4c9990db49338ede06",
+        "remote_registered": true,
+        "review": {
+          "state": "passed"
+        }
+      },
+      "replayed": false,
+      "recovery": {
+        "action": "none",
+        "tool": "upload_media",
+        "projectId": "f415305b85174621984cefca191f663c",
+        "idempotencyKey": "commerce-008-9-9655-upload-driver-v001",
+        "preserveOriginalArguments": true
+      },
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering.",
+      "errorCode": null
+    },
+    {
+      "projectId": "f415305b85174621984cefca191f663c",
+      "status": "completed",
+      "idempotencyKey": "commerce-008-9-9655-upload-interior-v001",
+      "resourceId": "res_f7b00b4faa6b4e61910212a1e1c951ba",
+      "nodeId": "i-WAGDn5IRpK",
+      "task_id": "cop_f29899298647565b15c43624ec9c9649",
+      "resource": {
+        "resource_id": "res_f7b00b4faa6b4e61910212a1e1c951ba",
+        "remote_registered": true,
+        "review": {
+          "state": "passed"
+        }
+      },
+      "replayed": false,
+      "recovery": {
+        "action": "none",
+        "tool": "upload_media",
+        "projectId": "f415305b85174621984cefca191f663c",
+        "idempotencyKey": "commerce-008-9-9655-upload-interior-v001",
+        "preserveOriginalArguments": true
+      },
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering.",
+      "errorCode": null
+    },
+    {
+      "projectId": "f415305b85174621984cefca191f663c",
+      "status": "completed",
+      "idempotencyKey": "commerce-008-9-9655-upload-woman-v001",
+      "resourceId": "res_cbda055eafc749558b97f29fa6df9622",
+      "nodeId": "i-qXAY5dyD0R",
+      "task_id": "cop_c9ab85a493902720865777a4a79bd1b2",
+      "resource": {
+        "resource_id": "res_cbda055eafc749558b97f29fa6df9622",
+        "remote_registered": true,
+        "review": {
+          "state": "passed"
+        }
+      },
+      "replayed": false,
+      "recovery": {
+        "action": "none",
+        "tool": "upload_media",
+        "projectId": "f415305b85174621984cefca191f663c",
+        "idempotencyKey": "commerce-008-9-9655-upload-woman-v001",
+        "preserveOriginalArguments": true
+      },
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering.",
+      "errorCode": null
+    }
+  ],
+  "sourceVideoUploaded": false
+}

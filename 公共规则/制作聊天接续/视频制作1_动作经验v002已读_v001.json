@@ -1,0 +1,9 @@
+{
+  "window": "视频制作1",
+  "readFile": "公共规则/制作经验速查_v002.md",
+  "sha256": "10672ab940c3171d17df82c664d2bcee68931eca34ac83dc4107dd92bc1ad1b5",
+  "readAt": "2026-11-22T15:04:51.9884957+08:00",
+  "understood": "沿用同一模型、参数和图片，在接入六段静音动作参考的同时，把指令改为逐色高位抓住同一处裤边、带布下放、低位停住、切色复位，再逐段核对手和布的起点、位移与终点。",
+  "uploadsPerformed": false,
+  "generationPerformed": false
+}

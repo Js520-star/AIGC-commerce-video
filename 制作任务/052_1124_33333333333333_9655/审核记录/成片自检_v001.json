@@ -1,0 +1,50 @@
+{
+  "sku": "9655",
+  "color": "安可拉红",
+  "delivery": {
+    "projectId": "cc0be1cc598c465b8b3a62cea9251e37",
+    "nodeId": "v-mISu1tlJV8",
+    "taskId": "20261124170503236897450",
+    "resourceId": "res_d3c2cec5085e4e22ada1313b1fe9e0ca",
+    "idempotencyKey": "aigc-1124-633c0e-9655-unbox-wan3-v1",
+    "filename": "9655_安可拉红_拆包快节奏_v001.mp4",
+    "platformBytes": 7307881,
+    "sourceIdentity": "sha256-0e9e92c3a7e78449938eeabfac1b882bd1acdfe626a39e9b56f82d17ce3c30dc"
+  },
+  "referenceImageNodes": [
+    "i-JcKXy2IjER",
+    "i-0iD49h7K2f",
+    "i-PeDmuiKWwZ"
+  ],
+  "source": {
+    "path": "制作任务/052_1124_33333333333333_9655/生成视频/9655_安可拉红_拆包快节奏_v001.mp4",
+    "bytes": 7307881,
+    "sha256": "13c9e6c1b948d8d65e0e1a44b0b21eefc65d8ecafbb2d9331b2119e593fcda15",
+    "duration_seconds": 13.0,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ]
+  },
+  "decoded": {
+    "status": "passed",
+    "video_frames": 390,
+    "audio_streams": 1
+  },
+  "visuallyReviewedFrames": 23,
+  "action": "约2.27秒开始开袋，3.9秒折好的红色商品离袋，空袋随手下放。约5.87秒摊平，7.93秒起推近并指腰头和前片，11.07秒回中景持稳。",
+  "product": "同一件安可拉红，宽平腰头和弧缝可辨，草本初色白袋出场。约9.1–10.4秒右缘裁出画面，中景能看全款。",
+  "captionReview": "实际抽帧未见外挂字幕、贴纸和营销浮字",
+  "dialogue": {
+    "transcript": "我从来不穿杂牌子的内裤但我一点都不心疼因为我都趁品牌做活动专门去狠狠薅一波羊毛你就看我手上这条草本出色暖暖裤现在到手才多少钱",
+    "firstApprox": 0.24,
+    "lastApprox": 12.48,
+    "observation": "机器转写保留五段和完整问句，品牌识别成「草本出色」，不能确认同音字和第三声。",
+    "humanListening": false
+  },
+  "userReview": "待用户确认"
+}

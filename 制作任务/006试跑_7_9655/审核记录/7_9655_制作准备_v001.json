@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-19",
+  "task": "006试跑_7_9655",
+  "sourceSha256": "f922450bac554cb2e346527598230406a52be46d468f0e994bf6484c2c08cb30",
+  "baseline": "LunarXuan/video-prompt-reverse@a36d41e109218bb016a5cf0fbfa2ca1168628bfb",
+  "sourceEvidenceReuse": "制作任务/005试跑_7_2662/拉片分析/7_拉片与2662复刻方案_v001.md",
+  "sourceValidation": {
+    "fullDecodeFrames": 541,
+    "duration": 18.033333,
+    "extractedSets": [
+      25,
+      73
+    ],
+    "viewedSets": [
+      25,
+      73
+    ],
+    "overlap": true,
+    "audio": "轨道存在，原片解码数字采样全零，无原声听辨依据"
+  },
+  "character": "9655-4 已确认长裙v009",
+  "product": "9655枫叶橙，以六色单图(5)和三视图(1)实物参考为准",
+  "packaging": "草本初色白色薄软袋；不使用1016包装",
+  "dialogue": [
+    "哪个女人要说她冬天",
+    "不爱穿暖暖内裤啊",
+    "那指定是她老公不会买",
+    "哎你看我买的这个",
+    "草本初色的暖暖内裤",
+    "这个舒服又保暖",
+    "穿里面真的一点不显臃肿",
+    "以前三位数，现在两位数",
+    "拍一发五，五条才两位数",
+    "你去看看"
+  ],
+  "hanCount": 86,
+  "generation": {
+    "image": "doubao-seedream-5-5",
+    "video": "wanx3.0",
+    "duration": 18,
+    "resolution": "480P",
+    "ratio": "9:16",
+    "enableSound": "on",
+    "count": 1
+  },
+  "sourceUploaded": false,
+  "references": [
+    {
+      "role": "character",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-4_实物腰头重新生成_v009.png",
+      "relativePath": "产品档案/暖暖裤/建模图/人物露腰边/9655-4_实物腰头重新生成_v009.png",
+      "bytes": 5276208,
+      "sha1": "959b5a01aa2412e9c969db22aabd55f6b6693cdc",
+      "sha256": "90945da687af079673082b7feea21d1fe57a12942207ff1cc25eb50be54433ae"
+    },
+    {
+      "role": "front",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\六色单图\\暖暖库六个颜色 (5).png",
+      "relativePath": "产品档案/暖暖裤/产品图/六色单图/暖暖库六个颜色 (5).png",
+      "bytes": 2559168,
+      "sha1": "59a1d627f40ee504f90544301223ab45bc7c356e",
+      "sha256": "9834511764cd3a2acb0bd2ef169ad84dc1324f16c6c29a80832e8d3e8cba1c47"
+    },
+    {
+      "role": "views",
+      "path": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\三视图\\暖暖裤六个颜色三视图 (1).png",
+      "relativePath": "产品档案/暖暖裤/产品图/三视图/暖暖裤六个颜色三视图 (1).png",
+      "bytes": 2523437,
+      "sha1": "2723857fc44472d7eac47170127c8dd390996081",
+      "sha256": "0438d960ea6001a50076e8ae99589c200eca3984eb06a2bc19a97c14cefeb648"
+    },
+    {
+      "role": "packaging",
+      "path": "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\包装图\\三个产品产品白底图.png",
+      "relativePath": "公共规则/公共参考/包装图/三个产品产品白底图.png",
+      "bytes": 114542,
+      "sha1": "6e087a656d76fc9078c56f20f24ed3c8cc6b0287",
+      "sha256": "126903bcb13a3f8d7500d27c417f707c63908d86ba09e9ce44529b6fc55c7817"
+    }
+  ],
+  "keyframeGate": "助手实际自检通过可继续，出错或不确定交用户；依据业务规则_v004"
+}

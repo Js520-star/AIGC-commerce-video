@@ -1,0 +1,118 @@
+{
+  "version": "v001",
+  "product": "9655",
+  "projectId": "da79c3cc7cb8432994ede1b3d297e504",
+  "nodeId": "v-NKo9hqiQ4W",
+  "taskId": "20261120154703554127450",
+  "resourceId": "res_5b1021f856224929a2d890635967424d",
+  "idempotencyKey": "commerce-016-96555555555-9655-wan3-18s-v001",
+  "file": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\016试跑_96555555555_9655\\生成视频\\96555555555_9655_自然人声_Wan3_18秒_v001.mp4",
+    "bytes": 9764936,
+    "nodeId": "v-NKo9hqiQ4W",
+    "resourceId": "res_5b1021f856224929a2d890635967424d",
+    "taskId": "20261120154703554127450",
+    "hashOutput": "\r\nHash\r\n----\r\n4A951BAC3E040F3D8A242A81B5E52C2971E0B4DDCFC61EEA50194D73A30D7D19\r\n\r\n"
+  },
+  "settings": {
+    "ratio": "9:16",
+    "resolution": "480P",
+    "duration": 18,
+    "enableSound": "on",
+    "extendPrompt": false,
+    "count": 1
+  },
+  "referenceImageNodes": [
+    "i-9UQfJmdDcO",
+    "i-i6USMKehrS",
+    "i-eN8mdBGU8w",
+    "i-0drpXJRKp2",
+    "i-aDsHzGMIkP",
+    "i-8Lom4bxbyk",
+    "i-ItORi0dS0w"
+  ],
+  "referenceVideoNodes": [],
+  "videoValidation": {
+    "videoDurationSeconds": 18,
+    "containerDurationSeconds": 18.018005,
+    "width": 480,
+    "height": 854,
+    "fps": 30,
+    "codec": "h264",
+    "audioCodec": "aac",
+    "fullDecode": "passed",
+    "decodedVideoFrames": 540,
+    "regularAndDenseExtracted": 58,
+    "additionalMotionFrames": 17,
+    "actualViewedUniqueFrames": 75,
+    "viewedSheets": [
+      "96555555555_成片抽帧_v001/contact_01.jpg",
+      "96555555555_成片抽帧_v001/contact_02.jpg",
+      "96555555555_成片抽帧_v001/contact_03.jpg",
+      "96555555555_成片抽帧_v001/contact_04.jpg",
+      "96555555555_成片抽帧_v001/contact_05.jpg",
+      "96555555555_成片抽帧_v001/contact_06.jpg",
+      "成片动作补查_v001/contact_01.jpg",
+      "成片动作补查_v001/contact_02.jpg"
+    ],
+    "note": "全片解码、已抽取和已查看分列；75张抽样画面覆盖首尾及动作疑点，不代表逐帧人工审阅"
+  },
+  "visualObservations": [
+    {
+      "range": "0–3.3s",
+      "finding": "白色草本初色袋内取出折叠实物，包装由左手移动至左边；未见凭空产品"
+    },
+    {
+      "range": "3.3–5.4s",
+      "finding": "双手展开正面并轻拉，宽腰及腿口保留；腰头暗纹缺失沿用用户已接受具体关键帧版本"
+    },
+    {
+      "range": "约5.5–5.8s",
+      "finding": "双手持腰头时前片较快变成背片，没有充分呈现实际翻面，动作连续性偏差",
+      "classification": "观察到的生成偏差"
+    },
+    {
+      "range": "6–11.2s",
+      "finding": "背片放平指示；约7.8–8.8秒又提起并放回同一背片，动作有重复，未见新增提拉带或后腰标签"
+    },
+    {
+      "range": "11.266–13.2s",
+      "finding": "切近景双手轻拉腿口/底裆，出现浅色内侧；本轮真实资料未核实内裆版本，不能认定内裆结构已验收",
+      "classification": "证据不足"
+    },
+    {
+      "range": "13.2–18s",
+      "finding": "自然切到五条错位铺排，手抚摸后约17秒退出，五条数量保持；最前条腿口附近有小浅蓝标记，关键帧亦可见，实际产品归属未核实",
+      "classification": "待核细节"
+    }
+  ],
+  "captionsAndMarks": {
+    "extraSubtitles": "75张已查看画面未见对白字幕、价格浮字或额外水印；不是仅凭无水印回执判定",
+    "packagePrinting": "原包装印刷可见",
+    "smallProductMark": "结尾腿口小浅蓝标记未能从现有资料核实；不声称画面完全无标记"
+  },
+  "audio": {
+    "rawMachineText": "生完宝宝这小肚子真的难搞存本出色这款暖暖裤穿着真舒服微收腹舒服又保暖水溶磨毛面料软软的暖绒贴着也舒服独立包装日常替换也方便以前三位数现在两位数拍一发五",
+    "expectedHanCount": 75,
+    "machineHanCount": 75,
+    "brandDifference": {
+      "expected": "草本初色",
+      "recognized": "存本出色",
+      "status": "待实际听辨；未改写机器原文，不能声称品牌准确"
+    },
+    "restOfText": "除品牌四字块外，机器识别对应定稿，无遗漏或额外重复",
+    "finalRecognizedToken": {
+      "token": "五",
+      "approximateSeconds": 17.52
+    },
+    "naturalVoicePrompt": "已采用自然聊天、轻重音、语调变化、轻微换气和完整句子一次的执行指令",
+    "manualListening": false,
+    "humanVoiceQuality": "待用户实际听辨，机器转写与音轨解码不能证明有人味"
+  },
+  "userAcceptance": {
+    "keyframes": "用户接受v001正面/背面/五条铺排腰头暗纹偏差，不生成新图片",
+    "video": "待用户评价"
+  },
+  "additionalGenerations": 0,
+  "overall": "已生成并下载，存在翻面动作偏差与待听辨/待核细节，不写全项通过"
+}

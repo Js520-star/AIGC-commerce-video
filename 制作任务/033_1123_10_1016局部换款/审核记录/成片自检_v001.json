@@ -1,0 +1,194 @@
+{
+  "task": 33,
+  "scope": "仅替换五位成年模特的内裤为1016",
+  "source": {
+    "local": "C:\\AIGC带货视频复刻\\制作任务\\033_1123_10_1016局部换款\\拉片分析\\10_原片.mp4",
+    "source": {
+      "path": "制作任务/033_1123_10_1016局部换款/拉片分析/10_原片.mp4",
+      "bytes": 3291640,
+      "sha256": "64a2c05e3490c355be8828d82760d3a8dd7247c0740703b8305d5a1b75ed4626",
+      "duration_seconds": 3.066667,
+      "fps": 30,
+      "width": 1080,
+      "height": 1922,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 92,
+      "audio_streams": 1
+    },
+    "sampling": {
+      "interval_seconds": 0.23,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [],
+      "dense_windows_seconds": [],
+      "dense_interval_seconds": 0.25
+    },
+    "sheets": [
+      "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/contact_01.jpg",
+      "制作任务/033_1123_10_1016局部换款/拉片分析/原片证据_v001/contact_02.jpg"
+    ]
+  },
+  "technical": {
+    "localPath": "C:\\AIGC带货视频复刻\\制作任务\\033_1123_10_1016局部换款\\生成视频\\1016_10_五色局部换款_原声_v001.mp4",
+    "source": {
+      "path": "制作任务/033_1123_10_1016局部换款/生成视频/1016_10_五色局部换款_原声_v001.mp4",
+      "bytes": 4190732,
+      "sha256": "c7102738a94ab642c085c7c27a0dab8ea0ebfa8ae9059a30bb6b6e90c7123e20",
+      "duration_seconds": 3.066667,
+      "fps": 30,
+      "width": 1080,
+      "height": 1922,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 92,
+      "audio_streams": 1
+    },
+    "containerDuration": 3.088005,
+    "matchingDecodedAudio": true,
+    "audioHash": "SHA256=4e61dcf8df49b445815379fd9088988cd870afd69cd613cec6ebe24a2f98151e",
+    "sceneCandidates": []
+  },
+  "replacement": {
+    "workflow": "本地跟踪后使用实物正面图合成；原始YUV图像在取样范围外直接输入编码器；沿用原片原音，成片重新编码",
+    "renderScript": "../拉片分析/局部合成_v004.py",
+    "trackingRecord": "../拉片分析/换款参考/局部跟踪坐标_v002.json",
+    "colorOrder": [
+      "深灰",
+      "浅粉",
+      "奶绿",
+      "奶黄",
+      "浅灰"
+    ],
+    "inputImages": [
+      {
+        "key": "dark",
+        "label": "1016 深灰",
+        "source": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (2).png",
+        "file": "制作任务\\033_1123_10_1016局部换款\\拉片分析\\换款参考\\dark.jpg",
+        "bytes": 416535,
+        "sha256": "b6fcaf5fce2236e308c839529abaa5bc15075282d308b10059b577e939a938a8"
+      },
+      {
+        "key": "pink",
+        "label": "1016 浅粉",
+        "source": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\1016_浅粉_用户补充_v001.jpg",
+        "file": "制作任务\\033_1123_10_1016局部换款\\拉片分析\\换款参考\\pink.jpg",
+        "bytes": 182597,
+        "sha256": "5e5c55c80797603fdcacdc05f293955fb1892f501ad59c2cbe3df8913134690e"
+      },
+      {
+        "key": "green",
+        "label": "1016 奶绿",
+        "source": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (4).png",
+        "file": "制作任务\\033_1123_10_1016局部换款\\拉片分析\\换款参考\\green.jpg",
+        "bytes": 317878,
+        "sha256": "24ca86a03932fce38fcb698469387fa07d8dda346d78d47d3cfd7ee15e039b30"
+      },
+      {
+        "key": "yellow",
+        "label": "1016 奶黄",
+        "source": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (5).png",
+        "file": "制作任务\\033_1123_10_1016局部换款\\拉片分析\\换款参考\\yellow.jpg",
+        "bytes": 296577,
+        "sha256": "9afee08655ebb2037a0a2fa27c7f16a617c519fb3b096d98b9eae8eb589e5c9f"
+      },
+      {
+        "key": "light",
+        "label": "1016 浅灰",
+        "source": "产品档案\\高腰高开叉纯棉款\\产品图\\立体商品图\\秒提立体感 (3).png",
+        "file": "制作任务\\033_1123_10_1016局部换款\\拉片分析\\换款参考\\light.jpg",
+        "bytes": 383038,
+        "sha256": "043bb76c2132170fa2e7d27251121efb13e87852318cdda8680d15f89308b03c"
+      }
+    ],
+    "renderStats": {
+      "frames": 92,
+      "changedPixelsMin": 38348,
+      "changedPixelsMax": 51641,
+      "inputNativePixelsOutsidePatchPreservedBeforeEncoding": true
+    }
+  },
+  "review": {
+    "fullDecode": 92,
+    "selectedFramesReviewed": "全片17帧时间联系表，另放大前后对照0、15、30、45、60、75、91帧",
+    "retained": "人物、走步节拍、摆臂、外搭、背景与源片本身已有版面文字。",
+    "limit": "个别帧内裤边缘近看可见轻微合成痕迹。",
+    "speech": {
+      "method": "Local GrowASR v2 ONNX + approximate Kaldi log-Mel",
+      "rawText": "好",
+      "tokens": [
+        "好"
+      ],
+      "manualListening": false,
+      "limits": "Short clips with empty or noisy non-speech recognition cannot establish absence of speech."
+    }
+  },
+  "rules": [
+    {
+      "file": "项目接续入口_v005.md",
+      "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+    },
+    {
+      "file": "公共规则/每次制作读取最新规则_v001.md",
+      "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+    },
+    {
+      "file": "公共规则/业务规则_v007.md",
+      "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+    },
+    {
+      "file": "公共规则/制作流程_v007.md",
+      "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+    },
+    {
+      "file": "公共规则/直接投视频接单_v001.md",
+      "sha256": "43c94866482f79356c1a7a05cbb65a1838fb5ca6b733e29cb169a7d7fc373ed5"
+    },
+    {
+      "file": "公共规则/制作经验速查_v007.md",
+      "sha256": "6bc7b866b6d4b2de447ac1b4d03c1d92b7091a4c1451a9c0abcbf06fc16d320a"
+    },
+    {
+      "file": "公共规则/生成字幕交付处理_v001.md",
+      "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+    },
+    {
+      "file": "公共规则/视频时长与对白适配_v002.md",
+      "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+    },
+    {
+      "file": "公共规则/多聊天协作_v003.md",
+      "sha256": "3c4205e4208e75f0bb6ec6e96e60334ae9826d294b697d0e45253a057142135a"
+    },
+    {
+      "file": "公共规则/制作复盘机制_v001.md",
+      "sha256": "af261fe1604e5214dd9d8a63b8314447772988d65132880c953502417fc0e3ec"
+    },
+    {
+      "file": "公共规则/1016标签位置与背面检查_v001.md",
+      "sha256": "7c135d2f38af5c87c844bce25fcc4b3d8856dd7a3ab0f5f4d63e9488bcd4eb8e"
+    },
+    {
+      "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+      "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+    }
+  ],
+  "libtv": {
+    "projectId": "9edb027ebb404f81a7be3873081d51f8",
+    "assetUploads": 0,
+    "paidGenerations": 0
+  },
+  "userAcceptance": "待用户验收"
+}

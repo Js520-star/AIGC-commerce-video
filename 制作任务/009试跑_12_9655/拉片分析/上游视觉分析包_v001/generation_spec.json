@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/009试跑_12_9655/原始素材/12.mp4",
+    "bytes": 17410063,
+    "sha256": "92401a1eb4668cb7ba61c75cea356204515caa5ba6a039d39d16faac929b5aca",
+    "duration_seconds": 14.3,
+    "fps": 30.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "has_audio": true,
+    "audio_codecs": [
+      "aac"
+    ],
+    "sampling_timestamps": [
+      0.0,
+      0.766667,
+      1.5,
+      2.266667,
+      2.4,
+      2.6,
+      2.8,
+      3.0,
+      3.2,
+      3.4,
+      3.6,
+      3.766667,
+      3.8,
+      4.0,
+      4.2,
+      4.4,
+      4.5,
+      4.6,
+      4.8,
+      5.0,
+      5.066667,
+      5.2,
+      5.266667,
+      5.4,
+      5.6,
+      5.8,
+      6.0,
+      6.766667,
+      7.366667,
+      7.5,
+      8.266667,
+      9.0,
+      9.766667,
+      10.033333,
+      10.5,
+      11.2,
+      11.266667,
+      11.4,
+      11.6,
+      11.8,
+      12.0,
+      12.2,
+      12.4,
+      12.6,
+      12.766667,
+      12.8,
+      13.0,
+      13.2,
+      13.4,
+      13.5,
+      13.6,
+      13.8,
+      14.0,
+      14.2,
+      14.266667
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "夫妻发现囤货与优惠的夸张生活对话",
+    "identity_anchors": [
+      "原女碎花吊带长裙直发",
+      "原男灰西服浅衬衫"
+    ],
+    "wardrobe_material_anchors": [
+      "白雕花衣柜和房门",
+      "黑灰拉杆箱",
+      "蓝色圆罐与后段手机"
+    ],
+    "environment": "室内衣柜旁木地板与后方走廊房门",
+    "foreground_midground_background": "衣柜在左，女人前景，男人由后方房门靠近；结尾男左女右同蹲",
+    "time_and_weather": "室内，外部天气不可判断",
+    "lighting": {
+      "type": "室内柔光",
+      "direction": "面部与顶侧照明，具体灯具待核",
+      "intensity": "明亮",
+      "color_temperature": "暖中性，数值未知",
+      "contrast": "中低"
+    },
+    "palette_and_materials": "白色柜面、暖米墙、木地板、灰西服、碎花裙、蓝罐",
+    "visual_style": "竖屏AI写实生活促销短剧情",
+    "narrative_logic": "挡柜隐瞒→开柜囤货倾泻→责问→解释福利→惊问确认→掏手机加购",
+    "pacing_logic": "前段连续动作和柜门因果，后段正反打及惊讶特写，收于双人手机",
+    "continuity_invariants": [
+      "库存必须预存在柜内，开门后才掉出",
+      "女与男动作连续，蹲下与拾取同一罐",
+      "结尾手机的具体掏出来源在原片中部分受遮挡，不当作已核实口袋事实"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 5.066667,
+      "shot_size": "双人中景逐渐容纳全身",
+      "camera_angle": "以原帧可见角度为准，非精确焦距测量",
+      "composition": "衣柜左，女前景挡柜门，男从右后方房门进来，行李箱在男旁",
+      "opening_frame": "女双掌压关闭柜门，男后门出现",
+      "subject_action": "男拉箱进来停箱，走到女旁；女侧身举手阻拦；男握柜门把手拉开；蓝罐从柜内连续倾泻，女捂头蹲下；男又将柜门关上并弯腰",
+      "motion_trajectory": "沿源画面可见的连续身体、柜门或道具轨迹",
+      "expression_change": "女紧张阻拦到惊慌，男疑惑",
+      "camera_motion": "同一侧机位平稳取景，主体走动与柜门运动，不能当镜头运动",
+      "camera_speed": "开场平稳，后续直接切镜",
+      "ending_frame": "女蹲右侧捂头，男准备蹲下，地面蓝罐堆积",
+      "transition_in": "开场",
+      "transition_out": "硬切",
+      "sound_and_music": "有声，配套TXT及本地机器转写分开保存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        0.766667,
+        3.2,
+        4.6,
+        5.0
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 5.066667,
+      "end": 7.366667,
+      "shot_size": "男主蹲下中近景",
+      "camera_angle": "以原帧可见角度为准，非精确焦距测量",
+      "composition": "男左中，女仅右侧头与手局部，蓝罐地面前景",
+      "opening_frame": "男弯腰下蹲，手伸向地面",
+      "subject_action": "男从地面抓起一个蓝罐，拿近看再转向女质问",
+      "motion_trajectory": "沿源画面可见的连续身体、柜门或道具轨迹",
+      "expression_change": "皱眉瞪眼，疑惑责问",
+      "camera_motion": "硬切更低更近的机位，轻微跟随蹲下",
+      "camera_speed": "开场平稳，后续直接切镜",
+      "ending_frame": "男手持同一罐朝向右侧女主",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "有声，配套TXT及本地机器转写分开保存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        5.4,
+        6.0,
+        6.766667
+      ]
+    },
+    {
+      "id": "S03",
+      "start": 7.366667,
+      "end": 10.033333,
+      "shot_size": "女主近景",
+      "camera_angle": "以原帧可见角度为准，非精确焦距测量",
+      "composition": "女主中右，男局部左前景，罐在左下",
+      "opening_frame": "女双手扶住头两侧，抬眼看男",
+      "subject_action": "女仍蹲着，先防备解释后急切说明优惠",
+      "motion_trajectory": "沿源画面可见的连续身体、柜门或道具轨迹",
+      "expression_change": "紧张逐渐转为分享福利的急切",
+      "camera_motion": "切女反打，基本固定",
+      "camera_speed": "开场平稳，后续直接切镜",
+      "ending_frame": "女仍看男，福利话说完",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "有声，配套TXT及本地机器转写分开保存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        7.5,
+        9.766667
+      ]
+    },
+    {
+      "id": "S04",
+      "start": 10.033333,
+      "end": 11.4,
+      "shot_size": "男主脸部特写",
+      "camera_angle": "以原帧可见角度为准，非精确焦距测量",
+      "composition": "男脸居中，衣柜背景",
+      "opening_frame": "男皱眉望向女",
+      "subject_action": "男瞪大眼睛张嘴追问",
+      "motion_trajectory": "沿源画面可见的连续身体、柜门或道具轨迹",
+      "expression_change": "由疑惑到惊讶",
+      "camera_motion": "直接切特写，非人物瞬移",
+      "camera_speed": "开场平稳，后续直接切镜",
+      "ending_frame": "男惊问多少",
+      "transition_in": "硬切",
+      "transition_out": "硬切",
+      "sound_and_music": "有声，配套TXT及本地机器转写分开保存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        10.5,
+        11.266667
+      ]
+    },
+    {
+      "id": "S05",
+      "start": 11.4,
+      "end": 14.3,
+      "shot_size": "低机位双人中近景",
+      "camera_angle": "以原帧可见角度为准，非精确焦距测量",
+      "composition": "男左女右同蹲，地面罐堆，后方柜门关闭",
+      "opening_frame": "女伸手扶男前臂，男看女",
+      "subject_action": "女重复福利；男取出手机并看屏操作，女看手机微笑",
+      "motion_trajectory": "沿源画面可见的连续身体、柜门或道具轨迹",
+      "expression_change": "女解释热切，男由震惊到高兴下单",
+      "camera_motion": "切双人低机位，后段保持同框",
+      "camera_speed": "开场平稳，后续直接切镜",
+      "ending_frame": "男持手机操作，女指向或靠近手机；具体取手机口袋受遮挡不确定",
+      "transition_in": "硬切",
+      "transition_out": "结束",
+      "sound_and_music": "有声，配套TXT及本地机器转写分开保存，未人工听辨",
+      "confidence": 0.94,
+      "evidence_timestamps": [
+        12.0,
+        13.2,
+        14.266667
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0.766667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000023_000.766667s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "女挡柜门男拉箱进门",
+      "caption_en": "Woman blocks closed wardrobe, man enters with suitcase"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 3.4,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000102_003.400000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "开柜蓝罐开始掉落",
+      "caption_en": "Blue jars pour from opened wardrobe"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S02",
+      "timestamp": 6.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000180_006.000000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "男蹲下拿罐质问",
+      "caption_en": "Crouching man picks up a jar"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S03",
+      "timestamp": 7.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000225_007.500000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "女双手扶头解释",
+      "caption_en": "Woman holds head and explains"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S04",
+      "timestamp": 10.5,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000315_010.500000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "男惊讶特写",
+      "caption_en": "Man reacts in close-up"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S05",
+      "timestamp": 12.0,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000360_012.000000s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "女扶男前臂重复优惠",
+      "caption_en": "Woman holds man forearm in crouching two-shot"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S05",
+      "timestamp": 14.266667,
+      "path": "C:\\AIGC带货视频复刻\\制作任务\\009试跑_12_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000428_014.266667s.jpg",
+      "role": "unedited-source-evidence",
+      "caption_zh": "男持手机操作结尾",
+      "caption_en": "Man uses phone in final two-shot"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "不混淆原片人物与替换建模"
+    ],
+    "anatomy": [
+      "不编造遮挡手部动作"
+    ],
+    "wardrobe_props": [
+      "不将蓝罐和祛痘卖点当作9655真实商品"
+    ],
+    "environment": [
+      "不改变柜门与房门操作关系"
+    ],
+    "motion_physics": [
+      "道具来源及后续位置须连续"
+    ],
+    "camera_editing": [
+      "不将走位或柜门运动混为摄影机运镜"
+    ],
+    "rendering": [
+      "原片字幕不是目标字幕要求"
+    ]
+  },
+  "english_prompt": {
+    "positive": "A vertical photorealistic domestic comedy. A woman presses both palms against a closed ornate wardrobe in the foreground. Her husband enters through the rear door pulling a dark suitcase, leaves it and approaches. She tries to stop him. He opens the wardrobe; a stockpile of blue cosmetic jars spills onto the floor. She covers her head and crouches; he closes the wardrobe and crouches. Cut closer as he picks up a jar and questions her. Reverse to the woman holding her head and explaining the offer. Cut to his astonished face, then a low two-shot with him left and her right; she holds his forearm and repeats the offer. He brings out a phone and operates it as they smile. This is observed source analysis, not the final 9655 generation prompt.",
+    "negative": "Do not infer exact focal lengths, hidden phone pocket, unseen grips or manual dialogue verification. Do not transfer cosmetic claims, Double Eleven dates or the source buy-two offer to 9655. Do not confuse subject and cabinet motion with camera motion."
+  },
+  "uncertainties": [
+    "机器转写与TXT主要一致，但非独立人工听辨",
+    "手机取出起点部分遮挡，具体口袋待核",
+    "局部镜头为硬切，原镜头焦距与布光设备未知",
+    "柜门关闭和持续掉落是原片夸张物理表现，目标按扁袋改为开柜倾泻后关门停止"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "spec": {
+    "index": 1,
+    "kind": "拆包",
+    "keys": [
+      "greyOpen",
+      "greyDetail",
+      "greyLace"
+    ],
+    "title": "草本初色蕾丝内裤",
+    "brand": "草本初色",
+    "detail": "沿正面的波浪蕾丝腰边和前片纹样扫过",
+    "skuKey": "greyLace"
+  },
+  "folder": "059_1124_拆包_2662从零重做",
+  "requestedName": "2662 雾屿灰",
+  "ruleCheck": {
+    "checkedAt": "2026-11-24T17:24:43.3012988+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "5d75458ff72e187ae380299a6248a2af64d6f0ba21aa6fff69a53a110f70125f"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": "公共规则/制作经验速查_v009.md",
+        "sha256": "9dfc1fd31a5105c395cd2062534ba2ff4031b2a9c88d8b08b450771056d4693c"
+      },
+      {
+        "file": "公共规则/生成字幕交付处理_v002.md",
+        "sha256": "d3a60cf73f2f5f279ed853df8d5ab3e4ea8cef4e10aba7439afb4d70d93bac89"
+      },
+      {
+        "file": "公共规则/视频时长与对白适配_v002.md",
+        "sha256": "692c52489f4c80ee7f9eeb7503ff9d9fd3ed95520e10f09459c5b0c3ed2cb473"
+      },
+      {
+        "file": "公共规则/活动口径_v001.md",
+        "sha256": "47bcce4598e79e91b8ad282ad5d163e41ad34b5bcc59314d5da86dcac2317138"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      },
+      {
+        "file": "产品档案/暖暖裤/产品说明_v004.md",
+        "sha256": "13dd68fbd96c1151254e6a73e9c5d1674b2ad047805f92679d0675e491719179"
+      },
+      {
+        "file": "产品档案/蕾丝款/产品说明_v004.md",
+        "sha256": "95897e2ba6c8d825ec34c92576a695551391b4a8cc75a74fd0fed07cd832b20f"
+      },
+      {
+        "file": "产品档案/高腰高开叉纯棉款/产品说明_v006.md",
+        "sha256": "8ead52758b4edfa5bc2c1527445b01569dae7f5420b5fce967ea983f3363e392"
+      },
+      {
+        "file": "公共规则/公共参考/包装归属备注_v002.md",
+        "sha256": "08da8c95adf0fb54867e6044944436bfaebf9b553f9e69f334e90401ab7f303c"
+      },
+      {
+        "file": "公共规则/视频生成前展示与品牌发音_v002.md",
+        "sha256": "931434420aa545a0b389180bf2dafd4e60c0c3c85a10fcbd309f016933a37337"
+      }
+    ]
+  },
+  "actualReferences": [
+    {
+      "key": "greyOpen",
+      "path": "制作任务/059_1124_拆包_2662从零重做/关键帧/greyOpen_v001.png",
+      "sha256": "f360147f0ecdad8fcf85b9f3f727004f1eee7a277429ef616585a2a3e987cbfe",
+      "bytes": 3087776,
+      "nodeId": "i-9yNtE2WY7V",
+      "resourceId": "res_86bb6fd7ebf64f17940a3468c92b6286",
+      "taskId": "20261124172303977867450"
+    },
+    {
+      "key": "greyDetail",
+      "path": "制作任务/059_1124_拆包_2662从零重做/关键帧/greyDetail_v001.png",
+      "sha256": "1a4999a9ff8cd57ef86d75296020ad6005f5adea6cb23ac57ea25ff5514af054",
+      "bytes": 3093193,
+      "nodeId": "i-xsdoYEGfbY",
+      "resourceId": "res_389cba85f9ed49bb98ab9c69e588579f",
+      "taskId": "20261124172303539157450"
+    },
+    {
+      "key": "greyLace",
+      "nodeId": "i-DxJmqexsgF",
+      "resourceId": "res_51e12e65ae774beaa56e170dff7b77f5",
+      "status": "completed",
+      "errorCode": null
+    }
+  ],
+  "request": {
+    "projectId": "4e8cc84fe329447899cea82dbc42a7e2",
+    "model": "wanx3.0",
+    "intent": "reference",
+    "name": "2662 雾屿灰 · 拆包从头重制",
+    "referenceImageNodes": [
+      "i-9yNtE2WY7V",
+      "i-xsdoYEGfbY",
+      "i-DxJmqexsgF"
+    ],
+    "params": {
+      "duration": 13,
+      "resolution": "480P",
+      "ratio": "9:16",
+      "enableSound": "on",
+      "count": 1,
+      "extendPrompt": 0
+    },
+    "prompt": "13秒，9:16，写实室内口播。同一成年女主播、同一发型与奶油白上衣配浅米长裤。第一秒就开口，连贯利落，边说边操作，一包一件。保留真实包装和本款商品本身的标识，画面不出现烧录字幕、自动字卡或营销浮字。\n0–2秒，中景，双手斜持白色未开的包装，直视镜头：“我从来不穿杂牌子的内裤。”\n2–4.8秒，一手稳住包装，一手从开口抽出这件折好的内裤，再放下空袋：“但我一点都不心疼，因为我都趁品牌做活动。”\n4.8–7.3秒，双手捏住同一件的两端摊开，确认腰头和两只腿口正面都能看见：“狠狠薅上一波羊毛。”\n7.3–10.6秒，推近，腰头一角仍捏在手里，另一手沿正面的波浪蕾丝腰边和前片纹样扫过，不翻到背面：“你看我手上这条，草本初色蕾丝内裤。”\n10.6–13秒，回中景，双手把同一件正面举稳：“现在到手才多少钱？”末字完整，留半秒自然结束。\n开场包装、人物和房间参考 {{Node i-9yNtE2WY7V}}。近景正面和手势参考 {{Node i-xsdoYEGfbY}}。产品始终按 {{Node i-DxJmqexsgF}}。正面朝镜头，保留细波点前片、波浪宽蕾丝腰缘、原图拼接和两个完整腿口，保持商品印记在真实位置。\n品牌发音说明。草本初色读 cǎo běn chū sè，第一个字是草地的「草」，三声。四字连贯但各字清楚，品牌处放慢半拍，其他对白紧凑。说明不读出。",
+    "run": true,
+    "idempotencyKey": "aigc-1124-redo-059-wan3-v1",
+    "x": 2210,
+    "y": 310
+  }
+}

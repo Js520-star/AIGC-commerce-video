@@ -1,0 +1,303 @@
+{
+  "engine": "Local GrowASR ONNX CPU / approximate NumPy features / greedy CTC",
+  "text": "生完宝宝这小肚子真的难搞都市丽人这款高腰内裤简直是救星微压收腹超牛它臀部这里做了螺纹提拉带能稳稳托住防塌陷升级加长十▁A级抑菌棉裆这五条装真的闭眼入",
+  "tokens": [
+    {
+      "token": "生",
+      "time": 0.08
+    },
+    {
+      "token": "完",
+      "time": 0.24
+    },
+    {
+      "token": "宝",
+      "time": 0.44
+    },
+    {
+      "token": "宝",
+      "time": 0.6
+    },
+    {
+      "token": "这",
+      "time": 0.8
+    },
+    {
+      "token": "小",
+      "time": 1
+    },
+    {
+      "token": "肚",
+      "time": 1.16
+    },
+    {
+      "token": "子",
+      "time": 1.32
+    },
+    {
+      "token": "真",
+      "time": 1.52
+    },
+    {
+      "token": "的",
+      "time": 1.68
+    },
+    {
+      "token": "难",
+      "time": 1.84
+    },
+    {
+      "token": "搞",
+      "time": 2.08
+    },
+    {
+      "token": "都",
+      "time": 2.52
+    },
+    {
+      "token": "市",
+      "time": 2.68
+    },
+    {
+      "token": "丽",
+      "time": 2.84
+    },
+    {
+      "token": "人",
+      "time": 2.96
+    },
+    {
+      "token": "这",
+      "time": 3.12
+    },
+    {
+      "token": "款",
+      "time": 3.28
+    },
+    {
+      "token": "高",
+      "time": 3.48
+    },
+    {
+      "token": "腰",
+      "time": 3.64
+    },
+    {
+      "token": "内",
+      "time": 3.8
+    },
+    {
+      "token": "裤",
+      "time": 3.96
+    },
+    {
+      "token": "简",
+      "time": 4.28
+    },
+    {
+      "token": "直",
+      "time": 4.44
+    },
+    {
+      "token": "是",
+      "time": 4.6
+    },
+    {
+      "token": "救",
+      "time": 4.76
+    },
+    {
+      "token": "星",
+      "time": 4.96
+    },
+    {
+      "token": "微",
+      "time": 5.24
+    },
+    {
+      "token": "压",
+      "time": 5.44
+    },
+    {
+      "token": "收",
+      "time": 5.6
+    },
+    {
+      "token": "腹",
+      "time": 5.76
+    },
+    {
+      "token": "超",
+      "time": 6.04
+    },
+    {
+      "token": "牛",
+      "time": 6.24
+    },
+    {
+      "token": "它",
+      "time": 6.8
+    },
+    {
+      "token": "臀",
+      "time": 7
+    },
+    {
+      "token": "部",
+      "time": 7.16
+    },
+    {
+      "token": "这",
+      "time": 7.32
+    },
+    {
+      "token": "里",
+      "time": 7.48
+    },
+    {
+      "token": "做",
+      "time": 7.6
+    },
+    {
+      "token": "了",
+      "time": 7.76
+    },
+    {
+      "token": "螺",
+      "time": 7.92
+    },
+    {
+      "token": "纹",
+      "time": 8.08
+    },
+    {
+      "token": "提",
+      "time": 8.28
+    },
+    {
+      "token": "拉",
+      "time": 8.44
+    },
+    {
+      "token": "带",
+      "time": 8.6
+    },
+    {
+      "token": "能",
+      "time": 9.04
+    },
+    {
+      "token": "稳",
+      "time": 9.24
+    },
+    {
+      "token": "稳",
+      "time": 9.4
+    },
+    {
+      "token": "托",
+      "time": 9.6
+    },
+    {
+      "token": "住",
+      "time": 9.76
+    },
+    {
+      "token": "防",
+      "time": 10
+    },
+    {
+      "token": "塌",
+      "time": 10.16
+    },
+    {
+      "token": "陷",
+      "time": 10.32
+    },
+    {
+      "token": "升",
+      "time": 10.96
+    },
+    {
+      "token": "级",
+      "time": 11.16
+    },
+    {
+      "token": "加",
+      "time": 11.36
+    },
+    {
+      "token": "长",
+      "time": 11.52
+    },
+    {
+      "token": "十",
+      "time": 11.8
+    },
+    {
+      "token": "▁A",
+      "time": 11.92
+    },
+    {
+      "token": "级",
+      "time": 12.08
+    },
+    {
+      "token": "抑",
+      "time": 12.24
+    },
+    {
+      "token": "菌",
+      "time": 12.4
+    },
+    {
+      "token": "棉",
+      "time": 12.6
+    },
+    {
+      "token": "裆",
+      "time": 12.76
+    },
+    {
+      "token": "这",
+      "time": 13.16
+    },
+    {
+      "token": "五",
+      "time": 13.4
+    },
+    {
+      "token": "条",
+      "time": 13.56
+    },
+    {
+      "token": "装",
+      "time": 13.72
+    },
+    {
+      "token": "真",
+      "time": 14
+    },
+    {
+      "token": "的",
+      "time": 14.16
+    },
+    {
+      "token": "闭",
+      "time": 14.32
+    },
+    {
+      "token": "眼",
+      "time": 14.48
+    },
+    {
+      "token": "入",
+      "time": 14.64
+    }
+  ],
+  "limitations": [
+    "机器转写不是人工听辨",
+    "原始结果未用定稿补齐",
+    "时间戳近似，未验收口型同步"
+  ]
+}

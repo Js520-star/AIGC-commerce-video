@@ -1,0 +1,33 @@
+[
+  {
+    "role": "balcony",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000018_000.600000s.jpg",
+    "bytes": 159391,
+    "sha1": "f9a570c88376165a7132172632b6eb35e783bb1e",
+    "sha256": "7fee68ebd84dca0c6d830041e1994277f09c79d0bf0275c1e946bf40c59358ca",
+    "sourceTime": 0.6
+  },
+  {
+    "role": "driver",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000113_003.766667s.jpg",
+    "bytes": 138755,
+    "sha1": "4de871d4e298859a7650e435c5ff424694ce71cd",
+    "sha256": "3340558b32a8dbf51d5aefcb20f3e895968c90c469a727b242eea96c1cf11bca",
+    "sourceTime": 3.766667
+  },
+  {
+    "role": "interior",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\008试跑_9_9655\\拉片分析\\原片证据帧_v002\\frames\\frame_000315_010.500000s.jpg",
+    "bytes": 148945,
+    "sha1": "9513b25f1dccb0411a86e27395381657b0b2ff16",
+    "sha256": "eb4a3cc52d9fb245cb5476afcf24bbee155bf0e50192df76cb62134d4cb67d10",
+    "sourceTime": 10.5
+  },
+  {
+    "role": "woman",
+    "path": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-4_实物腰头重新生成_v009.png",
+    "bytes": 5276208,
+    "sha1": "959b5a01aa2412e9c969db22aabd55f6b6693cdc",
+    "sha256": "90945da687af079673082b7feea21d1fe57a12942207ff1cc25eb50be54433ae"
+  }
+]

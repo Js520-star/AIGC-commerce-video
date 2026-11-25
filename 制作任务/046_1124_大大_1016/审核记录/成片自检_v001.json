@@ -1,0 +1,98 @@
+{
+  "status": "1016奶绿一条成片已下载及核对，待用户观看",
+  "selection": "将三个品随便挑一个按三款中择一理解，选1016奶绿",
+  "source": {
+    "source": {
+      "path": "制作任务/046_1124_大大_1016/原始素材/大大.mp4",
+      "bytes": 6661280,
+      "sha256": "f6690d8f3dba3c4dacb7ba9f73157b69e375f3a14f6e23bff573a5ff8036a72d",
+      "duration_seconds": 4.866667,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "sampling": {
+      "interval_seconds": 0.5,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [
+        4.833333
+      ],
+      "dense_windows_seconds": [],
+      "dense_interval_seconds": 0.25
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 146,
+      "audio_streams": 1
+    },
+    "asr": "老公你现在赶紧打开抖音自由中国家卖的特好的山羊绒内裤挂成三十九块九八条了"
+  },
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "platformProject": "2fa39a668c824e3688e058dbc4273d21",
+  "platformResult": {
+    "platform": {
+      "taskId": "20261124112103129937450",
+      "nodeId": "v-N7w0obXqKs",
+      "status": "completed",
+      "resourceId": "res_0f3658846d1948c6a4cdda0972b4780d",
+      "outcome": "SUCCEEDED"
+    },
+    "path": "制作任务/046_1124_大大_1016/生成视频/1016_奶绿_打电话取货_v001.mp4",
+    "frames": "制作任务/046_1124_大大_1016/审核记录/成片帧证据_v001",
+    "source": {
+      "path": "制作任务/046_1124_大大_1016/生成视频/1016_奶绿_打电话取货_v001.mp4",
+      "bytes": 847068,
+      "sha256": "4db578c0c314cf0fe7c737837a5c1df0335d538f238de16f856f136e31affc84",
+      "duration_seconds": 6,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": true,
+      "audio_codecs": [
+        "aac"
+      ]
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 180,
+      "audio_streams": 1
+    },
+    "asr": "老公你现在赶紧打开抖音这款内裤以前三位数现在两位数拍一发五",
+    "sampling": {
+      "interval_seconds": 0.25,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [],
+      "dense_windows_seconds": [
+        [
+          0.75,
+          3.75
+        ]
+      ],
+      "dense_interval_seconds": 0.125
+    },
+    "deliverySource": "watermark-service-result",
+    "derivation": {
+      "kind": "watermark",
+      "operationId": "wop_2b9de85df3ac6ecd4315e2c4ac5ccbf37df42ee6b0b8ae934afddf004331c53f",
+      "watermark": true,
+      "communityWatermark": false
+    }
+  },
+  "actualRequest": "视频执行请求_v001.json",
+  "review": {
+    "action": "开头空手。约1.5秒落座，1.65–2.6秒到袋口且商品未出，2.77秒奶绿腰头冒出袋口，约3.13–3.27秒完全离袋，4秒后向镜头展开正面。手机始终在画面同一侧贴耳。",
+    "wardrobe": "站、坐、取货和举货中，奶绿布腰边与深蓝牛仔短裤上缘分别可见。",
+    "product": "奶绿棉质、宽腰头、两侧斜拼缝和高腿口。圆标在可见正面；未展示背面。",
+    "continuity": "0.77–1.13秒椅面低处有短暂的第二个白袋边，随后剩一个。手机外壳反光从深色变亮。末段人物面部部分出框，完整商品仍在画内。",
+    "captions": "抽帧未见字幕或底字，左上有平台AI生成标记，袋面的实际印刷位置保留。",
+    "audio": "本地机器转写完整，未人工听辨。"
+  },
+  "userAcceptance": "待用户验收"
+}

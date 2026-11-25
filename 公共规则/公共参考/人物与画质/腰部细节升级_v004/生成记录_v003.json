@@ -1,0 +1,400 @@
+{
+  "layout": "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+  "jobs": [
+    {
+      "id": "1016-1",
+      "refs": [
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物原始参考\\1016-1_用户原图_v001.png",
+        "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\白底正面\\秒提 (3).png",
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\实拍平铺\\高开叉 实拍图 (1).jpg"
+      ],
+      "prompt": "Create one photorealistic landscape 3:2 adult fashion character reference sheet. Input 1 controls this adult woman identity, hairstyle, body proportions and outer clothing; preserve her recognizable face. Input 2 controls ONLY the layout, natural light makeup and clean photo finish, NEVER borrow its face or lace waistband. Layout: large head-and-shoulders face portrait at left occupying about 40 percent width; top right three equal-scale front, true side and back head-to-toe standing views; bottom right three matching front, side and back waist close-ups, cropped from lower ribs to upper outer garment hip. Exactly seven views of one same fully dressed adult woman, plain white studio background, relaxed neutral pose, soft even studio lighting. All three waist close-ups must exactly match the corresponding full-body view: same outer garment waist height, same exposed band width, identical product color and textile. Keep natural skin microtexture, softly refined face, fresh subtle makeup and individual hair strands, no plastic skin or noise. Input 3 is the real product construction and color authority, and input 4 where present is an additional real product evidence photo. Product remains almost entirely underneath the outer shorts/skirt/trousers; show only a narrow continuous strip of its upper waistband above the outer clothing, equal modest exposure around front, side and back, do not open trousers or expose more of the product. No textual captions, labels, logos added, watermarks, graphic frame lines, bags or handheld props. Wardrobe and hair: ivory thin-strap camisole and leopard print short skirt. Slightly crop camisole hem and lower skirt waist enough to show narrow pale cream cotton band. Simple neutral shoes. Actual 1016 waistband is flat, straight edged, smooth cotton knit with subtle weave matching product evidence: NO lace, scallops, elastic lettering, buttons or belt on this inner band. Any 10A sticker in flat product photo is a removable photo sticker, do not put it on the worn band. Unseen back of outer garments and footwear may be conservatively completed.",
+      "output": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-1_七视图腰部细节_v001.png",
+      "status": "generated_alternative",
+      "approval": "pending",
+      "bytes": 2230500,
+      "sha256": "5d351ffca2e5d8c34ce6cca1a429a4db9928e6a9b553c19f536f4d693187febb",
+      "userApproval": "pending"
+    },
+    {
+      "id": "1016-2",
+      "refs": [
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物原始参考\\1016-2_用户原图_v001.png",
+        "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\白底正面\\秒提 (1).png"
+      ],
+      "prompt": "Create one photorealistic landscape 3:2 adult fashion character reference sheet. Input 1 controls this adult woman identity, hairstyle, body proportions and outer clothing; preserve her recognizable face. Input 2 controls ONLY the layout, natural light makeup and clean photo finish, NEVER borrow its face or lace waistband. Layout: large head-and-shoulders face portrait at left occupying about 40 percent width; top right three equal-scale front, true side and back head-to-toe standing views; bottom right three matching front, side and back waist close-ups, cropped from lower ribs to upper outer garment hip. Exactly seven views of one same fully dressed adult woman, plain white studio background, relaxed neutral pose, soft even studio lighting. All three waist close-ups must exactly match the corresponding full-body view: same outer garment waist height, same exposed band width, identical product color and textile. Keep natural skin microtexture, softly refined face, fresh subtle makeup and individual hair strands, no plastic skin or noise. Input 3 is the real product construction and color authority, and input 4 where present is an additional real product evidence photo. Product remains almost entirely underneath the outer shorts/skirt/trousers; show only a narrow continuous strip of its upper waistband above the outer clothing, equal modest exposure around front, side and back, do not open trousers or expose more of the product. No textual captions, labels, logos added, watermarks, graphic frame lines, bags or handheld props. Wardrobe and hair: grey fitted printed crop tee, silver necklaces, distressed grey denim shorts with white studded belt. Retain belt on the denim, show narrow light grey marl cotton band ABOVE the denim/belt. Hands relaxed, no bag. Simple neutral shoes. Actual 1016 waistband is flat, straight edged, smooth cotton knit with subtle weave matching product evidence: NO lace, scallops, elastic lettering, buttons or belt on this inner band. Any 10A sticker in flat product photo is a removable photo sticker, do not put it on the worn band. Unseen back of outer garments and footwear may be conservatively completed.",
+      "output": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-2_七视图腰部细节_v001.png",
+      "status": "blocked_no_output",
+      "approval": "pending",
+      "failure": "moderation_blocked sexual at input",
+      "requestId": "1401960e-f138-4283-b1fb-120a498f88f1"
+    },
+    {
+      "id": "1016-3",
+      "refs": [
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物原始参考\\1016-3_用户原图_v001.png",
+        "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\白底正面\\秒提 (3).png",
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\实拍平铺\\高开叉 实拍图 (1).jpg"
+      ],
+      "prompt": "Create one photorealistic landscape 3:2 adult fashion character reference sheet. Input 1 controls this adult woman identity, hairstyle, body proportions and outer clothing; preserve her recognizable face. Input 2 controls ONLY the layout, natural light makeup and clean photo finish, NEVER borrow its face or lace waistband. Layout: large head-and-shoulders face portrait at left occupying about 40 percent width; top right three equal-scale front, true side and back head-to-toe standing views; bottom right three matching front, side and back waist close-ups, cropped from lower ribs to upper outer garment hip. Exactly seven views of one same fully dressed adult woman, plain white studio background, relaxed neutral pose, soft even studio lighting. All three waist close-ups must exactly match the corresponding full-body view: same outer garment waist height, same exposed band width, identical product color and textile. Keep natural skin microtexture, softly refined face, fresh subtle makeup and individual hair strands, no plastic skin or noise. Input 3 is the real product construction and color authority, and input 4 where present is an additional real product evidence photo. Product remains almost entirely underneath the outer shorts/skirt/trousers; show only a narrow continuous strip of its upper waistband above the outer clothing, equal modest exposure around front, side and back, do not open trousers or expose more of the product. No textual captions, labels, logos added, watermarks, graphic frame lines, bags or handheld props. Wardrobe and hair: long straight brown hair, cream tank and blue denim shorts. Shorten tank hem just enough to expose a natural bare midriff and a narrow pale cream cotton band above shorts. Simple neutral shoes, no jacket in hands. Actual 1016 waistband is flat, straight edged, smooth cotton knit with subtle weave matching product evidence: NO lace, scallops, elastic lettering, buttons or belt on this inner band. Any 10A sticker in flat product photo is a removable photo sticker, do not put it on the worn band. Unseen back of outer garments and footwear may be conservatively completed.",
+      "output": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-3_七视图腰部细节_v001.png",
+      "status": "generated_alternative",
+      "approval": "pending",
+      "bytes": 2193516,
+      "sha256": "d1d2053a1d9ede11a4974d8b0f7970c539b4a3ed6d786993c3356cc3c553868b",
+      "userApproval": "pending"
+    },
+    {
+      "id": "1016-4",
+      "refs": [
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物原始参考\\1016-4_用户原图_v001.png",
+        "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\白底正面\\秒提 (6).png",
+        "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\产品图\\实拍平铺\\高开叉 实拍图 (2).jpg"
+      ],
+      "prompt": "Create one photorealistic landscape 3:2 adult fashion character reference sheet. Input 1 controls this adult woman identity, hairstyle, body proportions and outer clothing; preserve her recognizable face. Input 2 controls ONLY the layout, natural light makeup and clean photo finish, NEVER borrow its face or lace waistband. Layout: large head-and-shoulders face portrait at left occupying about 40 percent width; top right three equal-scale front, true side and back head-to-toe standing views; bottom right three matching front, side and back waist close-ups, cropped from lower ribs to upper outer garment hip. Exactly seven views of one same fully dressed adult woman, plain white studio background, relaxed neutral pose, soft even studio lighting. All three waist close-ups must exactly match the corresponding full-body view: same outer garment waist height, same exposed band width, identical product color and textile. Keep natural skin microtexture, softly refined face, fresh subtle makeup and individual hair strands, no plastic skin or noise. Input 3 is the real product construction and color authority, and input 4 where present is an additional real product evidence photo. Product remains almost entirely underneath the outer shorts/skirt/trousers; show only a narrow continuous strip of its upper waistband above the outer clothing, equal modest exposure around front, side and back, do not open trousers or expose more of the product. No textual captions, labels, logos added, watermarks, graphic frame lines, bags or handheld props. Wardrobe and hair: long wavy dark brown hair, black asymmetric one shoulder crop top and washed dark grey wide-leg jeans, dark open toe shoes. Narrow dark grey marl cotton band above jeans. Actual 1016 waistband is flat, straight edged, smooth cotton knit with subtle weave matching product evidence: NO lace, scallops, elastic lettering, buttons or belt on this inner band. Any 10A sticker in flat product photo is a removable photo sticker, do not put it on the worn band. Unseen back of outer garments and footwear may be conservatively completed.",
+      "output": "C:\\AIGC带货视频复刻\\产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-4_七视图腰部细节_v001.png",
+      "status": "not_generated_user_supplied_sheet",
+      "approval": "pending"
+    },
+    {
+      "id": "2662-2",
+      "refs": [
+        "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-2_淡妆四视图_v002.png",
+        "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+        "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\产品图\\正背拼图\\蕾丝款 (3).png"
+      ],
+      "prompt": "Create one photorealistic landscape 3:2 adult fashion character reference sheet. Input 1 controls this adult woman identity, hairstyle, body proportions and outer clothing; preserve her recognizable face. Input 2 controls ONLY the layout, natural light makeup and clean photo finish, NEVER borrow its face or lace waistband. Layout: large head-and-shoulders face portrait at left occupying about 40 percent width; top right three equal-scale front, true side and back head-to-toe standing views; bottom right three matching front, side and back waist close-ups, cropped from lower ribs to upper outer garment hip. Exactly seven views of one same fully dressed adult woman, plain white studio background, relaxed neutral pose, soft even studio lighting. All three waist close-ups must exactly match the corresponding full-body view: same outer garment waist height, same exposed band width, identical product color and textile. Keep natural skin microtexture, softly refined face, fresh subtle makeup and individual hair strands, no plastic skin or noise. Input 3 is the real product construction and color authority, and input 4 where present is an additional real product evidence photo. Product remains almost entirely underneath the outer shorts/skirt/trousers; show only a narrow continuous strip of its upper waistband above the outer clothing, equal modest exposure around front, side and back, do not open trousers or expose more of the product. No textual captions, labels, logos added, watermarks, graphic frame lines, bags or handheld props. Keep the existing adult character and outfit: dusty pink cold shoulder long sleeve top, blue jeans and brown belt; mist grey fine scalloped floral lace band. Preserve original clothes, shoes, body shape, makeup and exposure height in input 1; add matching enlarged waist views and correct the product band ONLY using input 3. Lace flower motifs must follow the actual product, restrained fine low scalloped edge, not generic oversized embroidery.",
+      "output": "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-2_七视图腰部细节_v007.png",
+      "status": "generated_candidate",
+      "approval": "pending",
+      "bytes": 2386656,
+      "sha256": "65d0f0e8ece1ff36146596592d34252a91c903c1e6c4966ae7c2cff9a8a83936",
+      "userApproval": "pending"
+    },
+    {
+      "id": "2662-3",
+      "refs": [
+        "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-3_商品腰头重生_v006.png",
+        "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+        "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\产品图\\正背拼图\\蕾丝款 (4).png"
+      ],
+      "prompt": "Create one photorealistic landscape 3:2 adult fashion character reference sheet. Input 1 controls this adult woman identity, hairstyle, body proportions and outer clothing; preserve her recognizable face. Input 2 controls ONLY the layout, natural light makeup and clean photo finish, NEVER borrow its face or lace waistband. Layout: large head-and-shoulders face portrait at left occupying about 40 percent width; top right three equal-scale front, true side and back head-to-toe standing views; bottom right three matching front, side and back waist close-ups, cropped from lower ribs to upper outer garment hip. Exactly seven views of one same fully dressed adult woman, plain white studio background, relaxed neutral pose, soft even studio lighting. All three waist close-ups must exactly match the corresponding full-body view: same outer garment waist height, same exposed band width, identical product color and textile. Keep natural skin microtexture, softly refined face, fresh subtle makeup and individual hair strands, no plastic skin or noise. Input 3 is the real product construction and color authority, and input 4 where present is an additional real product evidence photo. Product remains almost entirely underneath the outer shorts/skirt/trousers; show only a narrow continuous strip of its upper waistband above the outer clothing, equal modest exposure around front, side and back, do not open trousers or expose more of the product. No textual captions, labels, logos added, watermarks, graphic frame lines, bags or handheld props. Keep the existing adult character and outfit: twin braids with pink flower clips, mint green short sleeve printed tee, pink shorts, white leg warmers and black platform shoes; oatmeal beige fine low-scallop lace band. Preserve original clothes, shoes, body shape, makeup and exposure height in input 1; add matching enlarged waist views and correct the product band ONLY using input 3. Lace flower motifs must follow the actual product, restrained fine low scalloped edge, not generic oversized embroidery.",
+      "output": "C:\\AIGC带货视频复刻\\产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-3_七视图腰部细节_v007.png",
+      "status": "generated_candidate",
+      "approval": "pending",
+      "bytes": 2534790,
+      "sha256": "4dfd1b0c6d1a7d815db823494f5268ca139c4f95cfdab61ba4622f442232df78",
+      "userApproval": "pending"
+    },
+    {
+      "id": "9655-1",
+      "refs": [
+        "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-1_淡妆四视图_v002.png",
+        "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+        "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\三视图\\暖暖裤六个颜色三视图 (4).png"
+      ],
+      "prompt": "Create one photorealistic landscape 3:2 adult fashion character reference sheet. Input 1 controls this adult woman identity, hairstyle, body proportions and outer clothing; preserve her recognizable face. Input 2 controls ONLY the layout, natural light makeup and clean photo finish, NEVER borrow its face or lace waistband. Layout: large head-and-shoulders face portrait at left occupying about 40 percent width; top right three equal-scale front, true side and back head-to-toe standing views; bottom right three matching front, side and back waist close-ups, cropped from lower ribs to upper outer garment hip. Exactly seven views of one same fully dressed adult woman, plain white studio background, relaxed neutral pose, soft even studio lighting. All three waist close-ups must exactly match the corresponding full-body view: same outer garment waist height, same exposed band width, identical product color and textile. Keep natural skin microtexture, softly refined face, fresh subtle makeup and individual hair strands, no plastic skin or noise. Input 3 is the real product construction and color authority, and input 4 where present is an additional real product evidence photo. Product remains almost entirely underneath the outer shorts/skirt/trousers; show only a narrow continuous strip of its upper waistband above the outer clothing, equal modest exposure around front, side and back, do not open trousers or expose more of the product. No textual captions, labels, logos added, watermarks, graphic frame lines, bags or handheld props. Keep the existing adult character and outfit: long wavy hair, grey fitted tank, grey pleated skirt; black warm fabric flat band. Preserve original clothes, shoes, body shape, makeup and exposure height in input 1; add matching enlarged waist views and correct the product band ONLY using input 3. Warm 9655 fabric band is continuous, smooth straight-edged matte fine knit with subtle tonal weave. NO LACE, scallops, extra belt or buttons on inner band. Outer jeans buttons remain on denim only.",
+      "output": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-1_七视图腰部细节_v007.png",
+      "status": "generated_candidate",
+      "approval": "pending",
+      "bytes": 2399496,
+      "sha256": "61a3225ab848b24d0da8cdd7e41fa5993a0da3d834db28f4b38172ac78822b3d",
+      "userApproval": "pending"
+    },
+    {
+      "id": "9655-2",
+      "refs": [
+        "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-2_商品腰头重生_v004.png",
+        "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+        "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\三视图\\暖暖裤六个颜色三视图 (3).png"
+      ],
+      "prompt": "Create one photorealistic landscape 3:2 adult fashion character reference sheet. Input 1 controls this adult woman identity, hairstyle, body proportions and outer clothing; preserve her recognizable face. Input 2 controls ONLY the layout, natural light makeup and clean photo finish, NEVER borrow its face or lace waistband. Layout: large head-and-shoulders face portrait at left occupying about 40 percent width; top right three equal-scale front, true side and back head-to-toe standing views; bottom right three matching front, side and back waist close-ups, cropped from lower ribs to upper outer garment hip. Exactly seven views of one same fully dressed adult woman, plain white studio background, relaxed neutral pose, soft even studio lighting. All three waist close-ups must exactly match the corresponding full-body view: same outer garment waist height, same exposed band width, identical product color and textile. Keep natural skin microtexture, softly refined face, fresh subtle makeup and individual hair strands, no plastic skin or noise. Input 3 is the real product construction and color authority, and input 4 where present is an additional real product evidence photo. Product remains almost entirely underneath the outer shorts/skirt/trousers; show only a narrow continuous strip of its upper waistband above the outer clothing, equal modest exposure around front, side and back, do not open trousers or expose more of the product. No textual captions, labels, logos added, watermarks, graphic frame lines, bags or handheld props. Keep the existing adult character and outfit: straight black hair, white crop tank, blue denim shorts, barefoot; pink-beige flat warm fabric band. Preserve original clothes, shoes, body shape, makeup and exposure height in input 1; add matching enlarged waist views and correct the product band ONLY using input 3. Warm 9655 fabric band is continuous, smooth straight-edged matte fine knit with subtle tonal weave. NO LACE, scallops, extra belt or buttons on inner band. Outer jeans buttons remain on denim only.",
+      "output": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-2_七视图腰部细节_v007.png",
+      "status": "generated_candidate",
+      "approval": "pending",
+      "bytes": 2261448,
+      "sha256": "c23c48ce1b28575cf186d8bac1b799045f3f73394c067e42d5552466e256bb61",
+      "userApproval": "pending"
+    },
+    {
+      "id": "9655-3",
+      "refs": [
+        "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-3_淡妆四视图_v002.png",
+        "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+        "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\三视图\\暖暖裤六个颜色三视图 (3).png"
+      ],
+      "prompt": "Create one photorealistic landscape 3:2 adult fashion character reference sheet. Input 1 controls this adult woman identity, hairstyle, body proportions and outer clothing; preserve her recognizable face. Input 2 controls ONLY the layout, natural light makeup and clean photo finish, NEVER borrow its face or lace waistband. Layout: large head-and-shoulders face portrait at left occupying about 40 percent width; top right three equal-scale front, true side and back head-to-toe standing views; bottom right three matching front, side and back waist close-ups, cropped from lower ribs to upper outer garment hip. Exactly seven views of one same fully dressed adult woman, plain white studio background, relaxed neutral pose, soft even studio lighting. All three waist close-ups must exactly match the corresponding full-body view: same outer garment waist height, same exposed band width, identical product color and textile. Keep natural skin microtexture, softly refined face, fresh subtle makeup and individual hair strands, no plastic skin or noise. Input 3 is the real product construction and color authority, and input 4 where present is an additional real product evidence photo. Product remains almost entirely underneath the outer shorts/skirt/trousers; show only a narrow continuous strip of its upper waistband above the outer clothing, equal modest exposure around front, side and back, do not open trousers or expose more of the product. No textual captions, labels, logos added, watermarks, graphic frame lines, bags or handheld props. Keep the existing adult character and outfit: straight black hair, white asymmetric shoulder crop top, blue long jeans; pink-beige flat warm fabric band. Preserve original clothes, shoes, body shape, makeup and exposure height in input 1; add matching enlarged waist views and correct the product band ONLY using input 3. Warm 9655 fabric band is continuous, smooth straight-edged matte fine knit with subtle tonal weave. NO LACE, scallops, extra belt or buttons on inner band. Outer jeans buttons remain on denim only.",
+      "output": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-3_七视图腰部细节_v007.png",
+      "status": "generated_candidate",
+      "approval": "pending",
+      "bytes": 2167017,
+      "sha256": "b89a095d79922bb1f3805ae005b861e77f9e7485778f53422c53f6853c36fc9d",
+      "userApproval": "pending"
+    },
+    {
+      "id": "9655-4",
+      "refs": [
+        "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-4_淡妆四视图_v002.png",
+        "C:\\AIGC带货视频复刻\\公共规则\\公共参考\\人物与画质\\腰部细节升级_v004\\七视图版式原件_v001.png",
+        "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\产品图\\三视图\\暖暖裤六个颜色三视图 (1).png"
+      ],
+      "prompt": "Create one photorealistic landscape 3:2 adult fashion character reference sheet. Input 1 controls this adult woman identity, hairstyle, body proportions and outer clothing; preserve her recognizable face. Input 2 controls ONLY the layout, natural light makeup and clean photo finish, NEVER borrow its face or lace waistband. Layout: large head-and-shoulders face portrait at left occupying about 40 percent width; top right three equal-scale front, true side and back head-to-toe standing views; bottom right three matching front, side and back waist close-ups, cropped from lower ribs to upper outer garment hip. Exactly seven views of one same fully dressed adult woman, plain white studio background, relaxed neutral pose, soft even studio lighting. All three waist close-ups must exactly match the corresponding full-body view: same outer garment waist height, same exposed band width, identical product color and textile. Keep natural skin microtexture, softly refined face, fresh subtle makeup and individual hair strands, no plastic skin or noise. Input 3 is the real product construction and color authority, and input 4 where present is an additional real product evidence photo. Product remains almost entirely underneath the outer shorts/skirt/trousers; show only a narrow continuous strip of its upper waistband above the outer clothing, equal modest exposure around front, side and back, do not open trousers or expose more of the product. No textual captions, labels, logos added, watermarks, graphic frame lines, bags or handheld props. Keep the existing adult character and outfit: long dark hair with hair clip, ivory wrap blouse, light beige pleated skirt and dark flat shoes; maple orange flat warm fabric band. Preserve original clothes, shoes, body shape, makeup and exposure height in input 1; add matching enlarged waist views and correct the product band ONLY using input 3. Warm 9655 fabric band is continuous, smooth straight-edged matte fine knit with subtle tonal weave. NO LACE, scallops, extra belt or buttons on inner band. Outer jeans buttons remain on denim only.",
+      "output": "C:\\AIGC带货视频复刻\\产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-4_七视图腰部细节_v007.png",
+      "status": "generated_candidate",
+      "approval": "pending",
+      "bytes": 2122525,
+      "sha256": "5b1c147568823b4447a9dd9d01dd3a08cfb42827c46c15f35af832af679fc451",
+      "userApproval": "pending"
+    }
+  ],
+  "notes": "1016配色为本次搭配选择，待用户审核；背面和鞋未有原照者为模型补全，不能作为产品实拍证据。",
+  "imports": [
+    {
+      "id": "1016-1",
+      "file": "产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-1_用户补充七视图_v002.png",
+      "sha256": "eb57e002193ef9d16b9e956b8e11ef31556fd1294bce0d514574265d2eaa6f2b",
+      "bytes": 2794488,
+      "size": [
+        1536,
+        1024
+      ],
+      "origin": "用户本轮补充",
+      "approval": "待审核"
+    },
+    {
+      "id": "1016-2",
+      "file": "产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-2_用户补充七视图_v002.png",
+      "sha256": "25d5a66ddb23c9874f69a1c5fff490f145200603204cfe8260924029f0eb30d3",
+      "bytes": 2771150,
+      "size": [
+        1536,
+        1024
+      ],
+      "origin": "用户本轮补充",
+      "approval": "待审核"
+    },
+    {
+      "id": "1016-3",
+      "file": "产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-3_用户补充七视图_v002.png",
+      "sha256": "9cdea28f85b6d745f27926d376324b23f07c3298542da7534619ef84b44afcec",
+      "bytes": 2625439,
+      "size": [
+        1536,
+        1024
+      ],
+      "origin": "用户本轮补充",
+      "approval": "待审核"
+    },
+    {
+      "id": "1016-4",
+      "file": "产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-4_用户补充七视图_v002.png",
+      "sha256": "1fc63a53571a41b8f404fbd018707c0539942596fc669d090852a83a8000bf72",
+      "bytes": 2711054,
+      "size": [
+        1536,
+        1024
+      ],
+      "origin": "用户本轮补充",
+      "approval": "待审核"
+    }
+  ],
+  "import2662_1": {
+    "file": "产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-1_用户补充七视图_v003.png",
+    "sha256": "e8eb2a845c8cf9282124ed0956ba694c905e1d16016230b046e9cdf08b26609d",
+    "approval": "用户提供的版式样图，商品腰边仍以实物为准"
+  },
+  "recordVersion": "v003",
+  "completedDate": "2026-11-19",
+  "engine": "built-in ImageGen; 用户提供图片另列来源",
+  "candidateCount": 11,
+  "candidates": [
+    {
+      "id": "2662-1",
+      "product": "蕾丝款",
+      "file": "产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-1_用户补充七视图_v003.png",
+      "source": "用户提供七视图",
+      "bytes": 2730488,
+      "sha256": "e8eb2a845c8cf9282124ed0956ba694c905e1d16016230b046e9cdf08b26609d",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "版式示例；黑色腰边花纹仍以实物图为准。"
+    },
+    {
+      "id": "2662-2",
+      "product": "蕾丝款",
+      "file": "产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-2_七视图腰部细节_v007.png",
+      "source": "本次 ImageGen 生成",
+      "bytes": 2386656,
+      "sha256": "65d0f0e8ece1ff36146596592d34252a91c903c1e6c4966ae7c2cff9a8a83936",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "雾屿灰；细花纹属于生成近似，不是原始商品证据。"
+    },
+    {
+      "id": "2662-3",
+      "product": "蕾丝款",
+      "file": "产品档案\\蕾丝款\\建模图\\人物露腰边\\2662-3_七视图腰部细节_v007.png",
+      "source": "本次 ImageGen 生成",
+      "bytes": 2534790,
+      "sha256": "4dfd1b0c6d1a7d815db823494f5268ca139c4f95cfdab61ba4622f442232df78",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "燕麦肤；花纹细节有生成差异，重新审核。"
+    },
+    {
+      "id": "9655-1",
+      "product": "暖暖裤",
+      "file": "产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-1_七视图腰部细节_v007.png",
+      "source": "本次 ImageGen 生成",
+      "bytes": 2399496,
+      "sha256": "61a3225ab848b24d0da8cdd7e41fa5993a0da3d834db28f4b38172ac78822b3d",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "黑色；腰头暗纹在生成图中不明显。"
+    },
+    {
+      "id": "9655-2",
+      "product": "暖暖裤",
+      "file": "产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-2_七视图腰部细节_v007.png",
+      "source": "本次 ImageGen 生成",
+      "bytes": 2261448,
+      "sha256": "c23c48ce1b28575cf186d8bac1b799045f3f73394c067e42d5552466e256bb61",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "粉底肤；平口边与牛仔布分开，单扣在牛仔裤。"
+    },
+    {
+      "id": "9655-3",
+      "product": "暖暖裤",
+      "file": "产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-3_七视图腰部细节_v007.png",
+      "source": "本次 ImageGen 生成",
+      "bytes": 2167017,
+      "sha256": "b89a095d79922bb1f3805ae005b861e77f9e7485778f53422c53f6853c36fc9d",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "粉底肤；保留原参考肤色，并非最初计划里的摩卡灰。"
+    },
+    {
+      "id": "9655-4",
+      "product": "暖暖裤",
+      "file": "产品档案\\暖暖裤\\建模图\\人物露腰边\\9655-4_七视图腰部细节_v007.png",
+      "source": "本次 ImageGen 生成",
+      "bytes": 2122525,
+      "sha256": "5b1c147568823b4447a9dd9d01dd3a08cfb42827c46c15f35af832af679fc451",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "枫叶橙；生成颜色较原商品偏饱和，暗纹弱，待复核。"
+    },
+    {
+      "id": "1016-1",
+      "product": "高腰高开叉纯棉款",
+      "file": "产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-1_用户补充七视图_v002.png",
+      "source": "用户提供七视图",
+      "bytes": 2794488,
+      "sha256": "eb57e002193ef9d16b9e956b8e11ef31556fd1294bce0d514574265d2eaa6f2b",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "用户补充版裙长由原短裙变为及膝，黑色腰边有暗花，待核；另有本次生成的奶黄色腰边短裙备选。"
+    },
+    {
+      "id": "1016-2",
+      "product": "高腰高开叉纯棉款",
+      "file": "产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-2_用户补充七视图_v002.png",
+      "source": "用户提供七视图",
+      "bytes": 2771150,
+      "sha256": "25d5a66ddb23c9874f69a1c5fff490f145200603204cfe8260924029f0eb30d3",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "浅灰腰边有较强凹凸纹理，与棉质商品纹理有差异；本次原请求被拦截，未重复提交。"
+    },
+    {
+      "id": "1016-3",
+      "product": "高腰高开叉纯棉款",
+      "file": "产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-3_用户补充七视图_v002.png",
+      "source": "用户提供七视图",
+      "bytes": 2625439,
+      "sha256": "9cdea28f85b6d745f27926d376324b23f07c3298542da7534619ef84b44afcec",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "奶绿腰边为用户补充版，原计划奶黄色备选也已保存。"
+    },
+    {
+      "id": "1016-4",
+      "product": "高腰高开叉纯棉款",
+      "file": "产品档案\\高腰高开叉纯棉款\\建模图\\人物露腰边\\1016-4_用户补充七视图_v002.png",
+      "source": "用户提供七视图",
+      "bytes": 2711054,
+      "sha256": "1fc63a53571a41b8f404fbd018707c0539942596fc669d090852a83a8000bf72",
+      "size": [
+        1536,
+        1024
+      ],
+      "fileVerified": true,
+      "visuallyViewed": true,
+      "userApproval": "pending",
+      "note": "浅灰腰边为用户补充版；正侧背均可见，实际产品纹理仍以原图为准。"
+    }
+  ],
+  "summary": {
+    "newlyGeneratedSelected": 6,
+    "userSuppliedSelected": 5,
+    "newlyGeneratedAlternatives": 2,
+    "rejectedRequests": 1,
+    "pendingExecutions": 0,
+    "allApproved": false
+  }
+}

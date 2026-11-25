@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-18",
+  "approval": {
+    "keyframe": "用户回附v002图片并说“这个没问题”",
+    "dialogueAndPrompt": "展示九句口播、16秒方案和完整提示词入口后，用户回复“没问题”"
+  },
+  "projectId": "148a26219f46409788a059bd9248e8b0",
+  "spaceId": 16355884,
+  "keyframe": {
+    "role": "人物场景",
+    "file": "制作任务/004试跑_333/关键帧/333_四袋开场_v002.png",
+    "fullPath": "C:\\AIGC带货视频复刻\\制作任务\\004试跑_333\\关键帧\\333_四袋开场_v002.png",
+    "bytes": 2596147,
+    "sha1": "738f0f416cb3c142d7271cbdd50fbb6c450043c6",
+    "sha256": "f686bafcddd5d623438fb5f5e714383c60d050dba437f67e2d796155dcb5a393"
+  },
+  "dialogueLines": 9,
+  "dialogueHan": 82,
+  "promptSource": "制作任务/004试跑_333/视频提示词/333_蕾丝款_Wan3_参考图版_v002.txt",
+  "promptSha256": "14a18123b1ac372cc3c0d75e65f3f9127df565830067fd7312061ab1facef416",
+  "settings": {
+    "model": "wanx3.0",
+    "resolution": "480P",
+    "duration": 16,
+    "ratio": "9:16",
+    "enableSound": "on",
+    "count": 1
+  },
+  "uploadReceipts": [
+    {
+      "projectId": "148a26219f46409788a059bd9248e8b0",
+      "status": "completed",
+      "idempotencyKey": "commerce-004-333-opening-f686bafcddd5d623",
+      "resourceId": "res_ea98e2cad4934b03b764a1e0e10b091a",
+      "nodeId": "i-TcGGgDJmCN",
+      "task_id": "cop_c604d84926e046e4ede76d9404e7bc23",
+      "resource": {
+        "resource_id": "res_ea98e2cad4934b03b764a1e0e10b091a",
+        "remote_registered": true,
+        "review": {
+          "state": "passed"
+        }
+      },
+      "replayed": false,
+      "recovery": {
+        "action": "none",
+        "tool": "upload_media",
+        "projectId": "148a26219f46409788a059bd9248e8b0",
+        "idempotencyKey": "commerce-004-333-opening-f686bafcddd5d623",
+        "preserveOriginalArguments": true
+      },
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering.",
+      "errorCode": null
+    },
+    {
+      "projectId": "148a26219f46409788a059bd9248e8b0",
+      "status": "review_pending",
+      "idempotencyKey": "commerce-004-333-product-6e827301b40cd8d3",
+      "resourceId": "res_a17926ad4cd44ef399aefdc93485cada",
+      "nodeId": null,
+      "task_id": null,
+      "resource": {
+        "resource_id": "res_a17926ad4cd44ef399aefdc93485cada",
+        "remote_registered": false,
+        "review": {
+          "state": "pending"
+        }
+      },
+      "replayed": null,
+      "recovery": {
+        "action": "retry_same_operation",
+        "tool": "upload_media",
+        "projectId": "148a26219f46409788a059bd9248e8b0",
+        "idempotencyKey": "commerce-004-333-product-6e827301b40cd8d3",
+        "preserveOriginalArguments": true
+      },
+      "message": "Media review is pending; no canvas node has been attached. Retry upload_media later with the original fileRef, all original arguments and the same idempotencyKey. Do not upload the bytes again.",
+      "errorCode": null
+    },
+    {
+      "projectId": "148a26219f46409788a059bd9248e8b0",
+      "status": "completed",
+      "idempotencyKey": "commerce-004-333-package-126903bcb13a3f8d",
+      "resourceId": "res_466db55fb2644bcd99811f48d86a6f60",
+      "nodeId": "i-XaKOOAEdoz",
+      "task_id": "cop_de62538fe832b2392389443989ba9f2d",
+      "resource": {
+        "resource_id": "res_466db55fb2644bcd99811f48d86a6f60",
+        "remote_registered": true,
+        "review": {
+          "state": "passed"
+        }
+      },
+      "replayed": false,
+      "recovery": {
+        "action": "none",
+        "tool": "upload_media",
+        "projectId": "148a26219f46409788a059bd9248e8b0",
+        "idempotencyKey": "commerce-004-333-package-126903bcb13a3f8d",
+        "preserveOriginalArguments": true
+      },
+      "message": "Media was attached to the canvas; use nodeId and resourceId below. A replay returns the original attachment receipt, not proof of current playback or rendering.",
+      "errorCode": null
+    }
+  ],
+  "referenceVideoPlanned": false,
+  "generation": "not_submitted_waiting_product_review"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "nodeId": "i-WxUMmDTVWM",
+    "snapshot": "i-WxUMmDTVWM.jpg",
+    "bytes": 191034,
+    "sha256": "a70409790bf989abaa262ef82134934deef837dda6052bcf0184b72f68b96ee2",
+    "matchingLocal": "制作任务\\043_1124_10_9655\\拉片分析\\bed_原片帧_v001.jpg"
+  },
+  {
+    "nodeId": "i-sFa3i7KV3p",
+    "snapshot": "i-sFa3i7KV3p.png",
+    "bytes": 2723181,
+    "sha256": "e1a9c090eec4ee4b5dacda97dedc0564b1a38c04cafb0a3254a8ce843cbe5213",
+    "matchingLocal": null
+  },
+  {
+    "nodeId": "i-NbCvi8M3SL",
+    "snapshot": "i-NbCvi8M3SL.jpg",
+    "bytes": 191034,
+    "sha256": "a70409790bf989abaa262ef82134934deef837dda6052bcf0184b72f68b96ee2",
+    "matchingLocal": "制作任务\\043_1124_10_9655\\拉片分析\\bed_原片帧_v001.jpg"
+  },
+  {
+    "nodeId": "i-Su6T1cxbyz",
+    "snapshot": "i-Su6T1cxbyz.png",
+    "bytes": 2720298,
+    "sha256": "8b62a763d71b48c1a6f2d007ad12faac27579d4c52c9766f23433a857353caa6",
+    "matchingLocal": null
+  },
+  {
+    "nodeId": "i-SKHk9XY6z8",
+    "snapshot": "i-SKHk9XY6z8.jpg",
+    "bytes": 191034,
+    "sha256": "a70409790bf989abaa262ef82134934deef837dda6052bcf0184b72f68b96ee2",
+    "matchingLocal": "制作任务\\043_1124_10_9655\\拉片分析\\bed_原片帧_v001.jpg"
+  },
+  {
+    "nodeId": "i-9VzhiGJJTb",
+    "snapshot": "i-9VzhiGJJTb.png",
+    "bytes": 2722127,
+    "sha256": "98f8acc2ed3f37ef7b8cd9bec3362100c989bb04290fd9001775f1458662410f",
+    "matchingLocal": null
+  }
+]

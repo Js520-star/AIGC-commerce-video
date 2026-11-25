@@ -1,0 +1,62 @@
+[
+  {
+    "id": "E01",
+    "shot_id": "S01",
+    "timestamp": 0.0,
+    "role": "unedited-source-evidence",
+    "caption_zh": "三人中景背面：中央女背向电梯，米白女左前景、淡紫女右前景，前景两人议论价格材质，中央女小幅回头；未持商品",
+    "caption_en": "Three women at elevator, lead back to camera",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E01_000000.000s.jpg",
+    "sha256": "10783cd4bf2cfc5e5c426f70c2955c325255e2d337116a66b4a3dfcc9eaa01be"
+  },
+  {
+    "id": "E02",
+    "shot_id": "S02",
+    "timestamp": 6.0,
+    "role": "unedited-source-evidence",
+    "caption_zh": "女主正面中近景：切至女主转身后正面，面对议论者接话，轻微前倾，表情自信带反驳意味",
+    "caption_en": "Lead turns to front and responds",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E02_000006.000s.jpg",
+    "sha256": "22558723795cea261b91e75e62cfa1d7160e036876858e22befba77267a9ec26"
+  },
+  {
+    "id": "E03",
+    "shot_id": "S03",
+    "timestamp": 10.0,
+    "role": "unedited-source-evidence",
+    "caption_zh": "反打双人近景：米白女右侧张嘴质问，淡紫女后左跟随反应，女主蓝外套肩在左前景",
+    "caption_en": "Reverse shot of two gossiping women",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E03_000010.000s.jpg",
+    "sha256": "ef76a52d71d449dd12c3eb4feb2cdb34a58202536ec15ee4d5cdee715b3e8b11"
+  },
+  {
+    "id": "E04",
+    "shot_id": "S04",
+    "timestamp": 12.0,
+    "role": "unedited-source-evidence",
+    "caption_zh": "女主近景：女主继续解释直播间与优惠，约14秒抬右手小幅强调",
+    "caption_en": "Lead explains the offer",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E04_000012.000s.jpg",
+    "sha256": "7210f46da6d5761f24ed360ecb1abb175dcb62332710324a42a8bfe5cc155c59"
+  },
+  {
+    "id": "E05",
+    "shot_id": "S05",
+    "timestamp": 15.0,
+    "role": "unedited-source-evidence",
+    "caption_zh": "反打双人近景：两位议论者从怀疑转为睁大眼、张嘴惊讶",
+    "caption_en": "Two women react with surprise",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E05_000015.000s.jpg",
+    "sha256": "87bd8d53599184f3f8fa826d562b4b95abee285cfd44c75302f56ea30dd39c46"
+  },
+  {
+    "id": "E06",
+    "shot_id": "S06",
+    "timestamp": 19.066667,
+    "role": "unedited-source-evidence",
+    "caption_zh": "女主近景结尾：女主微笑接话，末段右手向画面右上方指示入口，结尾保持笑容",
+    "caption_en": "Lead smiles and points to the side",
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\010试跑_1120_9655\\拉片分析\\上游视觉分析包_v001\\evidence_frames\\E06_000019.067s.jpg",
+    "sha256": "6c25e09b8da3015a08f8d0461bddebea5f01202de4eef7ee41d9010f926c45b9"
+  }
+]

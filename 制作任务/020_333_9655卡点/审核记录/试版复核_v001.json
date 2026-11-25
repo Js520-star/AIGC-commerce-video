@@ -1,0 +1,40 @@
+{
+  "status": "试版已核验，用户反馈原片动作不到位",
+  "video": {
+    "id": "9655",
+    "ok": true,
+    "status": "saved",
+    "taskId": "20261122142103508687450",
+    "nodeId": "v-MOR9z5dPJC",
+    "resourceId": "res_188035ab4dc6453199ca0fb3a8ded088",
+    "deliverySource": "resource-permanent-original",
+    "path": "制作任务/020_333_9655卡点/生成视频/333_9655_三色卡点_3秒_v001.mp4",
+    "bytes": 1203832,
+    "sha256": "0935e688dcc2e7abbaedee35a5b341aa65701f516619529d0d8c978d30eaaf37"
+  },
+  "videoRequestKey": "task333-9655-three-color-no-captions-wan-v1",
+  "projectId": "3d6b55e0f3dc439d8d35c2a1450532e1",
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "captionAudit": {
+    "fullFramesViewed": 90,
+    "captionsObserved": false,
+    "autoLabelObserved": false
+  },
+  "technical": {
+    "duration": 3,
+    "fps": 30,
+    "videoFrames": 90,
+    "width": 480,
+    "height": 854,
+    "audioTrack": "AAC",
+    "decoded": true
+  },
+  "actualCutFrames": [
+    32,
+    60
+  ],
+  "voiceMachine": "粉底肤摩卡灰枫叶橙",
+  "humanListening": false,
+  "review": "三色按序，宽腰头和低开叉包边可见，两次换色色段未见单帧混色。轻摆存在，用户认为整体仍像换色，原片动作相似性未通过。"
+}

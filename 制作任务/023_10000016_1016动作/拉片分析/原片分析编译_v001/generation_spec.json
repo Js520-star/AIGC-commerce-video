@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.2",
+  "source": {
+    "path": "制作任务/023_10000016_1016动作/原始素材/10000016.mp4",
+    "sha256": "b8954decd409c6e18fd1c0e400161c03791320e1d998df7cb064e284db3c7a56",
+    "duration_seconds": 6.033333,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "has_audio": true,
+    "sampling_timestamps": [
+      0,
+      0.333333,
+      0.666667,
+      1,
+      1.333333,
+      1.666667,
+      1.966667,
+      2.3,
+      2.6,
+      2.633333,
+      2.966667,
+      3.3,
+      3.633333,
+      3.966667,
+      4.3,
+      4.633333,
+      4.966667,
+      5.266667,
+      5.6,
+      5.666667,
+      5.933333,
+      6
+    ]
+  },
+  "intent": {
+    "content_policy": "transform-only",
+    "target_models": [
+      "wan"
+    ],
+    "fidelity": "cinematic"
+  },
+  "global": {
+    "subject_archetype": "成年服装模特，上身商品展示，脸在画外",
+    "identity_anchors": [
+      "保留原片人物、身形、局部饰品与裁切"
+    ],
+    "wardrobe_material_anchors": [
+      "粉色蕾丝上衣和白外裤；灰米扭结上衣和深咖外装",
+      "仅替换穿着内裤为两镜同一浅粉1016"
+    ],
+    "environment": "首镜暖木门，次镜灰帘和白沙发",
+    "foreground_midground_background": "手与衣物在前，中近景躯干居中，室内固定背景",
+    "time_and_weather": "无法可靠判断",
+    "lighting": {
+      "type": "室内柔光",
+      "direction": "局部侧光",
+      "intensity": "稳定",
+      "color_temperature": "首镜偏暖次镜较中性",
+      "contrast": "柔和"
+    },
+    "palette_and_materials": "浅粉1016素面，宽腰头、横缝与前幅斜拼，真实高开叉与细包边",
+    "visual_style": "9:16写实服装试穿片段",
+    "narrative_logic": "先开白裤门襟显出已穿商品，再换机位场景展示腰边拉伸回弹",
+    "pacing_logic": "0–2.6秒首镜，2.6秒硬切，末尾快速捏拉停松；保留源节拍",
+    "continuity_invariants": [
+      "衣物层级连续并真实遮挡",
+      "手指与所抓布料持续接触",
+      "两镜同一浅粉1016，后片无圆标"
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start": 0,
+      "end": 2.6,
+      "shot_size": "颈下至大腿的中近景",
+      "camera_angle": "近水平，侧入后呈正面",
+      "focal_length": "无法可靠判断",
+      "composition": "从画左入画，腰及白外裤门襟处于中央",
+      "depth_of_field": "人物与近处木门可辨",
+      "opening_frame": "人物刚从左边缘入画，外裤门襟已经打开，手抓白色外裤边。",
+      "subject_action": "由画左迈入转正，双手持白裤门襟两边腰头向外略向下撑开；画面右侧手约1.9秒松开白裤，2.0至2.5秒手掌扫过腰腹与内裤前腰；另一只手始终抓白裤。",
+      "motion_trajectory": "人由画左移向中央；白裤两片布边随双手外展下移；右画边的手松开、扫向画面中心并落在前腰。",
+      "expression_change": "面部在画外",
+      "camera_motion": "没有可辨的主动运镜，主体移动带来构图变化",
+      "camera_speed": "固定视点",
+      "lighting_change": "木墙前暖色柔光，手移动带动局部遮挡",
+      "ending_frame": "右画边手掌扫过前腰，左画边手仍持白裤。",
+      "transition_in": "片头直接开始",
+      "transition_out": "2.600秒硬切",
+      "speech_function": "保留原片实际声音，不加口播；内容待本地ASR核对",
+      "subtitle_function": "源有漂浮旧品牌字样，成片不继承",
+      "sound_and_music": "原片有音轨，最终复用原音",
+      "effects": "仅保留自然动作与布料变形",
+      "continuity_anchors": [
+        "原粉上衣、白外裤、肚脐饰品；只替换原内裤",
+        "在白裤尚未脱下的状态中动作闭合",
+        "双手接触的是白外裤而非1016"
+      ],
+      "confidence": 0.96,
+      "evidence_timestamps": [
+        0,
+        0.666667,
+        1.666667,
+        2.3
+      ]
+    },
+    {
+      "id": "S02",
+      "start": 2.6,
+      "end": 6.033333,
+      "shot_size": "颈下至大腿的中近景",
+      "camera_angle": "同一观察高度附近，从侧转正再微侧",
+      "focal_length": "无法可靠判断",
+      "composition": "灰帘与白沙发后的腰部居中，保留画面右侧手轨迹",
+      "depth_of_field": "人物、帘和沙发轮廓可辨",
+      "opening_frame": "硬切到灰米扭结上衣、深咖外装，身体偏侧，近侧手臂掠过前方并垂下。",
+      "subject_action": "侧身在约3.9秒转回近正。4.8秒附近右画边手移动到可见同侧腰头，约5.0秒拇指食指捏牢，向右画边略向上拉；5.36至5.60秒有清晰拉伸峰值短停，约5.63至5.67秒松指回弹，手继续向上退开。另一手保持在下方，深色外装没有随手被提起。",
+      "motion_trajectory": "髋和上身一起侧转回正并微转；抓同一边腰头，最外端与手同步向外上方运动，松开后回到接触皮肤位置。",
+      "expression_change": "面部在画外",
+      "camera_motion": "观察位置稳定，画内变角源自人物转身",
+      "camera_speed": "固定视点",
+      "lighting_change": "室内较中性柔光；衣物纹理随转身变化",
+      "ending_frame": "腰头已回弹，单手已离开，同一件深色外装仍在原遮挡位置。",
+      "transition_in": "2.600秒硬切",
+      "transition_out": "6.033秒结束",
+      "speech_function": "保留原声音，不新增口播",
+      "subtitle_function": "源旧品牌浮字不继承",
+      "sound_and_music": "复用原音轨，卡点跟参考视频",
+      "effects": "局部织物弹性回弹",
+      "continuity_anchors": [
+        "只把试穿内裤换成和上一镜相同的浅粉1016",
+        "宽腰头的局部被拉动，内裤一直穿着",
+        "深色外装没有被误拉"
+      ],
+      "confidence": 0.97,
+      "evidence_timestamps": [
+        2.6,
+        3.966667,
+        4.966667,
+        5.6,
+        6
+      ]
+    }
+  ],
+  "visual_evidence": [
+    {
+      "id": "E01",
+      "shot_id": "S01",
+      "timestamp": 0,
+      "path": "制作任务/023_10000016_1016动作/拉片分析/原片证据帧_v001/frames/frame_000000_000.000000s.jpg",
+      "role": "opening",
+      "caption_zh": "从左侧入画，外裤已解开",
+      "caption_en": "Entering from the left with the trousers already opened"
+    },
+    {
+      "id": "E02",
+      "shot_id": "S01",
+      "timestamp": 0.666667,
+      "path": "制作任务/023_10000016_1016动作/拉片分析/原片证据帧_v001/frames/frame_000020_000.666667s.jpg",
+      "role": "body_motion",
+      "caption_zh": "双手分向两侧撑开白裤腰",
+      "caption_en": "Both hands pull the white trouser waistband outward"
+    },
+    {
+      "id": "E03",
+      "shot_id": "S01",
+      "timestamp": 1.666667,
+      "path": "制作任务/023_10000016_1016动作/拉片分析/原片证据帧_v001/frames/frame_000050_001.666667s.jpg",
+      "role": "hold",
+      "caption_zh": "同一双手保持抓握与落点",
+      "caption_en": "Both hands keep hold of the same trouser edges"
+    },
+    {
+      "id": "E04",
+      "shot_id": "S01",
+      "timestamp": 2.3,
+      "path": "制作任务/023_10000016_1016动作/拉片分析/原片证据帧_v001/frames/frame_000069_002.300000s.jpg",
+      "role": "hand_sweep",
+      "caption_zh": "右画边的手已离开白裤扫过腰腹",
+      "caption_en": "The screen-right hand has released the trousers and sweeps across the waist"
+    },
+    {
+      "id": "E05",
+      "shot_id": "S02",
+      "timestamp": 2.6,
+      "path": "制作任务/023_10000016_1016动作/拉片分析/原片证据帧_v001/frames/frame_000078_002.600000s.jpg",
+      "role": "cut",
+      "caption_zh": "硬切到灰米与深咖外装，身体偏侧",
+      "caption_en": "Hard cut to a three-quarter body angle in greige and dark brown clothes"
+    },
+    {
+      "id": "E06",
+      "shot_id": "S02",
+      "timestamp": 3.966667,
+      "path": "制作任务/023_10000016_1016动作/拉片分析/原片证据帧_v001/frames/frame_000119_003.966667s.jpg",
+      "role": "pre_pull",
+      "caption_zh": "身体近正，手尚未捏腰头",
+      "caption_en": "Nearly front-facing with the waistband still relaxed"
+    },
+    {
+      "id": "E07",
+      "shot_id": "S02",
+      "timestamp": 4.966667,
+      "path": "制作任务/023_10000016_1016动作/拉片分析/原片证据帧_v001/frames/frame_000149_004.966667s.jpg",
+      "role": "pinch",
+      "caption_zh": "右画边手将要捏住同侧腰头",
+      "caption_en": "The screen-right hand reaches the same-side waistband"
+    },
+    {
+      "id": "E08",
+      "shot_id": "S02",
+      "timestamp": 5.6,
+      "path": "制作任务/023_10000016_1016动作/拉片分析/原片证据帧_v001/frames/frame_000168_005.600000s.jpg",
+      "role": "stretch",
+      "caption_zh": "捏住外上拉，布料和手保持接触",
+      "caption_en": "The pinched fabric stretches outward and upward with the hand still in contact"
+    },
+    {
+      "id": "E09",
+      "shot_id": "S02",
+      "timestamp": 5.666667,
+      "path": "制作任务/023_10000016_1016动作/拉片分析/原片加密证据_v001/frames/frame_000170_005.666667s.jpg",
+      "role": "release",
+      "caption_zh": "手松开，腰边回到贴腰位置",
+      "caption_en": "The fingers release and the waistband rebounds against the waist"
+    },
+    {
+      "id": "E10",
+      "shot_id": "S02",
+      "timestamp": 6,
+      "path": "制作任务/023_10000016_1016动作/拉片分析/原片证据帧_v001/frames/frame_000180_006.000000s.jpg",
+      "role": "ending",
+      "caption_zh": "腰头已回弹，手退开",
+      "caption_en": "The waistband lies flat again and the hand withdraws"
+    }
+  ],
+  "negative_constraints": {
+    "identity": [
+      "换人、露脸、首饰重绘"
+    ],
+    "anatomy": [
+      "手指粘连",
+      "多余手臂"
+    ],
+    "wardrobe_props": [
+      "原款细带、镂空、内裤蕾丝和蝴蝶结",
+      "普通无拼缝版型",
+      "背面圆标",
+      "外裤被错误抓取"
+    ],
+    "environment": [
+      "换背景"
+    ],
+    "motion_physics": [
+      "外裤不随手移动",
+      "扫腰缺失",
+      "无捏拉动作",
+      "只有手指动没有拉带形变",
+      "松手腰头不回弹"
+    ],
+    "camera_editing": [
+      "新增切镜",
+      "错切点",
+      "突然推近"
+    ],
+    "rendering": [
+      "CORAL SECRET浮字",
+      "字幕",
+      "角标",
+      "水印",
+      "包装"
+    ]
+  },
+  "english_prompt": {
+    "positive": "Vertical six-second realistic apparel try-on. Keep the actual adult model, out-of-frame face, clothes, jewelry, framing, rooms and cut. Replace only the worn briefs with the same opaque light-pink 1016 in both shots: continuous wide waistband, lower horizontal seam, diagonal front construction, high-cut bound sides and the small badge only at the actual front position. Enter from screen left with both hands already on the opened white trousers, draw both waistband edges outward and down, then release the screen-right hand and sweep the waist. Hard cut at 2.60 seconds. Turn from three-quarter to nearly frontal. With the screen-right thumb and index finger visibly pinch the actual 1016 waistband, draw it outward and slightly up, hold briefly, release, show the elastic rebound and withdraw the hand. Match the source motion and cadence and preserve original audio in the delivered edit.",
+    "negative": "No identity change, face reveal, jewelry change, fused fingers, extra limbs or replaced background. No source briefs' ties, lace, cutouts, bow or wrong construction, rear badge, wrong hand-to-fabric contact, skipped waist sweep or missing pinch, stretch or rebound. No extra shot, unmotivated zoom, overlay, original brand watermark, subtitles or packaging."
+  },
+  "uncertainties": [
+    "视角以源图为准，不推断被外装遮挡的下半片；源音内容以本地转写可识别范围为准。"
+  ]
+}

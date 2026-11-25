@@ -1,0 +1,95 @@
+{
+  "version": "v003",
+  "reviewScope": "用户要求重新检查正反面及品牌读音；展示视频提示词及实际连接节点",
+  "sourceVideoSha256": "f10fabab935130621511dad34463a1ccf5b7261c65ef674def9f2fd388fc6cc2",
+  "evidence": "审核记录/96555555555_正反面复核对照_v003.jpg",
+  "reusedEvidence": "v002已实际查看74张唯一帧及3.3–3.5秒逐帧切镜补查，不重复解码原文件",
+  "findings": [
+    {
+      "range": "3.0s/4.3s",
+      "result": "这两个镜头分别是正面和背面，不能说整条所有正反面相同。正面有前幅弧线、裆部及前向腿口；背面是宽大后片、较平腰带下缘。"
+    },
+    {
+      "range": "4.466–5.4s",
+      "result": "提起、翻折、放下后仍为背面；动作没有完成换面。该问题应明确为正反面状态转换错误/无效翻动，不只写一次重复提放。"
+    },
+    {
+      "range": "3.4–3.433s",
+      "result": "第一次正面转背面通过切镜省略了翻面过程，仍不符合连续翻面要求。"
+    },
+    {
+      "range": "6.267–8.9s",
+      "result": "局部外层/腿口近景，不足以独立认定整条前后方向；不补猜。"
+    }
+  ],
+  "brand": {
+    "writtenName": "草本初色",
+    "pronunciation": "cǎo běn chū sè",
+    "userPronunciationFeedback": "你一直念冲本初色",
+    "userAcceptedAsPhoneticExplanationOnly": [
+      "cao",
+      "曺本初色"
+    ],
+    "renameBrand": false,
+    "status": "按用户实际听辨记为品牌发音错误，本版品牌口播不通过",
+    "rawASR": "存本出色",
+    "rawASRApproximateRangeSeconds": [
+      1.96,
+      2.44
+    ],
+    "assistantManualListening": false,
+    "proofLimit": "未人工听辨；用户提供实际听辨结论。不能把ASR内容相近或字数一致当作品牌读音正确。",
+    "actualPromptLimitation": "原提示词只写品牌四字发音清楚，没有草字第三声及具体拼音约束。",
+    "nextPromptRequirement": "旁白正文品牌保持草本初色；在独立发音说明中写cǎo běn chū sè，草同草地的草，逐字发音清楚，单独检查品牌发音。此修订尚未生成验证。"
+  },
+  "actualExecution": {
+    "projectId": "da79c3cc7cb8432994ede1b3d297e504",
+    "videoNode": "v-J7QXoLQNzi",
+    "model": "wanx3.0",
+    "params": {
+      "ratio": "9:16",
+      "resolution": "480P",
+      "duration": 13,
+      "enableSound": "on",
+      "extendPrompt": false,
+      "count": 1
+    },
+    "intent": "reference",
+    "images": [
+      {
+        "role": "开场：袋内未取出",
+        "nodeId": "i-Rq0PVHRXVv"
+      },
+      {
+        "role": "正面展开",
+        "nodeId": "i-i6USMKehrS"
+      },
+      {
+        "role": "背面放平",
+        "nodeId": "i-eN8mdBGU8w"
+      },
+      {
+        "role": "五条铺排",
+        "nodeId": "i-0drpXJRKp2"
+      },
+      {
+        "role": "真实商品",
+        "nodeId": "i-aDsHzGMIkP"
+      },
+      {
+        "role": "真实正侧背结构",
+        "nodeId": "i-8Lom4bxbyk"
+      },
+      {
+        "role": "草本初色包装",
+        "nodeId": "i-ItORi0dS0w"
+      }
+    ],
+    "videoReferences": [],
+    "audioReferences": [],
+    "priorWrongOpeningExcluded": "i-9UQfJmdDcO",
+    "fullPromptPath": "视频提示词/96555555555_9655_Wan3_13秒_v002.txt"
+  },
+  "nextWorkflow": "提交视频前在对话先展示本版完整提示词、参考图片和实际连接节点/用途；该偏好不是自动追加生成授权，也不新增未要求的统一确认关卡。",
+  "overall": "本次只复核和整理展示，无新图片、视频或配音生成；v002正反面状态转换、品牌口播均有未通过项，用户未验收。"
+}

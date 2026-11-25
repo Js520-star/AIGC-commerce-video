@@ -1,0 +1,194 @@
+{
+  "method": "GrowASR v2 CTC, local CPU, approximate timestamps, machine evidence only",
+  "text": "我内裤该换了你买了吗买了跟之前一样三十九一条买了五条退了现在自由周末换季大促到手八条也才三十多",
+  "tokens": [
+    {
+      "approx_s": 0.16,
+      "text": "我"
+    },
+    {
+      "approx_s": 0.28,
+      "text": "内"
+    },
+    {
+      "approx_s": 0.4,
+      "text": "裤"
+    },
+    {
+      "approx_s": 0.52,
+      "text": "该"
+    },
+    {
+      "approx_s": 0.64,
+      "text": "换"
+    },
+    {
+      "approx_s": 0.76,
+      "text": "了"
+    },
+    {
+      "approx_s": 0.88,
+      "text": "你"
+    },
+    {
+      "approx_s": 0.96,
+      "text": "买"
+    },
+    {
+      "approx_s": 1.08,
+      "text": "了"
+    },
+    {
+      "approx_s": 1.16,
+      "text": "吗"
+    },
+    {
+      "approx_s": 1.52,
+      "text": "买"
+    },
+    {
+      "approx_s": 1.64,
+      "text": "了"
+    },
+    {
+      "approx_s": 1.84,
+      "text": "跟"
+    },
+    {
+      "approx_s": 1.96,
+      "text": "之"
+    },
+    {
+      "approx_s": 2.08,
+      "text": "前"
+    },
+    {
+      "approx_s": 2.16,
+      "text": "一"
+    },
+    {
+      "approx_s": 2.28,
+      "text": "样"
+    },
+    {
+      "approx_s": 2.4,
+      "text": "三"
+    },
+    {
+      "approx_s": 2.48,
+      "text": "十"
+    },
+    {
+      "approx_s": 2.56,
+      "text": "九"
+    },
+    {
+      "approx_s": 2.68,
+      "text": "一"
+    },
+    {
+      "approx_s": 2.76,
+      "text": "条"
+    },
+    {
+      "approx_s": 2.88,
+      "text": "买"
+    },
+    {
+      "approx_s": 2.92,
+      "text": "了"
+    },
+    {
+      "approx_s": 3.0,
+      "text": "五"
+    },
+    {
+      "approx_s": 3.12,
+      "text": "条"
+    },
+    {
+      "approx_s": 3.4,
+      "text": "退"
+    },
+    {
+      "approx_s": 3.56,
+      "text": "了"
+    },
+    {
+      "approx_s": 3.92,
+      "text": "现"
+    },
+    {
+      "approx_s": 4.04,
+      "text": "在"
+    },
+    {
+      "approx_s": 4.12,
+      "text": "自"
+    },
+    {
+      "approx_s": 4.2,
+      "text": "由"
+    },
+    {
+      "approx_s": 4.32,
+      "text": "周"
+    },
+    {
+      "approx_s": 4.4,
+      "text": "末"
+    },
+    {
+      "approx_s": 4.52,
+      "text": "换"
+    },
+    {
+      "approx_s": 4.6,
+      "text": "季"
+    },
+    {
+      "approx_s": 4.72,
+      "text": "大"
+    },
+    {
+      "approx_s": 4.8,
+      "text": "促"
+    },
+    {
+      "approx_s": 4.92,
+      "text": "到"
+    },
+    {
+      "approx_s": 5.04,
+      "text": "手"
+    },
+    {
+      "approx_s": 5.16,
+      "text": "八"
+    },
+    {
+      "approx_s": 5.28,
+      "text": "条"
+    },
+    {
+      "approx_s": 5.4,
+      "text": "也"
+    },
+    {
+      "approx_s": 5.48,
+      "text": "才"
+    },
+    {
+      "approx_s": 5.56,
+      "text": "三"
+    },
+    {
+      "approx_s": 5.64,
+      "text": "十"
+    },
+    {
+      "approx_s": 5.72,
+      "text": "多"
+    }
+  ]
+}

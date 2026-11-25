@@ -1,0 +1,68 @@
+{
+  "request": {
+    "projectId": "d67b42de4e4b496c8842a2e8eac75f27",
+    "model": "doubao-seedream-5-5",
+    "nodeType": "image",
+    "name": "2662 8.mp4 场景B 奶霜白 起始帧 v001",
+    "params": {
+      "quality": "1.5K",
+      "ratio": "9:16",
+      "background": "opaque",
+      "count": 1
+    },
+    "left": [
+      "i-tmKHcsxJYx",
+      "i-xXYXa8b340",
+      "i-D7kQUd4fii"
+    ],
+    "prompt": "以原片截图 {{Node i-tmKHcsxJYx}} 为底图，编辑一张 9:16 写实服装电商关键帧。保留暖色木架背景、奶白色短袖盘扣上衣和垂落长直发。锁住固定正面机位、从锁骨下方到膝上构图，成年女模特面部始终在画外。 双手分别扶住已处在大腿低位的深色牛仔裤左右腰口，牛仔裤开口和双手保留截图现有位置；整件内搭完整穿着，正面腰边、拼接与腿口清晰可见，保持正常遮盖。\n将原片内搭整体替换为 {{Node i-xXYXa8b340}} 中的 2662 奶霜白。{{Node i-D7kQUd4fii}} 只给该款真实正面穿着轮廓，颜色以单品图为准。保留实物波点柔纱、花边蕾丝腰边、正面细竖拼接和弧形前片拼接、腿口包边，展示正常遮盖，原片侧边交叉绑带全部替换。 不继承原款左右交叉绑带、侧面镂空和原花纹。布料贴合自然，不遮挡商品。背景干净，去掉原截图的广告叠字、左侧账号、底部文字、字幕和水印。只生成一张关键帧。",
+    "run": true,
+    "idempotencyKey": "aigc-1123-8-2662-seedream-b-v001",
+    "x": 1200,
+    "y": 780
+  },
+  "rules": {
+    "readAt": "2026-11-23T14:49:40.9480315+08:00",
+    "hashes": [
+      {
+        "file": "AGENTS.md",
+        "sha256": "a206c3a5b6ef0229759374373b4b4b8764d32369d74f0861c77efd8f9e4684a2"
+      },
+      {
+        "file": "项目接续入口_v005.md",
+        "sha256": "6ba2a1217055a8def1c24bd8ece30eb22d7bc535780e306bcf83b3d8be5e9778"
+      },
+      {
+        "file": "公共规则/每次制作读取最新规则_v001.md",
+        "sha256": "2f222a96b715338d7d850c854b27a4a3dc95655114495225db24b1846fc43e5b"
+      },
+      {
+        "file": "公共规则/制作经验速查_v006.md",
+        "sha256": "6a74f71138027f066d96d395799b6aeff9904d18721a379b93cd1116bfb6909a"
+      },
+      {
+        "file": "公共规则/生成字幕交付处理_v001.md",
+        "sha256": "f041085a5f620fc7320e534a226024984bf55da9773c96335d3b67355b3c99e2"
+      },
+      {
+        "file": "公共规则/业务规则_v007.md",
+        "sha256": "904e04c397a43d3ea2b96f80413f91193137838d81bf77e5ee2f9149a8d4c573"
+      },
+      {
+        "file": "公共规则/制作流程_v007.md",
+        "sha256": "b40c9594f53bfaa0de299cb21df24a71770a5f85a10b9260703b248685a12557"
+      },
+      {
+        "file": ".agents/skills/commerce-video-replica/SKILL.md",
+        "sha256": "b4d44bcd9c0127a1300f9618c4dd4bb5109cb6a579b783aeeaa38cec650370ce"
+      },
+      {
+        "file": "产品档案/蕾丝款/产品说明_v004.md",
+        "sha256": "95897e2ba6c8d825ec34c92576a695551391b4a8cc75a74fd0fed07cd832b20f"
+      }
+    ]
+  },
+  "sourceEvidence": "8.mp4 SHA256 bd3f37eef1a19145a0571c25b25190df089200a7e33e3a252a1b03cbc89e726f",
+  "sourceFrame": 75,
+  "reusedSubjectNode": null
+}

@@ -1,0 +1,40 @@
+{
+  "status": "试版已核验，用户反馈原片动作不到位",
+  "video": {
+    "id": "1016",
+    "ok": true,
+    "status": "saved",
+    "taskId": "20261122141803071287450",
+    "nodeId": "v-uZPSfehGxh",
+    "resourceId": "res_bf3dde1016f243f0babe7dcba26b1c76",
+    "deliverySource": "resource-permanent-original",
+    "path": "制作任务/021_333_1016卡点/生成视频/333_1016_三色卡点_3秒_v001.mp4",
+    "bytes": 1090835,
+    "sha256": "6083cd6a99371463b3d00a8a8cf433ef47bdbce932288efdcc0d02de682893a9"
+  },
+  "videoRequestKey": "task333-1016-three-color-no-captions-wan-v1",
+  "projectId": "2fa39a668c824e3688e058dbc4273d21",
+  "sourceVideoConnected": false,
+  "sourceAudioConnected": false,
+  "captionAudit": {
+    "fullFramesViewed": 90,
+    "captionsObserved": false,
+    "autoLabelObserved": false
+  },
+  "technical": {
+    "duration": 3,
+    "fps": 30,
+    "videoFrames": 90,
+    "width": 480,
+    "height": 854,
+    "audioTrack": "AAC",
+    "decoded": true
+  },
+  "actualCutFrames": [
+    34,
+    64
+  ],
+  "voiceMachine": "浅粉中灰奶黄",
+  "humanListening": false,
+  "review": "三色按序，宽腰头、斜拼接、高开叉包边、正面贴标可见。第二切附近第63帧有轻微过渡。用户反馈动作尚不符合原片。"
+}

@@ -1,0 +1,300 @@
+{
+  "engine": "Local GrowASR ONNX CPU / approximate NumPy features / greedy CTC",
+  "text": "我去你怎么飞起来了别管我先看草本出色暖暖内裤以前三位数现在两位数两位数对拍一发五快上车去直播间抢开车飞去直播间吗点开头像进入直播间赶紧的拍一发五",
+  "tokens": [
+    {
+      "token": "我",
+      "timeSeconds": 2.24
+    },
+    {
+      "token": "去",
+      "timeSeconds": 2.44
+    },
+    {
+      "token": "你",
+      "timeSeconds": 3
+    },
+    {
+      "token": "怎",
+      "timeSeconds": 3.16
+    },
+    {
+      "token": "么",
+      "timeSeconds": 3.24
+    },
+    {
+      "token": "飞",
+      "timeSeconds": 3.36
+    },
+    {
+      "token": "起",
+      "timeSeconds": 3.56
+    },
+    {
+      "token": "来",
+      "timeSeconds": 3.68
+    },
+    {
+      "token": "了",
+      "timeSeconds": 3.84
+    },
+    {
+      "token": "别",
+      "timeSeconds": 4.28
+    },
+    {
+      "token": "管",
+      "timeSeconds": 4.44
+    },
+    {
+      "token": "我",
+      "timeSeconds": 4.6
+    },
+    {
+      "token": "先",
+      "timeSeconds": 4.96
+    },
+    {
+      "token": "看",
+      "timeSeconds": 5.12
+    },
+    {
+      "token": "草",
+      "timeSeconds": 5.28
+    },
+    {
+      "token": "本",
+      "timeSeconds": 5.44
+    },
+    {
+      "token": "出",
+      "timeSeconds": 5.6
+    },
+    {
+      "token": "色",
+      "timeSeconds": 5.76
+    },
+    {
+      "token": "暖",
+      "timeSeconds": 5.92
+    },
+    {
+      "token": "暖",
+      "timeSeconds": 6.04
+    },
+    {
+      "token": "内",
+      "timeSeconds": 6.2
+    },
+    {
+      "token": "裤",
+      "timeSeconds": 6.32
+    },
+    {
+      "token": "以",
+      "timeSeconds": 6.6
+    },
+    {
+      "token": "前",
+      "timeSeconds": 6.76
+    },
+    {
+      "token": "三",
+      "timeSeconds": 6.92
+    },
+    {
+      "token": "位",
+      "timeSeconds": 7.08
+    },
+    {
+      "token": "数",
+      "timeSeconds": 7.2
+    },
+    {
+      "token": "现",
+      "timeSeconds": 7.48
+    },
+    {
+      "token": "在",
+      "timeSeconds": 7.6
+    },
+    {
+      "token": "两",
+      "timeSeconds": 7.76
+    },
+    {
+      "token": "位",
+      "timeSeconds": 7.92
+    },
+    {
+      "token": "数",
+      "timeSeconds": 8.08
+    },
+    {
+      "token": "两",
+      "timeSeconds": 8.64
+    },
+    {
+      "token": "位",
+      "timeSeconds": 8.92
+    },
+    {
+      "token": "数",
+      "timeSeconds": 9.16
+    },
+    {
+      "token": "对",
+      "timeSeconds": 9.72
+    },
+    {
+      "token": "拍",
+      "timeSeconds": 10.16
+    },
+    {
+      "token": "一",
+      "timeSeconds": 10.36
+    },
+    {
+      "token": "发",
+      "timeSeconds": 10.52
+    },
+    {
+      "token": "五",
+      "timeSeconds": 10.68
+    },
+    {
+      "token": "快",
+      "timeSeconds": 10.96
+    },
+    {
+      "token": "上",
+      "timeSeconds": 11.16
+    },
+    {
+      "token": "车",
+      "timeSeconds": 11.28
+    },
+    {
+      "token": "去",
+      "timeSeconds": 11.44
+    },
+    {
+      "token": "直",
+      "timeSeconds": 11.56
+    },
+    {
+      "token": "播",
+      "timeSeconds": 11.64
+    },
+    {
+      "token": "间",
+      "timeSeconds": 11.76
+    },
+    {
+      "token": "抢",
+      "timeSeconds": 11.92
+    },
+    {
+      "token": "开",
+      "timeSeconds": 12.96
+    },
+    {
+      "token": "车",
+      "timeSeconds": 13.12
+    },
+    {
+      "token": "飞",
+      "timeSeconds": 13.28
+    },
+    {
+      "token": "去",
+      "timeSeconds": 13.44
+    },
+    {
+      "token": "直",
+      "timeSeconds": 13.6
+    },
+    {
+      "token": "播",
+      "timeSeconds": 13.68
+    },
+    {
+      "token": "间",
+      "timeSeconds": 13.84
+    },
+    {
+      "token": "吗",
+      "timeSeconds": 14
+    },
+    {
+      "token": "点",
+      "timeSeconds": 14.32
+    },
+    {
+      "token": "开",
+      "timeSeconds": 14.44
+    },
+    {
+      "token": "头",
+      "timeSeconds": 14.6
+    },
+    {
+      "token": "像",
+      "timeSeconds": 14.76
+    },
+    {
+      "token": "进",
+      "timeSeconds": 14.92
+    },
+    {
+      "token": "入",
+      "timeSeconds": 15.04
+    },
+    {
+      "token": "直",
+      "timeSeconds": 15.16
+    },
+    {
+      "token": "播",
+      "timeSeconds": 15.28
+    },
+    {
+      "token": "间",
+      "timeSeconds": 15.4
+    },
+    {
+      "token": "赶",
+      "timeSeconds": 15.68
+    },
+    {
+      "token": "紧",
+      "timeSeconds": 15.84
+    },
+    {
+      "token": "的",
+      "timeSeconds": 16
+    },
+    {
+      "token": "拍",
+      "timeSeconds": 16.2
+    },
+    {
+      "token": "一",
+      "timeSeconds": 16.36
+    },
+    {
+      "token": "发",
+      "timeSeconds": 16.52
+    },
+    {
+      "token": "五",
+      "timeSeconds": 16.68
+    }
+  ],
+  "sourceFile": "制作任务/008试跑_9_9655/生成视频/9_9655_飞车阳台_Wan3_17秒_v001.mp4",
+  "limitations": [
+    "机器转写不是人工听辨，不能证明全部实际发音正确",
+    "没有用定稿填补识别缺口，保留原始结果",
+    "时间戳为模型帧步长近似，未做独立声纹/口型验收"
+  ]
+}

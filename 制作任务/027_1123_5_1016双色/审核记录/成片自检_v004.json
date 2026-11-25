@@ -1,0 +1,68 @@
+{
+  "version": "v004",
+  "sku": "1016",
+  "trigger": "用户确认用9655成片作动作参考再生成1016",
+  "generation": {
+    "idempotencyKey": "aigc-1123-5-1016-from-9655-finished-wan3-v004",
+    "projectId": "1ffb5b50cef84132bc89b3b7eab4a7fe",
+    "taskId": "20261123141203528637450",
+    "nodeId": "v-aRv0uGeN7B",
+    "resourceId": "res_c64041fab92040f798b1397adbb70bc8",
+    "runsThisRound": 1,
+    "deliveryOperation": "wop_d36c74323bee82a2f95f694792e5232af4a00bed07dcbe8e9113c1ee9d3d5de9"
+  },
+  "actualReference": {
+    "sourcePath": "C:\\AIGC带货视频复刻\\制作任务\\026_1123_5_9655双色\\生成视频\\9655_卧室镜前双色_4秒静音_Wan3_v001.mp4",
+    "hash": "adfe368056e0be346c08d685a03b735244b608d2f851158265a10077f0c5f7d5",
+    "nodeId": "v-tq8tzWa6Zz",
+    "resourceId": "res_8e31b2a1cc094c35985f24064460b56b",
+    "originalOrAudioConnected": false
+  },
+  "file": {
+    "path": "C:\\AIGC带货视频复刻\\制作任务\\027_1123_5_1016双色\\生成视频\\1016_卧室镜前双色_9655成片动作参考_v004.mp4",
+    "bytes": 440209,
+    "sha256": "1f4c45dd8da0c5d54c08f3d2c60d3188a722363b3c5104474f54d4228f043c1e"
+  },
+  "metadata": {
+    "source": {
+      "path": "制作任务/027_1123_5_1016双色/生成视频/1016_卧室镜前双色_9655成片动作参考_v004.mp4",
+      "bytes": 440209,
+      "sha256": "1f4c45dd8da0c5d54c08f3d2c60d3188a722363b3c5104474f54d4228f043c1e",
+      "duration_seconds": 4,
+      "fps": 30,
+      "width": 480,
+      "height": 854,
+      "video_codec": "h264",
+      "has_audio": false,
+      "audio_codecs": []
+    },
+    "decode": {
+      "status": "passed",
+      "video_frames": 120,
+      "audio_streams": 0
+    },
+    "sampling": {
+      "interval_seconds": 0.3,
+      "scene_threshold": 0.3,
+      "scene_candidates_seconds": [
+        1.6
+      ],
+      "dense_windows_seconds": [
+        [
+          1.3,
+          1.95
+        ]
+      ],
+      "dense_interval_seconds": 0.1
+    }
+  },
+  "visual": {
+    "coverage": "全部120帧以连续联系表检视；满尺寸查看首帧、放手后、镜前转动和尾帧。",
+    "overlay": "未见字幕、字卡、时间字或说明叠字；左上平台AI生成标识保留。",
+    "outfit": "灰短袖、牛仔短裤、白色外裤皮带；两镜均未串入9655背心或百褶裙。",
+    "product": "卧室深灰独立腰边在放手后可见。镜前浅灰腰边持续可见，与白皮带分开；后腰无圆标，镜中正面可见正标。",
+    "action": "从双手捏住衣摆、随布料下放到松手，1.6秒硬切镜前，真人和镜像可见同步侧转与重心变化。",
+    "compare": "v003镜前鞋袜及镜台下缘竖向拉伸在本版未看到；镜前用短袜和白鞋，与v003长袜不同。"
+  },
+  "userAcceptance": "待用户验收"
+}

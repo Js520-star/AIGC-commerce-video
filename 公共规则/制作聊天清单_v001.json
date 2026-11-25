@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-22",
+  "projectRoot": "C:\\AIGC带货视频复刻",
+  "appProjectId": "443c8c7c-6460-4e47-8c4c-1834a0a2cf8c",
+  "appReportedPrimaryDirectory": "C:\\",
+  "primaryDirectoryChangeVerified": false,
+  "explicitProjectWorkdirInAllChats": true,
+  "mode": "五个相同的端到端制作窗口；任意接收视频，三款均可做，不按岗位或类型分工",
+  "initializationVerifiedBy": "公共规则/制作聊天接续/视频制作1—5_通用窗口就绪_v001.json",
+  "reflectionPolicy": "公共规则/制作复盘机制_v001.md",
+  "uploadsPerformed": false,
+  "generationPerformed": false,
+  "chats": [
+    {
+      "slot": "01",
+      "title": "视频制作1",
+      "threadId": "01a20135-3590-7a03-b7b2-72c427f2ab91",
+      "hostId": "local",
+      "readyReceipt": "公共规则/制作聊天接续/视频制作1_通用窗口就绪_v001.json",
+      "ready": true
+    },
+    {
+      "slot": "02",
+      "title": "视频制作2",
+      "focus": "侧重9655",
+      "threadId": "01a20137-2360-7872-ade4-061b6923a068",
+      "hostId": "local",
+      "readyReceipt": "公共规则/制作聊天接续/视频制作2_通用窗口就绪_v001.json",
+      "ready": true
+    },
+    {
+      "slot": "03",
+      "title": "视频制作3",
+      "focus": "侧重1016",
+      "threadId": "01a20137-24e6-7961-a980-56cd7b01efb8",
+      "hostId": "local",
+      "readyReceipt": "公共规则/制作聊天接续/视频制作3_通用窗口就绪_v001.json",
+      "ready": true
+    },
+    {
+      "slot": "04",
+      "title": "视频制作4",
+      "focus": "侧重剧情与多人对白",
+      "threadId": "01a20137-2728-7d82-a8f7-420c0695d4a1",
+      "hostId": "local",
+      "readyReceipt": "公共规则/制作聊天接续/视频制作4_通用窗口就绪_v001.json",
+      "ready": true
+    },
+    {
+      "slot": "05",
+      "title": "视频制作5",
+      "focus": "侧重卡点与商品展示",
+      "threadId": "01a20137-28ee-7890-a06c-de688b905ca0",
+      "hostId": "local",
+      "readyReceipt": "公共规则/制作聊天接续/视频制作5_通用窗口就绪_v001.json",
+      "ready": true
+    }
+  ]
+}
